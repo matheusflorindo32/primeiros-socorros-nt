@@ -1,0 +1,202 @@
+{
+  "id": "NT-ESC-001-M06-A05",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M06",
+  "sequencia": 19,
+  "titulo": "Emergências Clínicas — Desmaio, Hipoglicemia, AVC e IAM",
+  "subtitulo": "Reconhecer e agir nos 4 minutos que salvam vidas",
+  "duracao_minutos": 30,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Diferenciar desmaio simples de emergências com risco de vida (AVC, IAM, hipoglicemia grave)",
+    "Executar manobra de posicionamento correta para vítima de desmaio",
+    "Reconhecer os sinais de alerta de AVC usando o protocolo SAMU (FAST)",
+    "Identificar sinais e sintomas de infarto agudo do miocárdio (IAM)",
+    "Reconhecer sinais de hipoglicemia e oferecer suporte alimentar quando indicado",
+    "Decidir corretamente quando acionar o SAMU (192) para cada emergência"
+  ],
+  "materiais": [
+    "Manequim ou colega voluntário para prática de posicionamento",
+    "Glicosímetro (demonstração — se disponível)",
+    "Sachê de açúcar ou suco de fruta (para treino de abordagem de hipoglicemia)",
+    "Quadro ou flip chart para o mnemônico FAST"
+  ],
+  "conteudo": {
+    "introducao": "Emergências clínicas são eventos não traumáticos que podem evoluir para parada cardiorrespiratória em minutos. Desmaio, hipoglicemia, AVC e IAM têm apresentações distintas que exigem respostas diferentes. O socorrista leigo treinado é capaz de reconhecer cada quadro, estabilizar a vítima e acionar o suporte adequado — frequentemente fazendo a diferença entre vida e morte ou entre sequelas permanentes e recuperação completa.",
+    "contexto_clinico": "No Brasil, doenças cardiovasculares são a principal causa de morte — responsáveis por 30% dos óbitos. O AVC mata 100.000 brasileiros por ano e é a principal causa de incapacidade permanente. A hipoglicemia grave causa morte cerebral em minutos se não tratada. O reconhecimento precoce pelo leigo e o acionamento imediato do SAMU (192) são os principais determinantes do desfecho nessas emergências.",
+    "mnemonica": {
+      "acronimo": "FAST (AVC)",
+      "descricao": "F — Face (queda facial assimétrica) | A — Arms (braço cai quando elevado) | S — Speech (fala arrastada, incompreensível) | T — Time (tempo é cérebro — acione 192 IMEDIATAMENTE)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Desmaio (Síncope) — Reconhecimento e Manejo",
+        "descricao": "Desmaio é a perda transitória da consciência por redução temporária do fluxo sanguíneo cerebral, com recuperação espontânea em segundos a minutos. CAUSAS COMUNS: calor excessivo, emoção forte, dor, ficar de pé por longo período, hipoglicemia, desidratação, hipotensão postural. SINAIS PREMONITÓRIOS (pré-síncope): palidez súbita, suor frio, tontura, visão borrada ou escurecida, náusea, fraqueza nas pernas. CONDUTA: (1) Se a vítima ainda estiver em pé e sentir que vai desmaiar: sente-a ou deite-a imediatamente no chão para evitar queda e traumatismo. (2) Deite a vítima de costas e eleve as pernas 30-45 cm (posição de choque/Trendelenburg) — aumenta o retorno venoso cerebral. (3) Afrouxe roupas apertadas (colarinho, cinto, gravata). (4) Garanta ventilação do local (afaste curiosos, abra janelas). (5) Verifique pulso e respiração — se ausentes, inicie RCP. (6) A maioria dos desmaios resolve em 1-2 minutos com o posicionamento correto. (7) Quando a vítima recuperar a consciência: mantenha deitada por mais 10-15 minutos antes de sentar. Ofereça água se estiver acordada e sem dificuldade para engolir. ACIONE O SAMU (192) SE: inconsciência >2 minutos, história de doença cardíaca, primeiro episódio em idoso, desmaio acompanhado de dor no peito, associado a convulsão, trauma durante a queda, gravidez ou suspeita de IAM/AVC.",
+        "dica_instrutor": "Simule o posicionamento correto com colega voluntário. Demonstre a diferença entre Trendelenburg (pernas elevadas) e posição de recuperação (decúbito lateral). Faça os alunos identificar os critérios para acionar o SAMU.",
+        "erros_comuns": [
+          "Sentar a vítima imediatamente ao recuperar — pode causar novo desmaio",
+          "Não elevar as pernas — é a medida mais simples e eficaz",
+          "Oferecer líquidos a uma vítima ainda sonolenta — risco de broncoaspiração",
+          "Não verificar se há trauma pela queda antes do posicionamento"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Hipoglicemia — Reconhecimento e Manejo",
+        "descricao": "Hipoglicemia é a queda do nível de glicose no sangue abaixo de 70 mg/dL (hipoglicemia leve) ou abaixo de 54 mg/dL (hipoglicemia grave). Afeta principalmente diabéticos em uso de insulina ou hipoglicemiantes orais, mas pode ocorrer em qualquer pessoa por jejum prolongado, exercício intenso ou consumo de álcool. SINAIS E SINTOMAS: tremores, sudorese, palidez, taquicardia, fome intensa (hipoglicemia leve); confusão mental, comportamento estranho (parece 'bêbado'), dificuldade de fala, visão dupla (hipoglicemia moderada); inconsciência, convulsão (hipoglicemia grave). CONDUTA PARA VÍTIMA CONSCIENTE E CAPAZ DE ENGOLIR: (1) Ofereça 15-20 g de carboidrato de absorção rápida: 1 copo de suco de fruta (200 mL), ou 4-5 balas de caramelo, ou 1 sachê de mel, ou 150 mL de refrigerante comum (não diet). (2) Aguarde 15 minutos. Se a vítima melhorar: ofereça um lanche com carboidrato complexo (biscoito, pão). Se não melhorar: ofereça mais 15 g de carboidrato e acione o SAMU. CONDUTA PARA VÍTIMA INCONSCIENTE OU COM DIFICULDADE DE DEGLUTIÇÃO: (1) NUNCA ofereça nada pela boca — risco de broncoaspiração. (2) Coloque em posição de recuperação (decúbito lateral). (3) Acione o SAMU (192) imediatamente. (4) Monitore respiração e consciência. ATENÇÃO: Vítimas de hipoglicemia podem ser confundidas com pessoas alcoolizadas ou agitadas — sempre pergunte a acompanhantes sobre uso de insulina ou diabetes.",
+        "dica_instrutor": "Use glicosímetro para demonstrar a medição de glicemia. Mostre as fontes de carboidrato de ação rápida equivalentes a 15 g. Simule o dilema: vítima confusa que resiste ao auxílio — como abordar?",
+        "erros_comuns": [
+          "Dar açúcar a vítima inconsciente — broncoaspiração fatal",
+          "Não confirmar melhora após 15 minutos — hipoglicemia pode recorrer",
+          "Confundir hipoglicemia com embriaguez e não agir",
+          "Dar apenas açúcar e não seguir com carboidrato complexo — rebote hipoglicêmico"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "AVC — Acidente Vascular Cerebral (Protocolo FAST)",
+        "descricao": "AVC é a interrupção súbita do fluxo sanguíneo a uma área do cérebro, por obstrução (AVC isquêmico — 85% dos casos) ou ruptura de vaso (AVC hemorrágico — 15%). CADA MINUTO CONTA: a cada minuto sem tratamento, 1,9 milhão de neurônios morrem. O 'tempo é cérebro'. A janela terapêutica para trombólise (desobstrução farmacológica) é de até 4,5 horas do início dos sintomas — por isso o reconhecimento precoce pelo leigo é determinante. PROTOCOLO FAST: F — FACE: peça à vítima para sorrir. Observe se há queda ou assimetria de um lado da face. A — ARMS (BRAÇOS): peça para levantar os dois braços com olhos fechados. Observe se um braço cai ou não sobe. S — SPEECH (FALA): peça para repetir uma frase simples ('O céu é azul'). Observe se a fala está arrastada, incompreensível ou a vítima não consegue falar. T — TIME (TEMPO): Se QUALQUER sinal for positivo, ACIONE O 192 IMEDIATAMENTE e anote o horário exato do início dos sintomas. OUTROS SINAIS DE AVC: cefaleia súbita e intensa 'nunca sentida antes', visão dupla ou perda súbita de visão, tontura intensa com desequilíbrio, formigamento ou dormência em face, braço ou perna (geralmente unilateral). CONDUTA: (1) Acione SAMU 192 imediatamente. (2) Mantenha a vítima deitada com cabeceira levemente elevada (30°) — não deite completamente (risco de broncoaspiração). (3) Não ofereça nada pela boca — disfagia é comum no AVC. (4) Afrouxe roupas apertadas. (5) Monitore respiração e consciência. (6) Anote horário exato do início dos sintomas — informação vital para decisão de trombólise. (7) Não deixe a vítima dormir — pode mascarar deterioração.",
+        "dica_instrutor": "Faça todos os alunos executar o FAST em dupla — um faz o papel de vítima, outro aplica o protocolo. Cronometre: deve levar menos de 60 segundos. Enfatize que QUALQUER sinal positivo = 192 imediato.",
+        "erros_comuns": [
+          "Aguardar 'ver se melhora' antes de ligar ao 192 — cada minuto destrói neurônios",
+          "Não anotar o horário dos sintomas — inviabiliza a trombólise",
+          "Oferecer água ou medicamentos por via oral — risco de aspiração",
+          "Deitar completamente a vítima — eleve a cabeceira 30°"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "IAM — Infarto Agudo do Miocárdio",
+        "descricao": "IAM (infarto do miocárdio) é a morte de células do músculo cardíaco por oclusão de uma artéria coronária. É uma emergência médica que requer intervenção hospitalar urgente (angioplastia ou trombólise) — quanto mais cedo o atendimento, menor a área infartada e melhor o prognóstico. SINAIS E SINTOMAS CLÁSSICOS: dor torácica opressiva ou em aperto (como se um elefante estivesse sentado no peito), com duração >20 minutos, que não melhora com repouso. A dor pode irradiar para o braço esquerdo, maxilar, pescoço, ombros ou costas. Sudorese fria, palidez, náusea, vômito, falta de ar, sensação de morte iminente. APRESENTAÇÕES ATÍPICAS (mais frequentes em mulheres, idosos e diabéticos): dor epigástrica (confundida com 'azia'), dor nas costas, fadiga extrema sem dor precordial, falta de ar isolada. CONDUTA: (1) Acione SAMU 192 imediatamente — infarto é emergência absoluta. (2) Mantenha a vítima em repouso absoluto — qualquer esforço aumenta a demanda de oxigênio no coração. (3) Posicione em semi-sentado (45°) se consciente — reduz o trabalho cardíaco. (4) Afrouxe roupas apertadas. (5) Tranquilize a vítima — o estresse aumenta a demanda cardíaca. (6) Se a vítima perder a consciência e parar de respirar: inicie RCP imediatamente. (7) Se o SAMU orientar: AAS (aspirina) 200 mg mastigado — SOMENTE se orientado pela central médica, sem alergia e sem sangramento ativo. NUNCA: não dê nada para comer ou beber, não deixe a vítima caminhar, não minimize os sintomas ('deve ser azia').",
+        "dica_instrutor": "Use o mnemônico 'elefante no peito' para a dor clássica. Apresente casos de apresentação atípica — mulheres, diabéticos. Faça exercício de tomada de decisão: 'Isso é IAM ou gastrite?' — ressalte que na dúvida, acione o SAMU.",
+        "erros_comuns": [
+          "Aguardar que a dor passe antes de ligar ao 192 — cada minuto infarta mais músculo",
+          "Deixar a vítima caminhar até o carro para ir ao hospital — esforço é fatal",
+          "Não considerar IAM em mulheres com dor nas costas ou 'azia' atípica",
+          "Dar AAS sem orientação médica — contraindicado em alérgicos e sangramentos ativos"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Desmaio: eleve as pernas, afrouxe roupas, monitore — SAMU se >2 min ou sinais de gravidade",
+      "Hipoglicemia consciente: 15 g de carboidrato rápido, aguarde 15 min, reavalie",
+      "Hipoglicemia inconsciente: NUNCA dê nada pela boca — SAMU imediato",
+      "AVC: FAST (Face, Arms, Speech, Time) — qualquer sinal positivo = 192 imediato",
+      "AVC: anote o horário exato dos sintomas — janela terapêutica de 4,5 horas",
+      "IAM: dor opressiva >20 min + SAMU 192 + repouso absoluto + semi-sentado",
+      "Não minimize sintomas — na dúvida, acione o SAMU sempre"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA ofereça líquidos ou alimentos a uma vítima com nível de consciência reduzido ou dificuldade de deglutição — risco de broncoaspiração e morte."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Em suspeita de AVC, cada minuto sem tratamento destrói 1,9 milhão de neurônios. Não 'espere para ver se melhora' — acione o 192 imediatamente ao identificar qualquer sinal FAST positivo."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "IAM em mulheres, idosos e diabéticos frequentemente se apresenta de forma atípica (dor nas costas, fadiga, náusea, 'azia') — na dúvida, trate como IAM e acione o SAMU."
+      },
+      {
+        "tipo": "nota",
+        "texto": "AAS (aspirina) no IAM: somente se orientado pela central médica do SAMU (192), sem alergia documentada ao AAS, sem sangramento ativo e sem hemorragia recente. Nunca administre por conta própria."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa o protocolo FAST corretamente em vítima simulada de AVC", "peso": "Obrigatório" },
+      { "criterio": "Posiciona corretamente vítima de desmaio (decúbito dorsal com pernas elevadas)", "peso": "Essencial" },
+      { "criterio": "Identifica os sinais de IAM e executa a conduta correta (repouso, semi-sentado, 192)", "peso": "Obrigatório" },
+      { "criterio": "Diferencia hipoglicemia leve (trata com açúcar) de grave (SAMU, sem nada oral)", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma mulher de 58 anos com diabetes queixa-se de tremores, suor frio e confusão. Está consciente e consegue engolir. Qual a conduta imediata?",
+        "alternativas": [
+          "Deitar em posição de recuperação e acionar o SAMU imediatamente",
+          "Oferecer 15-20 g de carboidrato rápido (suco, balas) e reavaliar em 15 minutos",
+          "Aplicar compressas frias na testa e aguardar melhora espontânea",
+          "Administrar insulina para regular a glicemia"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Vítima consciente com sinais de hipoglicemia leve/moderada e capaz de engolir deve receber 15-20 g de carboidrato de absorção rápida. A insulina pioraria o quadro. Compressas não têm indicação. O SAMU é acionado se não houver melhora em 15 minutos ou se a vítima evoluir para inconsciência."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao aplicar o protocolo FAST em um homem de 65 anos, você observa que o sorriso é assimétrico, mas os braços sobem normalmente e a fala está clara. O que fazer?",
+        "alternativas": [
+          "Apenas um sinal positivo não é suficiente — aguarde mais sintomas antes de ligar ao 192",
+          "Acionar o SAMU 192 imediatamente e anotar o horário de início dos sintomas",
+          "Levar a vítima de carro ao hospital para não perder tempo com o SAMU",
+          "Dar aspirina e deitar a vítima enquanto observa a evolução"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "QUALQUER sinal FAST positivo indica suspeita de AVC e exige acionamento imediato do SAMU. A assimetria facial isolada já é suficiente para agir. Levar de carro é perigoso — o SAMU chega com recursos adequados. A aspirina é para IAM, não AVC (e mesmo no IAM, apenas se orientado pelo SAMU)."
+      },
+      {
+        "id": 3,
+        "pergunta": "Um homem de 50 anos relata 'aperto' intenso no peito há 25 minutos, com irradiação para o braço esquerdo e sudorese fria. Qual a sequência correta?",
+        "alternativas": [
+          "Dar água, deitar completamente e aguardar o SAMU chegando",
+          "Acionar 192, manter em repouso absoluto na posição semi-sentada (45°), afrouxar roupas",
+          "Transportar imediatamente de carro para o hospital mais próximo",
+          "Oferecer comprimido de antiácido e observar por 30 minutos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "IAM exige: acionar 192 primeiro, manter repouso absoluto (esforço aumenta área infartada), posicionar semi-sentado (45° — reduz trabalho cardíaco) e afrouxar roupas. Não dar nada oral sem orientação médica. Não transportar de carro — o SAMU chega com monitor, desfibrilador e medicamentos."
+      },
+      {
+        "id": 4,
+        "pergunta": "Qual a informação mais crítica a comunicar ao SAMU em caso de suspeita de AVC?",
+        "alternativas": [
+          "O endereço residencial da vítima para prontuário",
+          "O horário exato em que os sintomas foram percebidos pela primeira vez",
+          "O histórico de doenças cardíacas da família",
+          "O nome do médico de família da vítima"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O horário de início dos sintomas é a informação mais crítica no AVC. A janela terapêutica para trombólise (abertura farmacológica da artéria obstruída) é de 4,5 horas. O neurologista decide pela trombólise baseado nesse tempo — se desconhecido, o tratamento pode ser contraindicado, resultando em sequelas permanentes evitáveis."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — First Aid",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ADA — American Diabetes Association",
+      "titulo": "Standards of Medical Care in Diabetes 2023 — Hypoglycemia",
+      "ano": 2023
+    },
+    {
+      "org": "ASA — American Stroke Association",
+      "titulo": "2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke",
+      "ano": 2019,
+      "doi": "10.1161/STR.0000000000000211"
+    },
+    {
+      "org": "ACC/AHA",
+      "titulo": "2013 ACCF/AHA Guideline for the Management of ST-Elevation Myocardial Infarction",
+      "ano": 2013,
+      "doi": "10.1161/CIR.0b013e3182742cf6"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ASA / ADA",
+    "diretriz": "AHA 2020 First Aid Guidelines + ASA 2019 Acute Stroke Guidelines",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": null,
+  "aula_anterior": "NT-ESC-001-M06-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}
