@@ -1,0 +1,263 @@
+{
+  "id": "NT-ESC-001-M05-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M05",
+  "sequencia": 13,
+  "titulo": "RCP em Crianças e Bebês",
+  "subtitulo": "Adaptações pediátricas essenciais do protocolo C-A-B",
+  "duracao_minutos": 60,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de identificar as diferenças fundamentais entre RCP adulto e pediátrico, compreendendo por que a etiologia predominantemente respiratória da PCR pediátrica modifica a abordagem",
+    "Ao final desta aula o aluno será capaz de executar RCP em criança de 1 a 8 anos com técnica de 1 mão ou 2 mãos (calcanhares sobrepostos) com profundidade adequada de 5 cm e frequência de 100 a 120 compressões por minuto",
+    "Ao final desta aula o aluno será capaz de executar RCP em lactente (menos de 1 ano) utilizando a técnica de 2 dedos e o método dos 2 polegares com mãos ao redor do tórax, atingindo profundidade de 4 cm",
+    "Ao final desta aula o aluno será capaz de aplicar corretamente a razão de 30:2 com 1 socorrista e 15:2 com 2 socorristas treinados em ressuscitação pediátrica, explicando o raciocínio fisiológico de cada razão",
+    "Ao final desta aula o aluno será capaz de realizar verificação de pulso pediátrica de forma correta: pulso braquial em lactente e pulso carotídeo em criança, em até 10 segundos"
+  ],
+  "materiais": [
+    "Manequim pediátrico (criança 1-8 anos) com tórax compressível",
+    "Manequim de lactente (bebê) com tórax compressível",
+    "Barreira de ventilação (pocket mask pediátrica ou máscara de bolso com filtro)",
+    "Cronômetro ou temporizador visual",
+    "DEA de treinamento com eletrodos pediátricos (para demonstração)",
+    "Quadro branco ou flip chart para esquemas anatômicos comparativos"
+  ],
+  "conteudo": {
+    "introducao": "A parada cardiorrespiratória (PCR) em crianças e bebês é, na grande maioria dos casos, de origem respiratória — não cardíaca como no adulto. Afogamento, obstrução de vias aéreas por corpo estranho, broncoespasmo grave, pneumonia fulminante e trauma torácico levam primeiro à hipóxia progressiva, que culmina em parada respiratória e, somente depois, em parada cardíaca. Essa diferença fundamental muda a abordagem: enquanto no adulto a desfibrilação precoce é a prioridade e as ventilações têm papel secundário na fase inicial, na criança as ventilações de resgate são críticas desde o primeiro momento. Profissionais de saúde treinados em RCP pediátrica utilizam a razão 15:2 (menos compressões entre as ventilações) precisamente para aumentar a oferta de oxigênio. Esta aula aborda de forma detalhada as adaptações técnicas necessárias para socorrer de maneira eficaz crianças de 1 a 8 anos e lactentes com menos de 1 ano de vida.",
+    "contexto_clinico": "Segundo dados do Registro de PCR Pediátrica da AHA (Get With The Guidelines-Resuscitation), a sobrevida à alta hospitalar em PCR pediátrica com ritmo inicial de fibrilação ventricular é de aproximadamente 35%, enquanto em ritmos não chocáveis (assistolia e AESP — predominantes na PCR pediátrica extra-hospitalar) é de cerca de 10-15%. A qualidade da RCP pré-hospitalar é o principal determinante do desfecho neurológico. Estudos mostram que cada aumento de 10% na fração de compressão torácica (tempo efetivo de compressão em relação ao tempo total de RCP) está associado a melhora significativa de sobrevida. Isso reforça a importância de minimizar as pausas e executar compressões com profundidade e frequência corretas desde o primeiro ciclo.",
+    "mnemonica": {
+      "acronimo": "C-A-B PEDIÁTRICO",
+      "descricao": "C = Compressões (30:2 com 1 socorrista | 15:2 com 2 socorristas treinados). A = Airway/Vias aéreas (inclinar cabeça, elevar queixo — hiperextensão leve em criança, neutra em lactente). B = Breathing/Ventilações (boca-boca em criança, boca-boca-nariz em lactente). A sequência permanece C-A-B como no adulto, mas as PROPORÇÕES e TÉCNICAS são adaptadas à anatomia e fisiologia pediátrica."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Diferenças fundamentais entre PCR adulto e pediátrico",
+        "descricao": "A primeira e mais importante diferença é a etiologia: no adulto, a PCR é predominantemente de causa cardíaca primária (infarto do miocárdio, arritmias como fibrilação ventricular), tornando a desfibrilação precoce o principal determinante de sobrevida. Na criança, a PCR é predominantemente respiratória: o coração para porque ficou sem oxigênio, não por um problema cardíaco intrínseco. As causas mais comuns incluem afogamento, obstrução de vias aéreas por corpo estranho, broncoespasmo grave (asma), pneumonia com insuficiência respiratória, sepse e trauma. Por isso, as ventilações têm peso proporcionalmente maior na RCP pediátrica. A profundidade das compressões é calculada em termos anatômicos relativos: corresponde a 1/3 do diâmetro anteroposterior do tórax — o que equivale a aproximadamente 4 cm em lactentes e 5 cm em crianças (máximo de 6 cm). Não comprimir mais do que isso para não causar lesão cardíaca ou hepática. A frequência de compressões permanece a mesma do adulto: 100 a 120 por minuto. O reconhecimento de ausência de pulso por leigo não é obrigatório em crianças — se a criança está inconsciente e não respira normalmente (ou só apresenta gasping), inicie RCP.",
+        "dica_instrutor": "Use o exemplo prático: coloque a palma da mão sobre o manequim de lactente e demonstre visualmente onde fica 1/3 do tórax anteroposterior. Faça os alunos medirem com os próprios dedos antes de comprimirem, para que internalizem a profundidade correta. Compare com o manequim adulto para que a diferença seja visível.",
+        "erros_comuns": [
+          "Confundir a profundidade relativa (1/3 do tórax) com valores absolutos memorizados — o aluno deve compreender o critério, não decorar números isoladamente",
+          "Aplicar força de adulto em manequim de criança, ultrapassando os 5 cm e causando 'recoil' excessivo",
+          "Esquecer que gasping (respiração agônica, irregular) em criança = ausência de respiração normal = iniciar RCP imediatamente",
+          "Acreditar que a frequência de compressões em crianças deve ser maior do que 120/min — a faixa é a mesma do adulto (100-120/min)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "RCP em criança de 1 a 8 anos (ou até aproximadamente 25 kg)",
+        "descricao": "Ao encontrar uma criança inconsciente, verifique a responsividade chamando pelo nome e tocando nos ombros com firmeza (não sacudir). Verifique a respiração: ausente ou apenas gasping em menos de 10 segundos. Profissionais de saúde devem verificar simultaneamente o pulso carotídeo (lateral ao pomo de Adão, entre a traqueia e o músculo esternocleidomastóideo), também em até 10 segundos. Se não houver pulso palpável ou a frequência cardíaca for inferior a 60 bpm com sinais de perfusão inadequada (palidez, cianose, pele fria e pegajosa), inicie compressões. Técnica de compressão: posicione o calcanhar de 1 mão sobre o terço inferior do esterno, logo acima do apêndice xifoide (nunca sobre o xifoide). Para crianças menores, 1 mão é suficiente. Para crianças maiores (entre 6-8 anos, com tórax mais robusto), utilize os calcanhares de ambas as mãos sobrepostos, como no adulto, porém com menos força proporcional ao tamanho. Comprima 5 cm de profundidade a 100-120/min, permitindo retorno completo do tórax após cada compressão (recoil total) — não apoie o peso nas mãos entre as compressões. Com 1 socorrista: razão 30:2. Com 2 socorristas sendo pelo menos 1 treinado em RCP pediátrica: razão 15:2, que significa mais ventilações por minuto, compensando a causa respiratória da PCR.",
+        "dica_instrutor": "Demonstre em manequim a diferença entre 30:2 e 15:2: cálcule em voz alta que em 2 minutos com 30:2 são realizadas aproximadamente 8 ventilações, enquanto com 15:2 são cerca de 16 ventilações. Isso concretiza para os alunos o porquê fisiológico da razão diferente.",
+        "erros_comuns": [
+          "Compressão sobre o apêndice xifoide em vez do terço inferior do esterno, podendo causar lesão hepática",
+          "Usar os calcanhares de ambas as mãos sobrepostos em crianças pequenas, exercendo força desproporcional",
+          "Não permitir o retorno completo do tórax (leaning) entre as compressões, reduzindo o enchimento ventricular",
+          "Aplicar razão 30:2 quando há 2 socorristas treinados — perder a oportunidade de dobrar as ventilações por minuto",
+          "Inclinar em excesso a cabeça de lactente para abrir a via aérea — a posição neutra ou de leve farejamento é correta para lactentes"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "RCP em lactente (menos de 1 ano de idade)",
+        "descricao": "O lactente apresenta diferenças anatômicas e fisiológicas que exigem técnicas completamente distintas das utilizadas em crianças maiores. A verificação de pulso deve ser feita no pulso braquial — na face medial do braço, entre o músculo bíceps e o úmero, na região do canal bicipital. O profissional coloca 2 dedos (indicador e médio) na face interna do braço do lactente e palpa suavemente por até 10 segundos. O pulso carotídeo não é recomendado em lactentes porque o pescoço é muito curto e cheio de gordura subcutânea, dificultando a palpação confiável. Técnica de 2 dedos (1 socorrista): posicione o dedo indicador e o dedo médio sobre a linha intermamilar (linha imaginária que une os mamilos), logo abaixo do ponto central do esterno. Os dedos devem estar perpendiculares ao plano do tórax. Comprima 4 cm de profundidade (1/3 do diâmetro anteroposterior) a 100-120/min. Método dos 2 polegares — PREFERIDO com 2 socorristas: o socorrista envolve o tórax do lactente com ambas as mãos, posicionando os 4 dedos de cada mão no dorso do bebê como suporte. Os polegares, paralelos entre si, são posicionados sobre a linha intermamilar, logo abaixo do centro do esterno. Comprima com os polegares 4 cm enquanto os outros dedos sustentam o dorso. Este método é superior porque gera maior pressão de perfusão coronariana, melhor débito sistólico e permite compressão mais uniforme e consistente, sendo o método de escolha quando 2 socorristas estão disponíveis.",
+        "dica_instrutor": "Faça cada aluno praticar os dois métodos no manequim de lactente antes de decidir qual é mais natural para eles. Enfatize que o método dos 2 polegares é fisiologicamente superior — use dados de estudos em manequins mostrando maior profundidade e menor variabilidade. Demonstre também onde fica o pulso braquial em si mesmo antes de pedir que encontrem no manequim.",
+        "erros_comuns": [
+          "Tentar palpar pulso carotídeo em lactente, perdendo tempo e obtendo resultado não confiável",
+          "Posicionar os dedos sobre o processo xifoide do esterno, que é cartilaginoso e frágil em lactentes",
+          "Comprimir com 3 ou 4 dedos em vez de 2, aumentando o risco de trauma costal",
+          "Não envolver o tórax adequadamente no método dos 2 polegares, perdendo o suporte dorsal e a vantagem biomecânica",
+          "Hiperextender o pescoço do lactente para abrir a via aérea — posição neutra é suficiente e a hiperextensão pode colapsar a via aérea mole do lactente"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Ventilação em lactente e criança — técnica e volume corretos",
+        "descricao": "A ventilação pediátrica exige ajuste cuidadoso do volume e da técnica de vedação. Em crianças de 1 a 8 anos: realize abertura de via aérea com inclinação leve da cabeça e elevação do queixo. Se houver suspeita de trauma cervical, utilize a anteriorização da mandíbula (jaw thrust). Vede a boca da criança com sua boca e realize a ventilação boca-a-boca, ocluindo o nariz com o polegar e o indicador. Insufle por 1 segundo observando a elevação do tórax. O volume deve ser suficiente para que o tórax se eleve visivelmente, mas não excessivo. Em lactentes (menos de 1 ano): a técnica é boca-boca-nariz — cubra simultaneamente a boca e o nariz do lactente com sua boca, formando uma vedação completa. O volume é extremamente pequeno — apenas o suficiente para que o tórax se eleve levemente. Insufle suavemente por 1 segundo. Um volume excessivo em lactente causa insuflação gástrica, risco de regurgitação e aspiração, e reduz a eficácia das compressões ao elevar o diafragma. Se usar dispositivo de barreira (máscara de bolso pediátrica), ajuste-a ao tamanho da face antes de usar. Em ambos os casos, se a primeira ventilação não elevar o tórax, reposicione a cabeça e tente novamente uma vez antes de continuar as compressões — não passe mais de 10 segundos tentando ventilar.",
+        "dica_instrutor": "Demonstre no manequim o que é elevação 'suficiente' do tórax versus elevação 'excessiva'. Muitos alunos insuflarão demais por medo de não fazer suficiente. Ensine a regra prática: 'se o tórax se levantou, é o suficiente'. Faça os alunos sentirem a resistência da máscara de bolso pediátrica versus a adulta.",
+        "erros_comuns": [
+          "Insuflar volume adulto em lactente, causando distensão gástrica massiva e risco de aspiração",
+          "Ventilar apenas pela boca em lactente sem cobrir o nariz, criando escape de ar",
+          "Hiperextender o pescoço do lactente na tentativa de abrir melhor a via aérea, o que pode colapsar a laringe cartilaginosa",
+          "Passar mais de 10 segundos tentando reposicionar e ventilar, prejudicando a fração de compressão torácica",
+          "Esquecer de observar a elevação do tórax durante a ventilação — é o único parâmetro visual de eficácia disponível para o leigo"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Uso do DEA em crianças — eletrodos pediátricos e posicionamento alternativo",
+        "descricao": "O DEA pode e deve ser utilizado em crianças em PCR, mesmo que seja o modelo adulto padrão. A prioridade é ter o dispositivo funcionando o mais rápido possível. Eletrodos pediátricos (com atenuador de dose): recomendados para crianças com menos de 8 anos de idade ou com menos de 25 kg de peso. Os eletrodos pediátricos reduzem a energia entregue para faixa de 50-75 joules, adequada ao miocárdio menor e mais sensível da criança. Se o DEA tiver tecla ou chave de seleção de modo pediátrico: ativar antes de colocar os eletrodos. Se só houver eletrodos adultos disponíveis: posicione em posição anterior-posterior. Um eletrodo é colocado no centro do tórax (precordial, sobre o esterno) e o outro nas costas, entre as escápulas. Essa posição evita que os eletrodos se toquem no pequeno tórax pediátrico, o que ocorreria se fossem colocados na posição lateral padrão. Em crianças maiores de 8 anos ou acima de 25 kg: utilizar eletrodos adultos em posição padrão (clavícula direita + linha axilar média esquerda). A AHA 2020 estabelece que para crianças acima de 8 anos a dose adulta é aceitável. Sempre que possível, minimize as interrupções das compressões ao colocar os eletrodos — pratique a colocação rápida.",
+        "dica_instrutor": "Leve ao treinamento um DEA de treinamento com eletrodos pediátricos para que os alunos possam manipular os dois tipos e sentir a diferença de tamanho. Demonstre visualmente no manequim como os eletrodos adultos se sobreporiam no tórax pequeno e por que a posição anterior-posterior resolve o problema.",
+        "erros_comuns": [
+          "Não usar o DEA em criança por não ter eletrodo pediátrico — use o adulto em posição anterior-posterior, nunca deixe de usar o DEA",
+          "Colocar eletrodos adultos na posição padrão (ambos no tórax) em lactente — eles se tocam e o choque não é eficaz",
+          "Esquecer de selecionar o modo pediátrico quando o DEA possui essa funcionalidade",
+          "Interromper as compressões por mais de 10 segundos para colocar os eletrodos — a colocação deve ser rápida e coordenada"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Quando ligar 192 — a regra pediátrica específica",
+        "descricao": "Em adultos a regra é clara: ligar 192 imediatamente antes de iniciar a RCP (ou pedir que alguém ligue enquanto você inicia). Em crianças, a AHA 2020 estabelece uma distinção importante baseada na etiologia provável da PCR. Se você TESTEMUNHOU a criança colapsar subitamente (sugestivo de PCR cardíaca primária, como uma arritmia): ligue 192 PRIMEIRO, assim como no adulto, pois a desfibrilação precoce pode ser necessária. Se você NÃO testemunhou o colapso (causa provável é respiratória — afogamento, obstrução, doença): realize 2 MINUTOS de RCP (5 ciclos de 30:2) ANTES de ligar 192 ou sair para buscar ajuda. O raciocínio é que 2 minutos de RCP com boas ventilações podem reverter a hipóxia que causou a PCR antes que o coração tenha sofrido dano isquêmico irreversível. Se houver mais de 1 socorrista: uma pessoa inicia a RCP enquanto a outra liga 192 imediatamente — elimina a necessidade de escolha. Se estiver sozinho com criança em PCR não testemunhada: 2 min de RCP → ligar 192 → retornar à RCP.",
+        "dica_instrutor": "Use um cenário de roleplay: 'Você está sozinho com uma criança de 3 anos que encontrou na piscina, inconsciente, não respirando. O celular está a 10 metros. O que você faz primeiro?' Guie os alunos pelo raciocínio clínico até a resposta correta: 2 minutos de RCP primeiro. Depois, compare com o cenário: 'Você viu a criança cair subitamente na sala de aula'. Resposta: ligar 192 primeiro.",
+        "erros_comuns": [
+          "Aplicar a regra do adulto (ligar 192 imediatamente) em criança com PCR não testemunhada, perdendo os 2 minutos críticos de RCP com ventilação",
+          "Confundir PCR testemunhada (colapso súbito visto) com PCR testemunhada no sentido de 'alguém estava por perto'",
+          "Sair para ligar 192 e não retornar para continuar a RCP — a ligação deve ser rápida ou delegada",
+          "Esquecer que se houver 2 socorristas, a divisão de tarefas elimina o dilema: um faz RCP, outro liga 192 simultaneamente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PCR pediátrica é predominantemente RESPIRATÓRIA — ventilações têm peso maior do que no adulto",
+      "Profundidade das compressões: 1/3 do diâmetro anteroposterior do tórax (4 cm em lactente, 5 cm em criança)",
+      "Frequência de compressões: 100-120/min — igual ao adulto",
+      "Razão 30:2 com 1 socorrista; 15:2 com 2 socorristas treinados em RCP pediátrica",
+      "Pulso em criança: carotídeo (até 10 seg); pulso em lactente: braquial (face medial do braço)",
+      "Ventilação em lactente: boca-boca-nariz com volume mínimo (só o suficiente para elevar o tórax)",
+      "Método dos 2 polegares com envolvimento do tórax é PREFERIDO em lactente quando 2 socorristas disponíveis",
+      "DEA sem eletrodo pediátrico: use adulto em posição anterior-posterior (frente e costas)",
+      "PCR pediátrica não testemunhada (1 socorrista): 2 min de RCP ANTES de ligar 192",
+      "PCR pediátrica testemunhada (colapso súbito): ligar 192 PRIMEIRO"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "PROFUNDIDADE INADEQUADA É O ERRO MAIS COMUM: Crianças têm tórax mais elástico e flexível — a compressão pode parecer suficiente visualmente, mas não atingir 1/3 do diâmetro anteroposterior. Verifique sempre a profundidade. Compressão rasa não gera débito cardíaco adequado e a criança não sobreviverá."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "GASPING EM LACTENTE = PCR: Respiração agônica (gasping) — movimentos respiratórios irregulares, com esforço, sons guturais — é sinal de ausência de respiração eficaz e deve ser tratada como PCR. Não confunda com respiração normal. Se houver dúvida, inicie a RCP."
+      },
+      {
+        "tipo": "nota",
+        "texto": "AHA 2020 — REGRA PEDIÁTRICA ESPECÍFICA: Com 1 socorrista e criança em PCR NÃO testemunhada: realize 2 minutos de RCP ANTES de ligar 192. Se PCR foi TESTEMUNHADA (colapso súbito visto): ligue 192 primeiro. Com 2 socorristas: um faz RCP, outro liga 192 — simultaneamente, sem escolha necessária."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "ELETRODO DEA SEM MODO PEDIÁTRICO: Se o DEA não tiver eletrodos pediátricos disponíveis, NUNCA deixe de usar o DEA. Posicione os eletrodos adultos em posição anterior-posterior (frente e costas). O choque adulto em criança é preferível a nenhum choque em ritmo chocável."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Identifica verbalmente que PCR pediátrica é predominantemente respiratória antes de iniciar a RCP",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Verifica pulso braquial em lactente e carotídeo em criança em até 10 segundos",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa compressões em criança com profundidade de 5 cm (± 0,5 cm) e frequência de 100-120/min",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa compressões em lactente com técnica de 2 dedos ou método dos 2 polegares com profundidade de 4 cm (± 0,5 cm)",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Realiza ventilação boca-boca-nariz em lactente com volume adequado (tórax se eleva sem distensão excessiva)",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aplica razão 30:2 com 1 socorrista e 15:2 com 2 socorristas treinados sem necessidade de consulta",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Demonstra posicionamento alternativo dos eletrodos DEA em posição anterior-posterior para lactente",
+        "peso": "Importante"
+      },
+      {
+        "criterio": "Verbaliza corretamente a regra de quando ligar 192 em PCR pediátrica testemunhada vs não testemunhada",
+        "peso": "Essencial"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma criança de 4 anos é encontrada inconsciente à beira de uma piscina. Você está sozinho. A criança não respira e não tem pulso. Qual é a sequência correta de ações?",
+        "alternativas": [
+          "Ligar 192 imediatamente, depois iniciar RCP com razão 30:2",
+          "Realizar 2 minutos de RCP (5 ciclos de 30:2 com ventilações), depois ligar 192 e retornar à RCP",
+          "Iniciar RCP com razão 15:2 por 2 minutos, depois ligar 192",
+          "Ligar 192, aguardar orientação do SAMU para iniciar a RCP"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Em criança com PCR NÃO testemunhada e causa provável respiratória (afogamento), a AHA 2020 recomenda 2 minutos de RCP antes de acionar o serviço de emergência quando o socorrista está sozinho. Isso porque 2 minutos de RCP com boas ventilações podem reverter a hipóxia subjacente. A razão é 30:2 com 1 socorrista (15:2 é para 2 socorristas treinados). Ligar 192 primeiro (alternativa A) seria correto se o colapso tivesse sido testemunhado. Aguardar orientação do SAMU (alternativa D) nunca é correto — inicie RCP sem esperar."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a técnica de verificação de pulso correta em lactente (bebê com menos de 1 ano) e por quanto tempo ela deve ser realizada?",
+        "alternativas": [
+          "Pulso carotídeo (lateral ao pescoço), por até 10 segundos",
+          "Pulso radial (punho), por até 10 segundos",
+          "Pulso braquial (face medial do braço, entre bíceps e úmero), por até 10 segundos",
+          "Pulso femoral (virilha), por até 5 segundos"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. O pulso braquial é o ponto de verificação recomendado pela AHA em lactentes. O pescoço do lactente é curto e cheio de gordura subcutânea, tornando o pulso carotídeo difícil de palpar confiavelmente. O pulso radial pode estar ausente mesmo com circulação central presente (é distal demais). O pulso femoral é tecnicamente válido mas requer exposição da região inguinal. O tempo máximo é 10 segundos — se não encontrar em 10 segundos, inicie a RCP."
+      },
+      {
+        "id": 3,
+        "pergunta": "Dois socorristas treinados em RCP pediátrica estão realizando a ressuscitação de um lactente. Qual é a razão compressões:ventilações e a técnica de compressão preferidas nessa situação?",
+        "alternativas": [
+          "30:2 com técnica de 2 dedos (indicador e médio na linha intermamilar)",
+          "15:2 com técnica de 2 dedos (indicador e médio na linha intermamilar)",
+          "30:2 com método dos 2 polegares (polegares na linha intermamilar, mãos ao redor do tórax)",
+          "15:2 com método dos 2 polegares (polegares na linha intermamilar, mãos ao redor do tórax)"
+        ],
+        "resposta_correta": 3,
+        "justificativa": "A alternativa D está correta. Com 2 socorristas treinados em RCP pediátrica, a razão recomendada é 15:2 — mais ventilações por minuto para compensar a causa respiratória predominante da PCR pediátrica. O método dos 2 polegares com envolvimento do tórax é a técnica PREFERIDA com 2 socorristas em lactentes porque gera maior pressão de perfusão coronariana e débito sistólico mais consistente do que a técnica de 2 dedos, conforme demonstrado em estudos com manequins instrumentados. A técnica de 2 dedos é alternativa válida quando há apenas 1 socorrista."
+      },
+      {
+        "id": 4,
+        "pergunta": "Você precisa usar um DEA em uma criança de 6 anos. O DEA disponível não tem eletrodos pediátricos — somente eletrodos adultos. Qual é a conduta correta?",
+        "alternativas": [
+          "Não usar o DEA, pois os eletrodos adultos podem causar queimaduras graves em criança pequena",
+          "Usar os eletrodos adultos na posição padrão (abaixo da clavícula direita e linha axilar esquerda), mesmo que se toquem",
+          "Usar os eletrodos adultos em posição anterior-posterior (um eletrodo no centro do tórax, outro nas costas entre as escápulas)",
+          "Esperar o SAMU chegar com equipamento pediátrico antes de usar o DEA"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Na ausência de eletrodos pediátricos, os eletrodos adultos DEVEM ser utilizados em posição anterior-posterior (um no centro do tórax/precordial, outro nas costas entre as escápulas). Essa posição evita que os eletrodos se toquem no tórax pequeno da criança — se se tocassem, o choque curto-circuitaria entre eles sem atravessar o miocárdio. Nunca deixar de usar o DEA por falta de eletrodo pediátrico: o choque adulto em criança com ritmo chocável tem benefício claro. Esperar o SAMU (alternativa D) elimina a vantagem temporal da desfibrilação precoce."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Pediatric Basic and Advanced Life Support",
+      "ano": 2020
+    },
+    {
+      "org": "American Heart Association",
+      "titulo": "2023 American Heart Association Focused Update on Pediatric Advanced Life Support",
+      "ano": 2023
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations — Pediatric Life Support",
+      "ano": 2023
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "European Resuscitation Council Guidelines 2021 — Paediatric Life Support",
+      "ano": 2021
+    },
+    {
+      "org": "Sociedad Latinoamericana de Cuidados Intensivos Pediátricos / ILCOR",
+      "titulo": "PALS Provider Manual — Adaptações para contexto pré-hospitalar",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M05-A03",
+  "aula_anterior": "NT-ESC-001-M05-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

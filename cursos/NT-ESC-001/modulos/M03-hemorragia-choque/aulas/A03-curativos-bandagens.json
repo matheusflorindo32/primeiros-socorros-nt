@@ -1,0 +1,227 @@
+{
+  "id": "NT-ESC-001-M03-A03",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M03",
+  "sequencia": 9,
+  "titulo": "Curativos, Bandagens e Imobilizações Básicas",
+  "subtitulo": "Proteger feridas, imobilizar fraturas e cobrir lesões especiais",
+  "duracao_minutos": 60,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Aplicar curativo não oclusivo em feridas abertas comuns e curativo oclusivo em pneumotórax aberto",
+    "Executar bandagem circular, espiral e em oito em membros",
+    "Imobilizar fraturas com talas improvisadas, verificando PSM (pulso-sensibilidade-mobilidade) distal",
+    "Cobrir corretamente feridas com objeto penetrante sem remover o objeto",
+    "Cobrir evisceração com pano úmido e limpo sem recolocar alça intestinal"
+  ],
+  "materiais": [
+    "Luvas de procedimento",
+    "Gazes estéreis (vários tamanhos)",
+    "Ataduras de crepe (5 cm, 10 cm e 15 cm)",
+    "Esparadrapo ou fita microporosa",
+    "Tesoura trauma",
+    "Material para talas improvisadas: papelão rígido, revista enrolada, tala de madeira",
+    "Lenço, pano limpo ou toalha úmida",
+    "Curativo três lados (oclusivo unidirecional) — se disponível"
+  ],
+  "conteudo": {
+    "introducao": "Curativos e bandagens são intervenções fundamentais no atendimento pré-hospitalar de lesões traumáticas. Um curativo bem aplicado controla o sangramento, protege a ferida contra contaminação e reduz o risco de infecção. Uma bandagem adequada mantém o curativo no lugar e oferece suporte ao membro lesado. A imobilização de fraturas previne lesão adicional a vasos e nervos durante o transporte. Nesta aula, além das técnicas padrão, são abordadas situações especiais que exigem condutas específicas: feridas com objeto penetrante, evisceração e pneumotórax aberto.",
+    "contexto_clinico": "O ATLS e o PHTLS estabelecem que feridas abertas devem ser protegidas o mais cedo possível para reduzir o risco de infecção — cada hora de ferida exposta aumenta a contaminação bacteriana. A imobilização de fraturas reduz a dor (menos espasmo muscular), diminui o sangramento local (o movimento dos fragmentos ósseos lacera vasos adicionais) e facilita o transporte seguro. Em fraturas de fêmur isoladas, a hemorragia local pode chegar a 1,5 litros de sangue para o espaço fascial — a imobilização reduz esse sangramento. O manejo correto de feridas especiais (objeto empalado, evisceração) é crítico: erros nessas condutas podem ser fatais.",
+    "mnemonica": {
+      "acronimo": "LIMPA-COBRE-FIXA",
+      "descricao": "LIMPA — Limpe a ferida com água corrente e sabão (se disponível) | COBRE — Cubra com curativo estéril ou limpo adequado ao tipo de ferida | FIXA — Fixe com bandagem ou esparadrapo para manter o curativo no lugar"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Tipos de curativo e suas indicações",
+        "descricao": "Existem diferentes tipos de curativos, cada um indicado para um tipo específico de ferida. CURATIVO NÃO OCLUSIVO (aberto): indicado para a maioria das feridas abertas comuns — lacerações, abrasões, feridas cirúrgicas abertas. Composto por gaze que permite a saída de exsudato (secreção) sem criar ambiente hermético. Não isola completamente a ferida do ambiente. CURATIVO OCLUSIVO (fechado, hermético): indicado para pneumotórax aberto (ferida torácica que comunica o espaço pleural com o ambiente externo — entrada de ar a cada inspiração colapsando o pulmão). Deve ser aplicado com três lados selados e um lado aberto (na base inferior) para funcionar como válvula unidirecional — permite a saída de ar na expiração mas impede a entrada na inspiração. Alternativamente, use curativo específico para pneumotórax aberto (Asherman Seal, Russell Chest Seal). CURATIVO HEMOSTÁTICO: indicado para feridas profundas com sangramento persistente onde o packing é necessário. Composto por gaze impregnada com agente hemostático (caulim, zeólito) que estimula a coagulação. Segue a mesma técnica do packing convencional mas é mais eficaz. No campo leigo: gaze comum realiza função similar, porém menos eficaz. CURATIVO PARA OBJETO PENETRANTE: veja passo específico (passo 5). CURATIVO ÚMIDO (evisceração): veja passo específico (passo 6).",
+        "dica_instrutor": "Monte uma 'vitrine' com os tipos de curativo disponíveis e os cenários que cada um atende. Demonstre cada um e peça que os alunos associem o tipo de ferida ao tipo de curativo correto antes de treinar a técnica.",
+        "erros_comuns": [
+          "Usar curativo oclusivo em feridas comuns — pode criar ambiente propício a infecção anaeróbia",
+          "Aplicar curativo em ferida sem limpar previamente — contaminação permance sob o curativo",
+          "Não verificar se o curativo oclusivo da válvula unidirecional está funcionando"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica de curativo — limpeza e aplicação",
+        "descricao": "A técnica correta de curativo segue uma sequência de cinco etapas. ETAPA 1 — PROTEÇÃO: coloque luvas de procedimento antes de qualquer contato com a ferida. Se não houver luvas, use sacos plásticos, luvas cirúrgicas ou qualquer barreira disponível. ETAPA 2 — LIMPEZA DA FERIDA: irrigue a ferida com água corrente em abundância por pelo menos 3-5 minutos — a diluição mecânica é o método mais eficaz de descontaminação disponível ao leigo. Se houver sabão neutro disponível, aplique em volta da ferida (não dentro da ferida em profundidade). Remova com pinça ou dedo enluvado corpos estranhos superficiais e visíveis (pedras, terra, fragmentos de roupa). NÃO tente remover objetos profundamente embutidos. NÃO use álcool, água oxigenada ou iodo dentro da ferida — causam dano celular e retardam a cicatrização. ETAPA 3 — COBRIR: aplique gaze estéril (ou pano limpo dobrado, se não houver gaze) sobre toda a extensão da ferida, cobrindo completamente as bordas. Para feridas com sangramento ativo: pressione firmemente por 10-15 minutos (veja aula A01). ETAPA 4 — FIXAR: use esparadrapo, fita microporosa ou atadura de crepe para manter o curativo no lugar. Nunca amarre tão apertado que comprometa a circulação distal. ETAPA 5 — VERIFICAR CIRCULAÇÃO DISTAL: após fixar, verifique pulso distal (abaixo do curativo/bandagem), sensibilidade e mobilidade (PSM). Se o curativo for no membro superior: verifique pulso radial. Se no membro inferior: verifique pulso pedioso. Coloração das pontas dos dedos deve ser rosada.",
+        "dica_instrutor": "Treine a limpeza com seringa de 20ml e gaze. Demonstre a diferença entre limpeza com água corrente (eficaz) e álcool (lesivo à ferida). Faça os alunos aplicar e fixar curativo em parceiros, depois verificar o PSM distal.",
+        "erros_comuns": [
+          "Usar álcool ou iodo dentro da ferida — lesivo ao tecido de granulação",
+          "Não remover corpos estranhos superficiais visíveis",
+          "Fixar o curativo tão apertado que comprime os vasos distais",
+          "Não verificar PSM após aplicar o curativo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Bandagens — circular, espiral e em oito",
+        "descricao": "As bandagens são usadas para manter curativos no lugar, comprimir feridas, imobilizar articulações e fornecer suporte. Princípio universal: sempre inicie com duas voltas fixas (âncora) antes da técnica principal, e termine com duas voltas fixas + fixação por esparadrapo ou dobra da ponta. BANDAGEM CIRCULAR: indicada para membros de diâmetro uniforme (tornozelo, punho). Cada volta cobre a anterior completamente. Ideal para curativos pequenos e bem delimitados. Técnica: envolva o membro em círculos paralelos sobrepostos, cada volta exatamente sobre a anterior. Aplique 6-8 voltas para fixação adequada. BANDAGEM ESPIRAL: indicada para membros com variação de diâmetro (antebraço, panturrilha). Cada volta avança em diagonal, cobrindo dois terços da volta anterior. Permite adaptação ao formato cônico do membro sem dobras ou folgas. Técnica: após âncora no ponto mais estreito, avance em diagonal cobrindo 2/3 da volta anterior a cada giro. BANDAGEM EM OITO (ou cruzada): indicada para articulações (tornozelo, punho, joelho) — permite mobilidade controlada ou imobilização. Técnica: faça uma volta abaixo da articulação (âncora), suba em diagonal cruzando sobre a articulação, passe acima e desça em diagonal pelo lado oposto cruzando de volta — forma o número 8 repetidamente. REGRAS GERAIS: nunca aplique bandagem tão apertada que deixe dedos pálidos, roxos ou frios. Mantenha a tensão uniforme — nem muito frouxa (não segura) nem muito apertada (compromete circulação). Verifique PSM antes e depois de cada bandagem.",
+        "dica_instrutor": "Treine as três bandagens em parceiros, alternando os papéis. Corrija a tensão — faça pressão com o polegar abaixo da bandagem: deve passar com resistência moderada. Use cronômetro para incentivar velocidade sem sacrificar técnica.",
+        "erros_comuns": [
+          "Bandagem circular em membro com variação de diâmetro — cria pontos de pressão",
+          "Começar sem a âncora — bandagem desloca facilmente",
+          "Tensão excessiva — pode comprometer circulação (torniquete involuntário)",
+          "Não verificar PSM distal após aplicar a bandagem"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Imobilização de fraturas com talas improvisadas",
+        "descricao": "A suspeita de fratura em membro deve ser imobilizada antes do transporte. Sinais que sugerem fratura: dor intensa no local, deformidade visível (angulação anormal, encurtamento), edema, hematoma, crepitação (som de 'estalo' ao mover — não provoque!), incapacidade de movimentar ou sustentar o membro. PRINCÍPIO FUNDAMENTAL: imobilize a articulação ACIMA e ABAIXO do local suspeito de fratura. Para fratura de diáfise do fêmur: imobilize quadril e joelho. Para fratura de antebraço: imobilize punho e cotovelo. MATERIAIS PARA TALA IMPROVISADA: papelão rígido dobrado ao tamanho do membro + 2 cm de cada lado, revista enrolada ao redor do membro, tábua de madeira, travesseiro dobrado em 'U' (fratura de tornozelo), guarda-chuva fechado. A tala deve ser mais longa que o membro para ultrapassar as articulações acima e abaixo. TÉCNICA: (1) Verifique PSM distal ANTES da imobilização — registre o achado. (2) Se houver sangramento associado: aplique curativo sobre a ferida antes da tala. (3) Acolchoar a tala com pano dobrado para evitar lesão de pele e pressão sobre proeminências ósseas. (4) Posicione a tala ao lado ou abaixo do membro — não force o alinhamento se houver resistência intensa. (5) Fixe com ataduras ou tiras de pano em 3-4 pontos (nunca sobre o local da fratura). (6) Verifique PSM distal APÓS a imobilização — compare com o achado anterior. Se o PSM piorou após a tala: afrouxe imediatamente e reavalie. FRATURA DE COLUNA: nunca mova a vítima sem imobilização adequada. Aguarde o SAMU com equipamento apropriado.",
+        "dica_instrutor": "Monte estações com diferentes membros a imobilizar. Forneça materiais improvisados variados (revistas, papelão, gravatas). Avalie se a tala ultrapassa as articulações corretamente e se o PSM foi verificado.",
+        "erros_comuns": [
+          "Não imobilizar a articulação acima e abaixo — tala ineficaz",
+          "Tentar alinhar a fratura à força — pode lesar vasos e nervos",
+          "Não verificar PSM antes e depois — não detecta comprometimento vascular",
+          "Fixar as tiras de pano diretamente sobre o local da fratura"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Ferida com objeto penetrante — NÃO remover",
+        "descricao": "Feridas com objetos penetrantes empalados (faca, vidro, estaca, fragmento metálico) representam uma situação especial com regra absoluta: NUNCA REMOVA O OBJETO. O objeto penetrante atua como tampão natural comprimindo os vasos lesados ao redor. A remoção pode desencadear hemorragia catastrófica imediata — uma perfuração de grande vaso que estava tamponada pelo objeto pode liberar 1-2 litros de sangue em segundos. EXCEÇÃO ÚNICA: objetos na bochecha (oral) que comprometem a via aérea podem ser removidos com cuidado, posicionando a vítima para drenar. TÉCNICA DE ESTABILIZAÇÃO DO OBJETO: (1) Com luvas, avalie a estabilidade do objeto — ele está firme ou se movendo com a respiração/movimentos? (2) Não mova, não incline, não apoie o peso da vítima sobre o objeto. (3) Prepare curativos em formato de 'rosca' ou 'donut': faça um rolo de gaze, ataduras ou pano dobrado em forma de anel (círculo com buraco no centro). O tamanho do buraco deve ser levemente maior que o diâmetro do objeto. (4) Posicione o anel ao redor do objeto, apoiando-o na pele sem tocar no objeto. (5) Aplique mais camadas de curativo em rosca ao redor para elevar a altura até o nível do objeto, criando uma 'parede' de sustentação ao redor. (6) Fixe com esparadrapo ou atadura TRANSVERSAL (cruzando por cima, sem pressionar o objeto). (7) Imobilize adicionalmente se o objeto for longo — fixe a extremidade livre a outro suporte para evitar alavanca. (8) Acione o SAMU e mantenha a vítima imóvel.",
+        "dica_instrutor": "Simule objeto penetrante com caneta fixada por massa de modelar ao manequim. Faça os alunos construírem o curativo em rosca com gaze e esparadrapo, estabilizando a 'caneta' sem movê-la. Avalie a estabilidade da fixação.",
+        "erros_comuns": [
+          "Remover o objeto penetrante — pode causar hemorragia catastrófica e morte",
+          "Curativo em rosca com buraco menor que o objeto — pressiona o objeto lateralmente",
+          "Não fixar o objeto após o curativo — objeto se move e causa lesão adicional",
+          "Apoiar o peso do corpo sobre o local com o objeto"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Evisceração — cobrir sem recolocar",
+        "descricao": "Evisceração é a saída de vísceras (geralmente alças intestinais, mais raramente estômago ou epíplon) através de uma ferida abdominal aberta. Ocorre em ferimentos por arma branca, acidentes com impacto abdominal direto, quedas de grandes alturas ou ferimentos por objeto contundente. REGRA ABSOLUTA: NUNCA tente recolocar a alça intestinal para dentro do abdome. O intestino exteriorizado não pode ser manipulado pelo leigo — pode haver torção (vólvulo), lesão de mesentério ou contaminação grave ao tentar recolocá-lo. A alça exposta resseca rapidamente — a ressecamento destrui as células epiteliais e causa lesão irreversível em 30-60 minutos. TÉCNICA: (1) Com luvas, não toque na alça intestinal. (2) Umedeça um pano limpo ou gaze com água morna ou temperatura ambiente (soro fisiológico se disponível — NÃO use água fria, álcool ou qualquer antisséptico). (3) Cubra toda a área eviscerada com o pano úmido, criando uma cúpula protetora sobre as vísceras — não comprima. (4) Por cima do pano úmido, aplique uma camada de plástico ou outro material para reter a umidade e evitar ressecamento adicional. (5) Fixe levemente com esparadrapo nas bordas — nunca aperte sobre as vísceras. (6) Mantenha a vítima em decúbito dorsal, pernas levemente fletidas para reduzir tensão na parede abdominal. (7) NÃO ofereça água ou alimentos — o paciente precisará de cirurgia. (8) Acione SAMU imediatamente com máxima prioridade — evisceração é emergência cirúrgica.",
+        "dica_instrutor": "Simule evisceração com esponja úmida ou salsicha posicionada no abdome do manequim. Faça os alunos aplicar o pano úmido sem tocar na 'víscera'. Reforce verbalmente: 'NÃO RECOLOQUE' até isso se tornar reflexo automático.",
+        "erros_comuns": [
+          "Tentar recolocar a alça intestinal — pode causar vólvulo, necrose e contaminação",
+          "Cobrir com curativo seco — a alça resseca rapidamente",
+          "Usar álcool, antisséptico ou água oxigenada no pano — lesão celular grave",
+          "Comprimir o curativo sobre as vísceras — risco de perfuração e isquemia"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Limpeza com ÁGUA CORRENTE por 3-5 minutos é mais eficaz que álcool ou iodo dentro da ferida",
+      "Curativo oclusivo com 3 lados selados = válvula unidirecional para pneumotórax aberto",
+      "Bandagem: sempre verificar PSM (pulso-sensibilidade-mobilidade) ANTES e DEPOIS",
+      "Imobilização de fratura: fixar articulação ACIMA e ABAIXO do local suspeito",
+      "Objeto penetrante empalado: NUNCA remover — estabilize com curativo em rosca",
+      "Evisceração: cobrir com pano ÚMIDO e limpo, NUNCA recolocar a alça intestinal",
+      "Verificar circulação distal após qualquer curativo ou bandagem — evita torniquete involuntário"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA remova um objeto penetrante empalado em nenhuma região do corpo, exceto em obstrução absoluta da via aérea. O objeto pode ser o único tampão de uma grande hemorragia — a remoção pode causar morte em segundos."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA tente recolocar vísceras evisceradas. Cubra com pano úmido e chame o SAMU. Manipulação incorreta causa contaminação, torção intestinal e necessidade de ressecção intestinal."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Bandagem muito apertada funciona como torniquete involuntário. Verifique se os dedos distais estão quentes, rosados e com sensibilidade preservada após cada bandagem."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "NUNCA use álcool, água oxigenada ou iodo DENTRO de feridas abertas. Esses agentes destroem as células de defesa e os fibroblastos essenciais para a cicatrização. Use apenas água corrente e sabão neutro ao redor da ferida."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Na suspeita de fratura de coluna vertebral, o socorrista leigo NÃO deve tentar imobilizar ou mover a vítima. Mantenha-a no local, proteja a cabeça de movimentos e aguarde o SAMU com equipamento especializado (colar cervical, prancha rígida)."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Limpa a ferida com água corrente por tempo adequado antes de cobrir", "peso": "Obrigatório" },
+      { "criterio": "Escolhe o tipo correto de curativo para cada ferida nos cenários", "peso": "Essencial" },
+      { "criterio": "Executa as três bandagens (circular, espiral, em oito) com tensão e fixação adequadas", "peso": "Essencial" },
+      { "criterio": "Verifica PSM antes e depois da imobilização e bandagem", "peso": "Obrigatório" },
+      { "criterio": "Estabiliza objeto penetrante com curativo em rosca sem removê-lo", "peso": "Obrigatório" },
+      { "criterio": "Cobre evisceração com pano úmido sem recolocar a alça intestinal", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual agente deve ser usado para limpar uma ferida aberta?",
+        "alternativas": [
+          "Álcool 70% — mata bactérias com eficácia superior",
+          "Água oxigenada — remove sujidade e borbulha indicando ação",
+          "Água corrente em abundância por 3-5 minutos",
+          "Iodo povidona — é o mais seguro para feridas abertas"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Água corrente abundante é o método mais eficaz e seguro para limpeza de feridas abertas. Álcool, água oxigenada e iodo dentro da ferida lesam os fibroblastos e leucócitos que fazem a defesa e cicatrização. O ATLS e o PHTLS recomendam irrigação com água corrente como primeira escolha."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima de acidente tem uma faca empalada no abdome. Ela está consciente e estável. Qual a conduta correta?",
+        "alternativas": [
+          "Remover a faca com cuidado e aplicar curativo compressivo imediatamente",
+          "Nunca remover — estabilizar a faca com curativo em rosca ao redor e chamar o SAMU",
+          "Afrouxar a faca levemente para diminuir a dor e aplicar curativo",
+          "Pedir para a própria vítima segurar a faca enquanto chama o SAMU"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A regra é absoluta: NUNCA remover objetos penetrantes empalados. A faca pode estar comprimindo um grande vaso. Sua remoção pode causar hemorragia catastrófica em segundos. Estabilize com curativo em rosca ao redor da faca (não sobre ela) e acione o SAMU imediatamente."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual articulação deve ser imobilizada em uma fratura suspeita de diáfise do fêmur (meio do osso da coxa)?",
+        "alternativas": [
+          "Apenas o joelho, pois é a articulação mais próxima",
+          "Apenas o quadril, pois é a articulação acima",
+          "Tanto o quadril quanto o joelho — articulações acima e abaixo da fratura",
+          "Tornozelo e joelho — as duas articulações distais"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O princípio universal da imobilização de fraturas é fixar a articulação ACIMA e ABAIXO do local suspeito. Para fratura de diáfise femoral: imobilizar quadril (acima) e joelho (abaixo). Imobilizar apenas uma articulação permite movimento dos fragmentos ósseos pela outra extremidade."
+      },
+      {
+        "id": 4,
+        "pergunta": "Como deve ser coberta uma evisceração abdominal (saída de alça intestinal) até a chegada do SAMU?",
+        "alternativas": [
+          "Tentar recolocar a alça suavemente e cobrir com curativo seco",
+          "Cobrir com pano úmido e limpo sem tocar na alça, fixar levemente e aguardar o SAMU",
+          "Cobrir com álcool para evitar infecção e chamar o SAMU",
+          "Não cobrir — o ar ajuda a secar e reduzir o risco de infecção"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A conduta correta é cobrir com pano úmido e limpo sem tocar, comprimir ou tentar recolocar a alça. A umidade evita o ressecamento celular que ocorre em 30-60 minutos. Nunca use álcool (lesivo) e nunca deixe exposto ao ar (ressecamento). A recolocação é cirúrgica — não leiga."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons",
+      "titulo": "ATLS — Advanced Trauma Life Support Student Manual, 10th Edition",
+      "ano": 2018
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — First Aid",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS / ATLS & NAEMT / PHTLS",
+    "diretriz": "ATLS 10th Edition / PHTLS 10th Edition",
+    "versao": "10ª Edição",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M04-A01",
+  "aula_anterior": "NT-ESC-001-M03-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "NT-ESC-001-M03-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M03",
+  "sequencia": 8,
+  "titulo": "Reconhecimento e Primeiros Cuidados no Choque",
+  "subtitulo": "Identificar o colapso circulatório e agir antes da chegada do SAMU",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Definir choque e compreender seus quatro tipos principais",
+    "Reconhecer sinais precoces e tardios do choque hipovolêmico hemorrágico",
+    "Executar as medidas de suporte básico no choque hipovolêmico",
+    "Reconhecer os sinais do choque anafilático e agir com adrenalina auto-injetável se disponível"
+  ],
+  "materiais": [
+    "Luvas de procedimento",
+    "Cobertor ou manta térmica",
+    "Adrenalina auto-injetável (EpiPen) — para demonstração do kit",
+    "Oxímetro de pulso (se disponível)"
+  ],
+  "conteudo": {
+    "introducao": "Choque é definido como a falência do sistema circulatório em fornecer oxigênio e nutrientes adequados aos tecidos do organismo. É uma emergência médica que, sem tratamento, leva à disfunção orgânica múltipla e morte. O socorrista leigo não tratará o choque — mas pode reconhecê-lo precocemente, controlar sua causa mais comum (hemorragia), prevenir a piora com medidas de suporte e acionar o SAMU com informações precisas. Cada minuto em choque descompensado equivale a morte celular progressiva e irreversível.",
+    "contexto_clinico": "O choque hipovolêmico por hemorragia é o tipo mais comum no ambiente de trauma, sendo responsável por 40% das mortes traumáticas evitáveis. O ATLS classifica o choque hemorrágico em quatro classes baseadas na perda volêmica: Classe I (<15% do volume sanguíneo, ~750 ml) — sinais mínimos; Classe II (15-30%, ~750-1500 ml) — taquicardia, ansiedade; Classe III (30-40%, ~1500-2000 ml) — queda de PA, confusão; Classe IV (>40%, >2000 ml) — colapso imediato. O volume sanguíneo total de um adulto de 70 kg é aproximadamente 5 litros. O choque anafilático, embora menos frequente, é igualmente letal — a adrenalina precoce é o tratamento mais eficaz disponível ao leigo.",
+    "mnemonica": {
+      "acronimo": "CHOQUE",
+      "descricao": "C — Causa (identifique e trate a causa — hemorragia, alérgeno, infarto) | H — Horizontal (deite a vítima — posição supina) | O — Oxigênio indiretamente (garanta via aérea aberta) | Q — Quente (mantenha aquecida — hipotermia piora choque) | U — Urgência (acione SAMU 192 imediatamente) | E — Evolução (monitore sinais vitais continuamente)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecer os tipos de choque",
+        "descricao": "Existem quatro tipos fisiopatológicos de choque, cada um com causa diferente mas mecanismo final semelhante (perfusão tecidual inadequada). CHOQUE HIPOVOLÊMICO: causado por perda de volume — hemorragia (mais comum no trauma), desidratação grave, queimaduras extensas, diarreia e vômito intensos. É o mais comum em trauma e o principal foco desta aula. CHOQUE DISTRIBUTIVO: redistribuição anormal do fluxo sanguíneo. Subdivide-se em: (a) Anafilático — reação alérgica grave que causa vasodilatação massiva e broncoespasmo; (b) Séptico — infecção generalizada; (c) Neurogênico — lesão da medula espinhal com perda do tônus vascular. CHOQUE CARDIOGÊNICO: o coração falha como bomba — infarto agudo do miocárdio extenso, arritmia grave, contusão miocárdica. A vítima frequentemente apresenta congestão pulmonar (estertores), jugulares distendidas, edema. CHOQUE OBSTRUTIVO: obstáculo mecânico ao fluxo — pneumotórax hipertensivo (ar comprimindo o coração), tamponamento cardíaco (sangue ao redor do coração), embolia pulmonar massiva. Para o socorrista leigo: foque em reconhecer o choque QUALQUER que seja o tipo, controle causas acessíveis (hemorragia) e chame o SAMU. A diferenciação de tipo é necessária para o médico definir o tratamento específico.",
+        "dica_instrutor": "Use cartões com cenários: batido de carro + sangramento = hipovolêmico; picada de abelha + urticária + falta de ar = anafilático; dor no peito + suor frio = cardiogênico. Faça os alunos identificar o tipo e a causa.",
+        "erros_comuns": [
+          "Pensar que choque é apenas 'pressão baixa' — a PA cai TARDIAMENTE; os sinais precoces são diferentes",
+          "Tentar classificar o tipo de choque e demorar a agir",
+          "Confundir choque com desmaio simples (síncope vasovagal)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Reconhecer sinais precoces e tardios do choque hipovolêmico",
+        "descricao": "O reconhecimento PRECOCE é crítico — esperar a queda da pressão arterial significa que o choque já é grave. SINAIS PRECOCES (Classes I-II — perda de até 30% do volume): Frequência cardíaca elevada (taquicardia) > 100 bpm — o coração tenta compensar o menor volume bombeando mais rápido. Pele pálida, fria e úmida (pegajosa) — vasoconstricção periférica para centralizar o fluxo. Sede intensa e boca seca — sinal de desidratação e ativação do eixo renina-angiotensina. Ansiedade, agitação, inquietação sem causa aparente — hipoperfusão cerebral leve. Recapilação capilar entre 2-3 segundos — perfusão periférica já comprometida. Pressão arterial NORMAL ou levemente elevada — o organismo consegue compensar até esse ponto. SINAIS TARDIOS (Classes III-IV — perda >30% do volume): Queda da pressão arterial sistólica abaixo de 90 mmHg — descompensação dos mecanismos compensatórios. Confusão mental, desorientação, letargia — hipoperfusão cerebral significativa. Cianose — coloração azulada em lábios e extremidades por hipoxemia. Recapilação > 3 segundos — perfusão periférica gravemente comprometida. Frequência respiratória > 25 irpm — acidose metabólica estimulando o centro respiratório. Oligúria (pouca urina) — sinal de hipoperfusão renal (não avaliável pelo leigo, mas informado pelo familiar). Alteração da consciência até inconsciência total nos casos mais graves.",
+        "dica_instrutor": "Pratique a avaliação de recapilação capilar em todos os alunos — pressione o leito ungueal por 2 segundos e solte, conte o tempo até a coloração retornar. Normal <2s; precoce 2-3s; tardio >3s. Correlacione com os sinais vitais.",
+        "erros_comuns": [
+          "Aguardar a queda da PA para diagnosticar choque — é sinal tardio",
+          "Ignorar taquicardia isolada como 'nervosismo' — pode ser o primeiro sinal de choque",
+          "Não verificar recapilação capilar — técnica simples e muito informativa"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Medidas de suporte no choque hipovolêmico",
+        "descricao": "O socorrista leigo realiza medidas de suporte e controle da causa enquanto aguarda o SAMU. Siga esta sequência: (1) CONTROLAR A CAUSA: se houver hemorragia externa visível, aplique pressão direta, packing ou torniquete conforme indicado (veja Aula A01). A causa deve ser tratada PRIMEIRO — sem controle da causa, nenhuma outra medida é eficaz. (2) POSIÇÃO HORIZONTAL: deite a vítima em decúbito dorsal (de costas) com a cabeça no nível do corpo. Isso maximiza o retorno venoso ao coração. Exceção: vítima com trauma craniano ou torácico grave — mantenha decúbito dorsal simples sem manipulação adicional. (3) ELEVAR OS MEMBROS INFERIORES 15-30 cm (Trendelenburg modificado): eleve as pernas da vítima apoiando os calcanhares em suporte (cobertor dobrado, bolsa) — aumenta o retorno venoso em 300-500 ml mobilizando sangue da periferia para a circulação central. CONTRAINDICAÇÕES: não eleve as pernas se houver suspeita de fratura de membros inferiores, pelve ou trauma abdominal grave. (4) MANTER AQUECIDA: cubra a vítima com cobertor, manta, casaco ou qualquer material disponível. A hipotermia (temperatura central <35°C) piora a coagulopatia (capacidade de coagulação) e agrava o choque — é parte da 'tríade da morte' no trauma (hipotermia + acidose + coagulopatia). (5) NADA POR VIA ORAL: não ofereça água, sucos ou qualquer líquido — risco de aspiração em caso de deterioração neurológica e de complicar cirurgias de emergência. (6) ACIONAR SAMU 192 IMEDIATAMENTE e manter comunicação contínua. (7) MONITORAR: verifique FC, FR e nível de consciência a cada 5 minutos e comunique mudanças ao regulador médico.",
+        "dica_instrutor": "Simule um cenário completo: vítima de acidente com hemorragia. Os alunos devem controlar a hemorragia, posicionar em Trendelenburg modificado, cobrir e ligar para o SAMU com as informações corretas. Cronometre e dê feedback.",
+        "erros_comuns": [
+          "Oferecer água ou alimento à vítima em choque — contraindicado",
+          "Elevar pernas quando há suspeita de fratura — piora a lesão",
+          "Não cobrir a vítima — hipotermia agrava o choque",
+          "Esquecer de controlar a hemorragia antes de posicionar — a causa deve ser tratada primeiro"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Choque anafilático — reconhecimento e adrenalina auto-injetável",
+        "descricao": "A anafilaxia é uma reação alérgica sistêmica grave e potencialmente fatal. Ocorre geralmente em minutos após exposição ao alérgeno (picada de inseto, alimento, medicamento, látex). RECONHECIMENTO: para suspeitar de anafilaxia, identifique EXPOSIÇÃO A ALÉRGENO + ao menos dois dos seguintes grupos de sinais: (A) Pele/mucosas: urticária (placas vermelhas com coceira), angioedema (inchaço de face, lábios, língua, garganta), eritema generalizado, prurido (coceira generalizada); (B) Respiratório: broncoespasmo (chiado no peito, tosse, dificuldade para respirar), estridor (ruído ao inspirar = laringoespasmo), sensação de garganta fechando; (C) Cardiovascular: queda brusca da PA, taquicardia, síncope; (D) Gastrointestinal: náusea, vômito, diarreia, dor abdominal. Angioedema de língua ou glote é emergência máxima — pode obstruir completamente a via aérea em minutos. ADRENALINA AUTO-INJETÁVEL (EpiPen ou genérico): se a vítima possui adrenalina auto-injetável prescrita ou se você tiver acesso ao dispositivo: (1) Retire da embalagem e remova a tampa de segurança azul. (2) Segure firmemente com o punho — laranja sempre para baixo. (3) Pressione firmemente a extremidade laranja contra a face lateral da coxa da vítima (pode aplicar através da roupa). (4) Mantenha por 3-5 segundos até ouvir o clique. (5) Retire e esfregue o local por 10 segundos. (6) Descarte com segurança. (7) Acione o SAMU imediatamente — a adrenalina tem duração de 15-20 minutos e a vítima pode necessitar de segunda dose. POSIÇÃO: se com dificuldade respiratória → sentada ou semi-reclinada; se com queda da PA sem dificuldade respiratória → deitada com pernas elevadas. Nunca deixe a vítima anafilática em pé — pode colapsar.",
+        "dica_instrutor": "Use EpiPen de treinamento (trainer pen, sem agulha nem medicamento) para que todos os alunos pratiquem a aplicação. Mostre como reconhecer o dispositivo e enfatize que a injeção pode ser feita através da roupa em emergência.",
+        "erros_comuns": [
+          "Confundir reação alérgica leve (urticária isolada) com anafilaxia — anafilaxia exige adrenalina",
+          "Usar o EpiPen no polegar em vez da coxa — risco de injetar no dedo",
+          "Não acionar o SAMU após a adrenalina — o efeito é temporário",
+          "Deixar a vítima anafilática de pé — pode colapsar ao desenvolver hipotensão"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Choque = falência da circulação em oxigenar os tecidos — não espere a PA cair para reconhecer",
+      "Sinais precoces: taquicardia, pele fria/pálida/úmida, ansiedade, sede, recapilação 2-3s",
+      "Sinais tardios: queda de PA, confusão, cianose, recapilação >3s — situação crítica",
+      "Suporte ao choque hipovolêmico: controlar hemorragia → horizontal → pernas elevadas → aquecer → SAMU",
+      "Nunca ofereça líquidos por via oral para vítima em choque",
+      "Anafilaxia: exposição + pele/respiração/PA → adrenalina auto-injetável na face lateral da coxa",
+      "Adrenalina dura 15-20 min — sempre acione o SAMU após a aplicação"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Pressão arterial NORMAL não exclui choque! Nos estágios precoces (Classes I e II), o organismo compensa e a PA se mantém. Confie na taquicardia, pele fria e recapilação prolongada como sinais precoces mais confiáveis."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Angioedema de língua ou garganta na anafilaxia pode fechar a via aérea em minutos. Aplique a adrenalina IMEDIATAMENTE — não espere o desenvolvimento de todos os sinais. Acione o SAMU."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Hipotermia é LETAL no choque hemorrágico — piora a coagulopatia e impede a coagulação do sangramento. Cubra a vítima mesmo em dias quentes — o choque causa hipotermia interna independente da temperatura ambiente."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Trendelenburg modificado (pernas elevadas 15-30 cm) não é universalmente indicado. É contraindicado em: trauma craniano, insuficiência respiratória, suspeita de fratura de membros inferiores ou pelve. Avalie antes de elevar."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica ao menos quatro sinais precoces de choque no cenário simulado", "peso": "Obrigatório" },
+      { "criterio": "Executa a sequência correta de suporte ao choque hipovolêmico", "peso": "Obrigatório" },
+      { "criterio": "Reconhece sinais de anafilaxia no cenário específico", "peso": "Essencial" },
+      { "criterio": "Demonstra corretamente o uso do EpiPen de treinamento", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima de acidente de trânsito está acordada, ansiosa, com FC de 118 bpm, pele fria e úmida e recapilação de 3 segundos. A pressão arterial é 110/70 mmHg. Qual o diagnóstico mais provável?",
+        "alternativas": [
+          "Está bem — a pressão arterial está normal",
+          "Choque hipovolêmico precoce (Classe II) — a PA ainda está compensada",
+          "Crise de ansiedade — a taquicardia é por nervosismo",
+          "Hipertensão — FC alta e pressão normal indicam hipertensão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os sinais (taquicardia >100, pele fria/úmida, recapilação prolongada) indicam choque precoce. A PA ainda está normal porque o organismo está COMPENSANDO — mas isso não dura. O choque precoce deve ser tratado AGORA antes da descompensação. Confiar apenas na PA é erro clássico e fatal."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual medida de suporte NÃO deve ser feita em vítima de choque hipovolêmico?",
+        "alternativas": [
+          "Controlar a hemorragia com pressão direta",
+          "Oferecer água para repor o volume perdido",
+          "Manter a vítima aquecida com cobertor",
+          "Deitar e elevar as pernas 15-30 cm"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Oferecer líquidos por via oral é CONTRAINDICADO no choque: risco de aspiração em vítima com nível de consciência reduzido, e de complicar procedimentos cirúrgicos de emergência (anestesia geral requer estômago vazio). A reposição volêmica é feita por via intravenosa exclusivamente pelos profissionais do SAMU."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma pessoa comeu amendoim e em 10 minutos desenvolve urticária no corpo todo, inchaço dos lábios, chiado no peito e tontura. Qual o diagnóstico e a conduta correta?",
+        "alternativas": [
+          "Alergia leve — dar anti-histamínico oral e observar",
+          "Anafilaxia — aplicar adrenalina auto-injetável na face lateral da coxa e acionar SAMU",
+          "Crise de ansiedade — afastar a vítima do local e tranquilizá-la",
+          "Asma — posicionar sentada e aguardar o SAMU sem medicação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Exposição a alérgeno + comprometimento cutâneo (urticária, angioedema) + respiratório (chiado) + cardiovascular (tontura) = ANAFILAXIA. A adrenalina auto-injetável é o único tratamento eficaz disponível ao leigo. Anti-histamínico oral não trata anafilaxia — age muito lento e em mecanismo insuficiente."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons",
+      "titulo": "ATLS — Advanced Trauma Life Support Student Manual, 10th Edition",
+      "ano": 2018
+    },
+    {
+      "org": "Ministério da Saúde / SAMU Brasil",
+      "titulo": "Manual de Regulação Médica das Urgências",
+      "ano": 2022
+    },
+    {
+      "org": "WAO — World Allergy Organization",
+      "titulo": "WAO Anaphylaxis Guidance 2020",
+      "ano": 2020
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS / ATLS",
+    "diretriz": "Advanced Trauma Life Support (ATLS) 10th Edition / WAO Anaphylaxis Guidance 2020",
+    "versao": "10ª Edição / 2020",
+    "ano": 2020
+  },
+  "proxima_aula": "NT-ESC-001-M03-A03",
+  "aula_anterior": "NT-ESC-001-M03-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

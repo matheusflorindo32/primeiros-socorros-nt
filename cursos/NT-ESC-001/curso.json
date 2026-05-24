@@ -1,0 +1,128 @@
+{
+  "id": "NT-ESC-001",
+  "titulo": "Primeiros Socorros Básico",
+  "subtitulo": "Fundamentos para Salvar Vidas no Dia a Dia",
+  "nivel": "iniciante",
+  "codigo": "NT-ESC-001",
+  "versao": "2.1",
+  "status": "publicado",
+  "ultima_revisao": "2026-05-24",
+  "duracao_horas": 16,
+  "carga_teorica_horas": 8,
+  "carga_pratica_horas": 8,
+  "publico_alvo": "Público geral sem conhecimento prévio",
+  "descricao_longa": "Curso introdutório completo em primeiros socorros para adultos e crianças, cobrindo desde segurança de cena até RCP/DEA, controle de hemorragia e traumas comuns. Baseado nas diretrizes AHA 2020/2023, ILCOR 2023 e Stop The Bleed 2022.",
+  "pre_requisitos": [],
+  "objetivos_gerais": [
+    "Reconhecer uma emergência médica e acionar o SAMU/192 corretamente",
+    "Realizar avaliação primária e secundária de uma vítima",
+    "Controlar hemorragias externas com pressão direta e torniquete improvisado",
+    "Executar RCP de qualidade em adultos, crianças e bebês conforme AHA 2020",
+    "Operar um DEA com segurança",
+    "Manejar OVACE em adultos e bebês",
+    "Reconhecer e tratar traumas comuns: fraturas, queimaduras, afogamento, convulsão"
+  ],
+  "certificado": {
+    "nome": "Certificado de Conclusão — Primeiros Socorros Básico NT",
+    "validade_anos": 2,
+    "carga_horaria": 16,
+    "norma_referencia": "CFM/CFERM/AHA 2020"
+  },
+  "diretrizes": [
+    {
+      "org": "AHA",
+      "diretriz": "CPR & ECC Guidelines 2020 + Focused Updates 2023",
+      "modulos_afetados": ["M02", "M04", "M05"]
+    },
+    {
+      "org": "ILCOR",
+      "diretriz": "CoSTR 2023",
+      "modulos_afetados": ["M05"]
+    },
+    {
+      "org": "Stop The Bleed / ACS",
+      "diretriz": "STOP THE BLEED® 2022",
+      "modulos_afetados": ["M03"]
+    },
+    {
+      "org": "ATLS — ACS",
+      "diretriz": "Advanced Trauma Life Support 10th Edition",
+      "modulos_afetados": ["M02", "M03"]
+    }
+  ],
+  "modulos": [
+    {
+      "id": "NT-ESC-001-M01",
+      "sequencia": 1,
+      "titulo": "Fundamentos e Segurança de Cena",
+      "descricao": "Introdução ao mundo dos primeiros socorros, aspectos legais, ativação do socorro e segurança na cena de emergência.",
+      "duracao_horas": 2,
+      "aulas": [
+        { "id": "NT-ESC-001-M01-A01", "sequencia": 1, "titulo": "O que são Primeiros Socorros — Missão, Limites e Legislação", "path": "modulos/M01-fundamentos/aulas/A01-o-que-sao-primeiros-socorros.json" },
+        { "id": "NT-ESC-001-M01-A02", "sequencia": 2, "titulo": "Avaliação da Cena e Segurança do Socorrista", "path": "modulos/M01-fundamentos/aulas/A02-avaliacao-da-cena.json" },
+        { "id": "NT-ESC-001-M01-A03", "sequencia": 3, "titulo": "Como Acionar o SAMU — Comunicação de Emergência", "path": "modulos/M01-fundamentos/aulas/A03-acionamento-samu.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-001-M02",
+      "sequencia": 2,
+      "titulo": "Avaliação da Vítima",
+      "descricao": "Técnicas sistematizadas para avaliação primária e secundária de vítimas de trauma e emergências clínicas.",
+      "duracao_horas": 2,
+      "aulas": [
+        { "id": "NT-ESC-001-M02-A01", "sequencia": 4, "titulo": "Avaliação Primária — Protocolo ABCDE", "path": "modulos/M02-avaliacao-vitima/aulas/A01-avaliacao-primaria-abcde.json" },
+        { "id": "NT-ESC-001-M02-A02", "sequencia": 5, "titulo": "Avaliação Secundária — Histórico e Exame Físico", "path": "modulos/M02-avaliacao-vitima/aulas/A02-avaliacao-secundaria.json" },
+        { "id": "NT-ESC-001-M02-A03", "sequencia": 6, "titulo": "Posição de Recuperação (PLS) e Transporte Básico", "path": "modulos/M02-avaliacao-vitima/aulas/A03-posicao-recuperacao.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-001-M03",
+      "sequencia": 3,
+      "titulo": "Hemorragia e Choque",
+      "descricao": "Identificação e controle de hemorragias externas, reconhecimento do choque hipovolêmico e curativos.",
+      "duracao_horas": 3,
+      "aulas": [
+        { "id": "NT-ESC-001-M03-A01", "sequencia": 7, "titulo": "Controle de Hemorragia Externa — Pressão Direta e Torniquete", "path": "modulos/M03-hemorragia-choque/aulas/A01-controle-hemorragia.json" },
+        { "id": "NT-ESC-001-M03-A02", "sequencia": 8, "titulo": "Reconhecimento e Primeiros Cuidados no Choque", "path": "modulos/M03-hemorragia-choque/aulas/A02-choque.json" },
+        { "id": "NT-ESC-001-M03-A03", "sequencia": 9, "titulo": "Curativos, Bandagens e Imobilizações Básicas", "path": "modulos/M03-hemorragia-choque/aulas/A03-curativos-bandagens.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-001-M04",
+      "sequencia": 4,
+      "titulo": "Obstrução de Vias Aéreas (OVACE)",
+      "descricao": "Reconhecimento e manejo da obstrução de vias aéreas por corpo estranho em adultos, crianças e bebês.",
+      "duracao_horas": 2,
+      "aulas": [
+        { "id": "NT-ESC-001-M04-A01", "sequencia": 10, "titulo": "OVACE em Adultos e Crianças — Manobra de Heimlich", "path": "modulos/M04-vias-aereas/aulas/A01-ovace-adultos.json" },
+        { "id": "NT-ESC-001-M04-A02", "sequencia": 11, "titulo": "OVACE em Bebês e Lactentes", "path": "modulos/M04-vias-aereas/aulas/A02-ovace-bebes.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-001-M05",
+      "sequencia": 5,
+      "titulo": "Suporte Básico de Vida e DEA",
+      "descricao": "RCP de alta qualidade e uso do DEA conforme AHA Guidelines 2020.",
+      "duracao_horas": 4,
+      "aulas": [
+        { "id": "NT-ESC-001-M05-A01", "sequencia": 12, "titulo": "RCP em Adultos — Protocolo C-A-B (AHA 2020)", "path": "modulos/M05-rcp-dea/aulas/A01-rcp-adultos.json" },
+        { "id": "NT-ESC-001-M05-A02", "sequencia": 13, "titulo": "RCP em Crianças e Bebês", "path": "modulos/M05-rcp-dea/aulas/A02-rcp-criancas-bebes.json" },
+        { "id": "NT-ESC-001-M05-A03", "sequencia": 14, "titulo": "Uso do DEA — Desfibrilador Externo Automático", "path": "modulos/M05-rcp-dea/aulas/A03-uso-dea.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-001-M06",
+      "sequencia": 6,
+      "titulo": "Traumas e Emergências Comuns",
+      "descricao": "Abordagem das principais emergências médicas e traumas encontrados no dia a dia.",
+      "duracao_horas": 3,
+      "aulas": [
+        { "id": "NT-ESC-001-M06-A01", "sequencia": 15, "titulo": "Fraturas, Entorses e Luxações", "path": "modulos/M06-traumas-comuns/aulas/A01-fraturas-entorses.json" },
+        { "id": "NT-ESC-001-M06-A02", "sequencia": 16, "titulo": "Queimaduras — Classificação e Primeiros Cuidados", "path": "modulos/M06-traumas-comuns/aulas/A02-queimaduras.json" },
+        { "id": "NT-ESC-001-M06-A03", "sequencia": 17, "titulo": "Afogamento e Quase-Afogamento", "path": "modulos/M06-traumas-comuns/aulas/A03-afogamento.json" },
+        { "id": "NT-ESC-001-M06-A04", "sequencia": 18, "titulo": "Crises Convulsivas — Reconhecimento e Conduta", "path": "modulos/M06-traumas-comuns/aulas/A04-convulsoes.json" },
+        { "id": "NT-ESC-001-M06-A05", "sequencia": 19, "titulo": "Desmaio, Hipoglicemia e Outras Emergências Clínicas", "path": "modulos/M06-traumas-comuns/aulas/A05-desmaio-hipoglicemia.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "NT-ESC-001-M01-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M01",
+  "sequencia": 2,
+  "titulo": "Avaliação da Cena e Segurança do Socorrista",
+  "subtitulo": "Identificar riscos antes de agir — sua vida em primeiro lugar",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Executar a avaliação de cena em menos de 10 segundos usando o método STOP",
+    "Identificar os principais perigos ambientais em cenas de emergência",
+    "Aplicar EPI básico quando disponível",
+    "Determinar número de vítimas e mecanismo de lesão",
+    "Tomar decisão de entrar ou não na cena com critérios objetivos"
+  ],
+  "materiais": ["Luvas de procedimento (nitrílica)", "Máscara facial (opcional)", "Óculos de proteção"],
+  "conteudo": {
+    "introducao": "Antes de tocar em qualquer vítima, você precisa sobreviver. A avaliação de cena é o primeiro ato do socorrista treinado — ela leva menos de 10 segundos mas pode salvar sua vida. Um socorrista morto ou ferido não ajuda ninguém e sobrecarrega o sistema de emergência.",
+    "contexto_clinico": "Estudos mostram que socorristas leigos sem treinamento entram em cenas inseguras em até 60% dos casos. Bombeiros e paramédicos treinados erram menos de 5% das vezes. O treinamento correto cria o hábito automático de avaliar antes de agir.",
+    "mnemonica": {
+      "acronimo": "STOP",
+      "descricao": "S — Segurança (a cena é segura?) | T — Tipo de emergência (trauma ou clínico?) | O — Origem do risco (o que causou?) | P — Pessoas (quantas vítimas?)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "S — Avaliar Segurança da Cena",
+        "descricao": "Ao se aproximar: PARE a 5-10 metros da cena. Observe 360 graus. Identifique: (a) Riscos físicos: tráfego, estruturas instáveis, fogo, fumaça; (b) Riscos químicos: cheiro de gás, líquidos coloridos vazando, fumaça colorida; (c) Riscos elétricos: fios caídos, postes danificados; (d) Riscos humanos: agressores ativos, multidão instável. Se QUALQUER risco estiver presente e não puder ser controlado → NÃO ENTRE. Acione o SAMU, Bombeiros e aguarde.",
+        "dica_instrutor": "Use fotos reais de cenas de acidentes e peça alunos para identificar os perigos. Crie o hábito visual.",
+        "erros_comuns": [
+          "Aproximar-se correndo sem avaliar",
+          "Assumir que a cena é segura porque parece calma",
+          "Esquecer de verificar fios elétricos em acidentes de trânsito"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "T — Identificar o Tipo de Emergência",
+        "descricao": "Enquanto avalia a cena, classifique: TRAUMA (queda, colisão, agressão, perfuração, explosão) ou CLÍNICO (mal súbito, convulsão, dor no peito, falta de ar). Isso guia sua prioridade: em trauma há risco de lesão de coluna → cuidado com movimentação. Em clínico, a causa pode ser doença aguda → foco na via aérea e circulação.",
+        "dica_instrutor": "Exemplos: carro amassado = trauma. Pessoa caída no chão sem causa aparente = pode ser clínico. O cenário conta.",
+        "erros_comuns": [
+          "Tratar clínico como trauma (imobilizando desnecessariamente)",
+          "Não perceber que um 'desmaio' pode ser na verdade parada cardíaca"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "O — Identificar a Origem/Mecanismo de Lesão",
+        "descricao": "O mecanismo de lesão (MOI) prediz ferimentos ocultos. Alta energia = suspeitar de lesões internas graves mesmo sem sinais externos. Exemplos: Colisão >60km/h = suspeitar de trauma de coluna, tórax, abdome. Queda de altura >3m = mesmas suspeitas. Explosão = barotrauma. Objeto penetrante = trajetória interna. MOI alto = SEMPRE suspeite de lesão de coluna cervical.",
+        "dica_instrutor": "Mostre fotos de mecanismos e pergunte 'quais lesões você suspeita?'. Treine o raciocínio de padrão.",
+        "erros_comuns": [
+          "Ignorar o mecanismo e só tratar o que vê",
+          "Mover vítima de trauma de alta energia sem imobilizar coluna"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "P — Contar Pessoas (Vítimas)",
+        "descricao": "Identifique o número total de vítimas ANTES de começar a atender. Isso determina: (1) Se você precisa de mais ajuda; (2) Se é uma situação de múltiplas vítimas (triagem necessária); (3) Quais recursos acionar. Regra geral: 1-2 vítimas = inicie atendimento + acione SAMU; 3+ vítimas = acione SAMU + Bombeiros imediatamente e aguarde triagem profissional se possível.",
+        "dica_instrutor": "Simule uma cena com 3 manequins em posições diferentes. Faça o aluno identificar todos antes de agir.",
+        "erros_comuns": [
+          "Focar na vítima mais visível e ignorar as outras",
+          "Não informar ao SAMU o número real de vítimas"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Usar EPI disponível",
+        "descricao": "Sempre que disponível, use EPI: Luvas de nitrílica (preferir ao látex — evita alergia); Máscara facial em suspeita de doença contagiosa; Óculos de proteção se houver risco de fluidos. Na ausência de luvas, use sacolas plásticas, toalhas, qualquer barreira. NUNCA toque sangue de terceiros com mãos nuas se puder evitar. O HIV, Hepatite B e C são transmissíveis por sangue.",
+        "dica_instrutor": "Demonstre como colocar e retirar luvas sem contaminar as mãos. Faça cada aluno praticar.",
+        "erros_comuns": [
+          "Tirar as luvas de forma errada (contaminando as mãos)",
+          "Não ter luvas e não pensar em barreiras alternativas"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "STOP: Segurança, Tipo, Origem, Pessoas — execute em <10 segundos",
+      "Cena insegura = NÃO ENTRE. Acione socorro especializado e aguarde",
+      "Mecanismo de alta energia = sempre suspeite de lesões ocultas e coluna",
+      "EPI sempre que disponível — barreiras improvisadas se não houver",
+      "Número de vítimas determina recursos necessários — informe o SAMU"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Fios elétricos caídos no chão energizados podem energizar o solo em raio de 10 metros. NUNCA se aproxime."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Cheiro de gás = NÃO acione interruptores, não use celular próximo, evacue e acione Bombeiros (193)."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em atropelamento na rodovia: sinalize a cena (triângulo, pessoas sinalizando) ANTES de atender. Risco de segundo acidente é altíssimo."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa avaliação de cena antes de aproximar-se da vítima", "peso": "Obrigatório" },
+      { "criterio": "Identifica corretamente o tipo de emergência (trauma vs clínico)", "peso": "Essencial" },
+      { "criterio": "Usa EPI corretamente antes de tocar na vítima", "peso": "Importante" },
+      { "criterio": "Informa número de vítimas ao acionar socorro", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual sigla representa o método de avaliação de cena ensinado nesta aula?",
+        "alternativas": ["ABCDE", "MARCH", "STOP", "PAS"],
+        "resposta_correta": 2,
+        "justificativa": "STOP = Segurança, Tipo, Origem, Pessoas."
+      },
+      {
+        "id": 2,
+        "pergunta": "Você chega a uma cena e vê fios elétricos caídos ao redor da vítima. O que deve fazer?",
+        "alternativas": [
+          "Entrar rapidamente, pegar a vítima e sair correndo",
+          "Aproximar-se pisando com cuidado nos fios",
+          "Não entrar na cena, acionar Bombeiros (193) e aguardar",
+          "Usar luvas de borracha e entrar"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Fios energizados = perigo letal. Apenas equipe especializada com EPI elétrico pode agir. Luvas de procedimento NÃO protegem contra eletricidade."
+      },
+      {
+        "id": 3,
+        "pergunta": "Um homem caiu de moto a alta velocidade. Qual suspeita adicional deve ter além das lesões visíveis?",
+        "alternativas": [
+          "Nenhuma — só trate o que vê",
+          "Lesão de coluna cervical e lesões internas por alto mecanismo de energia",
+          "Apenas ferimentos superficiais",
+          "Apenas fratura de membros"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Alto mecanismo de energia = sempre suspeitar de lesões ocultas, coluna e órgãos internos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "SBAIT — Sociedade Brasileira de Atendimento Integrado ao Traumatizado",
+      "titulo": "ATLS — Advanced Trauma Life Support, 10th Edition (versão brasileira)",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "NAEMT / PHTLS",
+    "diretriz": "Prehospital Trauma Life Support",
+    "versao": "10ª Edição",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M01-A03",
+  "aula_anterior": "NT-ESC-001-M01-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

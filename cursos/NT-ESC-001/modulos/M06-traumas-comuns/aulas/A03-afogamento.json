@@ -1,0 +1,218 @@
+{
+  "id": "NT-ESC-001-M06-A03",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M06",
+  "sequencia": 17,
+  "titulo": "Afogamento e Quase-Afogamento",
+  "subtitulo": "Resgatar com segurança e iniciar RCP com a sequência correta",
+  "duracao_minutos": 30,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de reconhecer os graus de afogamento pela classificação de Szpilman, identificando os sinais de cada grau e a conduta correspondente",
+    "Ao final desta aula o aluno será capaz de executar resgate seguro seguindo a hierarquia ALCANÇAR, ARREMESSAR, REMAR, IR, reconhecendo o risco real de duplo afogamento ao entrar na água sem flutuador",
+    "Ao final desta aula o aluno será capaz de iniciar RCP em vítima de afogamento com a sequência correta — 5 ventilações de resgate antes das compressões — explicando o raciocínio fisiológico dessa diferença",
+    "Ao final desta aula o aluno será capaz de identificar as indicações corretas de imobilização cervical em afogamento, aplicando as recomendações atuais da AHA 2020 e ERC 2021"
+  ],
+  "materiais": [
+    "Corda ou toalha de comprimento mínimo de 3 metros (para simulação de alcançar/arremessar)",
+    "Boia ou galão vazio (para simulação de arremessar flutuador)",
+    "Manequim adulto (para prática de RCP com 5 ventilações iniciais)",
+    "Barreira de ventilação (pocket mask)",
+    "Imagens ou vídeo da Classificação de Szpilman para referência visual"
+  ],
+  "conteudo": {
+    "introducao": "O afogamento é a terceira causa de morte por lesão não intencional no mundo, responsável por mais de 320.000 mortes anuais segundo a Organização Mundial da Saúde. No Brasil, onde há extensa rede hidrográfica, praias, piscinas e açudes, o afogamento é uma emergência frequente em períodos de verão e férias. A RCP em afogamento tem uma diferença fundamental em relação à PCR de causa cardíaca no adulto terrestre: a PCR por afogamento é de origem respiratória (hipóxia por submersão), não cardíaca. Portanto, as ventilações são prioritárias e devem ser iniciadas ANTES das compressões, com 5 ventilações de resgate. Outra diferença crítica é o resgate: tentar salvar uma vítima em pânico no mar ou piscina sem equipamento pode resultar em duplo afogamento — a vítima em desespero usa o socorrista como flutuador e ambos se afogam. O protocolo de resgate seguro — alcançar, arremessar, remar, ir — existe precisamente para evitar essa tragédia.",
+    "contexto_clinico": "O Dr. David Szpilman, médico brasileiro especialista em afogamento, desenvolveu em 1997 a Classificação de Szpilman — adotada mundialmente pelo ILCOR, pela AHA e pela Cruz Vermelha Internacional como o sistema de graduação padrão para afogamento. A classificação correlaciona os sinais clínicos com a conduta necessária e o prognóstico. Estudos de ressuscitação em afogamento mostram que vítimas em água fria (abaixo de 21°C) podem ser ressuscitadas com bom prognóstico neurológico mesmo após 30-60 minutos de submersão — fenômeno explicado pela hipotermia protetora, que reduz o consumo de oxigênio cerebral. O princípio 'ninguém está morto até estar quente e morto' foi criado especificamente para o contexto de afogamento em água fria.",
+    "mnemonica": {
+      "acronimo": "ARRI — Alcançar, Arremessar, Remar, Ir",
+      "descricao": "Hierarquia de segurança no resgate de afogamento: A1 = Alcançar: de dentro da margem/beira, estender vara, corda, toalha, prancha. Risco mínimo. A2 = Arremessar: jogar flutuador (boia, galão vazio, bola, caixa de isopor). Sem contato físico. R = Remar: ir de barco, caiaque, SUP ou outro flutuante, sem entrar na água. I = Ir para dentro da água: ÚLTIMO RECURSO, com flutuador obrigatório. Sem flutuador = duplo afogamento."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificação de Szpilman — reconhecendo a gravidade do afogamento",
+        "descricao": "A Classificação de Szpilman foi desenvolvida para guiar a conduta baseada na avaliação rápida dos sinais vitais e do nível de consciência da vítima resgatada. GRAU 1: Vítima consciente, orientada, tossindo. Ausência de edema pulmonar detectável (ausculta pulmonar limpa ou com mínima crepitação). Conduta: retirar do ambiente aquático, aquecer, observar por 6 horas no mínimo — pode desenvolver edema pulmonar tardio. GRAU 2: Vítima consciente, com pequena quantidade de água nos pulmões. Ausculta com crepitações localizadas. Pode estar agitada ou ansiosa. Saturação de oxigênio possivelmente reduzida. Conduta: encaminhar ao pronto-socorro para avaliação médica, oxigenoterapia. GRAU 3: Edema pulmonar agudo evidente (espuma na boca, crepitações difusas). Inconsciente mas com pulso palpável. Hipotensão, cianose. Conduta: acionar SAMU, posição semissentada, iniciar oxigenoterapia se disponível. GRAU 4: Parada Cardiorrespiratória (PCR) — sem pulso, sem respiração. Conduta: iniciar RCP IMEDIATAMENTE com 5 ventilações de resgate, acionar SAMU, usar DEA se disponível. GRAU 5: Afogamento fatal — morte confirmada com sinais de decomposição ou em circunstâncias incompatíveis com sobrevida. Em qualquer caso, se houver dúvida sobre o grau, trate como grau mais grave e acione o SAMU.",
+        "dica_instrutor": "Apresente 5 fichas de casos (um para cada grau) e divida os alunos em grupos. Cada grupo classifica o caso e propõe a conduta. Corrija em grupo. Enfatize que Grau 1 e 2 não são 'casos leves que podem ir para casa' — edema pulmonar tardio pode surgir horas depois.",
+        "erros_comuns": [
+          "Liberar vítima de afogamento Grau 1 sem observação — edema pulmonar tardio pode surgir nas primeiras 4-6 horas após o resgate",
+          "Não reconhecer Grau 3 por confundir com Grau 2 — vítima inconsciente com pulso é Grau 3, não Grau 2",
+          "Iniciar compressões em Grau 3 (pulso presente) — compressão em coração com pulso pode induzir fibrilação ventricular",
+          "Desistir de ressuscitar afogado em água fria após 10-15 minutos — o protocolo indica continuar até chegada do SAMU"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Resgate seguro — a hierarquia ALCANÇAR, ARREMESSAR, REMAR, IR",
+        "descricao": "O resgate de vítima de afogamento é uma das situações de maior risco para o próprio socorrista. Uma vítima em pânico — em estado de luta pela sobrevivência — exercerá qualquer esforço para manter a cabeça acima da água, incluindo usar outra pessoa como apoio, empurrando-a para baixo. Esse mecanismo é responsável por mortes de socorristas não treinados que tentam salvar afogados sem equipamento. A hierarquia ARRI foi desenvolvida para minimizar o risco enquanto maximiza a eficácia do resgate. ALCANÇAR — opção mais segura: o socorrista permanece no solo, beira da piscina, cais ou margem e estende qualquer objeto que a vítima possa segurar: vara, remo, cabo de vassoura, corda, toalha, correia de câmera, lençol. Se a vítima estiver consciente e capaz, ela segura o objeto e é puxada. O socorrista nunca entra na água. ARREMESSAR: se a vítima estiver longe demais para alcançar, arremesse qualquer flutuador: boia salva-vidas (aro branco com 4 tiras vermelhas comum em piscinas públicas), corda com flutuador, galão plástico vazio (garrafas PET de 5 litros, galões de água), prancha de surfe, caixa de isopor, bola de futebol, câmara de ar. A vítima segura o flutuador e o socorrista puxa a corda. REMAR: ir de barco, caiaque, paddleboard ou qualquer embarcação disponível — mantém o socorrista fora da água e permite aproximação segura. IR PARA A ÁGUA: absolutamente o último recurso, e NUNCA sem flutuador. O socorrista que entra na água deve carregar um flutuador entre si e a vítima — isso evita que a vítima se agarre ao socorrista diretamente. Se a vítima tentar se agarrar, o socorrista deve empurrar o flutuador entre ambos e se afastar.",
+        "dica_instrutor": "Faça uma simulação ao ar livre ou em corredor: um aluno é a 'vítima' deitada no chão fingindo estar na água, outro é o socorrista. Pratique as 4 etapas com objetos reais — corda, toalha, balde vazio. A experiência física reforça a memorização da hierarquia.",
+        "erros_comuns": [
+          "Pular na água sem flutuador para 'salvar mais rápido' — o instinto heróico é a principal causa de duplo afogamento",
+          "Tentar aproximar-se nadando sem flutuador — mesmo nadadores fortes são arrastados por vítimas em pânico",
+          "Não usar os objetos disponíveis ao redor (toalha, corda, cinto) por não pensar neles como equipamentos de resgate",
+          "Entrar na água de costas em direção à vítima (técnica de guarda-vidas) sem o treinamento especializado necessário"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Imobilização cervical em afogamento — quando é e quando não é indicada",
+        "descricao": "Durante anos, a imobilização cervical em vítimas de afogamento foi recomendada de forma rotineira, sob a premissa de que poderiam ter sofrido trauma cervical durante a submersão. Entretanto, a AHA 2020 e o European Resuscitation Council 2021 revisaram essa recomendação com base em evidências consistentes que mostraram: (1) A incidência real de lesão cervical em afogamentos sem trauma associado é extremamente baixa — menos de 0,5% dos casos. (2) A imobilização cervical rotinária atrasa significativamente o início da ventilação de resgate, que é crítica em PCR por afogamento. (3) O atraso na ventilação causado pela imobilização causa mais mortes neurológicas do que o trauma cervical não imobilizado em afogamentos sem trauma. RECOMENDAÇÃO ATUAL: imobilizar a coluna cervical APENAS se houver sinais claros ou suspeita razoável de trauma: mergulho em piscina rasa, areia ou local de fundo imprevisível; acidente com moto aquática, jet ski, barco ou surfe; queda de altura para dentro da água; história de capotamento ou colisão veicular para dentro da água; trauma visível em cabeça, pescoço ou dorso. Afogamento casual sem trauma associado (criança que se afogou na piscina, adulto que se afogou no mar) NÃO requer imobilização cervical rotineira. Priorize as ventilações de resgate.",
+        "dica_instrutor": "Crie o debate: pergunte à turma 'Quem já aprendeu que em afogamento SEMPRE imobiliza a coluna?' — provavelmente a maioria levantará a mão. Explique a mudança de diretriz com os dados de evidência e de mortalidade por atraso nas ventilações. A atualização de crenças estabelecidas requer contexto.",
+        "erros_comuns": [
+          "Imobilizar a coluna cervical rotineiramente em todo afogamento, atrasando as ventilações de resgate",
+          "Não imobilizar quando há suspeita clara de trauma (mergulho em piscina rasa) por confundir com o protocolo atual",
+          "Demorar mais de 10 segundos tentando imobilizar antes de dar as primeiras ventilações em PCR por afogamento",
+          "Usar imobilização com os dedos na mandíbula (método de Sellick) para abertura de VA em afogamento com suspeita de trauma — técnica apenas para profissionais avançados"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "RCP em afogamento — 5 ventilações de resgate primeiro",
+        "descricao": "A sequência de RCP em vítima de afogamento difere da RCP do adulto terrestre em um ponto fundamental: começa com 5 VENTILAÇÕES DE RESGATE, não com compressões. O fundamento fisiológico é direto: a PCR por afogamento é causada por hipóxia (falta de oxigênio) — o coração parou porque ficou sem oxigênio. Portanto, a prioridade é entregar oxigênio ao organismo o mais rápido possível. As primeiras 5 ventilações têm dupla função: fornecer oxigênio imediato e deslocar água das vias aéreas superiores e alveolares. SEQUÊNCIA COMPLETA para afogado em PCR: (1) Certificar segurança (vítima e socorrista fora da água, em superfície firme). (2) Verificar responsividade e respiração em até 10 segundos. (3) Acionar o SAMU — gritar por ajuda para que outra pessoa ligue 192. (4) Iniciar imediatamente com 5 VENTILAÇÕES DE RESGATE: inclinar a cabeça, elevar o queixo, ventilar boca a boca, cada ventilação por 1 segundo, observando a elevação do tórax. (5) Após 5 ventilações: verificar pulso carotídeo por até 10 segundos. Se sem pulso: iniciar compressões 30:2. (6) Manter ciclos de 30:2 (ou 15:2 se 2 socorristas treinados em RCP). (7) Usar DEA assim que disponível. SOBRE 'TIRAR A ÁGUA': não existe método eficaz de remover água dos pulmões. A manobra de Heimlich (compressão abdominal) não é recomendada para remoção de água — é exclusiva para obstrução por corpo estranho. Não perca tempo tentando 'drenar' a vítima.",
+        "dica_instrutor": "Demonstre a diferença entre a sequência terrestre (compressões primeiro) e a do afogamento (5 ventilações primeiro) em manequim. Faça os alunos praticarem os dois protocolos alternadamente em dois manequins para fixar a diferença. Enfatize: 'Se for afogamento — 5 ventilações PRIMEIRO.'",
+        "erros_comuns": [
+          "Iniciar com compressões torácicas em afogamento sem dar as 5 ventilações iniciais — perde-se o benefício do oxigênio imediato",
+          "Tentar 'tirar água' com Heimlich antes de ventilar — atrasa as ventilações e não tem eficácia comprovada para remoção de água",
+          "Desistir de ressuscitar afogado em água fria antes de 30 minutos — hipotermia protetora pode manter viabilidade cerebral",
+          "Não continuar a RCP por falta de DEA — a RCP mantém perfusão cerebral e é obrigatória, o DEA é complementar",
+          "Tentar iniciar ventilações ainda dentro da água quando a profundidade não permite RCP completa — tire a vítima primeiro"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Hipotermia em afogamento — 'ninguém está morto até estar quente e morto'",
+        "descricao": "O afogamento em água fria (abaixo de 21°C) tem características especiais que modificam o prognóstico e a duração recomendada da ressuscitação. A hipotermia reduz o consumo de oxigênio em todos os tecidos — incluindo o cérebro. Em adultos, o metabolismo cerebral é reduzido em aproximadamente 7% para cada grau Celsius de queda da temperatura corporal. Em crianças, cujo crânio é menor e a relação superfície/volume é maior, a queda de temperatura cerebral é ainda mais rápida. Casos bem documentados na literatura relatam ressuscitações neurológicas completas após submersão de 30, 45 e até 66 minutos em água abaixo de 10°C. O princípio 'ninguém está morto até estar quente e morto' significa que a ressuscitação não deve ser interrompida até que a vítima esteja reaquecida e permaneça em PCR mesmo após o aquecimento. Na prática pré-hospitalar: CONTINUE A RCP até a chegada do SAMU, independentemente do tempo de submersão em água fria. Não declare óbito no local. O SAMU tem capacidade de avaliação e monitorização mais precisa. Enquanto aguarda o SAMU: (1) Continue a RCP sem interrupções. (2) Remova roupas molhadas se possível sem interromper a RCP. (3) Cubra a vítima com manta ou pano seco para minimizar a perda de calor — mas não aqueça ativamente, pois o aquecimento periférico rápido pode causar colapso circulatório. (4) Use o DEA assim que disponível — hipotermia pode causar FV.",
+        "dica_instrutor": "Cite o caso do 'menino milagre da Noruega' (Vegard Slettemoen, 2001 — ressuscitado após 40 minutos submerso em rio gelado com temperatura corporal de 13,7°C) ou outros casos de literatura para tornar o conceito real e memorável. O espanto é um poderoso âncora de memória.",
+        "erros_comuns": [
+          "Parar a RCP após 10-15 minutos porque 'ficou muito tempo' em afogamento de água fria — continue até chegada do SAMU",
+          "Aquecer ativamente a periferia da vítima hipotérmica com mantas elétricas ou água quente — pode causar colapso circulatório",
+          "Não usar DEA em afogado hipotérmico por medo de que 'não funcione' — FV é comum na hipotermia e é chocável",
+          "Declarar óbito no local sem monitorização e temperatura corporal confirmada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PCR por afogamento é RESPIRATÓRIA — começa com 5 VENTILAÇÕES DE RESGATE, não com compressões",
+      "Classificação de Szpilman: G1 (tosse), G2 (consciente + edema pulmonar leve), G3 (inconsciente + pulso), G4 (PCR)",
+      "Hierarquia de resgate seguro: ALCANÇAR → ARREMESSAR → REMAR → IR (nunca sem flutuador)",
+      "Vítima em pânico no afogamento pode causar duplo afogamento ao se agarrar ao socorrista",
+      "Imobilização cervical em afogamento: APENAS se houver suspeita de trauma (mergulho, acidente esportivo) — AHA 2020",
+      "NÃO tentar remover água com Heimlich — ineficaz e atrasa ventilações",
+      "Afogamento em água fria: continue RCP indefinidamente até chegada do SAMU — hipotermia protege o cérebro",
+      "'Ninguém está morto até estar quente e morto' — especialmente em água fria",
+      "Grau 1 e 2 de Szpilman também requerem observação médica — risco de edema pulmonar tardio"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "DUPLO AFOGAMENTO: Nunca entre na água sem flutuador para resgatar uma vítima em pânico. O instinto de sobrevivência levará a vítima a usar o socorrista como apoio, empurrando-o para baixo. Socorristas sem treinamento específico de guarda-vidas morreram tentando salvar afogados. Use sempre a hierarquia ARRI."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "VENTILAÇÕES PRIMEIRO NO AFOGAMENTO: Em vítima de afogamento em PCR, inicie com 5 VENTILAÇÕES DE RESGATE antes das compressões. Isso difere da RCP adulto terrestre (que começa com compressões). O motivo é que a PCR por afogamento é de origem respiratória — o coração parou por hipóxia, não por arritmia primária."
+      },
+      {
+        "tipo": "nota",
+        "texto": "MUDANÇA DE DIRETRIZ — IMOBILIZAÇÃO CERVICAL: A AHA 2020 e o ERC 2021 NÃO recomendam imobilização cervical rotineira em afogamento. Imobilize apenas se houver suspeita clara de trauma (mergulho, acidente esportivo). A imobilização desnecessária atrasa as ventilações e aumenta a mortalidade."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Demonstra a hierarquia ARRI corretamente (alcançar, arremessar, remar, ir) em cenário simulado, sem entrar na água sem flutuador",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Classifica corretamente 3 cenários de afogamento pelos graus de Szpilman",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Executa RCP em afogamento iniciando com 5 ventilações de resgate antes das compressões",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Verbaliza corretamente quando imobilizar e quando não imobilizar a coluna cervical em afogamento",
+        "peso": "Importante"
+      },
+      {
+        "criterio": "Verbaliza o princípio da hipotermia protetora e a justificativa para continuar a RCP em afogamento em água fria",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você está na praia e vê alguém se debatendo no mar a cerca de 15 metros da areia. Não há guarda-vidas. Você é um bom nadador. Qual é a PRIMEIRA ação correta?",
+        "alternativas": [
+          "Entrar imediatamente no mar nadando em direção à vítima — cada segundo conta",
+          "Gritar por ajuda, procurar ao redor qualquer objeto flutuante ou corda para alcançar ou arremessar antes de entrar na água",
+          "Entrar no mar apenas até a cintura e estender os braços para a vítima",
+          "Ligar 192 e aguardar o SAMU sem tentar o resgate"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. A hierarquia de resgate seguro (ARRI) determina que entrar na água é o ÚLTIMO RECURSO. Primeiro tente alcançar com objeto, depois arremessar flutuador. Ao entrar no mar nadando sem flutuador (alternativa A), uma vítima em pânico pode usar o socorrista como apoio e afogá-lo — duplo afogamento. Aguardar o SAMU sem tentar o resgate (alternativa D) é omissão quando há alternativas seguras. Estender os braços na cintura (alternativa C) pode ser válido em raso, mas o enunciado descreve vítima a 15m — longe demais para isso."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima de afogamento é retirada do mar inconsciente, sem pulso e sem respiração. Qual é a sequência correta de RCP?",
+        "alternativas": [
+          "30 compressões torácicas → 2 ventilações (igual ao adulto terrestre)",
+          "Heimlich × 5 para remover água → depois iniciar RCP 30:2",
+          "5 ventilações de resgate → verificar pulso → se sem pulso: compressões 30:2",
+          "Aguardar o SAMU para iniciar a RCP, pois a água nos pulmões pode dificultar as ventilações"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Em PCR por afogamento, a sequência recomendada pela AHA 2020 e ERC 2021 é: 5 VENTILAÇÕES DE RESGATE primeiro, depois verificar pulso e, se ausente, iniciar compressões 30:2. A prioridade é oxigenar imediatamente porque a causa da PCR é hipóxia. A manobra de Heimlich (alternativa B) não tem eficácia comprovada para remover água dos pulmões e atrasa o início das ventilações. A sequência 30:2 padrão (alternativa A) é para adulto terrestre com provável causa cardíaca primária."
+      },
+      {
+        "id": 3,
+        "pergunta": "Um homem adulto se afogou em um rio com temperatura de aproximadamente 8°C. Ele está em PCR. O SAMU está sendo acionado e deve chegar em 12 minutos. A RCP já está em andamento por 10 minutos sem retorno de circulação. O que fazer?",
+        "alternativas": [
+          "Interromper a RCP — 10 minutos sem retorno em afogamento indica morte cerebral irreversível",
+          "Continuar a RCP até a chegada do SAMU, pois a hipotermia pode proteger o cérebro e tornar a ressuscitação viável mesmo após longo período",
+          "Aplicar aquecimento ativo (compressa quente) imediatamente para elevar a temperatura corporal e facilitar a ressuscitação",
+          "Interromper a RCP e aguardar o SAMU, que tem mais condições de avaliação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Em afogamento em água fria (abaixo de 21°C), a hipotermia reduz o metabolismo cerebral e pode proteger os neurônios por períodos prolongados. Casos documentados de ressuscitação neurológica completa após 30-60 minutos de submersão em água gelada sustentam o princípio 'ninguém está morto até estar quente e morto'. A RCP deve ser continuada até a chegada do SAMU. O aquecimento ativo periférico (alternativa C) pode causar colapso circulatório por vasodilatação periférica súbita — é contraindicado. Interromper a RCP (alternativas A e D) desperdiça o potencial de sobrevida."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Drowning and Special Circumstances",
+      "ano": 2020
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021 — Special Circumstances: Drowning",
+      "ano": 2021
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2020 International Consensus on CPR and ECC Science with Treatment Recommendations — Drowning",
+      "ano": 2020
+    },
+    {
+      "org": "Szpilman D, Bierens JJLM, Handley AJ, Orlowski JP",
+      "titulo": "Drowning — New England Journal of Medicine Review: Classification and Management",
+      "ano": 2012
+    },
+    {
+      "org": "Sociedade Brasileira de Salvamento Aquático (SOBRASA)",
+      "titulo": "Diretrizes Brasileiras de Ressuscitação Cardiopulmonar no Afogamento — Atualização 2022",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M06-A04",
+  "aula_anterior": "NT-ESC-001-M06-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

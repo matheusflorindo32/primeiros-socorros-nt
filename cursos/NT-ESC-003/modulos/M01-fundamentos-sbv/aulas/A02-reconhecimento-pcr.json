@@ -1,0 +1,219 @@
+{
+  "id": "NT-ESC-003-M01-A02",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M01",
+  "sequencia": 2,
+  "titulo": "Reconhecimento da PCR — Algoritmo BLS Adulto AHA 2020",
+  "subtitulo": "Da cena segura ao DEA: cada passo, cada segundo, cada decisão",
+  "duracao_minutos": 60,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Executar o algoritmo BLS adulto AHA 2020 na sequência correta",
+    "Reconhecer o gasping (respiração agônica) como sinal de PCR e não como respiração normal",
+    "Tomar a decisão correta de iniciar RCP na ausência de certeza de pulso em 10 segundos",
+    "Coordenar simultaneamente: acionar 192, solicitar DEA e iniciar RCP",
+    "Demonstrar a verificação de segurança da cena antes de qualquer intervenção"
+  ],
+  "materiais": [
+    "Manequim adulto de RCP",
+    "Algoritmo BLS AHA 2020 impresso (cartão de referência rápida)",
+    "Cronômetro para verificação do tempo de checagem de pulso/respiração",
+    "Cenário simulado de PCR (sala, escritório, rua — variação do local)"
+  ],
+  "conteudo": {
+    "introducao": "O Algoritmo BLS Adulto AHA 2020 é a espinha dorsal do Suporte Básico de Vida. Trata-se de um protocolo sequencial de decisão e ação que transforma um leigo treinado em um respondedor eficaz nos primeiros e mais críticos minutos de uma Parada Cardiorrespiratória. O algoritmo foi refinado nas diretrizes 2020 com ênfase em dois pontos cruciais: (1) a decisão de iniciar RCP deve ser tomada rapidamente, com baixo limiar de ativação — a omissão de RCP em uma PCR real é catastroficamente mais danosa do que a realização de RCP em alguém que não está em PCR; (2) o gasping (respiração agônica) deve ser reconhecido como sinal de PCR, não confundido com respiração normal. O domínio desse algoritmo é pré-requisito para todas as habilidades técnicas que serão desenvolvidas nas aulas subsequentes.",
+    "contexto_clinico": "A maioria das PCRs extra-hospitalares em adultos ocorre em ambiente domiciliar (cerca de 70%), frequentemente na presença de familiares que, sem treinamento adequado, hesitam em iniciar RCP ou aplicam compressões com qualidade insuficiente por medo de 'fazer algo errado'. O segundo ambiente mais comum são locais de trabalho e espaços públicos. Estudos de análise de chamadas para serviços de emergência revelam que o reconhecimento tardio da PCR — muitas vezes por confusão com episódio de inconsciência, convulsão ou sono profundo — é uma das principais causas de atraso no início da RCP. O gasping, especificamente, é relatado em até 55% das PCRs nos primeiros minutos e é erroneamente interpretado como respiração normal por testemunhas em mais de 40% dos casos. Corrigir esse equívoco durante o treinamento tem impacto direto e mensurável na sobrevivência.",
+    "mnemonica": {
+      "acronimo": "S-C-A-V-R-D",
+      "descricao": "Segurança → Chamar+tocar → Ajuda (192+DEA) → VOS (Ver-Ouvir-Sentir 10s) → RCP 30:2 → DEA assim que disponível. Sequência mnemônica do Algoritmo BLS AHA 2020 para adulto."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Segurança da Cena — 'Não se torne a segunda vítima'",
+        "descricao": "Antes de qualquer contato com a vítima, o socorrista deve realizar uma avaliação rápida da segurança da cena. Esta etapa, frequentemente negligenciada no treinamento, é absolutamente crítica: um socorrista ferido ou incapacitado não apenas não ajuda a vítima, como se torna uma segunda vítima que demandará recursos adicionais do sistema de emergência. A avaliação de segurança deve cobrir: (1) Risco de tráfego — vítima em via pública ou estacionamento; (2) Risco elétrico — fios caídos, poças de água próximas a equipamentos elétricos; (3) Risco de incêndio, explosão ou produtos químicos — fumaça, cheiro de gás, derramamentos; (4) Risco de violência — evidências de agressão, objetos perigosos no local; (5) Risco estrutural — em desabamentos ou pós-colisão. A avaliação leva apenas 2-3 segundos, mas pode salvar a vida do socorrista. Se a cena NÃO for segura: sinalizar o local, manter distância, acionar emergência e aguardar recursos especializados. Em ambiente hospitalar, a avaliação é diferente (risco de contato com fluidos — usar EPI).",
+        "dica_instrutor": "Use foto ou vídeo curto de uma cena de PCR em local de risco (próximo a fio caído, por exemplo) e pergunte ao grupo 'O que vocês fariam primeiro?' Isso provoca reflexão antes de revelar a resposta correta. Enfatize que a segurança não é uma burocracia — é proteção de vida.",
+        "erros_comuns": [
+          "Correr diretamente para a vítima sem verificar a segurança da cena",
+          "Verificar a segurança apenas uma vez e não reavaliar se as condições mudarem durante o atendimento",
+          "Ignorar riscos biológicos em ambiente hospitalar (ausência de luvas, por exemplo)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Verificação de Responsividade — 'Você está bem? Pode me ouvir?'",
+        "descricao": "Com a cena segura, o socorrista se aproxima da vítima e realiza a verificação de responsividade de forma padronizada. O protocolo AHA 2020 preconiza: tocar firmemente nos dois ombros da vítima com ambas as mãos, aplicando pressão moderada (não violenta, mas suficiente para despertar alguém em sono profundo), enquanto grita 'Você está bem? Pode me ouvir?' em voz alta. Essa abordagem bilateral garante que o socorrista detecte assimetrias de resposta (que podem indicar AVC) e evita virar bruscamente a vítima caso haja suspeita de trauma cervical. Uma vítima responsiva (que responde com movimentos, palavras ou abertura de olhos) está, por definição, fora de PCR — nesse caso, avaliar a situação clínica e chamar ajuda conforme necessário. Uma vítima SEM RESPOSTA a estímulos verbais e táteis deve ser imediatamente tratada como potencial PCR, passando para o próximo passo. É fundamental que essa avaliação não consuma mais do que 5-10 segundos — o tempo de resposta do sistema nervoso a estímulos é praticamente instantâneo em pessoas conscientes.",
+        "dica_instrutor": "Treine os alunos para que a voz seja ALTA e FIRME — muitos alunos ficam envergonhados e falam em voz baixa. Use o exercício de 'volume de cinema' — a voz deve ser audível a 3 metros de distância.",
+        "erros_comuns": [
+          "Tocar apenas o rosto ou sacudir a cabeça da vítima (risco de lesão cervical em trauma)",
+          "Fazer a verificação em voz muito baixa, especialmente em locais barulhentos",
+          "Repetir a verificação de responsividade múltiplas vezes antes de progredir para os próximos passos"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Gritar por Ajuda — Acionar 192 e Solicitar DEA Simultaneamente",
+        "descricao": "Na ausência de resposta, o socorrista imediatamente aciona o sistema de emergência e solicita o DEA mais próximo. Se houver outras pessoas presentes, o protocolo AHA 2020 preconiza ativação SIMULTÂNEA: o socorrista grita por ajuda para atrair testemunhas e, ao mesmo tempo, direciona alguém ESPECÍFICO pelo nome ou aparência (não gritar genericamente 'alguém chame o SAMU!' — isso gera o 'efeito espectador', onde todos assumem que outra pessoa tomará a ação). Exemplo de comunicação eficaz: 'VOCÊ, de camiseta azul — chame o SAMU no 192 AGORA e me informe quando estiver na linha!' e 'VOCÊ, de cabelo preso — busque o DEA que fica na recepção!' Enquanto isso, o socorrista posiciona a vítima em decúbito dorsal em superfície rígida e plana, já se posicionando para iniciar a avaliação de respiração e, se necessário, as compressões. Se estiver SOZINHO: usar o viva-voz do celular para acionar o 192 enquanto realiza as próximas etapas do algoritmo. A AHA 2020 reforça que o acionamento do sistema de emergência e a solicitação do DEA são etapas tão críticas quanto as compressões — o DEA é o único dispositivo capaz de reverter a Fibrilação Ventricular.",
+        "dica_instrutor": "Simule o 'efeito espectador' em sala: peça a todos que olhem para uma tartaruga de borracha no chão e pergunte 'alguém pode pegar isso?' — provavelmente ninguém se move. Depois aponte diretamente para um aluno e diga 'Você, João, pode pegar?' — ele pega imediatamente. Essa demonstração vívida fixa o princípio de designação específica.",
+        "erros_comuns": [
+          "Gritar 'alguém chame o SAMU' sem designar uma pessoa específica",
+          "Perder tempo buscando o DEA pessoalmente e deixando a vítima sem RCP",
+          "Esquecer de pedir o DEA quando há múltiplos socorristas — focar apenas no 192"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "VOS 10 segundos — Ver-Ouvir-Sentir e a Decisão Crítica de Iniciar RCP",
+        "descricao": "Com a vítima posicionada e o socorro acionado, o socorrista realiza a avaliação combinada de pulso e respiração em NO MÁXIMO 10 SEGUNDOS. A AHA 2020 mantém a verificação de pulso carotídeo para profissionais de saúde treinados (2 dedos no sulco lateral da traqueia, entre os músculos esternocleidomastóideo e a cartilagem cricóidea), mas reforça com ênfase: se o pulso não for claramente palpável em 10 segundos, inicie RCP imediatamente. Simultaneamente à checagem de pulso, observa-se o tórax: movimentos respiratórios normais (subida e descida rítmica e ampla) indicam respiração presente. Gasping — suspiros agônicos, irregulares, lentos, com sons guturais ou estertores — deve ser reconhecido como AUSÊNCIA de respiração normal e, portanto, como sinal de PCR. A fisiologia do gasping: nos primeiros 1-3 minutos de PCR, o tronco cerebral (que não depende de córtex) continua enviando impulsos respiratórios residuais, gerando esses movimentos respiratórios ineficazes. O gasping não ventila os pulmões de forma eficaz e NÃO indica presença de circulação espontânea. A regra de ouro AHA 2020: 'Se não tem certeza se há pulso em 10 segundos — INICIE RCP. A omissão de RCP em PCR real é muito mais perigosa do que RCP desnecessária em alguém que não está em PCR.'",
+        "dica_instrutor": "Use clipes de áudio de gasping (disponíveis em recursos educacionais AHA) para treinar o ouvido dos alunos. Muitos alunos, sem experiência clínica, nunca ouviram gasping real. A exposição auditiva antes do cenário simulado aumenta significativamente o reconhecimento correto.",
+        "erros_comuns": [
+          "Gastar mais de 10 segundos tentando palpar o pulso com certeza antes de iniciar RCP",
+          "Confundir gasping com respiração normal e não iniciar RCP",
+          "Realizar o VOS com a via aérea ainda obstruída (cabeça em posição neutra) — deve-se inclinar a cabeça antes da avaliação respiratória"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Iniciar RCP 30:2 e Usar o DEA Assim que Disponível",
+        "descricao": "Confirmada a ausência de respiração normal (ou pulso não claramente palpável em 10 segundos), o socorrista inicia IMEDIATAMENTE as compressões torácicas no ritmo 30:2. Posicionamento correto: joelhos do socorrista ao nível dos ombros da vítima, para não precisar se deslocar entre compressões e ventilações. Trinta compressões no ritmo de 100-120/min (aproximadamente 18 segundos para 30 compressões), seguidas de 2 ventilações de resgate (cada uma com duração de 1 segundo, com elevação visível do tórax). Os ciclos de 30:2 se repetem continuamente até: (a) chegada do DEA — aplicar assim que disponível, SEM INTERROMPER as compressões durante a preparação (outro socorrista prepara o DEA enquanto o primeiro continua comprimindo); (b) chegada do SAV e equipe avançada; (c) sinais evidentes de vida (movimentos, tosse, abertura de olhos, respiração normal); (d) exaustão física do socorrista sem possibilidade de troca; (e) orientação do médico regulador do SAMU para encerrar. O DEA deve ser usado assim que disponível — mesmo que a vítima acabou de entrar em PCR e mesmo antes de completar 2 minutos de RCP. A precocidade da desfibrilação é o fator isolado mais importante para a sobrevivência da FV.",
+        "dica_instrutor": "Realize o exercício de '2 minutos de compressão contínua' com cada aluno. Após 2 minutos, peça que avaliem a qualidade das últimas 30 compressões comparadas às primeiras 30. A fadiga física é evidente e demonstra concretamente por que a troca a cada 2 minutos é necessária.",
+        "erros_comuns": [
+          "Iniciar com ventilações antes das compressões (o algoritmo C-A-B da AHA prioriza Compressões primeiro)",
+          "Interromper as compressões para verificar pulso após cada ciclo de 30:2",
+          "Não usar o DEA disponível por medo ou desconhecimento, continuando apenas com RCP"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "O Algoritmo BLS AHA 2020 segue a sequência: Segurança → Responsividade → Ajuda+DEA → VOS 10s → RCP 30:2 → DEA",
+      "Gasping (respiração agônica) = PCR. Não confundir com respiração normal",
+      "Dúvida sobre pulso em 10 segundos = iniciar RCP. Omitir RCP em PCR real é mais perigoso que RCP desnecessária",
+      "Designar pessoas ESPECÍFICAS para ligar 192 e buscar DEA — evitar o 'efeito espectador'",
+      "RCP começa pelas compressões (C-A-B), não pelas ventilações",
+      "DEA deve ser usado assim que disponível, sem aguardar 2 minutos completos de RCP",
+      "Avaliação de segurança da cena é obrigatória ANTES de qualquer contato com a vítima"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "GASPING É PCR. Suspiros agônicos, irregulares, ruidosos nos primeiros minutos da PCR são frequentemente confundidos com respiração normal por testemunhas leigas. A AHA 2020 é categórica: qualquer respiração anormal em vítima inconsciente = tratar como PCR = iniciar RCP imediatamente."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NÃO inicie compressões com a vítima sobre superfície mole (colchão, sofá) — a energia da compressão é absorvida pela superfície, tornando as compressões ineficazes. Transfira a vítima para o chão ou coloque uma prancha sob ela quando possível."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em ambiente pré-hospitalar, profissionais de saúde devem verificar o pulso carotídeo. Para leigos sem treinamento específico em verificação de pulso, a AHA 2020 recomenda não verificar pulso — iniciar RCP na ausência de respiração normal."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O padrão AHA 2020 é C-A-B (Compressões → Abertura de via aérea → Breathing/ventilação). Isso representa uma mudança do padrão anterior A-B-C, baseado na evidência de que compressões precoces são mais críticas do que ventilações precoces na PCR cardíaca de adultos."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno realiza verificação de segurança da cena antes de qualquer outro passo",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Aluno designa pessoa específica para ligar 192 e outra para buscar DEA",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Aluno realiza VOS em no máximo 10 segundos e toma decisão correta",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Aluno inicia compressões (não ventilações) como primeiro gesto da RCP",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Aluno demonstra reconhecimento correto de gasping como sinal de PCR em cenário simulado",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um homem de 55 anos é encontrado inconsciente no piso de um escritório. Após verificar a segurança, você o sacode pelos ombros e grita — sem resposta. Você observa que ele faz suspiros esporádicos, ruidosos e irregulares a cada 10-15 segundos. Qual é a conduta correta?",
+        "alternativas": [
+          "Aguardar mais 30 segundos para avaliar se a respiração melhora espontaneamente",
+          "Posicionar em decúbito lateral de segurança pois está respirando",
+          "Tratar como PCR, acionar 192, solicitar DEA e iniciar RCP imediatamente",
+          "Aplicar apenas ventilações pois está em PCR respiratória com pulso preservado"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Os suspiros esporádicos, ruidosos e irregulares descrevem gasping — respiração agônica que é sinal de PCR, não de respiração normal. A AHA 2020 é explícita: qualquer respiração anormal em paciente inconsciente deve ser tratada como PCR. A conduta é acionar o 192, solicitar DEA e iniciar RCP imediatamente com ciclos 30:2."
+      },
+      {
+        "id": 2,
+        "pergunta": "Você está sozinho e encontra uma mulher inconsciente. Após verificar a segurança, você a sacode sem resposta e observa ausência de respiração normal. Qual é a sequência CORRETA para um socorrista solo?",
+        "alternativas": [
+          "Iniciar RCP imediatamente e só ligar para o 192 após 2 minutos de RCP",
+          "Ligar 192 no viva-voz, colocar telefone próximo e iniciar RCP simultaneamente",
+          "Buscar o DEA primeiro, depois ligar 192, depois iniciar RCP",
+          "Ligar 192, aguardar orientação completa do atendente e só então iniciar RCP"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Para socorrista solo, a AHA 2020 recomenda ativar o viva-voz do celular para ligar para o 192 enquanto inicia a RCP. Isso garante acionamento do sistema de emergência E início imediato das compressões. Buscar o DEA pessoalmente não é recomendado se isso significa deixar a vítima sem RCP — o DEA deve ser buscado por outra pessoa."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está tentando palpar o pulso carotídeo de uma vítima inconsciente sem respiração normal. Após 8 segundos, ainda não tem certeza se palpou o pulso. Qual é a conduta correta segundo a AHA 2020?",
+        "alternativas": [
+          "Continuar palpando por mais 10 segundos até ter certeza absoluta",
+          "Iniciar apenas ventilações de resgate, pois pode ter pulso presente",
+          "Iniciar RCP completa (compressões + ventilações) imediatamente",
+          "Aguardar a chegada do SAMU para confirmar ausência de pulso antes de iniciar RCP"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A AHA 2020 é explícita: se o pulso não for claramente palpável em 10 segundos, inicie RCP imediatamente. A omissão de RCP em uma PCR real é muito mais prejudicial do que a realização de RCP em alguém que não está em PCR. A hesitação custa vidas."
+      },
+      {
+        "id": 4,
+        "pergunta": "Em um shopping com 50 pessoas presentes, você grita 'ALGUÉM CHAME O SAMU!' enquanto inicia RCP. O que há de errado nessa abordagem?",
+        "alternativas": [
+          "Nada — é a abordagem correta para mobilizar o maior número de pessoas",
+          "O número correto é 192, não SAMU",
+          "O 'efeito espectador' faz com que cada pessoa presuma que outra irá agir — designar uma pessoa específica é muito mais eficaz",
+          "Não se deve gritar em ambientes fechados para evitar pânico"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O 'efeito espectador' (bystander effect) é um fenômeno psicossocial bem documentado: quanto mais pessoas estão presentes, menor a probabilidade de cada indivíduo agir, pois cada um assume que outra pessoa tomará a iniciativa. A AHA 2020 recomenda designar PESSOAS ESPECÍFICAS pelo nome ou aparência para cada tarefa: 'VOCÊ, de camiseta vermelha — ligue 192 AGORA!'"
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA",
+      "titulo": "2020 AHA Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "CoSTR 2020 — Recognition of Cardiac Arrest and Activation of Emergency Response",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000899"
+    },
+    {
+      "org": "AHA",
+      "titulo": "Agonal Respirations as a Sign of Cardiac Arrest — Systematic Review",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "BLS Provider 2020 + Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M02-A01",
+  "aula_anterior": "NT-ESC-003-M01-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

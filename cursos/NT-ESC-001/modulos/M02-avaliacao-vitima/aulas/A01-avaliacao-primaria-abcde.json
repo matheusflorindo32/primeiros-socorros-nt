@@ -1,0 +1,186 @@
+{
+  "id": "NT-ESC-001-M02-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M02",
+  "sequencia": 4,
+  "titulo": "Avaliação Primária — Protocolo ABCDE",
+  "subtitulo": "Identificar ameaças à vida em ordem de prioridade",
+  "duracao_minutos": 60,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Executar a avaliação primária completa em menos de 90 segundos",
+    "Identificar e tratar hemorragias massivas como primeira prioridade (xABCDE)",
+    "Avaliar perviedade de vias aéreas e resposta verbal",
+    "Verificar respiração e circulação com técnicas corretas",
+    "Avaliar nível de consciência com a escala AVDS (AVPU)",
+    "Identificar exposição e controlar hipotermia"
+  ],
+  "materiais": ["Luvas de procedimento", "Tesoura trauma (opcional)"],
+  "conteudo": {
+    "introducao": "A avaliação primária é o primeiro contato estruturado com a vítima. Seu objetivo é identificar e tratar condições com risco IMEDIATO de morte, na ordem de prioridade. A abordagem moderna usa xABCDE — onde 'x' representa hemorragia exsanguinante (que deve ser controlada primeiro, antes das vias aéreas). Tempo de execução ideal: 60-90 segundos.",
+    "contexto_clinico": "As causas evitáveis de morte em trauma são: hemorragia (40%), obstrução de via aérea (30%), pneumotórax (10%). O ABCDE foi desenvolvido pelo ATLS (ACS) na década de 1970 e é o padrão ouro mundial.",
+    "mnemonica": {
+      "acronimo": "xABCDE",
+      "descricao": "x — eXsanguinação (hemorragia massiva) | A — Airway (vias aéreas) | B — Breathing (respiração) | C — Circulation (circulação) | D — Disability (nível neurológico) | E — Exposure (exposição)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "x — Controlar Hemorragia Massiva PRIMEIRO",
+        "descricao": "ANTES de qualquer outra avaliação: verifique visualmente se há sangramento ativo volumoso (amputação, ferimento penetrante com sangue pulsátil, pool de sangue). Se SIM: aplique pressão direta imediata ou torniquete (ver Módulo 3). Uma vítima pode morrer de hemorragia em 3-5 minutos. Só avance para A-B-C após controlar a hemorragia.",
+        "dica_instrutor": "Mostre foto de amputação traumática. O reflexo de buscar a via aérea primeiro é incorreto em trauma — x vem antes de A.",
+        "erros_comuns": [
+          "Focar na via aérea e ignorar sangramento arterial ativo",
+          "Demorar a aplicar pressão direta"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "A — Airway (Via Aérea)",
+        "descricao": "Verifique se a via aérea está pérvia: (1) Chame a vítima: 'Pode me ouvir?' Se responder normalmente → VA está pérvia. (2) Se inconsciente: incline a cabeça e eleve o queixo (head-tilt/chin-lift) — exceto em suspeita de trauma cervical → use tração mandibular (jaw-thrust). (3) Verifique visualmente a boca: sangue, vômito, dentes quebrados, corpos estranhos → limpe com dedo em gancho ou pano. (4) Ausculte: ruído de ronco (obstrução parcial), estridor (edema), silêncio (obstrução total).",
+        "dica_instrutor": "Demonstre head-tilt/chin-lift e jaw-thrust no manequim. Faça cada aluno executar as duas.",
+        "erros_comuns": [
+          "Usar head-tilt em vítima de trauma (risco de lesão cervical)",
+          "Não remover corpo estranho visível na boca"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "B — Breathing (Respiração)",
+        "descricao": "Com a VA aberta, avalie a respiração: VOS — Ver (expansão do tórax), Ouvir (fluxo de ar), Sentir (ar na bochecha). Por 5-10 segundos. Se SEM respiração + inconsciente: INICIE RCP imediatamente. Se COM respiração: avalie qualidade — frequência (normal: 12-20 ipm), profundidade, simetria. Sinal de alarme: tórax assimétrico, respiração paradoxal, cianose.",
+        "dica_instrutor": "Treine VOS com olhos fechados para desenvolver sensação de fluxo de ar. Distinguir respiração agônica (gasping) de normal.",
+        "erros_comuns": [
+          "Considerar gasping (respiração agônica) como respiração normal — é sinal de parada!",
+          "VOS por menos de 5 segundos (resultado impreciso)"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "C — Circulation (Circulação)",
+        "descricao": "Avalie: (1) Pulso carotídeo (adultos): dois dedos no sulco lateral do pescoço por 5-10 segundos. Sem pulso = inicie RCP. (2) Controle de hemorragias adicionais não massivas (curativos, bandagens). (3) Perfusão periférica: pressione leito ungueal por 2 segundos e solte → recapilação normal <2 segundos; >2s indica choque. (4) Pele: cor (pálida/cianótica), temperatura (fria/úmida indica choque), sudorese.",
+        "dica_instrutor": "Treine palpar pulso carotídeo e radial. Saber a diferença entre pulso forte (TAS >80 mmHg) e filiforme (choque).",
+        "erros_comuns": [
+          "Confundir pulso carotídeo com veia jugular",
+          "Ignorar palidez e sudorese como sinais de choque precoce"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "D — Disability (Avaliação Neurológica — AVDS/AVPU)",
+        "descricao": "Avalie o nível de consciência pela escala AVDS: A — Alerta (responde normalmente e está orientado); V — Voz (responde a estímulos verbais); D — Dor (responde apenas a estímulos dolorosos — apertar trapézio); S — Sem resposta. Paralelo: avalie pupilas — PIRL: Pupila Isocórica (igual), Redonda, responsiva à Luz. Pupila assimétrica ou sem reação = sinal de comprometimento neurológico grave.",
+        "dica_instrutor": "Demonstre como avaliar pupilas com lanterna. Explique o que midríase (dilatada) e miose (contraída) podem indicar.",
+        "erros_comuns": [
+          "Confundir AVDS com Escala de Glasgow (Glasgow é mais detalhada, usada por profissionais)",
+          "Não verificar pupilas em trauma craniano"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "E — Exposure (Exposição e Controle de Hipotermia)",
+        "descricao": "Em trauma: exponha a vítima para identificar lesões ocultas — corte roupas se necessário (tesoura trauma). Avalie: cabeça a pés, tronco anterior e posterior (virando em bloco se suspeita de coluna). IMEDIATAMENTE após exposição: CUBRA a vítima com cobertor ou manta. A hipotermia (temp. central <35°C) agrava sangramento e coagulopatia. 'Exponha brevemente, cubra imediatamente'.",
+        "dica_instrutor": "Simule corte de roupa com tesoura trauma em manequim vestido. Mostre como fazer log-roll para ver o dorso.",
+        "erros_comuns": [
+          "Deixar a vítima exposta ao frio por tempo prolongado",
+          "Não verificar o dorso (ferimentos penetrantes dorsais passam despercebidos)"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "xABCDE: hemorragia exsanguinante ANTES da via aérea em trauma",
+      "VOS por 5-10 segundos para avaliar respiração — gasping NÃO é respiração",
+      "AVDS: A-Alerta, V-Voz, D-Dor, S-Sem resposta",
+      "Pulso carotídeo: 5-10 segundos no sulco lateral do pescoço",
+      "Recapilação >2 segundos = suspeita de choque",
+      "Exponha brevemente — cubra imediatamente contra hipotermia"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Gasping (respiração agônica = suspiros espaçados) é SINAL DE PARADA CARDÍACA. Inicie RCP imediatamente — não confunda com respiração normal."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em trauma com suspeita de lesão cervical: NÃO use head-tilt/chin-lift. Use jaw-thrust (tração mandibular) para abrir via aérea."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A avaliação primária deve ser RÁPIDA (60-90 segundos). Não se perde tempo em avaliação — age-se imediatamente em cada problema encontrado."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa avaliação primária completa (xABCDE) em menos de 90 segundos", "peso": "Obrigatório" },
+      { "criterio": "Identifica hemorragia massiva como primeira prioridade", "peso": "Obrigatório" },
+      { "criterio": "Usa técnica correta de abertura de via aérea (considera MOI)", "peso": "Essencial" },
+      { "criterio": "Realiza VOS por 5-10 segundos corretamente", "peso": "Essencial" },
+      { "criterio": "Classifica nível de consciência com AVDS", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em vítima de trauma com hemorragia massiva na perna e via aérea comprometida, qual é a primeira prioridade?",
+        "alternativas": [
+          "Abrir a via aérea (A)",
+          "Controlar a hemorragia massiva (x)",
+          "Verificar o pulso (C)",
+          "Avaliar o nível de consciência (D)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "xABCDE: em trauma, hemorragia exsanguinante ANTECEDE a via aérea. Morte por hemorragia ocorre em 3-5 minutos."
+      },
+      {
+        "id": 2,
+        "pergunta": "A vítima está inconsciente e você observa respiração agônica (gasping — suspiros esporádicos). O que isso indica?",
+        "alternativas": [
+          "Está respirando normalmente",
+          "Tem obstrução parcial da via aérea",
+          "É sinal de parada cardiorrespiratória — inicie RCP",
+          "Está em sono profundo"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Gasping é respiração agônica — sinal de PCR. AHA 2020 é categórica: gasping = iniciar RCP imediatamente."
+      },
+      {
+        "id": 3,
+        "pergunta": "Ao pressionar o leito ungueal por 2 segundos e soltar, o retorno da coloração demora 4 segundos. Isso sugere:",
+        "alternativas": [
+          "Perfusão periférica normal",
+          "Sinal de choque — perfusão periférica comprometida",
+          "Apenas frio ambiental",
+          "Hipertensão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Recapilação >2 segundos = perfusão periférica comprometida = sinal de choque."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons",
+      "titulo": "ATLS — Advanced Trauma Life Support Student Manual, 10th Edition",
+      "ano": 2018
+    },
+    {
+      "org": "AHA",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS / ATLS",
+    "diretriz": "Advanced Trauma Life Support (ATLS) 10th Edition",
+    "versao": "10ª Edição",
+    "ano": 2018
+  },
+  "proxima_aula": "NT-ESC-001-M02-A02",
+  "aula_anterior": "NT-ESC-001-M01-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

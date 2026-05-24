@@ -1,0 +1,260 @@
+{
+  "id": "NT-ESC-001-M04-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M04",
+  "sequencia": 10,
+  "titulo": "OVACE em Adultos e Crianças — Manobra de Heimlich",
+  "subtitulo": "Desobstruindo vias aéreas com técnica correta",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de reconhecer o sinal universal de engasgo em adultos e crianças maiores de 1 ano",
+    "Ao final desta aula o aluno será capaz de diferenciar clinicamente obstrução parcial de obstrução completa das vias aéreas",
+    "Ao final desta aula o aluno será capaz de executar a Manobra de Heimlich em adulto consciente nas posições em pé e sentado com técnica correta",
+    "Ao final desta aula o aluno será capaz de executar compressões torácicas como alternativa ao Heimlich abdominal em gestantes e obesos",
+    "Ao final desta aula o aluno será capaz de executar a Manobra de Heimlich em adulto inconsciente posicionado no chão integrando o protocolo de RCP",
+    "Ao final desta aula o aluno será capaz de realizar o auto-Heimlich utilizando os próprios punhos ou um objeto firme como cadeira ou bancada"
+  ],
+  "materiais": [
+    "Manequim de adulto para treinamento de OVACE",
+    "Cadeira resistente para demonstração do auto-Heimlich",
+    "Vídeo demonstrativo da técnica (AHA atualizado 2020)",
+    "Ficha de avaliação prática",
+    "Slides com imagens anatômicas do epigástrio e posicionamento das mãos"
+  ],
+  "conteudo": {
+    "introducao": "A Obstrução de Vias Aéreas por Corpo Estranho (OVACE) é uma emergência com risco imediato de morte por hipóxia cerebral. Em adultos, os episódios ocorrem frequentemente durante refeições, com alimentos como carnes, uvas, balas e ossos sendo os agentes mais comuns. Crianças maiores de 1 ano compartilham da mesma técnica de desobstrução que os adultos. O reconhecimento rápido e a intervenção imediata — dentro dos primeiros 4 a 6 minutos — são determinantes para o desfecho neurológico. A Manobra de Heimlich, formalmente denominada 'compressão abdominal subdiafragmática', funciona ao criar um aumento abrupto da pressão intratóracica, gerando um fluxo de ar forçado que expele o corpo estranho da via aérea superior. A técnica foi descrita por Henry Heimlich em 1974 e permanece como padrão de cuidado recomendado pela AHA (American Heart Association) e pelo ILCOR (International Liaison Committee on Resuscitation) em suas diretrizes de 2020 e 2023.",
+    "contexto_clinico": "Em ambiente pré-hospitalar e leigo, a OVACE representa uma das poucas emergências em que um socorrista treinado pode, com as próprias mãos e sem qualquer equipamento, evitar uma morte iminente. Estima-se que nos EUA ocorram mais de 5.000 mortes por ano por OVACE, sendo a maioria evitável com intervenção precoce. No Brasil, dados do DATASUS apontam para milhares de internações anuais por corpos estranhos nas vias aéreas. O treinamento de leigos é, portanto, uma estratégia de saúde pública de alto impacto. É fundamental que o socorrista saiba distinguir a obstrução leve (parcial) — em que a tosse eficaz é protetora e suficiente — da obstrução grave (completa) — em que a intervenção manual imediata é mandatória. A aplicação desnecessária da manobra em casos de obstrução parcial pode causar lesões e inibir o mecanismo de tosse natural, que é mais eficaz que qualquer intervenção externa.",
+    "mnemonica": {
+      "acronimo": "Pode Falar? Pode Tossir? Pode Respirar?",
+      "descricao": "As três perguntas-chave para classificar a gravidade da obstrução. Se a vítima consegue responder verbalmente (mesmo com voz rouca), tossir com força e movimentar algum ar, a obstrução é PARCIAL — encorajar a tossir vigorosamente e monitorar. Se a vítima NÃO consegue falar, NÃO consegue tossir e NÃO consegue respirar — ou apresenta tosse ineficaz, cianose (arroxeamento) e sinal universal (mãos na garganta) — a obstrução é COMPLETA e a intervenção imediata é obrigatória. Esta mnemônica serve como protocolo de triagem verbal que pode ser aplicado em segundos, mesmo à distância."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecimento da OVACE e Classificação da Gravidade",
+        "descricao": "O reconhecimento da OVACE começa pela observação e pela avaliação verbal rápida. O sinal universal de engasgo é a vítima colocar ambas as mãos em formato de 'garra' ao redor do próprio pescoço — este gesto instintivo é reconhecido internacionalmente e deve ser o gatilho imediato para aproximação e avaliação. Ao se aproximar, faça as três perguntas-chave em voz alta e clara: 'Você está engasgado?', 'Consegue falar?', 'Consegue tossir?'. Na obstrução PARCIAL (leve), a vítima consegue emitir sons, tossir com alguma força e mover algum ar — a tosse é o mecanismo mais eficaz de desobstrução e deve ser estimulada. Nunca aplique a Manobra de Heimlich neste estágio, pois a intervenção pode converter uma obstrução parcial em total ou causar lesões internas. Apenas monitore, encoraje a tossir e acione o SAMU (192) como precaução. Na obstrução COMPLETA (grave), a vítima não consegue emitir nenhum som, não consegue tossir eficazmente, apresenta esforço respiratório silencioso, sinais de angústia (olhos arregalados, mãos na garganta), e pode rapidamente evoluir para cianose (coloração azulada dos lábios e extremidades) e perda de consciência. Esta é a situação de emergência real que exige intervenção imediata com a Manobra de Heimlich.",
+        "dica_instrutor": "Demonstre a diferença entre tosse eficaz (sonora, com força) e tosse ineficaz (silenciosa, fraca). Peça aos alunos para praticar as três perguntas em duplas, com um aluno simulando obstrução parcial e outro avaliando. Ressalte que a hesitação em agir por medo de errar é mais perigosa do que a intervenção precoce.",
+        "erros_comuns": [
+          "Aplicar a Manobra de Heimlich em vítima com obstrução parcial que ainda tosse eficazmente",
+          "Perder tempo tentando ver ou retirar o objeto antes de classificar a gravidade",
+          "Não acionar o SAMU mesmo em casos de obstrução parcial que não melhora"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Manobra de Heimlich em Adulto Consciente em Pé ou Sentado",
+        "descricao": "Confirmada a obstrução COMPLETA, posicione-se imediatamente atrás da vítima, seja ela está em pé ou sentada. Em pé, coloque uma de suas pernas entre as pernas da vítima para estabilizá-la e sustentá-la caso ela perca a consciência. Envolva a cintura da vítima com seus braços, passando ambos os braços por baixo das axilas dela. Feche uma mão em forma de punho. Posicione o punho no epigástrio, que é a região entre o umbigo e o apêndice xifoide (processo xifoide, a ponta inferior do esterno). Atenção: o punho deve estar claramente ACIMA do umbigo e ABAIXO do apêndice xifoide — posicionamento incorreto (muito alto, sobre o esterno, ou muito baixo, sobre o umbigo) reduz a eficácia e aumenta o risco de lesões. O lado do polegar do punho deve estar voltado para o abdome da vítima. Com a outra mão, envolva e cubra completamente o punho. Aplique compressões firmes, rápidas e sucessivas, direcionando a força para DENTRO e para CIMA em movimento de J. Cada compressão deve ser individualizada e completa — não são movimentos contínuos ou de amassamento. O objetivo é criar um pico de pressão intratorácica que expele o corpo estranho. Se a vítima estiver sentada em cadeira, posicione-se atrás da cadeira, incline-a levemente para frente e aplique a mesma técnica adaptando sua posição ergonômica.",
+        "dica_instrutor": "Use fita adesiva colorida ou marcador anatômico no manequim para demarcar a zona correta do epigástrio. Peça a cada aluno encontrar o apêndice xifoide e o umbigo em si mesmo e identificar o ponto correto. Demonstre o movimento de J lento antes de demonstrar na velocidade real. Avalie se os alunos estão posicionando o punho com o lado do polegar voltado para dentro.",
+        "erros_comuns": [
+          "Posicionar o punho sobre o apêndice xifoide — risco de ruptura hepática e esplênica",
+          "Posicionar o punho sobre o esterno em vez do abdome",
+          "Fazer movimentos horizontais (apenas para dentro) sem o componente ascendente (para cima)",
+          "Fazer compressões fracas por medo de machucar — compressões eficazes exigem força real",
+          "Não estabilizar a vítima com a perna entre as dela, perdendo o controle se ela perder consciência"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Sequência Alternada: 5 Golpes Dorsais + 5 Compressões Abdominais",
+        "descricao": "Conforme atualização da AHA 2020 e ILCOR 2023, a abordagem mais eficaz para OVACE em adultos conscientes é a alternância entre 5 golpes dorsais (nas costas) e 5 compressões abdominais (Heimlich), repetindo os ciclos até a desobstrução ou perda de consciência. Esta abordagem combinada apresenta maior taxa de sucesso do que qualquer técnica isolada. Para os golpes dorsais: posicione-se ao lado e ligeiramente atrás da vítima, ofereça suporte ao tórax com uma das mãos, incline a vítima levemente para frente (posição horizontal favorece a saída do objeto por gravidade), e aplique 5 golpes firmes e rápidos entre as escápulas (omoplatas) com a base da palma da outra mão — não com a palma inteira, não com os dedos, não com o punho fechado. Os golpes devem ser secos, direcionados, com força suficiente para mobilizar o objeto. Após os 5 golpes dorsais, retorne para a posição de Heimlich e aplique 5 compressões abdominais conforme descrito no passo 2. Verifique após cada série se o objeto foi expelido — olhe para a boca da vítima. Se o objeto for visível, remova-o com os dedos. Continue alternando 5+5 até a desobstrução completa, até a vítima perder consciência, ou até você se exaurir (neste caso, peça para alguém assumir). Cada ciclo completo (5 golpes + 5 compressões) deve levar aproximadamente 10 a 15 segundos.",
+        "dica_instrutor": "Pratique a transição fluida entre as duas posições (golpes dorsais → Heimlich) sem perda de tempo. Cronometrar a velocidade dos alunos é útil — o objetivo é menos de 15 segundos por ciclo. Ressalte que a alternância não é opcional: estudos mostram que a combinação é superior a cada técnica isolada.",
+        "erros_comuns": [
+          "Aplicar apenas golpes dorsais ou apenas compressões abdominais sem alternar",
+          "Golpear com a palma inteira ou com os dedos em vez da base da palma",
+          "Não inclinar a vítima para frente antes dos golpes dorsais — posição vertical reduz eficácia",
+          "Verificar a boca apenas no final de vários ciclos, em vez de verificar após cada ciclo",
+          "Parar a manobra prematuramente achando que não está funcionando — a desobstrução pode ocorrer no 10° ou 15° ciclo"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Técnica em Gestantes e Pacientes Obesos — Compressões Torácicas",
+        "descricao": "Em gestantes (qualquer trimestre) e em pacientes com obesidade significativa onde o abraço abdominal não é possível ou eficaz, as compressões abdominais estão contraindicadas e devem ser substituídas por compressões TORÁCICAS. O princípio é o mesmo — criar um aumento da pressão intratorácica — mas o ponto de aplicação muda do abdome para o centro do esterno. Posicione-se atrás da vítima da mesma forma descrita anteriormente. Localize o centro do esterno (linha intermamilar). Feche uma mão em punho e posicione-a no centro do esterno, com o lado do polegar voltado para dentro do peito da vítima. Cubra com a outra mão. Aplique compressões firmes para DENTRO e PARA CIMA, usando o mesmo movimento de J, mas agora sobre o esterno. A força deve ser suficiente para comprimir o tórax. Em gestantes, esta técnica protege o feto e o útero de traumatismo direto. A alternância entre golpes dorsais e compressões torácicas (em vez de abdominais) deve seguir o mesmo padrão de 5+5. Em gestantes próximas do termo, a vítima pode não conseguir se inclinar adequadamente — adapte a posição para o que for possível sem comprometer a eficácia da compressão.",
+        "dica_instrutor": "Demonstre visualmente a diferença de posicionamento entre compressão abdominal (epigástrio) e torácica (esterno). Use um manequim de gestante se disponível, ou simule com um travesseiro sob o abdome do manequim padrão. Pergunte aos alunos por que o abdome não pode ser comprimido na gestante — reforce o risco de trauma uterino.",
+        "erros_comuns": [
+          "Tentar fazer compressões abdominais em gestante mesmo com abdome proeminente",
+          "Posicionar as mãos muito alto no esterno, sobre as clavículas ou na fúrcula esternal",
+          "Aplicar força insuficiente por receio de machucar a gestante — compressão eficaz é necessária"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Manobra em Adulto Inconsciente — Sequência no Solo",
+        "descricao": "Se a vítima perde a consciência durante a OVACE, deite-a cuidadosamente no chão em decúbito dorsal (de costas), sustentando a cabeça para evitar trauma craniencefálico. Acione o SAMU (192) imediatamente se ainda não o fez — ou delegue a chamada a um observador. A partir do momento da perda de consciência, o protocolo transita do Heimlich para o protocolo de RCP com adaptação específica para OVACE. Posicione-se ao lado da vítima, na altura do tórax. Inicie as compressões torácicas do protocolo de RCP: 30 compressões no centro do esterno, na frequência de 100-120/min, profundidade de 5-6 cm, com recuo completo do tórax. IMPORTANTE: antes de cada tentativa de ventilação, abra a boca da vítima e inspecione visualmente — se o corpo estranho estiver visível, remova-o com os dedos (pinça digital). NUNCA faça varredura digital às cegas — o risco de empurrar o objeto mais fundo é real e pode agravar a situação. Após verificar e remover objetos visíveis (se houver), tente realizar 2 ventilações de resgate. Se a via aérea ainda estiver obstruída (tórax não eleva com a ventilação), recomece imediatamente as 30 compressões. Repita a sequência: 30 compressões → inspecionar boca → remover se visível → tentar 2 ventilações → 30 compressões. Continue até desobstrução (tórax eleva) ou chegada do SAMU. Lembre-se que as compressões cardíacas geram pressão suficiente para também mobilizar o corpo estranho.",
+        "dica_instrutor": "Pratique a transição do Heimlich em pé para o protocolo no solo em cenário simulado. Cronometrar o tempo de transição é útil. Enfatize a inspeção visual antes de cada tentativa de ventilação — muitos alunos esquecem este passo e tentam ventilar repetidamente sem verificar a boca.",
+        "erros_comuns": [
+          "Continuar tentando fazer Heimlich após a vítima perder a consciência, em vez de passar para o protocolo no solo",
+          "Fazer varredura digital às cegas na boca — risco de aprofundar o objeto",
+          "Esquecer de inspecionar a boca antes de cada tentativa de ventilação",
+          "Não acionar o SAMU ou não pedir para alguém acionar durante a manobra",
+          "Abandonar a vítima para buscar ajuda — nunca saia sozinho"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Auto-Heimlich — Técnica para Quando Está Sozinho",
+        "descricao": "O auto-Heimlich é uma técnica que deve ser conhecida por todos, pois episódios de OVACE podem ocorrer quando a vítima está completamente sozinha — em casa, no escritório, em um restaurante sem pessoas próximas. Neste cenário, a vítima precisa agir imediatamente antes de perder a consciência. Técnica 1 — Punhos próprios: feche uma mão em punho e posicione-a no epigástrio (entre umbigo e apêndice xifoide), cubra com a outra mão e aplique compressões rápidas para dentro e para cima com os próprios braços, com o máximo de força possível. Técnica 2 — Objeto fixo (mais eficaz): encontre uma superfície firme e com borda clara — o encosto de uma cadeira resistente, uma bancada de cozinha, uma grade ou a quina de uma mesa. Posicione o epigástrio sobre essa borda e jogue o peso do corpo para frente com força, pressionando o abdome contra a borda. Cada investida deve ser rápida e com força. A borda da cadeira atua como o punho externo do Heimlich, gerando pressão intratorácica eficaz. O sucesso do auto-Heimlich depende da rapidez de raciocínio e da capacidade de agir antes que a hipóxia cause perda de consciência — geralmente 2 a 3 minutos de obstrução total. A vítima deve também tentar ligar para o SAMU (192) e, se possível, abrir a porta de casa para facilitar o acesso dos socorristas caso perca a consciência.",
+        "dica_instrutor": "Demonstre o auto-Heimlich usando a cadeira — os alunos ficam surpresos com a eficácia intuitiva da técnica. Peça que cada aluno identifique, no local onde trabalha e em casa, qual objeto poderia usar para o auto-Heimlich. Reforce que a velocidade de ação é o fator mais crítico.",
+        "erros_comuns": [
+          "Usar uma superfície macia (sofá, cama) que absorve o impacto e reduz a pressão",
+          "Posicionar o abdome muito abaixo (sobre o umbigo) ou muito acima (sobre o esterno) na borda",
+          "Aplicar força insuficiente por medo de se machucar — a situação é de risco de vida",
+          "Deitar no chão esperando socorro — na posição horizontal, a desobstrução espontânea é menos provável"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Obstrução PARCIAL: tosse eficaz presente → encorajar tosse, NUNCA fazer Heimlich, monitorar e acionar SAMU se não melhorar",
+      "Obstrução COMPLETA: não fala, não tosse, não respira → Heimlich imediato sem hesitação",
+      "Sequência correta (AHA 2020): alternar 5 golpes dorsais + 5 compressões abdominais até desobstrução ou inconsciente",
+      "Gestante e obeso: compressões TORÁCICAS (esterno), não abdominais",
+      "Inconsciente no solo: 30 compressões cardíacas → inspecionar boca → remover se visível → tentar 2 ventilações → repetir",
+      "Auto-Heimlich: borda de cadeira firme ou próprios punhos — agir ANTES de perder a consciência",
+      "NUNCA fazer varredura digital às cegas na boca — apenas remover o que for claramente visível",
+      "Toda vítima de OVACE, mesmo após desobstrução bem-sucedida, deve ser avaliada por médico"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique a Manobra de Heimlich em vítima com obstrução PARCIAL que ainda tosse. A intervenção pode converter obstrução parcial em completa ou causar lesões internas graves (ruptura esplênica, hepática, laceração intestinal)."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA faça varredura digital às cegas na boca de adulto ou criança. Esta manobra pode empurrar o corpo estranho mais profundamente na via aérea, agravando a obstrução. Apenas remova o que for CLARAMENTE VISÍVEL."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em gestantes, compressões abdominais podem causar ruptura uterina, descolamento de placenta e trauma fetal. Use SEMPRE compressões torácicas em gestantes de qualquer trimestre."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A Manobra de Heimlich pode causar fraturas de costelas, contusões abdominais e até ruptura de órgãos internos. Após a desobstrução, encaminhe a vítima para avaliação médica mesmo que esteja assintomática."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Crianças maiores de 1 ano seguem o mesmo protocolo de adultos. Para bebês menores de 1 ano, o protocolo é completamente diferente (ver Aula A02 — OVACE em Bebês). A linha divisória de 1 ano é determinante para a escolha da técnica."
+      },
+      {
+        "tipo": "nota",
+        "texto": "AHA 2020 ATUALIZAÇÃO: A recomendação atual é a combinação alternada de golpes dorsais + compressões abdominais (5+5), não mais apenas compressões abdominais isoladas. Esta abordagem combinada demonstrou maior eficácia em estudos observacionais."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Reconhece corretamente o sinal universal de engasgo e classifica a obstrução como parcial ou completa antes de agir",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Posiciona o punho corretamente no epigástrio (acima do umbigo, abaixo do xifoide) com o lado do polegar voltado para o abdome",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa compressões com movimento de J (para dentro e para cima) com força adequada",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Alterna corretamente 5 golpes dorsais (base da palma, entre escápulas) com 5 compressões abdominais",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Em cenário de gestante ou obeso, utiliza compressões torácicas no centro do esterno",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Ao simular vítima inconsciente, transiciona para protocolo no solo: 30 compressões → inspeciona boca → tenta ventilar",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Demonstra técnica de auto-Heimlich com borda de cadeira posicionando o epigástrio corretamente",
+        "peso": "Importante"
+      },
+      {
+        "criterio": "Aciona o SAMU (192) ou delega o acionamento durante a simulação",
+        "peso": "Essencial"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma mulher de 35 anos está jantando e começa a tossir vigorosamente, com sons audíveis, depois de engolir um pedaço de carne. Ela parece angustiada mas consegue falar com você. Qual a conduta CORRETA?",
+        "alternativas": [
+          "Iniciar imediatamente a Manobra de Heimlich pois ela está engasgada",
+          "Dar tapas fortes nas costas para ajudar a expelir o alimento",
+          "Encorajá-la a continuar tossindo e monitorar, pois é obstrução parcial",
+          "Ligar para o SAMU e iniciar o Heimlich enquanto espera"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A vítima apresenta tosse eficaz (sonora, com força) e consegue falar — sinais inequívocos de obstrução PARCIAL. Neste caso, o mecanismo natural de tosse é o mais eficaz para expelir o corpo estranho. A Manobra de Heimlich está CONTRAINDICADA na obstrução parcial, pois pode converter em completa ou causar lesões. A conduta correta é encorajar a tosse, monitorar e acionar o SAMU se não houver melhora."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao realizar a Manobra de Heimlich em um adulto consciente em pé, onde EXATAMENTE deve ser posicionado o punho?",
+        "alternativas": [
+          "No centro do esterno, na linha intermamilar",
+          "Abaixo do processo xifoide e acima do umbigo (epigástrio)",
+          "Logo abaixo do umbigo, na região hipogástrica",
+          "Em qualquer ponto do abdome superior, desde que seja firme"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O posicionamento correto é no EPIGÁSTRIO — a região entre o processo xifoide (ponta inferior do esterno) e o umbigo. O posicionamento sobre o xifoide pode causar sua fratura e laceração hepática. O posicionamento sobre o umbigo ou abaixo é ineficaz pois não gera a pressão intratorácica necessária. O centro do esterno é o local correto para compressões TORÁCICAS (gestante/obeso), não para o Heimlich padrão."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma gestante de 32 semanas está com obstrução completa de vias aéreas. Qual adaptação técnica é OBRIGATÓRIA?",
+        "alternativas": [
+          "Realizar o Heimlich abdominal normalmente, apenas com menos força",
+          "Substituir as compressões abdominais por compressões torácicas no centro do esterno",
+          "Deitar a gestante no chão e iniciar RCP imediatamente",
+          "Apenas realizar golpes dorsais, sem compressões, para proteger o feto"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em gestantes, as compressões abdominais estão CONTRAINDICADAS em qualquer trimestre pelo risco de ruptura uterina, descolamento de placenta e trauma fetal. A técnica correta substitui as compressões abdominais por compressões TORÁCICAS no centro do esterno, mantendo o mesmo objetivo de gerar pressão intratorácica que expele o corpo estranho. Os golpes dorsais permanecem iguais. Deitar a gestante só é indicado se ela perder a consciência."
+      },
+      {
+        "id": 4,
+        "pergunta": "Um homem perde a consciência durante uma OVACE. Você o deita no chão e inicia o protocolo. Após 30 compressões cardíacas, você abre a boca para tentar ventilar. NÃO vê nenhum objeto. Qual a conduta?",
+        "alternativas": [
+          "Inserir o dedo na garganta em varredura circular para tentar sentir e remover o objeto",
+          "Tentar as 2 ventilações mesmo sem ver o objeto, e reiniciar compressões se o tórax não elevar",
+          "Inclinar a cabeça mais para trás e tentar ventilar com mais força para superar a obstrução",
+          "Interromper o atendimento e aguardar o SAMU com equipamento especializado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Na OVACE com vítima inconsciente, após 30 compressões, abre-se a boca e INSPECIONA-SE visualmente. Se nenhum objeto for visível, tenta-se as 2 ventilações normalmente. Se o tórax não elevar (via aérea ainda obstruída), reiniciam-se imediatamente as 30 compressões — as próprias compressões cardíacas geram pressão suficiente para mobilizar o objeto. A varredura digital às cegas é CONTRAINDICADA pois pode empurrar o objeto mais fundo. Nunca abandone a vítima."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Part 5: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "url": "https://doi.org/10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations — Foreign Body Airway Obstruction",
+      "ano": 2023,
+      "url": "https://doi.org/10.1161/CIR.0000000000001177"
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021 — First Aid",
+      "ano": 2021,
+      "url": "https://doi.org/10.1016/j.resuscitation.2021.02.009"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "American Heart Association / ILCOR",
+    "diretriz": "Guidelines for CPR and ECC — Foreign Body Airway Obstruction",
+    "versao": "AHA 2020 + ILCOR CoSTR 2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M04-A02",
+  "aula_anterior": "NT-ESC-001-M03-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

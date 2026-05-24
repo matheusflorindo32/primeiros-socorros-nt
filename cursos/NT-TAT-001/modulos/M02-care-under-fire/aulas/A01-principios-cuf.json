@@ -1,0 +1,228 @@
+{
+  "id": "NT-TAT-001-M02-A01",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M02",
+  "sequencia": 4,
+  "titulo": "Princípios da Care Under Fire — Decisões Táticas e Médicas",
+  "subtitulo": "Quando agir e quando esperar — decisões sob fogo",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Identificar quando uma situação configura Care Under Fire (CUF) e quando transita para Tactical Field Care (TFC)",
+    "Executar os três únicos objetivos autorizados durante CUF: supressão de fogo, movimentação para cobertura e torniquete em hemorragia de extremidade",
+    "Tomar decisões táticas integradas — médicas e de combate — sob estresse de fogo ativo, aplicando o conceito de economia de atenção",
+    "Comunicar de forma eficaz a situação de homem caído para a equipe usando protocolo padronizado"
+  ],
+  "materiais": [
+    "Torniquete CAT Gen7 (um por participante)",
+    "Manequim de treinamento tático com simulador de hemorragia",
+    "Ambiente simulado de fogo (smoke grenades ou marcadores de posição inimiga)",
+    "Rádio de comunicação (ou simulador)",
+    "Cronômetro para aferição de tempo de intervenção",
+    "Barreira de cobertura (muro, veículo ou estrutura simulada)"
+  ],
+  "conteudo": {
+    "introducao": "A Care Under Fire (CUF) representa a fase mais extrema do Tactical Combat Casualty Care — aquela em que fogo inimigo ativo impõe restrições drásticas às intervenções médicas possíveis. Durante a CUF, a medicina convencional simplesmente não é aplicável: não há tempo, não há segurança e não há condições para qualquer procedimento que exija atenção por mais de 15 segundos. O conceito central da CUF é radical e contraintuitivo para profissionais de saúde treinados no ambiente civil: a melhor medicina durante o fogo ativo é ganhar o combate. Suprimir o fogo inimigo é, nesse contexto, o ato médico mais eficaz — pois cessa a causa das lesões e cria as condições para o cuidado. Compreender a CUF exige uma mudança de paradigma: o socorrista tático durante fogo ativo é ANTES de tudo um combatente que também cuida. A prioridade é a sobrevivência coletiva da equipe; sem ela, não há socorrista para tratar o ferido.",
+    "contexto_clinico": "Do total de mortes em combate, estima-se que 31% das mortes potencialmente evitáveis ocorreram por hemorragia de extremidade — o único problema que pode ser tratado eficazmente durante a CUF com um único dispositivo (torniquete) em menos de 60 segundos. Todos os demais procedimentos médicos — acesso venoso, manejo de via aérea, descompressão torácica, avaliação secundária — requerem tempo, atenção e posição estática incompatíveis com fogo ativo. O protocolo CUF reflete a evidência de que mover o ferido para cobertura e controlar a hemorragia de extremidade são as únicas intervenções com relação custo-benefício positiva durante fogo ativo. Qualquer intervenção adicional expõe o socorrista ao fogo e prolonga o tempo de exposição do ferido.",
+    "mnemonica": {
+      "acronimo": "CUF — 3 OBJETIVOS",
+      "descricao": "1 = SUPRIMIR (fogo inimigo) | 2 = MOVER (ferido para cobertura) | 3 = TORNIQUETE (se hemorragia de extremidade visível)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecer a Fase CUF — Fogo Ativo Determina o Protocolo",
+        "descricao": "A primeira habilidade crítica da Care Under Fire é o reconhecimento imediato de que a fase CUF está em vigência. Fogo inimigo ativo — caracterizado por tiros diretos, rajadas, explosões ou qualquer indicação de que a equipe está sob ameaça de armas de fogo — ativa automaticamente o protocolo CUF. Não existe graduação: ou há fogo (CUF) ou não há fogo e o ambiente é suficientemente seguro para proceder para TFC. O socorrista que tenta executar procedimentos de TFC durante CUF cria múltiplas vítimas: ele próprio, ao se expor, e o ferido, que recebe cuidado inadequado em posição de exposição. O reconhecimento inclui avaliação de 360°: de onde vem o fogo, qual a intensidade, há supressão eficaz sendo aplicada, há cobertura disponível a menos de 10 metros? Essas perguntas devem ser respondidas em segundos, não minutos. A transição de CUF para TFC ocorre quando: (a) o fogo inimigo é suprimido ou o inimigo é neutralizado; (b) a equipe está em posição de cobertura e defiladeiro; (c) o comandante tático declara segurança suficiente para cuidado médico.",
+        "dica_instrutor": "Use o exercício 'decisão em 3 segundos': o aluno recebe um cenário e tem 3 segundos para declarar 'CUF' ou 'TFC' e justificar. Apresente cenários ambíguos (fogo esporádico distante, fogo cessado há 30 segundos) para treinar o julgamento tático. Enfatize que a declaração incorreta para TFC durante CUF pode custar a vida do socorrista.",
+        "erros_comuns": [
+          "Tentar avaliar completamente o ferido durante fogo ativo, expondo-se desnecessariamente",
+          "Declarar TFC prematuramente porque o fogo diminuiu mas não cessou completamente",
+          "Confundir cobertura (protege de projéteis) com abrigo/defiladeiro (apenas esconde) — um veículo é cobertura, um arbusto é defiladeiro"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Suprimir Fogo Inimigo — O Primeiro Ato Médico em CUF",
+        "descricao": "A supressão do fogo inimigo é, paradoxalmente, o primeiro e mais importante ato médico durante a CUF. Essa afirmação, que parece contraintuitiva, fundamenta-se na lógica de que: (a) sem supressão, o socorrista não pode aproximar-se do ferido sem tornar-se outra vítima; (b) sem supressão, o ferido continua exposto a novos ferimentos; (c) com supressão eficaz, cria-se a janela de tempo necessária para as intervenções médicas. A supressão inclui fogo de supressão direto, manobra de flanqueamento para neutralizar o atirador, uso de granadas de fumaça para cobertura visual, e comunicação para apoio de fogo. Durante a supressão, a situação do ferido deve ser avaliada com visão periférica ou olhadas rápidas durante momentos de cobertura — o socorrista não para de engajar o inimigo para avaliar o ferido, mas mantém consciência situacional médica em paralelo. O volume de fogo adequado para criar supressão eficaz varia com o cenário, mas o princípio é: mais fogo = menos mobilidade inimiga = mais segurança para extração médica.",
+        "dica_instrutor": "Simule fogo com armas de airsoft ou simuladores de tiro (SIRT) em ambiente de treinamento. O aluno deve executar fogo de supressão enquanto verbaliza avaliação visual rápida do ferido. O objetivo é criar simultaneidade cognitiva — combater e avaliar ao mesmo tempo — habilidade que só desenvolve com repetição sob estresse simulado.",
+        "erros_comuns": [
+          "Parar de engajar o inimigo para avaliar o ferido, perdendo a supressão e expondo toda a equipe",
+          "Subestimar a quantidade de munição necessária para supressão sustentada",
+          "Não comunicar para a equipe que há homem caído enquanto engaja o inimigo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Identificação Visual Rápida de Hemorragia Massiva de Extremidade",
+        "descricao": "Durante o fogo, enquanto o combatente executa supressão, deve realizar avaliação visual rápida do ferido — olhadas de 1-2 segundos durante momentos de cobertura. O objetivo desta avaliação ultrarrápida é responder UMA pergunta: há hemorragia visível e maciça em extremidade que indica torniquete imediato? A resposta a essa pergunta determina se o próximo passo inclui ou não a aplicação de torniquete antes da movimentação. Sinais visíveis de hemorragia massiva que exigem torniquete imediato: membro amputado total ou parcialmente, jato arterial de sangue, manchas de sangue rapidamente crescentes que já encharcaram o uniforme, e membro em posição anatomicamente impossível com sangramento visível. O que NÃO deve ser avaliado durante CUF: nível de consciência detalhado, via aérea (a não ser que o ferido esteja em posição de asfixia imediata), respiração, pressão arterial, ou qualquer avaliação que exija aproximação sustentada. A regra é: se você consegue ver o sangramento e ele é maciço, aplique o torniquete. Se não consegue ver ou não é maciço, mova primeiro e avalie depois.",
+        "dica_instrutor": "Monte cenas com manequins onde o sangramento é óbvio em alguns cenários (membro amputado, jato de sangue vermelho brilhante) e duvidoso em outros (uniforme escuro com pequena mancha). Treine o aluno a tomar decisão binária rápida: torniquete antes de mover vs. mover direto.",
+        "erros_comuns": [
+          "Aproximar-se e realizar avaliação detalhada do ferido enquanto ainda há fogo ativo",
+          "Não identificar amputação traumática porque o ferido está em posição que esconde o coto",
+          "Tentar avaliar hemorragia juncional (virilha, axila) durante CUF — isso é procedimento de TFC"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Aplicação de Torniquete em CUF — Rápido, Firme, Sem Perfeccionismo",
+        "descricao": "Se hemorragia massiva de extremidade foi identificada e as condições permitem aproximação (mesmo que breve), o torniquete é aplicado imediatamente durante CUF — alto e firme, sem refinamentos. O princípio da aplicação em CUF é fundamentalmente diferente do TFC: em CUF, não há avaliação de pulso distal, não há ajuste de posicionamento, não há registro de horário em primeiro momento — há apenas colocação do torniquete o mais proximal possível no membro e tensionamento máximo do windlass. A aplicação em CUF aceita imperfeição técnica em troca de velocidade. Um torniquete mal posicionado mas aplicado rapidamente salva a vida; um torniquete perfeitamente aplicado após 5 minutos de hesitação pode não salvar. A regra do CoTCCC para CUF é: torniquete na raiz do membro (coxa ou raiz do braço), apertar ao máximo, prosseguir. O refinamento ocorre durante TFC, quando o ambiente for mais seguro. O auto-torniquete (self-aid) deve ser considerado se o ferido está consciente e capaz: 'Você consegue se torniquetear?' — economiza um combatente exposto durante a extração.",
+        "dica_instrutor": "Cronometre rigorosamente: o aluno tem 60 segundos para identificar hemorragia + aproximar-se (em posição de baixo perfil) + aplicar o torniquete + retornar à cobertura. Repita 5 vezes com variação de posição do ferido e localização do torniquete necessário. O objetivo é que o aluno execute o ciclo completo em menos de 45 segundos até o final do módulo.",
+        "erros_comuns": [
+          "Parar em posição exposta para perfeição técnica do torniquete durante fogo ativo",
+          "Tentar aplicar torniquete em ferida abdominal ou torácica — torniquete é SOMENTE para extremidades",
+          "Não apertar o torniquete ao máximo por medo de causar dor — torniquete frouxo não para hemorragia e comprime veias aumentando o sangramento"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Movimentação para Cobertura — Extração sob Fogo",
+        "descricao": "A movimentação do ferido para cobertura é o objetivo médico prioritário da CUF — mais até do que o torniquete em alguns cenários. Um ferido vivo chegando à cobertura pode ser tratado; um ferido com torniquete perfeito que continua exposto ao fogo corre risco de novos ferimentos. As técnicas de extração sob fogo incluem: (1) arrastão pelo colarinho (collar drag) — agarre o colarinho do combatente e arraste em decúbito dorsal, mantendo-se em posição baixa; (2) arrastão lateral — mantenha o ferido em decúbito dorsal, posicione-se lateral a ele, agarre o colete ou cordura e arraste lateralmente; (3) carregamento no ombro (fireman carry) — para distâncias menores, em cobertura suficiente; (4) carregamento em 2 combatentes — quando disponível, distribui o peso e aumenta a velocidade. A escolha da técnica depende do terreno, da distância até a cobertura, do peso do ferido e das condições de fogo. A regra geral: mova o ferido EM DIREÇÃO À COBERTURA, não em direção ao inimigo ou em linha reta para área aberta. Distâncias ideais de extração em CUF: até 25 metros. Acima disso, considere criar cobertura de fumaça antes de iniciar a extração.",
+        "dica_instrutor": "Realize 'stress drags' com alunos com equipamento completo: arraste um colega de 80kg em uniforme completo por 15 metros em posição baixa. Após o exercício, discuta as limitações físicas reais e a importância do preparo físico do operador tático. Adicione cronômetro e fogo simulado.",
+        "erros_comuns": [
+          "Mover o ferido em posição vertical (caminhando) durante fogo ativo, expondo ambos",
+          "Tentar carregar ferido pesado sozinho quando arrastão seria mais rápido e seguro",
+          "Mover o ferido em direção errada por confusão de orientação sob estresse",
+          "Parar no meio do trajeto para avaliar o ferido — complete a extração ANTES de avaliar"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Comunicação de Homem Caído — Protocolo Padronizado",
+        "descricao": "A comunicação eficaz de homem caído durante CUF é crítica para coordenação da equipe e antecipação de recursos médicos necessários. O grito de 'HOMEM CAÍDO' deve conter, na ordem, as seguintes informações: POSIÇÃO (onde está o ferido em relação a referência conhecida: '3 metros à direita da parede sul'), NATUREZA DO FERIMENTO (o que você observou visualmente: 'ferimento por projétil na coxa direita, sangramento maciço'), e NECESSIDADE IMEDIATA (o que é preciso: 'torniquete aplicado, precisamos de cobertura para extração'). A comunicação por rádio segue o mesmo protocolo mas com adição de unidade/indicativo, localização de grade se disponível, e número de vítimas. A brevidade é essencial: comunicação de homem caído em CUF deve durar menos de 10 segundos. Informações desnecessárias durante fogo ativo geram confusão e desviam atenção. A equipe precisa saber: onde está o ferido, o que tem de errado e o que é necessário — nada mais em CUF.",
+        "dica_instrutor": "Realize exercício de comunicação padronizada: o aluno verbaliza o relatório de homem caído enquanto mantém fogo de supressão (com arma de treinamento). A simultaneidade de ação e comunicação verbal é a habilidade-chave. Grave e reproduza para análise: foi claro? Rápido? Completo nos 3 elementos?",
+        "erros_comuns": [
+          "Comunicar excesso de informações desnecessárias durante fogo, consumindo tempo valioso",
+          "Não comunicar para a equipe e tentar extrair o ferido sozinho sem apoio de supressão",
+          "Usar linguagem não padronizada que cria confusão ('ele está machucado!' sem especificar onde)"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Os TRÊS ÚNICOS objetivos autorizados durante CUF são: (1) Suprimir fogo inimigo, (2) Mover ferido para cobertura, (3) Torniquete em hemorragia de extremidade. TUDO ALÉM DISSO é proibido durante CUF.",
+      "PROIBIDO em CUF: qualquer procedimento que exija atenção por mais de 15 segundos — via aérea, ventilações, acesso IV, avaliação secundária, analgesia, antibióticos, descompressão torácica.",
+      "A melhor medicina durante fogo ativo é ganhar o combate. Suprimir o fogo elimina a causa das lesões e cria condições para cuidado médico.",
+      "Torniquete em CUF: alto e firme, ao máximo, sem refinamento. Perfeição técnica é para TFC. Velocidade e controle hemorrágico são para CUF.",
+      "A transição CUF → TFC ocorre quando o fogo cessa ou há cobertura segura estabelecida. Somente então iniciam os procedimentos de TFC."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA realize avaliação médica completa (abertura de via aérea, auscuta, acesso IV) durante fogo ativo. Esses procedimentos expõem o socorrista por tempo suficiente para ser atingido. O resultado seria dois feridos em vez de um."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Torniquete frouxo durante CUF é PIOR que nenhum torniquete: não para o sangramento arterial, mas comprime as veias, dificultando o retorno venoso e aumentando o sangramento. Apertar até o máximo ou não colocar."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Cobertura versus Defiladeiro: COBERTURA protege de projéteis (concreto, veículos blindados, terra compactada). DEFILADEIRO apenas esconde (arbustos, fumaça, escuridão). Mova o ferido para COBERTURA, não apenas para defiladeiro."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A fase CUF pode durar de segundos a minutos. O operador deve estar psicologicamente preparado para a transição rápida de combatente para socorrista assim que a fase muda para TFC. Esse switch cognitivo é treinado com exercícios de estresse inoculação."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Declara corretamente a fase CUF versus TFC em 5 cenários variados em menos de 3 segundos por cenário",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Executa os 3 objetivos de CUF (supressão + extração + torniquete) em cenário simulado dentro de 90 segundos totais",
+        "peso": "40%"
+      },
+      {
+        "criterio": "Comunica relatório de homem caído com os 3 elementos obrigatórios (posição, natureza, necessidade) em menos de 10 segundos",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Lista verbalmente 5 procedimentos proibidos durante CUF e justifica a proibição de cada um",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Quais são os ÚNICOS três objetivos autorizados durante a fase Care Under Fire (CUF)?",
+        "alternativas": [
+          "Controlar hemorragia, avaliar via aérea e estabelecer acesso venoso",
+          "Suprimir fogo inimigo, mover ferido para cobertura e aplicar torniquete em hemorragia de extremidade",
+          "Aplicar torniquete, realizar wound packing e administrar TXA",
+          "Avaliar MARCH completo, iniciar ressuscitação e comunicar situação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os três únicos objetivos autorizados em CUF são: (1) Suprimir fogo inimigo, (2) Mover o ferido para cobertura, e (3) Aplicar torniquete em hemorragia de extremidade. Todos os demais procedimentos requerem ambiente mais seguro (TFC) e são proibidos durante fogo ativo por exporem o socorrista por tempo excessivo."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante CUF, um ferido apresenta ferimento penetrante abdominal com evisceração e está consciente pedindo ajuda. Qual é a conduta correta?",
+        "alternativas": [
+          "Aproximar-se imediatamente, cobrir a evisceração com curativo úmido e flexionar os joelhos do ferido",
+          "Mover o ferido para cobertura arrastando-o pelo colarinho, sem tratar a evisceração durante o fogo",
+          "Aplicar torniquete abdominal e administrar TXA antes de mover",
+          "Solicitar evacuação médica imediata e aguardar o helicóptero antes de qualquer movimento"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Durante CUF, NENHUM procedimento além de torniquete de extremidade é autorizado. Evisceração abdominal é tratada em TFC, não durante fogo ativo. A conduta correta é mover o ferido para cobertura imediatamente, sem tratar a evisceração durante a fase CUF. O tratamento ocorre assim que há cobertura segura."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a diferença fundamental entre COBERTURA e DEFILADEIRO, e por que isso é crítico durante a extração do ferido?",
+        "alternativas": [
+          "Cobertura é sempre natural (vegetação, pedras); defiladeiro é sempre construído (muros, veículos)",
+          "Cobertura protege de projéteis (concreto, terra compactada, veículos blindados); defiladeiro apenas oculta da visão inimiga mas não para projéteis",
+          "Cobertura é temporária e defiladeiro é permanente — ambos protegem igualmente de projéteis",
+          "Não há diferença prática no contexto de extração médica"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Cobertura (cover) protege fisicamente de projéteis — concreto, terra compactada, veículos blindados, rochas sólidas. Defiladeiro (concealment) apenas oculta da visão inimiga mas não para projéteis — arbustos, fumaça, escuridão. Mover o ferido para defiladeiro sem cobertura oferece falsa segurança e risco real de novos ferimentos."
+      },
+      {
+        "id": 4,
+        "pergunta": "Por que a supressão do fogo inimigo é considerada o 'primeiro ato médico' durante CUF, mesmo sendo uma ação combativa?",
+        "alternativas": [
+          "Porque a supressão treina a equipe para operações médicas coordenadas",
+          "Porque sem supressão, o socorrista não pode aproximar-se do ferido sem tornar-se outra vítima, e o ferido continua exposto a novos ferimentos",
+          "Porque a supressão aumenta a pressão arterial do ferido por via reflexa neuroendócrina",
+          "Porque é obrigação legal do combatente médico retaliar antes de tratar feridos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A supressão do fogo é o primeiro ato médico porque: (a) cessa a causa das lesões (o fogo inimigo); (b) cria as condições de segurança mínimas para aproximação do socorrista; (c) previne novos ferimentos no operador caído. Sem supressão eficaz, qualquer tentativa de cuidado médico cria múltiplas vítimas adicionais."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Butler FK Jr",
+      "titulo": "Tactical Combat Casualty Care: Beginnings. Wilderness & Environmental Medicine",
+      "ano": 2017
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Kotwal RS, Montgomery HR, Kotwal BM et al.",
+      "titulo": "Eliminating preventable death on the battlefield. Archives of Surgery",
+      "ano": 2011
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M02-A02",
+  "aula_anterior": "NT-TAT-001-M01-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,246 @@
+{
+  "id": "NT-TAT-001-M03-A03",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M03",
+  "sequencia": 9,
+  "titulo": "R — Respiration: Pneumotórax, Descompressão e Selante de Tórax",
+  "subtitulo": "Reconheça e trate o pneumotórax hipertensivo antes que seja tarde",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Diferenciar pneumotórax simples de pneumotórax hipertensivo com base em fisiopatologia e achados clínicos",
+    "Identificar os sinais e sintomas de pneumotórax hipertensivo no contexto MARCH-R",
+    "Executar descompressão torácica com agulha (needle decompression) no sítio correto segundo CoTCCC 2023",
+    "Aplicar selante de tórax ventilado (vented chest seal) em feridas torácicas abertas com técnica adequada",
+    "Monitorar o paciente após descompressão e reconhecer recorrência do pneumotórax hipertensivo",
+    "Posicionar corretamente o paciente com ferida torácica durante o cuidado tático"
+  ],
+  "materiais": [
+    "Cateter intravenoso 14G × 8 cm (3,25 polegadas) — padrão CoTCCC 2023",
+    "Selante de tórax ventilado — HyFin Vent, Halo Seal ou similar",
+    "Álcool isopropílico 70% ou swab antisséptico",
+    "Luvas de procedimento",
+    "Tesoura ou lâmina para expor o tórax",
+    "Caneta permanente para marcação",
+    "Simulador de tórax com câmara de pneumotórax (se disponível)",
+    "Estetoscópio"
+  ],
+  "conteudo": {
+    "introducao": "O pneumotórax hipertensivo (PTX-H) é a segunda causa mais comum de morte evitável em combate, superado apenas pela hemorragia exsanguinante. Segundo dados do Conflict Records (Iraque/Afeganistão), 3-5% de todas as mortes em combate são atribuídas a PTX-H não tratado — e virtualmente 100% dessas mortes são potencialmente evitáveis com a descompressão torácica com agulha realizada no campo. O CoTCCC (Committee on Tactical Combat Casualty Care) atualizou em 2023 o sítio preferido para descompressão, priorizando o 4°-5° espaço intercostal na linha axilar anterior (LAA) em detrimento do 2° espaço intercostal linha hemiclavicular (2°EIC-LHC), dado o menor risco de falha e de lesão de estruturas adjacentes. Esta aula abrange toda a cadeia de intervenção respiratória do protocolo MARCH-R: identificação, descompressão e selamento de feridas torácicas.",
+    "contexto_clinico": "O tórax humano contém dois pulmões envoltos em pleura visceral e parietal. O espaço pleural normalmente é virtual — apenas uma fina camada de líquido separa os folhetos. No pneumotórax, ar entra nesse espaço. No pneumotórax SIMPLES, o ar acumula mas não comprime estruturas mediastinais — há colapso pulmonar ipsilateral mas sem comprometimento hemodinâmico grave imediato. No pneumotórax HIPERTENSIVO, há mecanismo valvular: ar entra mas não sai. A cada incursão respiratória mais ar é aprisionado, o pulmão colapsa completamente, o mediastino é desviado para o lado oposto, comprimindo o coração, a veia cava e o pulmão contralateral. O resultado é colapso cardiovascular por dois mecanismos: (1) compressão direta do coração reduzindo o débito cardíaco e (2) dobramento da veia cava reduzindo o retorno venoso. Sem tratamento, o PTX-H evolui para parada cardíaca em minutos. Em combate, a ventilação com pressão positiva (como bolsa-válvula-máscara) pode converter rapidamente um pneumotórax simples em hipertensivo — daí a importância de selar feridas torácicas abertas antes de ventilar.",
+    "mnemonica": {
+      "acronimo": "MARCH-R",
+      "descricao": "M — Massive Hemorrhage (hemorragia maciça) | A — Airway (via aérea) | R — Respiration (respiração — este módulo) | C — Circulation (circulação) | H — Hypothermia/Head Injury (hipotermia/TCE) | R — Reavaliar continuamente | No R de Respiration: avalie, descomprima, sele — nessa ordem"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Identificar pneumotórax — diagnóstico clínico em campo",
+        "descricao": "O diagnóstico de pneumotórax em combate é CLÍNICO — não há radiografia disponível. Busque ativamente os seguintes achados: SINAIS DE PNEUMOTÓRAX SIMPLES: dor torácica unilateral, dispneia, murmúrio vesicular diminuído ou ausente no lado afetado à ausculta. Pode ser difícil de detectar em ambiente ruidoso. SINAIS DE PNEUMOTÓRAX HIPERTENSIVO (emergência imediata): (1) Dispneia grave e progressiva que piora com a ventilação, (2) Hipoxia crescente (SpO2 em queda apesar de O2 suplementar), (3) Taquicardia (FC >120 bpm) e hipotensão (PA sistólica <90 mmHg), (4) Desvio traqueal para o lado OPOSTO ao pneumotórax — sinal tardio e de difícil detecção em campo, (5) Distensão das veias do pescoço (pode estar ausente em hipovolemia), (6) Ausência unilateral de murmúrio vesicular, (7) Diminuição progressiva do nível de consciência. ATENÇÃO: em combate, hipovolemia e hipovolemia coexistem frequentemente — as veias do pescoço podem NÃO estar distendidas mesmo em PTX-H grave. Trate pelo mecanismo: qualquer vítima com trauma torácico penetrante + deterioração respiratória = descomprima. Regra de ouro: se há dúvida entre PTX-H e outra causa de deterioração em vítima de trauma torácico penetrante — DESCOMPRIMA. O risco da descompressão desnecessária é mínimo comparado ao risco de PTX-H não tratado.",
+        "dica_instrutor": "Simule os achados em dupla: um aluno faz o papel de socorrista, o outro 'atua' os sinais (taquicardia, dispneia, etc.). Ressalte que em ambiente ruidoso de combate a ausculta pode ser impossível — confie nos sinais hemodinâmicos e no mecanismo de lesão.",
+        "erros_comuns": [
+          "Aguardar desvio traqueal confirmado antes de agir — sinal tardio, muitas vezes ausente",
+          "Não descomprimir por não ter certeza do diagnóstico — em trauma penetrante + deterioração, trate",
+          "Confiar apenas na ausculta em ambiente ruidoso — use múltiplos sinais clínicos"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Descompressão torácica com agulha — sítio preferido CoTCCC 2023",
+        "descricao": "O CoTCCC 2023 ALTEROU a preferência para o sítio de descompressão. O sítio PREFERIDO atualmente é: 4°-5° ESPAÇO INTERCOSTAL, LINHA AXILAR ANTERIOR (LAA). Localização: com o braço do paciente elevado (mão na cabeça se possível), identifique o mamilo como referência do 4° EIC. A LAA é a linha vertical que desce da borda anterior da axila. O ponto de inserção é a intersecção do 4°-5° EIC com a LAA — local com menor espessura de tecido subcutâneo, menor risco de lesão de estruturas neurovasculares e maior taxa de sucesso que o 2°EIC. O sítio ALTERNATIVO (quando LAA não é acessível — posição, curativo, ferida) é o 2° ESPAÇO INTERCOSTAL, LINHA HEMICLAVICULAR (2°EIC-LHC): encontre a clavícula, desça dois espaços intercostais, posicione na linha hemiclavicular (metade entre esterno e acrômio). CATETER: use cateter intravenoso 14G × 8 cm (3,25 polegadas) — comprimento mínimo exigido pelo CoTCCC 2023 para penetrar a parede torácica em pacientes de compleição variada. Cateter 14G × 5 cm (2 polegadas) — comprimento padrão hospitalar — falha em 30-50% dos casos em militares com equipamento tático.",
+        "dica_instrutor": "Demonstre a localização dos dois sítios em manequim ou em modelo de tórax. Faça os alunos palpar os espaços intercostais em si mesmos (sem agulha). Mostre a diferença de comprimento entre o cateter 14G × 5cm hospitalar e o 14G × 8cm tático.",
+        "erros_comuns": [
+          "Usar cateter 14G × 5 cm (hospitalar) — risco elevado de falha de penetração",
+          "Posicionar na borda SUPERIOR da costela inferior do espaço — risco de lesar o pacote neurovascular (sempre insira na borda SUPERIOR da costela inferior = borda inferior do espaço = vai pela borda superior da costela de baixo)",
+          "Confundir 4° e 2° espaços — conte a partir da clavícula ou use o mamilo como referência"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Técnica de descompressão com agulha — execução passo a passo",
+        "descricao": "PREPARO: (1) Expor o tórax — corte ou afaste a roupa e o colete. (2) Identifique o sítio de inserção (4°-5°EIC-LAA preferencialmente). (3) Antissepsia rápida com swab de álcool se disponível — em situação crítica, não aguarde secagem. (4) Prepare o cateter 14G × 8 cm — retire da embalagem, conecte a seringa de 10 mL (se disponível) ou use sem seringa. INSERÇÃO: (5) Segure o cateter como uma caneta. (6) Insira PERPENDICULARMENTE à parede torácica (90°) na borda SUPERIOR da costela inferior do espaço escolhido — isso evita o pacote neurovascular que corre na borda inferior de cada costela. (7) Avance lentamente até sentir a resistência da pleura parietal ceder ('pop' ou perda de resistência). CONFIRMAÇÃO: (8) Rush de ar audível ou sentido contra a mão — sinal claro de pneumotórax hipertensivo confirmado e descompressão bem-sucedida. (9) Se usou seringa: aspire — ar livre confirma posição intrapleural. FIXAÇÃO: (10) Retire o estilete (agulha) e deixe o CATETER de plástico in situ. (11) Fixe com esparadrapo. REAVALIAÇÃO: (12) Observe melhora clínica — redução da dispneia, melhora da SpO2, estabilização hemodinâmica em 1-3 minutos. (13) Se NÃO houver rush de ar: o cateter pode ter dobrado ou a agulha não atingiu a pleura — repita no sítio alternativo. RECORRÊNCIA: se o paciente melhora mas depois piora novamente, o pneumotórax recorreu — repita a descompressão. Considere deixar dois cateteres se o ambiente não permite reavaliação frequente.",
+        "dica_instrutor": "Treine em simulador de pneumotórax (balão dentro de caixa com orifício). Faça o aluno sentir o 'pop' de entrada. Simule ausência de rush de ar e peça ao aluno para decidir o próximo passo (repetir vs sítio alternativo). Cronometre — a descompressão deve ser executada em <60 segundos em situação de emergência.",
+        "erros_comuns": [
+          "Inserir na borda INFERIOR da costela superior — lesiona o pacote neurovascular",
+          "Retirar o cateter junto com a agulha — o cateter deve permanecer in situ",
+          "Não confirmar melhora clínica após o procedimento",
+          "Desistir após a primeira tentativa sem rush de ar — tente o sítio alternativo",
+          "Não fixar o cateter — pode ser deslocado com movimentação do paciente"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Feridas torácicas abertas — sucking chest wound",
+        "descricao": "Ferida torácica aberta (FTA), ou 'sucking chest wound', ocorre quando um defeito na parede torácica comunica o espaço pleural com o exterior. Ar entra diretamente pela ferida em vez de passar pelas vias aéreas — se o defeito tiver diâmetro >2/3 do diâmetro da traqueia, a via de menor resistência para o ar é a ferida torácica, não os pulmões. O resultado é ventilação progressivamente ineficaz e risco de PTX-H se houver mecanismo valvular. IDENTIFICAÇÃO: som de sucção sincronizado com a respiração ('sucking'), bolhas na ferida, sangue espumoso, ferida visível na parede torácica. MANEJO IMEDIATO: aplique selante de tórax ventilado (vented chest seal) — veja passo 5. ATENÇÃO CRÍTICA: feridas torácicas abertas COM ventilação com pressão positiva (BVM) podem rapidamente evoluir para PTX-H — sempre selar ANTES de ventilar com pressão positiva. Se não tiver selante: cobrir com filme plástico ou embalagem estéril em 3 lados (técnica de oclusão com válvula improvisada) — mas o selante ventilado é claramente superior.",
+        "dica_instrutor": "Mostre em vídeo o som característico do sucking chest wound. Simule com garrafa plástica perfurada com furo lateral. Faça os alunos identificar qual lado da ferida é a entrada do ar (sincronia com inspiração).",
+        "erros_comuns": [
+          "Selar completamente com fita adesiva sem ventilação — risco de PTX-H por mecanismo valvular",
+          "Ignorar ferida torácica aberta pequena como 'não significativa'",
+          "Ventilar com BVM antes de selar a ferida torácica"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Aplicação do selante de tórax ventilado (vented chest seal)",
+        "descricao": "O selante de tórax ventilado (vented chest seal — VCS) é um curativo adesivo com válvula unidirecional que permite a saída do ar aprisionado mas impede a entrada de ar pelo defeito torácico. Modelos aprovados: HyFin Vent Chest Seal, Halo Seal, Bolin Chest Seal. TÉCNICA DE APLICAÇÃO: (1) EXPOR: exponha completamente a ferida — corte ou afaste a roupa. (2) LIMPAR A PELE: seque ao máximo o sangue e secreções ao redor da ferida. Uma pele molhada ou sangrante compromete a adesividade — use gaze para tamponar e secar. (3) CENTRALIZAR: posicione o selante com a ferida no centro, garantindo ao menos 5 cm de margem de pele seca ao redor do defeito. (4) REMOVER PROTEÇÃO ADESIVA: retire o papel protetor e aplique firmemente da borda para o centro, pressionando para eliminar bolhas de ar sob o selante. (5) VÁLVULA: certifique-se de que a válvula está posicionada para baixo (dependente da gravidade) para permitir drenagem de líquido. (6) FERIDAS DE SAÍDA: examine sempre as costas e axila — ferimentos penetrantes de tórax frequentemente têm orifício de entrada E saída — aplique VCS em AMBOS. MONITORAMENTO: observe se o selante mantém vedação com os movimentos respiratórios. Se o paciente deteriorar com o selante in situ: pode ter acumulado PTX-H — levante temporariamente o selante para descomprimir ou realize descompressão com agulha.",
+        "dica_instrutor": "Distribua embalagens de VCS para manuseio. Demonstre a diferença entre VCS com válvula e sem válvula. Simule aplicação em manequim com 'ferida' molhada de sangue artificial — os alunos devem aprender a secar antes de aderir. Faça os alunos verificar a face posterior do tórax.",
+        "erros_comuns": [
+          "Não checar a face posterior para orifício de saída",
+          "Aplicar sobre pele úmida ou sangrante — falha de adesividade",
+          "Não pressionar as bordas do selante adequadamente — micro-vazamentos",
+          "Esquecer de verificar a posição da válvula"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Posicionamento e monitoramento após intervenções torácicas",
+        "descricao": "POSICIONAMENTO: após qualquer intervenção torácica, o posicionamento é parte do tratamento. FERIDA TORÁCICA UNILATERAL: se o paciente estiver consciente e respirando espontaneamente, posicione em DECÚBITO LATERAL COM O LADO LESADO PARA BAIXO (lesão para baixo). Isso utiliza a gravidade para reduzir o colapso do pulmão são e melhora a mecânica ventilatória do pulmão não afetado. VÍTIMA INCONSCIENTE: posição de recuperação (decúbito lateral) com atenção à via aérea. CHOQUE + LESÃO TORÁCICA: priorize o tratamento do choque (veja módulo C), mas mantenha o posicionamento torácico se possível. MONITORAMENTO CONTÍNUO: (1) SpO2 — meta >94% em altitude normal; em campo com hipóxia ambiental, aceite >90%. (2) Frequência e esforço respiratório — a cada 2-3 minutos em vítima instável. (3) Verificar fixação do cateter de descompressão — movimentos táticos podem deslocá-lo. (4) Verificar adesão do selante torácico — suor e sangue podem comprometer a vedação. (5) Sinais de PTX-H recorrente: melhora seguida de piora = PTX-H recorreu — repita a descompressão. RECORRÊNCIA é comum — o cateter pode dobrar, o mecanismo valvular pode persistir. Tenha mais de um cateter disponível.",
+        "dica_instrutor": "Demonstre o posicionamento em manequim — lado lesado para baixo. Faça os alunos praticar a verificação do cateter e do selante durante 'movimento tático' simulado (mover o manequim). Ressalte que a monitoração é contínua, não pontual.",
+        "erros_comuns": [
+          "Posicionar o lado lesado PARA CIMA — reduz ventilação do pulmão são",
+          "Não monitorar o cateter de descompressão após movimentação",
+          "Não reconhecer recorrência do PTX-H — melhora seguida de piora é sinal de alerta",
+          "Parar de monitorar após estabilização inicial"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PTX-H: segunda causa mais comum de morte evitável em combate — trate sem hesitação",
+      "Sítio preferido CoTCCC 2023: 4°-5° EIC linha axilar anterior — menor taxa de falha",
+      "Cateter OBRIGATÓRIO: 14G × 8 cm (3,25 pol.) — cateter hospitalar 5 cm falha em até 50%",
+      "Insira na borda SUPERIOR da costela inferior do espaço — evita pacote neurovascular",
+      "Rush de ar audível = confirmação da descompressão bem-sucedida",
+      "Ferida torácica aberta: selar ANTES de ventilar com pressão positiva",
+      "VCS: verifique AMBAS as faces (entrada e saída) — feridas penetrantes têm dois orifícios",
+      "PTX-H recorrente: melhora seguida de piora = repita a descompressão",
+      "Posicionamento: lado lesado PARA BAIXO — melhora ventilação do pulmão são"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA use cateter 14G × 5 cm (hospitalar) para descompressão tática — a parede torácica em combatentes com colete e musculatura desenvolvida pode ser >5 cm. Falha em penetrar a pleura não descomprime o pneumotórax. Use SEMPRE 14G × 8 cm (3,25 pol.) conforme CoTCCC 2023."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Selar completamente uma ferida torácica aberta SEM válvula de alívio (fita adesiva em todos os 4 lados) cria risco de pneumotórax hipertensivo. Use SEMPRE selante ventilado (vented chest seal) ou técnica de 3 lados com válvula improvisada."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em combate, a tríade clássica de PTX-H (desvio traqueal + distensão venosa jugular + ausência de murmúrio) frequentemente está INCOMPLETA por causa de hipovolemia e barulho. Diante de trauma torácico penetrante + deterioração hemodinâmica ou respiratória — DESCOMPRIMA."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "PTX-H recorrente é comum após descompressão com agulha — o cateter pode dobrar ou ocluir. Monitoramento contínuo é obrigatório. Se o paciente melhora e depois piora novamente, repita a descompressão com novo cateter."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A descompressão torácica com agulha em vítima SEM pneumotórax causa pneumotórax iatrogênico simples — situação manejável e de menor risco que deixar um PTX-H não tratado. O risco de agir supera amplamente o risco de não agir em vítima com trauma torácico penetrante e deterioração clínica."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente os sinais clínicos de PTX-H no cenário simulado sem desvio traqueal visível", "peso": "Obrigatório" },
+      { "criterio": "Localiza o sítio de descompressão preferido CoTCCC 2023 (4°-5°EIC-LAA) com precisão antes da inserção", "peso": "Essencial" },
+      { "criterio": "Executa a inserção do cateter 14G × 8cm na borda superior da costela inferior com técnica correta", "peso": "Obrigatório" },
+      { "criterio": "Retira apenas a agulha e fixa o cateter in situ após confirmação por rush de ar", "peso": "Obrigatório" },
+      { "criterio": "Aplica VCS em ambas as faces do tórax (entrada e saída) com pele seca e margem adequada", "peso": "Essencial" },
+      { "criterio": "Posiciona o paciente com o lado lesado para baixo e monitora continuamente após as intervenções", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Segundo CoTCCC 2023, qual é o sítio PREFERIDO para descompressão torácica com agulha?",
+        "alternativas": [
+          "2° espaço intercostal, linha hemiclavicular, borda superior da costela",
+          "4°-5° espaço intercostal, linha axilar anterior, borda superior da costela inferior",
+          "5° espaço intercostal, linha axilar média, borda inferior da costela superior",
+          "3° espaço intercostal, linha paraesternal, borda superior da costela"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O CoTCCC 2023 atualizou a preferência para o 4°-5° espaço intercostal na linha axilar anterior, pois este sítio tem menor espessura de parede torácica, menor risco de lesão de estruturas adjacentes e maior taxa de sucesso em relação ao 2°EIC-LHC. A inserção é sempre na borda superior da costela inferior do espaço, evitando o pacote neurovascular."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o cateter 14G × 5 cm (padrão hospitalar) é inadequado para descompressão tática em campo?",
+        "alternativas": [
+          "Porque é muito grosso e causa sangramento excessivo",
+          "Porque a parede torácica de combatentes pode exceder 5 cm de espessura, resultando em falha de penetração pleural em 30-50% dos casos",
+          "Porque o cateter de 5 cm causa pneumotórax iatrogênico inevitável",
+          "Porque não é estéril o suficiente para uso no campo de combate"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Estudos com combatentes em Iraque e Afeganistão demonstraram que o cateter 14G × 5 cm falha em penetrar a pleura em 30-50% dos casos devido à espessura da parede torácica associada a músculos desenvolvidos, colete balístico e equipamento tático. O CoTCCC 2023 mandatou o uso de cateter 14G × 8 cm (3,25 pol.) para superar esse problema."
+      },
+      {
+        "id": 3,
+        "pergunta": "Um combatente recebe ferida penetrante no hemitórax direito. Você aplica selante de tórax ventilado. Minutos depois ele piora novamente — SpO2 cai, FC aumenta, PA cai. O que isso indica e o que fazer?",
+        "alternativas": [
+          "O selante falhou — retire-o e aplique pressão direta na ferida",
+          "PTX-H recorrente — realize descompressão com agulha no hemitórax direito e verifique o cateter",
+          "Hemorragia interna — inicie reposição volêmica imediatamente",
+          "Reação alérgica ao selante — remova e aplique gaze simples"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Melhora seguida de deterioração após descompressão torácica é o padrão clássico de PTX-H recorrente. O cateter pode ter dobrado, obstruído ou saído de posição. A conduta é repetir a descompressão com agulha — use um novo cateter 14G × 8cm. A recorrência é esperada e o protocolo prevê descompressão repetida."
+      },
+      {
+        "id": 4,
+        "pergunta": "Ao tratar uma ferida torácica penetrante, você deve verificar obrigatoriamente qual região além do ponto de entrada?",
+        "alternativas": [
+          "O abdome superior, pois projéteis podem penetrar o diafragma",
+          "O pescoço, pois projéteis torácicos frequentemente causam lesão de traqueia",
+          "A face posterior do tórax, pois ferimentos penetrantes podem ter orifício de saída que também necessita de selante",
+          "A axila contralateral, pois o trajeto pode cruzar o mediastino"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Ferimentos penetrantes do tórax frequentemente têm orifício de entrada E orifício de saída. Ambos comunicam o espaço pleural com o exterior e ambos precisam ser selados com VCS. Não checar a face posterior do tórax é um erro crítico que deixa o pneumotórax aberto pelo orifício de saída não tratado."
+      },
+      {
+        "id": 5,
+        "pergunta": "Qual a posição CORRETA para uma vítima consciente com ferida torácica penetrante e selante de tórax aplicado no hemitórax esquerdo?",
+        "alternativas": [
+          "Decúbito dorsal com pernas elevadas para tratamento de choque",
+          "Decúbito lateral com o hemitórax DIREITO (lado são) para baixo",
+          "Decúbito lateral com o hemitórax ESQUERDO (lado lesado) para baixo",
+          "Sentado com tronco a 90° para facilitar a respiração"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O posicionamento com o lado lesado para baixo utiliza a gravidade para manter o pulmão lesado comprimido (reduzindo hemorragia intrapleural) e permite que o pulmão são, que está para cima, expanda mais livremente. Isso melhora a oxigenação geral da vítima enquanto aguarda evacuação."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — Needle Decompression Update",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "Needle decompression of tension pneumothorax: site and catheter length — systematic review",
+      "ano": 2021,
+      "doi": "10.1097/TA.0000000000003000"
+    },
+    {
+      "org": "US Army Institute of Surgical Research",
+      "titulo": "Tactical Combat Casualty Care Handbook — 10th Edition",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC — Committee on Tactical Combat Casualty Care",
+    "diretriz": "TCCC Guidelines for Medical Personnel 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M03-A04",
+  "aula_anterior": "NT-TAT-001-M03-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

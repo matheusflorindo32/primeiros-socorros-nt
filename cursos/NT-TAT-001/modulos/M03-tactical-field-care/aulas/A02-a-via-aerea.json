@@ -1,0 +1,211 @@
+{
+  "id": "NT-TAT-001-M03-A02",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M03",
+  "sequencia": 8,
+  "titulo": "A — Airway: NPA, Posicionamento e CRIC de Emergência",
+  "subtitulo": "Da manobra mais simples ao procedimento mais urgente em via aérea",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Indicar e inserir NPA (cânula nasofaríngea) corretamente, selecionando o tamanho adequado e confirmando a permeabilidade da via aérea",
+    "Posicionar vítima inconsciente em Posição Lateral de Segurança de Combate (PLS) para manutenção de via aérea e prevenção de broncoaspiração",
+    "Reconhecer falha de via aérea por todos os métodos disponíveis e indicar cricotireoidotomia de emergência",
+    "Descrever e executar em manequim a técnica de cricotireoidotomia cirúrgica em 4 passos rápidos"
+  ],
+  "materiais": [
+    "NPA (cânula nasofaríngea) tamanhos 28Fr, 30Fr e 32Fr",
+    "Lubrificante hidrossolúvel (gel KY ou equivalente)",
+    "Kit de cricotireoidotomia (bisturi #10 ou #11, pinça hemostática de Kelly, tubo de CRIC 6.0mm)",
+    "Tubo endotraqueal 6.0 com balonete (alternativa ao CRIC dedicado)",
+    "Seringa de 10ml para insuflação do balonete",
+    "BVM (máscara-válvula-bolsa) com reservatório de O2",
+    "Estetoscópio",
+    "Manequim de treinamento de via aérea com laringe palpável",
+    "Manequim para PLS (posição lateral de segurança)"
+  ],
+  "conteudo": {
+    "introducao": "O manejo de via aérea no ambiente tático apresenta desafios únicos que o diferenciam radicalmente do ambiente hospitalar. O anestesiologista em bloco cirúrgico tem iluminação perfeita, assistentes, laringoscópio com fibra óptica, broncobroncoscopio de resgate e tempo. O socorrista tático tem iluminação de capacete, uma mão (a outra segura o ferido), e segundos. Nesse contexto, a hierarquia de intervenções de via aérea tática vai do mais simples ao mais invasivo: posicionamento → manobras manuais (jaw-thrust, chin-lift) → NPA → cricotireoidotomia. A NPA é o pilar central do manejo tático de VA: não requer laringoscópio, não requer paralisia, pode ser inserida com luva grossa, no escuro, por um operador com treinamento limitado. A cricotireoidotomia, em contraste, é o procedimento de último recurso — mas quando indicada, é insubstituível e salva a vida de pacientes que não sobreviveriam de outra forma. O treinamento até automatismo de ambos os procedimentos é o objetivo desta aula.",
+    "contexto_clinico": "Em análises de mortes em combate por obstrução de via aérea, a maioria das vítimas apresentava lesão maxilofacial severa, trauma cranioencefálico com rebaixamento do nível de consciência, ou sangramento orofaríngeo maciço. Em todos esses cenários, o posicionamento e a NPA são as intervenções de primeira linha. A intubação orotraqueal convencional em campo é desaconselhada pelo CoTCCC para não-médicos por sua taxa de falha elevada sem laringoscópio e sem experiência supervisionada frequente. A cricotireoidotomia cirúrgica, quando executada corretamente nos 4 passos padronizados, tem taxa de sucesso documentada de 88-95% em operadores treinados — superior à intubação de emergência em cenários táticos por operadores não-anestesiologistas.",
+    "mnemonica": {
+      "acronimo": "P-M-N-C",
+      "descricao": "P = Posicionamento (PLS, chin-lift, jaw-thrust) | M = Manobras manuais (abertura de VA) | N = NPA (cânula nasofaríngea) | C = CRIC (cricotireoidotomia — último recurso)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Avaliação da Via Aérea e Indicação de NPA",
+        "descricao": "A avaliação de via aérea no TFC começa pela pergunta clássica de triagem: 'Você está bem?' Um paciente que responde com voz inteligível tem via aérea pérvia naquele momento — mas isso não garante permeabilidade futura se o nível de consciência está deteriorando. A avaliação sistematizada inclui: (1) NÍVEL DE CONSCIÊNCIA (escala AVDS — Alerta/Voz/Dor/Sem resposta): qualquer nível abaixo de Alerta (A) aumenta o risco de obstrução de VA. Paciente que responde apenas à dor ou sem resposta requer NPA. (2) RUÍDOS DE VA: estridor (som agudo — obstrução parcial por corpo estranho ou edema), ronco (som grave — obstrução por língua em inconsciente), gorgolejamento (secreções na VA superior). (3) ESFORÇO RESPIRATÓRIO: movimentos paradoxais de tórax, uso de musculatura acessória, cianose. (4) POSIÇÃO DE VA: extensão do pescoço (se não houver suspeita de lesão cervical) ou posição neutra. INDICAÇÕES de NPA: nível de consciência V, D ou S em escala AVDS; ronco ou estridor que não resolvem com posicionamento; proteção de VA em ferimento maxilofacial grave. CONTRAINDICAÇÕES relativas de NPA: suspeita de fratura de base do crânio com rinorreia de LCR (líquido cefalorraquidiano) — risco teórico de passagem intracraniana, embora raro. Em campo, com risco de morte iminente por obstrução de VA, a indicação frequentemente supera a contraindicação.",
+        "dica_instrutor": "Use escala AVDS em flashcards de cenário: apresente um cenário em 10 segundos e o aluno deve declarar o nível AVDS e indicar ou contraindicar NPA. Exercício de ruídos: grave áudio de estridor, ronco e gorgolejamento — o aluno identifica cada som e indica a intervenção correspondente.",
+        "erros_comuns": [
+          "Tentar inserir NPA em paciente alerta e orientado — pode causar reflexo de vômito e broncoaspiração",
+          "Não avaliar a VA simplesmente porque o paciente não está em PCR — VA comprometida gradualmente mata mais lentamente mas igualmente",
+          "Confundir Alerta com Voz na escala AVDS — paciente que responde a estímulo verbal não é o mesmo que paciente alerta e orientado espontaneamente"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Inserção de NPA — Técnica Passo a Passo",
+        "descricao": "A NPA (cânula nasofaríngea, nasopharyngeal airway) é o dispositivo de via aérea mais adequado para o ambiente tático — pode ser inserida em paciente semiconsciente sem causar reflexo de vômito intenso, não requer laringoscópio, e é tolerada durante transporte. A seleção de tamanho: adultos masculinos: 30-32 French (Fr); adultas femininas: 28-30 Fr. Regra alternativa de medida: distância do lóbulo da orelha à ponta do nariz ou do tragus ao ápice do nariz. Técnica de inserção em 5 etapas: (1) LUBRIFICAR: aplicar gel hidrossolúvel em toda a extensão da cânula, incluindo o chanfro distal. Nunca usar vaselina ou lubrificante lipídico — pode causar broncopneumonia lipídica. (2) SELECIONAR A NARINA: a narina direita é preferida (anatomia mais direta para a maioria dos pacientes), mas qualquer narina que esteja livre de obstrução é adequada. (3) POSICIONAR: com a mão não dominante, suavemente inclinar a cabeça do paciente e levantar a ponta do nariz com o polegar para melhor visualizar a narina. (4) INSERIR: introduzir a cânula PERPENDICULARMENTE ao plano do rosto — não angulada para cima em direção à fronte. O chanfro deve estar voltado para o septo nasal. Inserir com movimento rotacional suave e contínuo. Se encontrar resistência: não forçar — tentar a outra narina. (5) CONFIRMAR: respiração audível e/ou visível pela cânula. Elevação bilateral do tórax. Melhora do ruído de ronco ou estridor. O flange externo deve estar próximo (não dentro) da narina — não inserir demais.",
+        "dica_instrutor": "Treine inserção com olhos fechados e luvas de combate — simula condições noturnas. Use manequim com narina obstruída em um lado para forçar o aluno a tentar a outra narina. Frequentemente os alunos forçam a inserção ao encontrar resistência — corrija imediatamente: resistência = parar e tentar outra narina.",
+        "erros_comuns": [
+          "Inserir a NPA com angulação superior (para cima, em direção à fronte) — deve ser perpendicular ao rosto",
+          "Não lubrificar, causando epistaxe por laceração da mucosa nasal",
+          "Forçar a inserção ao encontrar resistência em vez de tentar outra narina",
+          "Não confirmar a permeabilidade após a inserção — cânula pode estar posicionada incorretamente",
+          "Inserir NPA muito profundamente além do flange, podendo atingir a laringe"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Posição Lateral de Segurança de Combate (PLS)",
+        "descricao": "A Posição Lateral de Segurança de Combate (PLS — também conhecida como posição de recuperação lateral) é a posição de manutenção para pacientes inconscientes com via aérea pérvia estabelecida (com ou sem NPA). Ela previne a principal causa de morte por via aérea em inconscientes: a broncoaspiração de vômito ou sangue. A PLS tática difere da posição de recuperação civil por ser adaptável a condições de combate — terreno irregular, presença de ferimentos, equipamento. Técnica padrão: (1) POSICIONAR: paciente em decúbito lateral (preferencialmente sobre o lado do ferimento principal, se ferimento de tronco — isso usa a gravidade para drenagem e reduz contaminação do pulmão contralateral). (2) JOELHO SUPERIOR DOBRADO: o joelho da perna de cima é fletido a 90° e a perna posicionada à frente, criando estabilidade contra o rolar anterior. (3) BRAÇO SUPERIOR: estendido à frente para evitar que o paciente role para frente. (4) CABEÇA: inclinada levemente para frente para que a boca aponte para o chão, permitindo drenagem de secreções e vômito por gravidade. (5) MONITORAMENTO: verificar respiração regularmente — frequência mínima a cada 5 minutos em TFC. Considerações especiais: suspeita de lesão cervical → suporte à cabeça com rolamento em bloco para PLS; ferimento torácico → preferir o lado do ferimento para baixo se possível; gravidez avançada → decúbito lateral esquerdo obrigatório.",
+        "dica_instrutor": "Demonstre a diferença de drenagem: deite o manequim em decúbito dorsal e despeje líquido de simulação na boca — ele fica retido. Repita em PLS — drena imediatamente. Esse experimento visual é extremamente impactante para demonstrar a importância da posição. Treine rollover rápido de decúbito dorsal para PLS com um aluno executando sozinho em manequim pesado.",
+        "erros_comuns": [
+          "Deixar o paciente inconsciente em decúbito dorsal com via aérea pérvia — risco de broncoaspiração",
+          "Não dobrar o joelho superior, permitindo que o paciente role de volta para decúbito dorsal",
+          "Posicionar a cabeça com boca para cima em vez de para baixo, impedindo drenagem por gravidade"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Cricotireoidotomia Cirúrgica de Emergência — 4 Passos",
+        "descricao": "A cricotireoidotomia cirúrgica (CRIC) é o procedimento de via aérea de último recurso em campo — executada quando todos os outros métodos falharam ou são impossíveis ('can't intubate, can't oxygenate'). Em campo tático, as indicações incluem: trauma maxilofacial maciço com via aérea irrecuperável, queimadura com estridor e edema orofaríngeo progressivo, corpo estranho irremovível na VA, e falha de NPA e posicionamento com deterioração de oxigenação. A técnica em 4 passos rápidos (Rapid Cricothyrotomy ou 'SALV' — Stabilize, Airway, Large, Ventilate): PASSO 1 — PALPAR E ESTABILIZAR: com a mão não dominante, palpar a laringe. Identificar a sequência craniocaudal: cartilagem tireóidea (pomo de adão, proeminência mais superior) → membrana cricotireóidea (depressão logo abaixo) → cartilagem cricoide (anel inferior). A membrana cricotireóidea é o sítio de incisão — é relativamente avascular, superficial e de acesso fácil. Estabilizar a laringe com o polegar e dedo médio da mão não dominante (técnica da 'mão de laringe'). PASSO 2 — INCIDIR: com bisturi na mão dominante, realizar incisão horizontal de 1-1.5cm diretamente sobre a membrana cricotireóidea, em profundidade progressiva até sentir a entrada da luz (saída de ar, som ou sangue). A incisão é paralela às dobras vocais — horizontal, não vertical. PASSO 3 — DILATAR: inserir pinça hemostática de Kelly na incisão, com as pontas fechadas, e abrir lateralmente para dilatar a abertura. Alternativamente, inserir o dedo indicador para dilatar e manter a abertura enquanto o tubo é introduzido. PASSO 4 — INSERIR E VENTILAR: inserir tubo de CRIC dedicado (6.0mm) ou ETT 6.0 com balonete pela abertura dilatada. Direcionar distalmente (caudalmente). Insuflar o balonete com 5-10ml de ar. Conectar à BVM e ventilar. Confirmar: elevação bilateral do tórax + ausência de sons de insuflação gástrica. TEMPO TOTAL: profissional treinado executa em 30-60 segundos.",
+        "dica_instrutor": "Treine CRIC em manequim de laringe realístico (material de silicone com cartilagens palpáveis) antes de avançar para manequim completo. A palpação da membrana cricotireóidea é a habilidade mais crítica e mais difícil — dedique 15 minutos exclusivamente a palpação antes de qualquer incisão. Exercício de progressão: (1) palpar em manequim, (2) palpar em manequim de olhos fechados, (3) palpar em manequim com luvas grossas, (4) incisão completa. Use lanterna com luz difusa para simular campo noturno.",
+        "erros_comuns": [
+          "Não palpar a membrana antes de incidir — incisão em posição errada (acima ou abaixo da membrana) é a falha mais comum",
+          "Incisão muito curta (menos de 1cm) que não permite dilatação e passagem do tubo",
+          "Não insuflar o balonete antes de ventilar — sem balonete, ventilação foge ao redor do tubo",
+          "Confirmar apenas pela elevação do tórax sem auscultar — em campo, som de insuflação gástrica é o critério de falha mais confiável"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Hierarquia de VA tática: Posicionamento (PLS, jaw-thrust) → NPA → CRIC. A intubação orotraqueal convencional NÃO está na hierarquia tática padrão para não-médicos.",
+      "NPA é o dispositivo de VA mais valioso em campo: sem laringoscópio, tolerada em semiconscientes, aplicável com luva grossa e iluminação mínima. Tamanho adulto: 28-32 French.",
+      "Inserção de NPA PERPENDICULAR ao rosto — não angulada para cima. Chanfro voltado para o septo. Se resistência: outra narina. Nunca forçar.",
+      "Membrana cricotireóidea: entre cartilagem tireóidea (pomo de adão) e cartilagem cricoide. É o sítio de CRIC — relativamente avascular, superficial, acessível.",
+      "CRIC é procedimento de ÚLTIMO RECURSO mas ESSENCIAL quando indicado. Operador que hesita mata o paciente. Treine até automatismo reflexo — 'can't intubate, can't oxygenate = CRIC now'."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NPA FORÇADA em narina com resistência pode causar epistaxe grave, dissecção da mucosa ou fratura de corneto nasal. Se encontrar resistência, PARE e tente a outra narina. Nunca aplicar força axial excessiva durante a inserção."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "CRIC é procedimento de último recurso mas NÃO é opcional quando indicado. A hesitação em executar CRIC por medo do procedimento resulta em morte do paciente por hipóxia. O treinamento deve levar o operador ao ponto de reflexo automático: todos os outros métodos falharam = CRIC imediato."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Suspeita de fratura de base de crânio com rinorreia de LCR é contraindicação RELATIVA à NPA — não absoluta. Em campo, com risco imediato de morte por obstrução de VA, a NPA deve ser considerada. A passagem intracraniana de NPA, embora descrita na literatura, é extremamente rara e requer fratura muito específica. O risco de morte por obstrução supera amplamente o risco teórico de inserção."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O CoTCCC 2023 mantém a recomendação de NPA como intervenção primária de VA em campo tático e não recomenda intubação orotraqueal de rotina para operadores não-médicos em ambiente pré-hospitalar tático. A CRIC é o procedimento cirúrgico de VA aprovado para todos os níveis do TCCC quando há falha de VA."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Seleciona NPA de tamanho correto, lubrifica adequadamente e insere perpendicularmente ao plano do rosto com confirmação de permeabilidade em menos de 60 segundos",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Posiciona paciente inconsciente em PLS correta com os 4 elementos: decúbito lateral, joelho superior dobrado, braço anterior, cabeça drenante",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Palpa e identifica corretamente a membrana cricotireóidea em manequim com olhos fechados",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Executa CRIC completa (4 passos) em manequim em menos de 90 segundos com confirmação de posicionamento",
+        "peso": "30%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente inconsciente por trauma cranioencefálico apresenta ronco grave após wound packing concluído. Qual é a primeira intervenção de via aérea a ser tentada?",
+        "alternativas": [
+          "Cricotireoidotomia cirúrgica imediata — ronco indica obstrução completa",
+          "Intubação orotraqueal com laringoscópio — padrão-ouro mesmo em campo",
+          "Posicionamento lateral (PLS ou jaw-thrust) e inserção de NPA 30-32Fr após lubrificação",
+          "Ventilação com BVM até chegada de suporte avançado"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Ronco indica obstrução parcial de VA pela língua — responsivo a posicionamento e NPA. A hierarquia tática é: posicionamento → NPA → CRIC. A NPA é o primeiro dispositivo de via aérea a ser tentado em inconsciência com respiração espontânea. CRIC é ÚLTIMO recurso quando todos os outros falharam. Intubação orotraqueal sem laringoscópio e condições adequadas tem alta taxa de falha em campo."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a inserção de NPA 30Fr na narina direita, o socorrista encontra resistência firme após inserir 2cm. Qual é a conduta correta?",
+        "alternativas": [
+          "Aumentar a força de inserção — a mucosa nasal se acomoda com pressão progressiva",
+          "Parar, retirar a NPA, lubrificar novamente se necessário e tentar a narina esquerda",
+          "Reduzir o tamanho para 28Fr e tentar novamente na mesma narina com mais força",
+          "Considerar que a NPA é contraindicada neste paciente e ir diretamente para CRIC"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Resistência durante a inserção de NPA indica obstrução anatômica na narina tentada (corneto desviado, pólipo, edema). A conduta correta é parar a inserção, retirar sem força, e tentar a outra narina. NUNCA aplicar força axial excessiva — risco de epistaxe, fratura de corneto ou falsa via. Reduzir o tamanho pode ser necessário após falha bilateral, mas a troca de narina é o primeiro passo."
+      },
+      {
+        "id": 3,
+        "pergunta": "Em qual ponto anatômico exato é realizada a incisão da cricotireoidotomia, e como o socorrista o localiza em campo?",
+        "alternativas": [
+          "Na cartilagem tireóidea (pomo de adão) — estrutura mais proeminente e facilmente palpável",
+          "Na membrana cricotireóidea — depressão entre a cartilagem tireóidea (pomo de adão, mais superior) e a cartilagem cricoide (anel inferior)",
+          "Na cartilagem cricoide, 1cm abaixo da membrana cricotireóidea",
+          "No segundo anel traqueal, 2cm abaixo da cartilagem cricoide"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A membrana cricotireóidea é o sítio correto da CRIC. É localizada palpando craniocaudalmente: cartilagem tireóidea (pomo de adão) → depressão (= membrana cricotireóidea) → cartilagem cricoide (anel). A membrana é escolhida por ser relativamente avascular, superficial e de menor risco de lesão de estruturas nobres comparada à traqueia."
+      },
+      {
+        "id": 4,
+        "pergunta": "Após inserir o tubo de CRIC e insuflar o balonete, o socorrista ventila com BVM e observa que apenas o hemitórax direito se eleva. Qual é a causa mais provável e a conduta?",
+        "alternativas": [
+          "Pneumotórax hipertensivo esquerdo — descomprimir com agulha no lado esquerdo",
+          "Intubação seletiva do brônquio principal direito — retrair o tubo 1-2cm e reconfirmar elevação bilateral",
+          "Fratura de costelas do lado esquerdo impedindo expansão — bandagem torácica compressiva",
+          "A elevação unilateral é aceitável em campo — qualquer ventilação é melhor que nenhuma"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Elevação unilateral do tórax após CRIC indica que o tubo foi inserido distalmente demais, entrando no brônquio principal direito (mais vertical e maior que o esquerdo). A solução é retrair o tubo 1-2cm, reinsuflar o balonete e reconfirmar ventilação bilateral. Elevação unilateral nunca é aceitável pois indica que um pulmão não está sendo ventilado."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Schauer SG, April MD, Simon EM et al.",
+      "titulo": "Prehospital airway management in the combat setting: A prospective multicenter study. Military Medicine",
+      "ano": 2019
+    },
+    {
+      "org": "Joint Trauma System — Defense Center of Excellence for Trauma",
+      "titulo": "Clinical Practice Guideline: Airway Management of Traumatic Injuries",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M03-A03",
+  "aula_anterior": "NT-TAT-001-M03-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

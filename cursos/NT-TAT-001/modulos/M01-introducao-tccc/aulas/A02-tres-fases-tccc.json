@@ -1,0 +1,233 @@
+{
+  "id": "NT-TAT-001-M01-A02",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M01",
+  "sequencia": 2,
+  "titulo": "As Três Fases do TCCC — CUF, TFC e TACEVAC",
+  "subtitulo": "A estrutura trifásica que determina o que você pode e deve fazer em cada momento tático",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Descrever com precisão as características, limitações táticas e prioridades médicas de cada uma das três fases do TCCC: Care Under Fire (CUF), Tactical Field Care (TFC) e TACEVAC",
+    "Identificar os sinais táticos e clínicos que indicam a transição de uma fase para a seguinte",
+    "Tomar decisões tático-médicas corretas baseadas na fase atual, adaptando as prioridades de tratamento ao nível de ameaça presente",
+    "Justificar por que a execução de procedimentos de TFC durante CUF representa um erro tático potencialmente letal para o socorrista e para a missão",
+    "Comunicar o status da vítima e as intervenções realizadas durante a transição entre fases e entrega para o próximo nível de cuidado"
+  ],
+  "materiais": [
+    "Fluxograma plastificado: Três Fases do TCCC com sinais de transição",
+    "Quadro comparativo: CUF vs TFC vs TACEVAC — Ações permitidas e proibidas",
+    "Cartão de bolso: Decisão tática em 3 fases",
+    "Vídeo didático: Simulação de transição CUF → TFC em cenário urbano (15min)",
+    "Formulário MIST para comunicação durante TACEVAC"
+  ],
+  "conteudo": {
+    "introducao": "A genialidade do TCCC reside não apenas em QUAIS procedimentos realizar, mas em QUANDO realizá-los. O modelo trifásico — Care Under Fire, Tactical Field Care e TACEVAC — reconhece que o campo de batalha não é um ambiente estático e que as prioridades médicas devem ser dinamicamente ajustadas ao nível de ameaça tática presente. Um socorrista que tenta executar procedimentos de TFC enquanto ainda está sob fogo ativo não está sendo mais cuidadoso — está sendo mais perigoso. Está colocando a si mesmo, à vítima e aos demais membros da equipe em risco desnecessário. Compreender profundamente cada fase — seus limites, suas permissões e seus gatilhos de transição — é o alicerce sobre o qual toda a prática TCCC é construída.",
+    "contexto_clinico": "O modelo trifásico emerge da observação de que o ferimento em combate raramente ocorre em condições ideais. Na maioria dos cenários táticos, o socorrista também está sob ameaça, tem recursos limitados e deve balancear simultâneamente a ameaça tática (quem atira em mim?) com a ameaça clínica (quanto tempo minha vítima tem?). A fase define qual dessas ameaças domina a tomada de decisão no momento. Em CUF, a ameaça tática é primária e absoluta. Em TFC, as ameaças são balanceadas. Em TACEVAC, a ameaça clínica começa a dominar novamente. O erro mais comum e fatal observado em análises de incidentes é a execução prematura de procedimentos complexos antes que a ameaça tática seja suficientemente controlada — resultando na morte do socorrista, que inevitavelmente piora o desfecho da vítima original.",
+    "mnemonica": {
+      "acronimo": "CUF → TFC → TACEVAC",
+      "descricao": "A progressão das três fases representa um continuum de controle crescente sobre a ameaça e complexidade crescente do cuidado: CUF (máxima ameaça, mínimo cuidado: APENAS torniquete), TFC (ameaça controlada, cuidado completo: MARCH inteiro), TACEVAC (ameaça mínima, cuidado em movimento: TFC + preparação para entrega). Memorize como 'Contém → Trata → Transporta' — cada fase tem um verbo dominante que captura sua essência tática."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Care Under Fire (CUF) — As três únicas prioridades sob fogo ativo",
+        "descricao": "A Care Under Fire é a fase mais crítica e, paradoxalmente, a mais simples do TCCC. Criticamente simples porque a ameaça tática é máxima e o espaço cognitivo para decisões médicas complexas é mínimo. A definição operacional de CUF é: qualquer situação em que você ou sua vítima estão expostos a fogo de armas de fogo ativas, projéteis, fragmentos ou qualquer ameaça balística direta e imediata. Nessa fase, existem APENAS TRÊS ações autorizadas, em ordem de prioridade absoluta: PRIMEIRA PRIORIDADE — Suprimir o fogo inimigo. O socorrista deve engajar ou apoiar o engajamento do inimigo. Um socorrista morto não salva ninguém. Isso não é falta de compaixão — é máxima eficiência médica. SEGUNDA PRIORIDADE — Mover a vítima para cobertura e defilamento. A cobertura protege de projéteis (paredes de concreto, aço, terra compactada). O defilamento protege de observação (vegetação, veículos, cantos). A distinção importa: defilar atrás de uma porta de madeira não fornece cobertura real contra fogo de armas. TERCEIRA PRIORIDADE — Controle de hemorragia maciça de extremidade com torniquete. Esta é a ÚNICA intervenção médica autorizada em CUF. Aplicação rápida, sem refinamento, sem verificação de pulso distal, sem horário — o horário vem depois, em TFC. O objetivo é 'plugar o buraco' e mover. TUDO O MAIS É PROIBIDO EM CUF: sem avaliação de via aérea, sem ausculta, sem acesso venoso, sem packing de ferida, sem avaliação neurológica. Essas ações requerem mãos livres por mais de 15 segundos — tempo suficiente para ser atingido.",
+        "dica_instrutor": "Simule uma situação de CUF com estressores reais: sons de tiros (áudio), tempo limitado (30 segundos), iluminação reduzida. Peça ao aluno para aplicar um torniquete em um simulador de braço amputado enquanto está 'sob fogo' (instrutor atirando com pistola de airsoft em proteção). A adrenalina do exercício reforça neurologicamente a simplificação de CUF. Após o exercício, discuta: 'O que você sentiu vontade de fazer que NÃO deveria ter feito em CUF?' Respostas típicas incluem checar respiração, virar a vítima, etc.",
+        "erros_comuns": [
+          "Tentar realizar MARCH completo em CUF — erro potencialmente letal",
+          "Negligenciar a supressão de fogo por considerar que 'não é tarefa médica' — em CUF, todos são combatentes primeiro",
+          "Aplicar torniquete com refinamento de TFC (5-7cm acima, verificar pulso) quando em CUF deve ser rápido e na raiz se necessário",
+          "Confundir cobertura (proteção balística) com defilamento (proteção visual) — são diferentes e ambos importam",
+          "Declarar fim de CUF prematuramente por pausas no fogo — fogo cessado temporariamente não é o mesmo que ameaça eliminada"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Tactical Field Care (TFC) — MARCH completo com fogo controlado",
+        "descricao": "A Tactical Field Care representa a fase central do TCCC — onde a maior parte do tratamento efetivo acontece. TFC inicia quando a ameaça tática foi suficientemente controlada para permitir que o socorrista dedique atenção substancial ao paciente sem risco imediato de engajamento. Isso não significa ausência total de ameaça — significa que a ameaça foi reduzida a um nível que permite procedimentos médicos multi-minutos. A TFC tipicamente ocorre em: posição de cobertura sólida, zona de segregação de baixo risco, veículo estacionado em abrigo, ou qualquer ambiente onde fogo ativo não seja iminente. O TEMPO DISPONÍVEL em TFC é variável mas geralmente de 15 a 60 minutos, dependendo da situação tática e logística de evacuação. Em TFC, o protocolo MARCH completo é executado: M — Massive Hemorrhage (revisar/converter torniquetes de CUF, wound packing, bandagem compressiva, hemostáticos, junctional tourniquets); A — Airway (NPA, posicionamento, CRIC se necessário); R — Respiration (descompressão torácica, selante de tórax); C — Circulation (acesso IV/IO, hipotensão permissiva, TXA, fluidos); H — Hypothermia/Head Injury (envoltura térmica, proteção do ambiente, avaliação neurológica). Em TFC, o socorrista também documenta os horários das intervenções, avalia o mecanismo de lesão completo, e prepara o relatório MIST para a equipe de evacuação. A TFC é onde a maioria das vidas são salvas — se a CUF foi executada corretamente, a TFC tem tempo e espaço para fazer seu trabalho.",
+        "dica_instrutor": "Use um manequim de trauma de alta fidelidade com ferimentos múltiplos programados: hemorragia de extremidade, ferida torácica, inconsciente com roncos. Cronometre o aluno executando MARCH completo em TFC. O objetivo é completar M, A e R em menos de 10 minutos, com C e H nos próximos 15 minutos. Depois, discuta: 'Que diferença faz ter 20 minutos versus 5 minutos para tratar?' Conecte ao conceito de que CUF preparou o cenário para que TFC possa trabalhar.",
+        "erros_comuns": [
+          "Pular etapas do MARCH por considerar que 'parece bem' — cada letra tem que ser ativamente avaliada",
+          "Não revisar o torniquete de CUF — torniquetes aplicados rapidamente em CUF frequentemente precisam ser reposicionados em TFC",
+          "Esquecer de documentar horários das intervenções — informação crítica para o próximo nível de cuidado",
+          "Iniciar TFC sem confirmar que o ambiente é seguro o suficiente — transição prematura de CUF para TFC é tão perigosa quanto tardia"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "TACEVAC — Continuidade do cuidado em movimento",
+        "descricao": "A TACEVAC (Tactical Evacuation Care) é a fase do TCCC que ocorre durante o transporte da vítima para o próximo nível de cuidado, seja em helicóptero, veículo terrestre, embarcação ou qualquer plataforma de evacuação. A característica definidora da TACEVAC não é o veículo — é o MOVIMENTO e a TRANSIÇÃO de custódia do paciente. Os princípios de TFC continuam em vigor durante a TACEVAC, mas com desafios específicos: movimento constante, ruído intenso (especialmente em helicóptero), espaço confinado, e preparação para entrega ao próximo nível. Em TACEVAC, o socorrista deve: continuar monitoramento e reavaliação contínua do paciente, manter aquecimento e prevenir deterioração do estado, preparar e transmitir o relatório MIST (Mechanism of injury, Injuries found, Signs/vitals, Treatment given) para o time receptor, e estar preparado para intervir se ocorrer deterioração súbita. O relatório MIST estruturado é a responsabilidade mais crítica da TACEVAC: M — Mecanismo de lesão (projétil de arma de fogo, explosão, ferimento por faca, queda), I — Lesões identificadas (amputação transtibial esquerda, ferida torácica penetrante direita), S — Sinais vitais (FC 120bpm, FR 22rpm, TAS 90mmHg, SatO2 94%), T — Tratamento realizado (torniquete aplicado às 14h23, TXA 1g IV às 14h35, selante de tórax HyFin aplicado). Em plataformas aéreas, a TACEVAC também inclui considerações sobre altitude (pneumotórax piora com altitude, torniquetes podem afrouxar com mudança de pressão), ruído (impossibilidade de ausculta — usar visualização e palpação), e comunicação com o piloto sobre deterioração do paciente.",
+        "dica_instrutor": "Realize o exercício de TACEVAC em um veículo real ou simulado em movimento (podem usar banco de carro com instrutor no banco traseiro). O aluno deve: manter via aérea aberta com o veículo em movimento, redigir o relatório MIST em 60 segundos, e comunicar verbalmente o MIST em ambiente com ruído. Aumente o nível de dificuldade adicionando deterioração súbita durante o transporte (instrua o manequim eletrônico a piorar SpO2).",
+        "erros_comuns": [
+          "Negligenciar o relatório MIST por priorizar o tratamento — ambos são obrigatórios em TACEVAC",
+          "Parar de monitorar o paciente após estabilização inicial — deterioração tardia é comum em trauma",
+          "Não comunicar alterações ao piloto/motorista que podem requerer parada de emergência ou mudança de rota",
+          "Esquecer que altitude afeta pneumotórax — em TACEVAC aérea, monitorar sinais respiratórios com ainda mais atenção"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Transição entre fases — Reconhecendo os gatilhos e executando a mudança",
+        "descricao": "A transição entre as fases do TCCC não é automática nem passiva — requer reconhecimento ativo de gatilhos táticos e médicos, e uma decisão deliberada do líder tático ou do socorrista sênior. A TRANSIÇÃO CUF → TFC ocorre quando a ameaça tática foi suficientemente suprimida ou eliminada. Os gatilhos incluem: cessação confirmada do fogo inimigo por período sustentado (>2 minutos), eliminação ou neutralização da ameaça, movimentação para posição de cobertura sólida com campos de visão controlados, ou ordem explícita do líder tático declarando 'zona segura' ou 'inimigo neutralizado'. IMPORTANTE: o líder tático, não o socorrista, é quem declara a transição de CUF para TFC. O socorrista que unilateralmente decide iniciar TFC por compaixão com a vítima pode comprometer a segurança de toda a equipe. A TRANSIÇÃO TFC → TACEVAC ocorre com a chegada da plataforma de evacuação e o início do transporte. Nesse momento, toda a documentação deve estar completa, o MIST deve estar pronto para transmissão, e o paciente deve estar estabilizado ao máximo possível para o transporte. A TRANSIÇÃO INVERSA (deterioração): se durante TFC a ameaça tática reiniciar, a equipe deve estar preparada para retornar imediatamente a protocolos de CUF — isso significa retomar supressão de fogo e suspender procedimentos médicos em curso. A capacidade de fazer essa transição rápida é o que distingue o socorrista tático de um paramédico civil operando em ambiente seguro.",
+        "dica_instrutor": "Crie um cenário com transições forçadas: começa em TFC, simule reinício de fogo inimigo (áudio), exija que o aluno abandone o procedimento em curso e retorne a CUF. Avalie: o aluno protegeu a si mesmo antes de proteger a vítima? O aluno comunicou a transição para os demais membros da equipe? Esses micro-decisões revelam muito sobre o nível de integração do conceito.",
+        "erros_comuns": [
+          "O socorrista declarando transição de CUF para TFC sem autoridade tática para isso",
+          "Considerar 'fogo cessado' como equivalente a 'ameaça eliminada' — são estados diferentes",
+          "Não comunicar a transição de fase para os demais membros da equipe",
+          "Ser incapaz de retornar a CUF quando a situação tática reinicia durante TFC"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Tomada de decisão tático-médica integrada — O modelo mental das três fases",
+        "descricao": "A integração das três fases em um modelo mental executável é o objetivo final desta aula. O socorrista tático deve desenvolver um mapa cognitivo que permita resposta automática baseada na avaliação instantânea da situação. O modelo mental funciona como uma árvore de decisão que deve ser executada em menos de 3 segundos: PERGUNTA 1 — 'Estou ou minha vítima está sob fogo ativo, explosões ou ameaça balística imediata?' SE SIM → CUF imediatamente: suprimir fogo, mover para cobertura, torniquete e nada mais. SE NÃO → avançar para pergunta 2. PERGUNTA 2 — 'O ambiente é suficientemente controlado para procedimentos de múltiplos minutos com ambas as mãos livres?' SE SIM → TFC: iniciar MARCH completo. SE NÃO → manter posição de segurança e aguardar declaração de zona segura. PERGUNTA 3 — 'A plataforma de evacuação está presente ou iminente?' SE SIM → iniciar preparação para TACEVAC: completar documentação, preparar MIST, maximizar estabilização. A tomada de decisão tático-médica também inclui a avaliação da curva de sobrevivência da vítima versus o risco para o socorrista. Em situações extremas (vítima com ferimentos incompatíveis com a vida versus risco máximo para o socorrista), a decisão correta pode ser aguardar condições mais seguras — uma das decisões mais difíceis e mais mal compreendidas no TCCC. O CoTCCC reconhece explicitamente que 'a prioridade de segurança do socorrista durante CUF não é abandono da vítima — é a condição para que haja um socorrista capaz de ajudar quando o ambiente permitir'.",
+        "dica_instrutor": "Conduza um exercício de tabletop com 5 cenários diferentes, pedindo que o aluno verbalize em voz alta o modelo mental das 3 perguntas antes de anunciar a fase e as ações correspondentes. Isso externalizA o processo de tomada de decisão e permite ao instrutor identificar falhas de raciocínio. Aumente a complexidade adicionando: vítima que piora, transições de fase, comunicações de rádio simultâneas, recursos limitados.",
+        "erros_comuns": [
+          "Tomar decisão de fase baseada em emoção (urgência de ajudar) em vez de avaliação tática objetiva",
+          "Não reatualizar a avaliação de fase conforme a situação tática evolui — a fase não é fixa durante um incidente",
+          "Confundir a decisão de fase com a competência técnica — conhecer os procedimentos não é suficiente sem o modelo de decisão",
+          "Ignorar comunicação com líderes táticos na tomada de decisão — é um processo integrado, não individual"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "CUF: APENAS três ações — suprimir fogo, mover para cobertura, torniquete em hemorragia de extremidade. NADA MAIS.",
+      "TFC: ambiente suficientemente controlado para MARCH completo; duração típica de 15-60 minutos; documentar tudo.",
+      "TACEVAC: TFC em movimento com adição de relatório MIST estruturado para o próximo nível de cuidado.",
+      "A TRANSIÇÃO entre fases é declarada pelo líder tático, não pelo socorrista — integração é obrigatória.",
+      "Executar procedimentos de TFC em CUF é um erro tático potencialmente letal — para o socorrista e para a missão.",
+      "A fase pode regredir: se a ameaça tática reiniciar durante TFC, retornar imediatamente a protocolos de CUF.",
+      "O modelo mental das 3 perguntas (fogo ativo? ambiente controlado? evacuação iminente?) deve ser automático e instantâneo."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA execute procedimentos de TFC (avaliação de via aérea, acesso venoso, packing de ferida, ausculta) enquanto estiver sob fogo ativo. Cada segundo com as mãos livres em CUF é um segundo de exposição fatal para você e para a missão."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Em CUF, se você for baleado enquanto trata a vítima, você se torna uma segunda vítima que sua equipe precisará tratar — dobrando a carga e potencialmente comprometendo toda a missão. Proteger-se em CUF é proteger a equipe."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A transição de CUF para TFC deve ser coordenada com o líder tático. Um socorrista que inicia TFC unilateralmente sem confirmação do ambiente pode criar exposição não controlada para si e para os demais membros da equipe."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Durante TACEVAC aérea, monitore ativamente sinais de deterioração de pneumotórax — a altitude reduz a pressão barométrica e pode transformar um pneumotórax simples em hipertensivo. Esteja preparado para nova descompressão torácica em voo."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O relatório MIST deve ser preparado durante a TFC, não improvisado na entrega — informações críticas como horário do torniquete e horário da TXA podem ser esquecidas sob estresse se não documentadas em tempo real."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Em cenário simulado de CUF, o aluno executa APENAS as três ações autorizadas (supressão de fogo, movimentação para cobertura, torniquete) sem tentar realizar procedimentos de TFC",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Após declaração de zona segura pelo instrutor-líder tático, o aluno executa transição para TFC e inicia MARCH completo na sequência correta dentro de 30 segundos",
+        "peso": "25%"
+      },
+      {
+        "criterio": "O aluno verbaliza o modelo mental das 3 perguntas de tomada de decisão para pelo menos 3 cenários táticos diferentes apresentados pelo instrutor",
+        "peso": "25%"
+      },
+      {
+        "criterio": "O aluno prepara e transmite relatório MIST completo e correto em menos de 60 segundos durante exercício de TACEVAC simulada",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante uma operação, seu parceiro é baleado na coxa e você ainda está sob fogo ativo inimigo. Qual é a SEQUÊNCIA CORRETA de ações em CUF?",
+        "alternativas": [
+          "Correr até o parceiro, verificar a ferida, aplicar torniquete e depois retornar ao combate",
+          "Gritar para o parceiro se autoaplicar o torniquete enquanto você suprime o fogo, mover ambos para cobertura quando possível",
+          "Suprimir fogo, buscar cobertura para você mesmo, depois cobrir o parceiro enquanto aplica o torniquete",
+          "Chamar evacuação imediatamente, suspender combate e focar no tratamento da vítima"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em CUF, a sequência correta prioriza: (1) supressão de fogo, (2) movimentação para cobertura, (3) controle de hemorragia. Se o parceiro está consciente e capaz, orientá-lo para autoaplicar o torniquete enquanto você mantém supressão de fogo é a abordagem correta — preserva sua capacidade de combate e ainda endereça o problema médico. Correr até a vítima sem supressão de fogo é expor-se fatalmente. Suspender combate para tratar em CUF comprometeria toda a equipe."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual das seguintes ações é PROIBIDA durante a fase Care Under Fire (CUF)?",
+        "alternativas": [
+          "Aplicar torniquete em hemorragia de extremidade com uma mão",
+          "Mover a vítima para posição de cobertura e defilamento",
+          "Inserir NPA em vítima inconsciente com obstrução de via aérea",
+          "Orientar verbalmente a vítima a autoaplicar o torniquete"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A inserção de NPA requer mãos livres, posicionamento da cabeça, verificação de tamanho e lubrificação — procedimento de TFC que é proibido em CUF. Aplicar torniquete com uma mão, mover a vítima e orientação verbal são ações compatíveis com CUF. A regra geral: qualquer procedimento que exija mais de 15 segundos com ambas as mãos livres é proibido em CUF."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está em TFC há 8 minutos, com o paciente estabilizado, quando fogo inimigo reinicia. Qual é a ação correta?",
+        "alternativas": [
+          "Completar o procedimento em curso (você já começou, parar agora seria perigoso para o paciente)",
+          "Continuar o tratamento mas usando cobertura melhor — TFC pode continuar com proteção adequada",
+          "Retornar imediatamente a protocolos de CUF: supressão de fogo, movimentação para cobertura, suspenção de todos os procedimentos em curso",
+          "Chamar reforços pelo rádio antes de tomar qualquer decisão de mudança de fase"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A fase pode regredir: reinício de fogo ativo retorna imediatamente a CUF. O princípio é que a ameaça tática supera a ameaça clínica durante CUF. Completar um procedimento em curso aumenta a exposição do socorrista. A transição de volta a CUF deve ser imediata — abandonar procedimentos em curso é aceitável quando a vida do socorrista está em risco imediato."
+      },
+      {
+        "id": 4,
+        "pergunta": "Durante TACEVAC aérea em helicóptero, você identifica que o paciente com ferida torácica está com SpO2 caindo de 95% para 88% após 10 minutos de voo. Qual é a primeira ação a considerar?",
+        "alternativas": [
+          "Administrar morfina IV para reduzir a dor e facilitar a respiração",
+          "Realizar nova descompressão torácica com agulha 14G — a altitude pode ter transformado pneumotórax simples em hipertensivo",
+          "Aumentar o fluxo de oxigênio suplementar para máscara não reinalante",
+          "Solicitar ao piloto retorno imediato à base sem intervir clinicamente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em TACEVAC aérea, queda de SpO2 em paciente com ferida torácica deve levantar suspeita de pneumotórax hipertensivo induzido por altitude. A redução de pressão barométrica em altitude pode transformar pneumotórax simples em hipertensivo. A descompressão com agulha 14G no 2° EIC-LMC (ou LAA per CoTCCC 2023) é a intervenção prioritária. Morfina pode deprimir a respiração. Oxigênio suplementar é adjunto, não solução. Retornar à base sem intervir pode resultar em morte durante o voo."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Butler FK Jr",
+      "titulo": "Tactical Combat Casualty Care: Combining Good Medicine with Good Tactics — Journal of Trauma 73(2 Suppl)",
+      "ano": 2012
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, Military Edition, 10th Edition — Capítulo 3: Fases do TCCC",
+      "ano": 2023
+    },
+    {
+      "org": "C-TECC",
+      "titulo": "Guidelines for Tactical Emergency Casualty Care — Response Phase Definitions",
+      "ano": 2023
+    },
+    {
+      "org": "Eastridge BJ et al.",
+      "titulo": "Death on the Battlefield (2001–2011): Implications for the Future of Combat Casualty Care — Journal of Trauma 73(6 Suppl)",
+      "ano": 2012
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M01-A03",
+  "aula_anterior": "NT-TAT-001-M01-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "NT-TAT-001",
+  "titulo": "TCCC — Tactical Combat Casualty Care",
+  "subtitulo": "O padrão de ouro do atendimento pré-hospitalar em combate",
+  "nivel": "avancado",
+  "codigo": "NT-TAT-001",
+  "versao": "2.1",
+  "status": "publicado",
+  "ultima_revisao": "2026-05-24",
+  "duracao_horas": 40,
+  "carga_teorica_horas": 16,
+  "carga_pratica_horas": 24,
+  "publico_alvo": "Militares, operadores de forças especiais, médicos de combate, paramédicos táticos",
+  "descricao_longa": "Curso completo de TCCC alinhado ao CoTCCC Guidelines 2023. Abrange as três fases do TCCC (Care Under Fire, Tactical Field Care, TACEVAC), protocolo MARCH, controle de hemorragia juncional, manejo avançado de vias aéreas, descompressão torácica, acesso intraósseo e TXA.",
+  "pre_requisitos": ["NT-ESC-001", "NT-ESC-003"],
+  "objetivos_gerais": [
+    "Aplicar o protocolo TCCC nas três fases: CUF, TFC e TACEVAC",
+    "Executar controle de hemorragia massiva com torniquete e packing hemostático",
+    "Manejar hemorragia juncional com JETT e SAM Junctional",
+    "Estabelecer via aérea com NPA e CRIC de emergência",
+    "Realizar descompressão torácica com agulha e aplicar selante de tórax",
+    "Estabelecer acesso intravenoso e intraósseo para reposição",
+    "Administrar TXA (ácido tranexâmico) nas indicações corretas",
+    "Elaborar relatório MIST e preparar vítima para evacuação",
+    "Realizar triagem em múltiplas vítimas conforme protocolo TCCC"
+  ],
+  "certificado": {
+    "nome": "TCCC Combat Lifesaver — CoTCCC Aligned",
+    "validade_anos": 3,
+    "carga_horaria": 40,
+    "norma_referencia": "CoTCCC Guidelines 2023 + PHTLS 10th Edition"
+  },
+  "diretrizes": [
+    { "org": "CoTCCC", "diretriz": "Tactical Combat Casualty Care Guidelines", "versao": "2023", "modulos_afetados": ["M01","M02","M03","M04","M05"] },
+    { "org": "NAEMT / PHTLS", "diretriz": "Prehospital Trauma Life Support 10th Ed", "modulos_afetados": ["M03","M04"] },
+    { "org": "DMS — JTTS", "diretriz": "Joint Trauma System Clinical Practice Guidelines", "versao": "2023", "modulos_afetados": ["M03","M04"] }
+  ],
+  "modulos": [
+    {
+      "id": "NT-TAT-001-M01",
+      "sequencia": 1,
+      "titulo": "Introdução ao TCCC e Filosofia de Emprego",
+      "duracao_horas": 4,
+      "aulas": [
+        { "id": "NT-TAT-001-M01-A01", "sequencia": 1, "titulo": "História do TCCC — Do Campo de Batalha ao Padrão Ouro", "path": "modulos/M01-introducao-tccc/aulas/A01-historia-tccc.json" },
+        { "id": "NT-TAT-001-M01-A02", "sequencia": 2, "titulo": "As Três Fases do TCCC — CUF, TFC e TACEVAC", "path": "modulos/M01-introducao-tccc/aulas/A02-tres-fases-tccc.json" },
+        { "id": "NT-TAT-001-M01-A03", "sequencia": 3, "titulo": "Protocolo MARCH — Visão Geral e Prioridades", "path": "modulos/M01-introducao-tccc/aulas/A03-march-visao-geral.json" }
+      ]
+    },
+    {
+      "id": "NT-TAT-001-M02",
+      "sequencia": 2,
+      "titulo": "Care Under Fire (CUF) — Sob Fogo Inimigo",
+      "duracao_horas": 6,
+      "aulas": [
+        { "id": "NT-TAT-001-M02-A01", "sequencia": 4, "titulo": "Princípios da Care Under Fire — Decisões Táticas e Médicas", "path": "modulos/M02-care-under-fire/aulas/A01-principios-cuf.json" },
+        { "id": "NT-TAT-001-M02-A02", "sequencia": 5, "titulo": "Torniquete em CUF — Aplicação Rápida Unilateral", "path": "modulos/M02-care-under-fire/aulas/A02-torniquete-cuf.json" },
+        { "id": "NT-TAT-001-M02-A03", "sequencia": 6, "titulo": "Autoaplicação de Torniquete e Cobertura Imediata", "path": "modulos/M02-care-under-fire/aulas/A03-auto-torniquete.json" }
+      ]
+    },
+    {
+      "id": "NT-TAT-001-M03",
+      "sequencia": 3,
+      "titulo": "Tactical Field Care — Protocolo MARCH Completo",
+      "duracao_horas": 16,
+      "aulas": [
+        { "id": "NT-TAT-001-M03-A01", "sequencia": 7, "titulo": "M — Massive Hemorrhage: Torniquetes, Packing e Junctional", "path": "modulos/M03-tactical-field-care/aulas/A01-m-hemorragia-massiva.json" },
+        { "id": "NT-TAT-001-M03-A02", "sequencia": 8, "titulo": "A — Airway: NPA, Posicionamento e CRIC de Emergência", "path": "modulos/M03-tactical-field-care/aulas/A02-a-via-aerea.json" },
+        { "id": "NT-TAT-001-M03-A03", "sequencia": 9, "titulo": "R — Respiration: Pneumotórax, Descompressão e Selante", "path": "modulos/M03-tactical-field-care/aulas/A03-r-respiracao.json" },
+        { "id": "NT-TAT-001-M03-A04", "sequencia": 10, "titulo": "C — Circulation: Acesso IV/IO, Hipotensão Permissiva e TXA", "path": "modulos/M03-tactical-field-care/aulas/A04-c-circulacao.json" },
+        { "id": "NT-TAT-001-M03-A05", "sequencia": 11, "titulo": "H — Hypothermia/Head: Prevenção de Hipotermia e TCE Tático", "path": "modulos/M03-tactical-field-care/aulas/A05-h-hipotermia-tce.json" }
+      ]
+    },
+    {
+      "id": "NT-TAT-001-M04",
+      "sequencia": 4,
+      "titulo": "TACEVAC — Evacuação Tática",
+      "duracao_horas": 8,
+      "aulas": [
+        { "id": "NT-TAT-001-M04-A01", "sequencia": 12, "titulo": "Relatório MIST — Comunicação para Evacuação", "path": "modulos/M04-tacevac/aulas/A01-relatorio-mist.json" },
+        { "id": "NT-TAT-001-M04-A02", "sequencia": 13, "titulo": "Triagem TCCC em Múltiplas Vítimas", "path": "modulos/M04-tacevac/aulas/A02-triagem-tccc.json" },
+        { "id": "NT-TAT-001-M04-A03", "sequencia": 14, "titulo": "Preparação do Paciente para Evacuação", "path": "modulos/M04-tacevac/aulas/A03-preparacao-evacuacao.json" },
+        { "id": "NT-TAT-001-M04-A04", "sequencia": 15, "titulo": "Documentação TCCC — Cartão de Tratamento (DD Form 1380)", "path": "modulos/M04-tacevac/aulas/A04-documentacao-tccc.json" }
+      ]
+    },
+    {
+      "id": "NT-TAT-001-M05",
+      "sequencia": 5,
+      "titulo": "Feridas Especiais e Cenários Táticos",
+      "duracao_horas": 6,
+      "aulas": [
+        { "id": "NT-TAT-001-M05-A01", "sequencia": 16, "titulo": "Feridas Penetrantes no Abdome e Tórax", "path": "modulos/M05-feridas-especiais/aulas/A01-feridas-penetrantes.json" },
+        { "id": "NT-TAT-001-M05-A02", "sequencia": 17, "titulo": "Trauma Ocular em Combate", "path": "modulos/M05-feridas-especiais/aulas/A02-trauma-ocular.json" },
+        { "id": "NT-TAT-001-M05-A03", "sequencia": 18, "titulo": "Queimaduras em Combate — Incêndio, Explosão e Agentes Químicos", "path": "modulos/M05-feridas-especiais/aulas/A03-queimaduras-combate.json" },
+        { "id": "NT-TAT-001-M05-A04", "sequencia": 19, "titulo": "Convulsões em Combate — Manejo Tático", "path": "modulos/M05-feridas-especiais/aulas/A04-convulsoes-combate.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "NT-TAT-002-M02-A02",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M02",
+  "sequencia": 5,
+  "titulo": "Autoaplicação de Torniquete e Bleeding Control Imediato na Hot Zone",
+  "subtitulo": "Self-aid, buddy-aid e o programa Stop The Bleed® integrado ao TECC",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Executar autoaplicação de torniquete CAT Gen7 em membro superior e inferior com eficácia comprovada",
+    "Executar autoaplicação de torniquete SOFTT-W em membro superior e inferior com eficácia comprovada",
+    "Realizar bleeding control imediato com pressão direta e packing básico como complemento ao torniquete",
+    "Aplicar considerações táticas de baixo perfil durante bleeding control em Hot Zone",
+    "Integrar os princípios do Stop The Bleed® no contexto do treinamento TECC para equipes policiais"
+  ],
+  "materiais": [
+    "CAT Gen7 (mínimo 2 por aluno)",
+    "SOFTT-W (mínimo 1 por aluno)",
+    "Marcador permanente resistente à água",
+    "Luvas de combate para prática com equipamento",
+    "Gaze dobrada (simulação de packing básico)",
+    "Manequim de treinamento com braço e perna instrumentados",
+    "Relógio ou cronômetro visível para prática"
+  ],
+  "conteudo": {
+    "introducao": "Sangramento massivo mata em minutos — e na Hot Zone, você pode ser quem sangra. A autoaplicação de torniquete é uma das habilidades mais difíceis de executar sob estresse porque requer coordenação motora fina em uma situação de máximo estresse fisiológico. Paradoxalmente, é também a que mais precisa ser automatizada — porque quando você precisar dela, sua cognição superior estará comprometida pelo estresse. Este módulo não é teórico: cada aluno aplica torniquete em si mesmo até que o procedimento seja automático, rápido e eficaz. Cem repetições antes que seja necessário em campo.",
+    "contexto_clinico": "Estatísticas de combate e incidentes táticos civis mostram que operadores feridos que conseguem aplicar torniquete em si mesmos antes de perder consciência têm taxa de sobrevida significativamente maior. O Projeto CoTCCC (Committee on TCCC) documentou que autoaplicação de torniquete foi fator determinante em dezenas de sobrevivências documentadas no Iraque e Afeganistão. No Brasil, dados do TIRS (Trauma em Incidentes de Risco de Segurança) indicam que hemorragia de extremidade é causa evitável de morte em confrontos policiais.",
+    "mnemonica": {
+      "acronimo": "SALVE",
+      "descricao": "S = Sangramento de extremidade? | A = Alce o torniquete alto na extremidade | L = Lit — acione até parar o sangramento | V = Verifique a eficácia (sangramento parou, dor intensa) | E = Escreva o horário no torniquete/testa"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "CAT Gen7 — Autoaplicação em Membro Inferior (Perna)",
+        "descricao": "O CAT Gen7 (Combat Application Tourniquet Generation 7) é o torniquete de referência do TECC e Stop The Bleed®. Para autoaplicação em membro inferior: passo 1 — abra o torniquete e posicione a alça ao redor da coxa, o mais proximal possível (mais alto, próximo da virilha), com o mecanismo de tração voltado para cima. Passo 2 — passe a extremidade da tira pelo fivela e puxe com força máxima. A tira deve estar tensionada o suficiente para comprimir o tecido ao redor da coxa antes mesmo de ativar o catraca. Erro comum: deixar a tira frouxa e tentar compensar na catraca — isso não funciona adequadamente. Passo 3 — gire a catraca até sentir resistência crescente e até que o sangramento cesse visivelmente. Se você não consegue ver o sangramento (ferida coberta pela roupa), gire até a dor intensa — essa dor é o sinal de oclusão arterial. Passo 4 — trave a catraca no clipe de segurança. Verifique que está travado — um torniquete que se destrava mata. Passo 5 — registre o horário no campo branco do torniquete com marcador permanente. Alternativa: escreva 'TQ' e o horário na testa da vítima ou no seu próprio braço se não alcança o torniquete após aplicação. Verificação de eficácia: pulso distal ausente (artéria dorsal do pé ou tibial posterior) E sangramento visivelmente cessado. Se apenas um critério — reapertar. Tempo alvo para autoaplicação: 30-45 segundos.",
+        "dica_instrutor": "Pratique em sequência: primeiro sem luvas e com boa visualização, depois com luvas de combate, depois deitado em posição de baixo perfil, depois no escuro. Cada iteração revela novas dificuldades.",
+        "erros_comuns": [
+          "Posicionar o torniquete muito distalmente (perto do joelho) — perde 50% da eficácia",
+          "Deixar a tira base frouxa antes de acionar a catraca",
+          "Girar a catraca menos do que o necessário por medo da dor",
+          "Esquecer de travar a catraca no clipe de segurança",
+          "Não registrar o horário por 'não ter caneta'"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "CAT Gen7 — Autoaplicação em Membro Superior (Braço)",
+        "descricao": "Autoaplicação em braço é tecnicamente mais desafiadora porque requer coordenação entre braços — um está ferido, o outro opera o torniquete. Sequência para autoaplicação em braço não dominante (mais frequente em destros que são feridos no braço esquerdo): passo 1 — passe o braço ferido pela alça do CAT o mais proximal possível (acima do cotovelo, próximo da axila). Passo 2 — segure a tira livre com a boca ou prenda em superfície enquanto usa a mão dominante para puxar e fixar na fivela. Passo 3 — use a mão dominante para girar a catraca até dor intensa e sangramento cessado. Sequência para autoaplicação em braço dominante (mão dominante ferida): mais difícil — a mão não dominante deve fazer tudo. Passo 1 — posicionar com a mão não dominante. Passo 2 — usar a boca, os dentes ou superfície do colete para segurar a tira enquanto a mão não dominante trava na fivela. Passo 3 — mão não dominante gira a catraca. Alternativa válida: usar os dentes para segurar a extremidade livre enquanto a mão não dominante puxa — é aceitável e frequentemente necessário. Após autoaplicação: comunicar imediatamente via rádio sua posição e condição. Não aguarde silenciosamente — equipe não pode resgatar o que não sabe onde está.",
+        "dica_instrutor": "Exercício: com a mão dominante imobilizada com faixa (simulando lesão), aplicar torniquete no braço dominante usando APENAS a mão não dominante. Isso revela dramaticamente o nível de treinamento necesário.",
+        "erros_comuns": [
+          "Nunca ter praticado autoaplicação em braço — especialmente no dominante",
+          "Aplicar torniquete abaixo do cotovelo (antebraço) — ineficaz para hemorragia arterial",
+          "Não usar dentes ou superfícies para auxiliar quando necessário — resistência psicológica a 'técnica feia'",
+          "Perder contato com a realidade tática (posição, comunicação) durante autoaplicação"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "SOFTT-W — Técnica e Diferenças em Relação ao CAT",
+        "descricao": "O SOFTT-W (Special Operations Forces Tactical Tourniquet — Wide) é a alternativa principal ao CAT Gen7. Tem características distintas que o tornam preferível em algumas situações: largura maior (50mm vs 38mm do CAT), o que distribui pressão em área maior e pode ser mais eficaz em coxas musculosas; design com tração bilateral que permite aplicação mais fácil em situações de mão única; mecanismo de trava diferente (fivela T) que alguns operadores acham mais intuitivo. Técnica de autoaplicação: similar ao CAT, mas a sequência de fixação é diferente. Passo 1 — passe o braço/perna pela alça e posicione o mais proximal possível. Passo 2 — tensa a alça passando a extremidade livre pela fivela e puxando até máxima tensão. Passo 3 — insira a barra de tração (windlass) no anel e gire até oclusão (dor intensa/sangramento cessado). Passo 4 — prenda a barra de tração no suporte de segurança e passe a fita branca de fechamento. Verificação: mesma do CAT — pulso distal ausente e sangramento cessado. A pergunta 'qual é melhor — CAT ou SOFTT-W?' não tem resposta única. Use o que você praticou mais. Ambos são aprovados pelo CoTCCC e TECC quando aplicados corretamente. O torniquete que está no seu kit e que você treinou é infinitamente superior ao torniquete 'melhor' que você nunca praticou.",
+        "dica_instrutor": "Deixe cada aluno praticar ambos os torniquetes e escolher com qual se sente mais confortável. Documente a escolha no perfil de treinamento do aluno. Consistência no treinamento supera superioridade teórica de equipamento.",
+        "erros_comuns": [
+          "Não passar a fita branca de fechamento — o SOFTT-W sem ela pode se destornar",
+          "Confundir a direção de giro da barra — sempre gire para o lado que tensa, não o que afrouxa",
+          "Misturar técnicas de CAT e SOFTT-W na prática — mantenha cada técnica separada mentalmente"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Bleeding Control Imediato — Pressão Direta e Packing Básico como Complemento",
+        "descricao": "O Stop The Bleed® (STB) ensina três técnicas básicas que complementam o torniquete no contexto do TECC: pressão direta, wound packing básico e torniquete. No contexto TECC-Hot Zone, apenas pressão direta pode ser aplicada temporariamente durante a extração quando o torniquete não é aplicável (ferida de tronco) ou como medida de transição enquanto o torniquete é posicionado. Pressão direta na Hot Zone: não para em Hot Zone para aplicar — aplique pressão manual enquanto move. Um operador pode manter pressão manual em uma ferida enquanto outro extrai — trabalho em equipe que não exige parada. Packing básico (Warm Zone apenas): packing com gaze comum ou hemostática é um procedimento de Warm Zone — requer parar, posicionar, empacotar (2-3 minutos mínimo) e pressão sustentada. Na Hot Zone isso não é realizado. A confusão mais comum: alunos que aprenderam STB (que inclui packing como primeira opção para feridas não torniqueteáveis) tentam aplicar packing em Hot Zone — isso está errado no contexto TECC. STB é para civis em ambiente seguro após o incidente tático ter sido resolvido. TECC Hot Zone = torniquete e extração apenas.",
+        "dica_instrutor": "Esclareça explicitamente a diferença: STB para leigos em ambiente pós-incidente = pressão direta + packing + torniquete. TECC Hot Zone para operador em ambiente ativo = torniquete + extração. Contextos diferentes, prioridades diferentes.",
+        "erros_comuns": [
+          "Aplicar packing em Hot Zone por confusão com treinamento STB",
+          "Parar a extração para manter pressão direta quando torniquete seria mais eficaz",
+          "Usar pressão direta em ferida de extremidade quando torniquete é indicado e disponível"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Considerações Táticas — Baixo Perfil durante Bleeding Control",
+        "descricao": "Bleeding control em Hot Zone é realizado em posição de máxima proteção tática possível. Isso significa: deitado, atrás de cobertura sólida (não ocultamento), com o menor perfil possível. Posição de preferência para autoaplicação: deitado de lado (decúbito lateral) ou sentado atrás de cobertura — nunca em pé ou ajoelhado em campo aberto. Para buddy-aid: operador que trata fica atrás de cobertura com a vítima, não exposto para a ameaça. O operador que trata DEVE manter atenção dividida — 80% no procedimento, 20% no ambiente tático. Verbalizar os passos em voz baixa ajuda tanto na execução quanto na manutenção da consciência situacional. Situações de campo aberto (sem cobertura disponível): aplique torniquete o mais rapidamente possível enquanto se move para a primeira cobertura disponível — não pare no campo aberto. Gaze de ocultamento: em operações noturnas ou de baixa visibilidade, minimize a iluminação durante bleeding control — não use lanterna desnecessária. Uso de EPC (Equipamento de Proteção Corporal): manter o colete balístico SEMPRE durante bleeding control em Hot Zone — retirada de EPC para facilitar procedimento só ocorre em Cold Zone.",
+        "dica_instrutor": "Simule bleeding control em posição de baixo perfil: alunos praticam torniquete deitados, atrás de obstáculos, com acesso limitado à extremidade. Isso revela que a posição padrão de treinamento (pé, campo aberto) não reflete a realidade tática.",
+        "erros_comuns": [
+          "Aplicar torniquete em pé em campo aberto por hábito de treinamento",
+          "Focar 100% no procedimento e perder consciência situacional",
+          "Remover EPC para facilitar acesso — risco de exposição a fragmentos e ricochetes",
+          "Usar iluminação intensa durante procedimento noturno — atrai atenção"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "CAT Gen7 e SOFTT-W são igualmente válidos — treine com o que você vai carregar em campo",
+      "Autoaplicação requer prática intensiva — mínimo 50 repetições em cada extremidade antes de ser considerado proficiente",
+      "Pressão direta é complementar ao torniquete, não substituta para hemorragia arterial de extremidade",
+      "Bleeding control em Hot Zone é realizado em baixo perfil, nunca em pé em campo aberto",
+      "STB e TECC Hot Zone têm protocolos diferentes para contextos diferentes — não confundir",
+      "Registrar horário do torniquete é obrigação, não opção — use marcador permanente ou escreva na testa"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Torniquete frouxa que não oclui a artéria é uma falsa segurança — dá impressão de que o sangramento foi controlado enquanto a vítima continua perdendo sangue. Verifique SEMPRE ausência de pulso distal e cessação do sangramento."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Hemorragia femoral (coxa) pode ser fatal em menos de 3 minutos. Autoaplicação de torniquete em coxa deve ter tempo médio abaixo de 40 segundos — treine até atingir esse padrão consistentemente."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O Stop The Bleed® é um excelente programa para treinamento de civis e policiais sem formação médica em bleeding control básico. Integre STB ao treinamento de toda a corporação como complemento ao TECC avançado."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Autoaplicação de CAT em membro inferior em menos de 45 segundos com oclusão arterial confirmada",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Autoaplicação de CAT em membro superior (braço não dominante) em menos de 60 segundos",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Autoaplicação de SOFTT-W em membro inferior em menos de 60 segundos com travamento correto",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Bleeding control em posição de baixo perfil (deitado, atrás de cobertura) com torniquete e registro de horário",
+        "peso": "30%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você está em Hot Zone e sofreu ferimento por arma de fogo na coxa esquerda com hemorragia arterial ativa. Sua mão esquerda está funcional. Qual é a sequência correta de autoaplicação do CAT Gen7?",
+        "alternativas": [
+          "Posicionar no meio da coxa, fixar tira, girar catraca, registrar horário",
+          "Posicionar o mais alto possível na coxa (próximo da virilha), tensar tira ao máximo na fivela, girar catraca até dor intensa e sangramento cessado, travar, registrar horário",
+          "Aplicar pressão direta primeiro, depois posicionar torniquete abaixo da ferida",
+          "Chamar apoio via rádio primeiro, depois aplicar torniquete enquanto aguarda"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A sequência correta é: posicionar o mais proximal possível (mais alto, próximo da virilha), tensionar a tira base ao máximo antes de acionar a catraca, girar a catraca até dor intensa E cessação do sangramento (oclusão arterial confirmada), travar no clipe de segurança e registrar o horário. Torniquete abaixo da ferida perde eficácia. Comunicar antes de agir perde tempo crítico em hemorragia femoral."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a diferença principal entre o protocolo Stop The Bleed® e o protocolo TECC para Hot Zone?",
+        "alternativas": [
+          "STB usa torniquetes diferentes do TECC",
+          "STB permite wound packing como primeira opção em ambiente seguro pós-incidente; TECC Hot Zone usa apenas torniquete e extração por ser ambiente de ameaça ativa",
+          "TECC proíbe o uso de torniquetes fabricados para programas STB",
+          "Não há diferença — ambos usam exatamente o mesmo protocolo"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "STB é projetado para leigos em ambiente seguro após o incidente tático — inclui pressão direta, packing e torniquete como opções sequenciais. TECC Hot Zone é para operadores em ambiente de ameaça ativa — apenas torniquete (máximo 60 segundos) e extração imediata. Contextos distintos, prioridades distintas. Confundir os protocolos pode resultar em realização de packing em Hot Zone, que é demasiado demorado para o contexto."
+      },
+      {
+        "id": 3,
+        "pergunta": "Como verificar que um torniquete de extremidade foi aplicado com eficácia?",
+        "alternativas": [
+          "O aluno relata dor intensa — esse é o único critério necessário",
+          "A tira está tensa e a catraca está girada — sinais visuais suficientes",
+          "Ausência de pulso distal (artéria distal ao torniquete impalpável) E cessação do sangramento visível",
+          "Cor da pele distal ao torniquete torna-se rosada após 2 minutos"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A eficácia do torniquete requer DOIS critérios: ausência de pulso distal ao torniquete (confirmando oclusão arterial) E cessação do sangramento visível. Dor intensa é um indicador de oclusão mas não suficiente isoladamente. Tensão visual e posição da catraca indicam esforço aplicado mas não eficácia fisiológica. Pele rosada é sinal de perfusão, não de oclusão."
+      },
+      {
+        "id": 4,
+        "pergunta": "Por que o SOFTT-W pode ser preferível ao CAT Gen7 em vítimas com coxas musculosas?",
+        "alternativas": [
+          "O SOFTT-W é mais barato e mais fácil de fabricar",
+          "O SOFTT-W tem largura maior (50mm vs 38mm), distribuindo pressão em área maior, o que pode ser mais eficaz em extremidades volumosas",
+          "O CAT Gen7 não funciona em membros inferiores de adultos",
+          "O SOFTT-W tem aprovação militar enquanto o CAT Gen7 é apenas para uso civil"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O SOFTT-W tem 50mm de largura comparado aos 38mm do CAT Gen7. Em extremidades volumosas (coxas musculosas), a maior largura distribui a pressão de oclusão em área maior, podendo ser mais eficaz para atingir pressão de oclusão arterial adequada. Ambos são aprovados pelo CoTCCC e TECC — a escolha depende do treinamento e preferência do operador."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Committee on Tactical Combat Casualty Care — Tourniquet Recommendations 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Stop The Bleed",
+      "titulo": "Stop The Bleed — Bleeding Control Basic Program Guidelines",
+      "ano": 2022
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "Tourniquet Use in Civilian Tactical Medicine — Systematic Review",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M02-A03",
+  "aula_anterior": "NT-TAT-002-M02-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

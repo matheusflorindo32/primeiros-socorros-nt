@@ -1,0 +1,109 @@
+{
+  "id": "NT-TAT-002",
+  "titulo": "TECC — Tactical Emergency Casualty Care",
+  "subtitulo": "Cuidado Tático de Emergência para Operadores de Segurança Pública Civil",
+  "descricao": "Curso avançado baseado nos C-TECC Guidelines 2023 e Hartford Consensus 2023, cobrindo as três zonas operacionais (Hot, Warm e Cold) com foco em hemorragia massiva, via aérea tática, pneumotórax, choque, hipotermia e cenários reais de atirador ativo, MCI e blast injury. Destinado a policiais, bombeiros táticos, paramédicos táticos e integrantes de equipes de resgate em ambientes de risco.",
+  "nivel": "avancado",
+  "carga_horaria_total": 1105,
+  "carga_horaria_horas": 18.4,
+  "idioma": "pt-BR",
+  "publico_alvo": [
+    "Policiais militares e civis com treinamento tático",
+    "Bombeiros táticos e HAZMAT",
+    "Paramédicos táticos (TEMS)",
+    "Socorristas de EMS em zona de risco",
+    "Integrantes de equipes SWAT, BOPE, COE, ROTA",
+    "Instrutores de primeiros socorros táticos"
+  ],
+  "pre_requisitos": [
+    "NT-TAT-001 (TCCC Básico) ou equivalente",
+    "Conhecimento de anatomia e fisiologia básica",
+    "Treinamento em primeiros socorros padrão",
+    "Recomendado: Stop The Bleed certificação"
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "referencias_principais": [
+    {
+      "org": "C-TECC",
+      "titulo": "Tactical Emergency Casualty Care (TECC) Guidelines",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus IV — Compendium of THREAT Training",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMSP",
+      "titulo": "National Association of EMS Physicians TECC Position Statement",
+      "ano": 2023
+    },
+    {
+      "org": "ACEP",
+      "titulo": "American College of Emergency Physicians — Hemorrhage Control Guidelines",
+      "ano": 2022
+    }
+  ],
+  "modulos": [
+    {
+      "id": "NT-TAT-002-M01",
+      "sequencia": 1,
+      "titulo": "Fundamentos TECC",
+      "descricao": "Bases conceituais do TECC, relação com TCCC militar, Hartford Consensus e estrutura de zonas operacionais.",
+      "total_aulas": 3,
+      "carga_horaria_minutos": 165
+    },
+    {
+      "id": "NT-TAT-002-M02",
+      "sequencia": 2,
+      "titulo": "Hot Zone — Intervenção Imediata",
+      "descricao": "Intervenções permitidas na zona quente: torniquete, extração de emergência e tomada de decisão sob estresse.",
+      "total_aulas": 3,
+      "carga_horaria_minutos": 210
+    },
+    {
+      "id": "NT-TAT-002-M03",
+      "sequencia": 3,
+      "titulo": "Warm Zone — MARCH Completo",
+      "descricao": "Protocolo MARCH aplicado na zona morna: hemorragia, via aérea, respiração, circulação e hipotermia.",
+      "total_aulas": 5,
+      "carga_horaria_minutos": 375
+    },
+    {
+      "id": "NT-TAT-002-M04",
+      "sequencia": 4,
+      "titulo": "Cold Zone — Transição e Handoff",
+      "descricao": "Checklist de transição para zona fria, handoff para EMS com MIST-H e documentação APH.",
+      "total_aulas": 3,
+      "carga_horaria_minutos": 120
+    },
+    {
+      "id": "NT-TAT-002-M05",
+      "sequencia": 5,
+      "titulo": "Cenários Táticos Integrados",
+      "descricao": "Aplicação integrada em cenários reais: atirador ativo (THREAT), MCI com triagem START e blast injury.",
+      "total_aulas": 3,
+      "carga_horaria_minutos": 240
+    }
+  ],
+  "total_aulas": 17,
+  "certificacao": {
+    "nome": "Certificado TECC — Nível Avançado",
+    "validade_anos": 2,
+    "requisitos": [
+      "Frequência mínima de 80% nas aulas",
+      "Aprovação no exame teórico com nota >= 70%",
+      "Aprovação na estação prática com todas as estações críticas",
+      "Simulação de cenário completo aprovada pelo instrutor"
+    ]
+  },
+  "data_criacao": "2026-05-24",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado",
+  "versao": "1.0.0"
+}

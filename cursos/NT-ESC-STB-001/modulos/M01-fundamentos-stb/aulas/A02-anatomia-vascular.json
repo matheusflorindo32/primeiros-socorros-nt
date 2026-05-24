@@ -1,0 +1,184 @@
+{
+  "id": "NT-ESC-STB-001-M01-A02",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M01",
+  "sequencia": 2,
+  "titulo": "Anatomia Vascular Básica — O que Você Precisa Saber para Ensinar",
+  "subtitulo": "Estruturas vasculares das extremidades simplificadas para o ensino eficaz a leigos",
+  "duracao_minutos": 45,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de identificar as principais artérias e veias das extremidades superiores e inferiores relevantes para o controle de hemorragia",
+    "Ao final desta aula o aluno será capaz de explicar por que a hemorragia arterial mata mais rapidamente do que a hemorragia venosa",
+    "Ao final desta aula o aluno será capaz de localizar os pontos de compressão manual nos membros superiores e inferiores",
+    "Ao final desta aula o aluno será capaz de simplificar o conteúdo anatômico para o ensino eficaz de leigos sem formação em saúde"
+  ],
+  "materiais": [
+    "Modelo anatômico de membro superior e inferior (ou poster vascular plastificado)",
+    "Estetoscópio para demonstração de pulso femoral e radial",
+    "Manequim de treino ou voluntário da turma para palpação de pulso",
+    "Slides com diagrama vascular simplificado (artérias em vermelho, veias em azul)"
+  ],
+  "conteudo": {
+    "introducao": "Para ensinar controle de hemorragia a leigos, o instrutor de Stop The Bleed® não precisa — nem deve — ministrar uma aula de anatomia vascular de nível universitário. O que é necessário é um mapa mental simples, funcional e memorável que permita ao aluno compreender por que certas intervenções funcionam e onde elas devem ser aplicadas. Esta aula não é sobre decorar o nome de cada vaso sanguíneo: é sobre entender que existem canos vermelhos de alta pressão (artérias) e canos azuis de baixa pressão (veias), que alguns desses canos são críticos e estão localizados em posições específicas e previsíveis, e que comprimir esses canos — seja com torniquete, com curativo ou com a própria mão — é o que mantém o sangue dentro do corpo. Quando o instrutor domina essa simplificação pedagógica, consegue transmitir o essencial em menos de 15 minutos para qualquer plateia, independentemente do nível de escolaridade.",
+    "contexto_clinico": "Em trauma de extremidade, as lesões vasculares mais letais envolvem artérias de grande calibre. A artéria femoral, maior artéria da coxa, pode provocar choque hemorrágico fatal em 3 a 5 minutos quando completamente seccionada. A artéria braquial, no braço, tem perfil semelhante de risco. Dados do CoTCCC mostram que lesões em extremidades representam 60 a 70% de todas as mortes evitáveis em campo de batalha — e que a maioria dessas lesões é em regiões acessíveis para torniquete ou wound packing. Em trauma civil brasileiro, acidente de trânsito com esmagamento de membro ou lesão penetrante em extremidade têm perfil de lesão vascular semelhante.",
+    "mnemonica": {
+      "acronimo": "FA-BRA-RA-TI — Femoral, Axilar/Braquial, Radial/Ulnar, Tibial",
+      "descricao": "Mnemônico auxiliar para o instrutor lembrar as artérias principais de extremidades: Femoral (coxa/virilha), Axilar e Braquial (ombro e braço), Radial e Ulnar (punho), Tibial anterior e posterior (perna). Cada uma dessas pode ser o alvo de um torniquete ou ponto de compressão dependendo da localização da lesão."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Artéria versus Veia — a diferença que determina a velocidade da morte",
+        "descricao": "O sistema vascular pode ser compreendido como dois sistemas de tubulação distintos que correm lado a lado em todo o corpo. As artérias são os canos que saem do coração — elas carregam sangue oxigenado sob alta pressão (pressão arterial sistólica média de 120 mmHg em repouso). Por conta dessa pressão, uma artéria cortada jorra sangue em pulsos ritmados, sincronizados com o batimento cardíaco. O sangue arterial é vermelho-vivo, brilhante, rico em oxigênio. Quando uma artéria de médio ou grande calibre é rompida, o volume de sangue perdido em poucos minutos pode ser catastrófico: a artéria femoral de um adulto pode esvaziar o volume circulante efetivo em 3 a 5 minutos. As veias são os canos de retorno — elas transportam sangue desoxigenado de volta ao coração sob pressão muito menor. O sangue venoso é vermelho-escuro, quase acastanhado. O fluxo venoso é contínuo e lento, sem pulsação. Uma veia cortada sangra de forma constante mas geralmente mais controlável por pressão direta simples. No entanto, veias de grande calibre (como a veia femoral ou a veia safena magna) também são letais se não tratadas — apenas levam mais tempo para matar. Para o instrutor STB, a mensagem prática é: sangue vermelho-vivo pulsátil = emergência arterial = torniquete imediato. Sangue vermelho-escuro contínuo = venoso = pressão direta ou packing.",
+        "dica_instrutor": "Use a analogia de torneiras: a artéria é uma torneira de alta pressão (tipo chuveiro com cano cheio), a veia é uma torneira com pouca pressão (torneira de jardim com cano parcialmente bloqueado). Ambas alagam a casa se abertas, mas a de alta pressão faz isso muito mais rápido.",
+        "erros_comuns": [
+          "Apresentar a distinção entre artéria e veia de forma tão técnica que o aluno não consegue aplicar no cenário real",
+          "Afirmar que hemorragia venosa nunca é fatal — veias calibrosas também matam, apenas em prazo maior",
+          "Não conectar a coloração do sangue (vermelho-vivo vs vermelho-escuro) com a tomada de decisão prática"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Artérias de extremidades — localização e relevância clínica",
+        "descricao": "As artérias de extremidades relevantes para o controle de hemorragia pelo leigo treinado em STB são seis estruturas principais. A artéria femoral é a mais crítica: corre pela face ântero-medial da coxa, emergindo abaixo do ligamento inguinal na virilha. É a maior artéria das extremidades inferiores. Uma lesão na artéria femoral mata em 3 a 5 minutos sem intervenção. É o principal alvo do torniquete em lesões de coxa e do packing em feridas juncionais (virilha). A artéria poplítea passa pela fossa poplítea (atrás do joelho) — lesões nessa região são graves e requerem torniquete alto na coxa. A artéria braquial corre pela face medial do braço, de baixo para cima, desde a axila até a fossa antecubital (dobra do cotovelo). É o principal vaso a ser comprimido em lesões de braço e o que deve ser ocluído pelo torniquete de braço. As artérias radial e ulnar são os dois ramos terminais da braquial, correndo pelo antebraço até o punho — lesões no punho ou antebraço atingem um ou ambos os ramos. A artéria tibial anterior percorre a face anterior da perna. A artéria tibial posterior percorre a face posterior, atrás do maléolo medial. Em lesões de perna distal, o torniquete deve ser posicionado no terço médio da coxa para garantir oclusão de ambas. Para o ensino a leigos, a simplificação é: virilha (femoral), braço medial (braquial) e punho (radial/ulnar) são os pontos mais críticos, e o torniquete vai acima da ferida em todas as situações de extremidade.",
+        "dica_instrutor": "Peça a um voluntário da turma para ficar de pé. Mostre cada artéria no corpo real do voluntário, tocando a região (com consentimento) e pedindo que os outros alunos encontrem no próprio corpo. A aprendizagem proprioceptiva tem retenção muito superior à visualização de diagrama.",
+        "erros_comuns": [
+          "Listar todas as artérias do corpo humano em vez de focar apenas nas que são relevantes para o STB",
+          "Não demonstrar a localização no corpo real — diagramas isolados têm retenção muito menor",
+          "Esquecer de mencionar a artéria poplítea, que é crítica em lesões no joelho e na fossa poplítea"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Por que o torniquete funciona — mecanismo de oclusão vascular",
+        "descricao": "O torniquete é um dispositivo de compressão externa que exerce pressão circunferencial sobre um membro, comprimindo todas as estruturas contidas nele — músculos, nervos, veias e artérias — contra os ossos subjacentes. O princípio de funcionamento é simples: se a pressão aplicada pelo torniquete superar a pressão arterial sistólica do paciente (geralmente 80-120 mmHg, mas podendo chegar a 150-200 mmHg em estado de estresse ou dor), o sangue não consegue fluir além daquele ponto. O resultado é a isquemia total do membro distal ao torniquete — sem fluxo de sangue, sem sangramento. O sinal de eficácia é duplo: o sangramento visível cessa completamente, e o pulso distal (radial para torniquete de braço, poplíteo ou pedioso para torniquete de perna) não é mais palpável. Se o pulso ainda for sentido, o torniquete está insuficientemente apertado e não está realizando oclusão arterial — apenas oclusão venosa parcial, que pode na verdade piorar o sangramento ao aumentar a pressão hidrostática. A pressão necessária para oclusão arterial eficaz varia de 150 a 250 mmHg dependendo do calibre do membro — o que explica por que torniquetes em membros volumosos ou musculosos exigem mais tensão e por que o SOFTT-W (mais largo) é preferível nessas situações. Para o instrutor STB, o ponto pedagógico fundamental é: apertar até o sangramento parar E o pulso desaparecer. Qualquer coisa abaixo disso não é controle — é ilusão de controle.",
+        "dica_instrutor": "Demonstre no manequim: aplique um torniquete levemente apertado e mostre que o sangramento continua (use bomba de sangue artificial). Então aperte corretamente e mostre a cessação. O contraste visual é mais didático do que qualquer explicação.",
+        "erros_comuns": [
+          "Dizer que 'torniquete frouxo é melhor do que nenhum torniquete' — torniquete frouxo com oclusão venosa sem oclusão arterial é potencialmente pior que nenhum torniquete",
+          "Não ensinar a verificação do pulso distal como critério de eficácia",
+          "Confundir oclusão venosa (pressão baixa) com oclusão arterial (pressão alta) — são eventos diferentes com implicações diferentes"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Pontos de compressão manual — quando não há torniquete",
+        "descricao": "Em situações onde o torniquete não está disponível — ou onde a localização da lesão impede sua aplicação (virilha, axila) — a compressão manual direta sobre o vaso proximal à lesão é uma técnica eficaz como medida temporária. Os dois pontos de compressão principais para o STB leigo são o femoral e o braquial. Para compressão da artéria femoral: o socorrista posiciona o punho fechado na prega inguinal (virilha) do paciente, levemente medial ao meio do ligamento inguinal. Com o cotovelo estendido e o peso do próprio corpo, o socorrista comprime diretamente contra o osso ilíaco (a parte óssea da pelve). Essa compressão, quando corretamente aplicada, pode reduzir significativamente ou interromper o fluxo femoral. Para compressão da artéria braquial: o socorrista posiciona os dedos médio e indicador na face medial do braço, na metade da distância entre o ombro e o cotovelo, e comprime contra o úmero. É mais difícil de executar de forma consistente e eficaz. A limitação crítica da compressão manual é o esgotamento: manter compressão eficaz por mais de 2 a 3 minutos é fisicamente extenuante, e a fadiga inevitavelmente reduz a pressão aplicada — permitindo ressangramento. A compressão manual é uma ponte, não uma solução definitiva. Ela ganha tempo para encontrar ou improvisar um torniquete, ou para o SAMU chegar. Em toda situação onde a compressão manual está sendo aplicada, a busca por um torniquete deve ocorrer em paralelo.",
+        "dica_instrutor": "Peça aos alunos para tentarem manter compressão manual no manequim por 3 minutos sem parar. Após o exercício, pergunte como se sentem. A maioria relatará fadiga no ombro e braços — essa experiência embodied (corporificada) é mais convincente do que qualquer argumentação verbal sobre a limitação da técnica.",
+        "erros_comuns": [
+          "Apresentar compressão manual como alternativa equivalente ao torniquete — ela é medida temporária de emergência",
+          "Não ensinar que compressão manual requer revezamento de socorristas a cada 2-3 minutos para manter eficácia",
+          "Posicionar a compressão femoral no centro da virilha em vez de medial-central — a artéria femoral corre ligeiramente medial"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Como ensinar anatomia para leigos — simplificação sem perda de essência",
+        "descricao": "O maior erro de instrutores STB com formação em saúde é tentar ensinar anatomia vascular da mesma forma que aprenderam — com terminologia técnica, listas extensas e diagrama de vasos. Para o STB, o alvo pedagógico é diferente: o leigo precisa de um mapa mental mínimo que permita a tomada de decisão em cenário real de estresse. A abordagem eficaz em sala é o ensino somático — usar o próprio corpo do aluno como material didático. Comece pedindo que o aluno coloque os dedos na virilha: 'Você consegue sentir um pulso batendo aí? Isso é a artéria femoral. Ela carrega sangue suficiente para você morrer em 3 minutos se for cortada. O torniquete que vamos aprender vai parar exatamente esse pulso.' Depois, mova para o braço: 'Pressione aqui, na parte de dentro do seu braço, no meio. Consegue sentir o pulso? Artéria braquial. Mesmo princípio.' Depois, para o punho: 'Artéria radial — a que os médicos verificam seu pulso.' Essa demonstração interativa, que dura menos de 5 minutos, ensina mais sobre anatomia aplicada ao STB do que 20 slides com diagramas complexos. A anatomia para leigos do STB se resume a uma equação: lesão de extremidade com sangue pulsátil = existe uma artéria perto = torniquete acima = pulso deve parar. Tudo o mais é detalhe que pode ser aprendido depois por quem quiser aprofundar.",
+        "dica_instrutor": "Se houver algum aluno com formação em saúde (enfermeiro, médico, técnico), convide-o a demonstrar a palpação dos pulsos. Isso valida o conteúdo perante a turma e libera o instrutor para circular e observar os outros alunos praticando.",
+        "erros_comuns": [
+          "Usar slides com imagens de anatomia médica complexa para uma turma de leigos",
+          "Não usar o corpo real dos alunos como recurso pedagógico — a memória tátil é superior à memória visual para habilidades de emergência",
+          "Perder tempo ensinando anatomia venosa em profundidade quando o foco do STB é o controle de hemorragia arterial de extremidade"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Artérias saem do coração sob alta pressão e podem matar em 3-5 minutos; veias retornam ao coração sob baixa pressão e matam em prazo maior, mas igualmente sem controle",
+      "A artéria femoral é a mais crítica em extremidade inferior; a braquial é a mais crítica em extremidade superior",
+      "O torniquete funciona por compressão circunferencial que supera a pressão arterial sistólica — confirmado por cessação do sangramento E ausência de pulso distal",
+      "Compressão manual é medida temporária eficaz mas limitada pela fadiga do socorrista — deve ser substituída por torniquete assim que possível",
+      "Para ensinar anatomia a leigos, use o corpo do próprio aluno como material didático — palpação de pulso femoral e radial é mais eficaz do que qualquer diagrama"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Torniquete com pressão insuficiente para ocluir artéria (apenas oclusão venosa) pode piorar o sangramento ao aumentar a pressão hidrostática no membro. Sempre verificar cessação do sangramento E ausência de pulso distal como critérios de eficácia."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em membros musculosos ou obesos, a pressão necessária para oclusão arterial eficaz é maior. Preferir SOFTT-W (mais largo) ao CAT Gen7 nessas situações, pois distribui melhor a pressão por área maior."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Para o ensino de anatomia a leigos, menos é mais. O mapa mental essencial é: virilha (femoral) + face medial do braço (braquial) + punho (radial/ulnar). Qualquer conteúdo adicional deve ser opcional e para quem quiser aprofundar."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno localiza corretamente a artéria femoral (virilha) no próprio corpo ou no manequim",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno explica em suas próprias palavras por que a hemorragia arterial é mais urgente do que a venosa",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Aluno demonstra o ponto de compressão manual da artéria femoral com posição e pressão corretas",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual característica visual e tátil diferencia um sangramento arterial de um sangramento venoso?",
+        "alternativas": [
+          "A. O sangramento arterial é escuro e contínuo; o venoso é vermelho-vivo e pulsátil",
+          "B. O sangramento arterial é vermelho-vivo e pulsátil; o venoso é escuro e contínuo",
+          "C. Ambos são indistinguíveis visualmente — apenas exame laboratorial diferencia",
+          "D. O sangramento arterial ocorre apenas em grandes feridas; o venoso em feridas superficiais"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O sangramento arterial é vermelho-vivo (sangue oxigenado) e pulsátil (sincronizado com o batimento cardíaco, refletindo a alta pressão arterial). O venoso é vermelho-escuro (sangue desoxigenado) e flui de forma contínua e constante. Essa distinção visual e tátil é a base para a tomada de decisão no campo: sangramento pulsátil = arterial = torniquete imediato."
+      },
+      {
+        "id": 2,
+        "pergunta": "Como confirmar que um torniquete está adequadamente apertado e realizando oclusão arterial eficaz?",
+        "alternativas": [
+          "A. O paciente relata dor intensa na região do torniquete",
+          "B. O torniquete está na posição correta (5-7cm acima da ferida)",
+          "C. O sangramento cessa E o pulso distal não é mais palpável",
+          "D. A pele do membro distal fica vermelha indicando fluxo sanguíneo residual"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Os dois critérios simultâneos de eficácia do torniquete são: (1) cessação completa do sangramento visível e (2) ausência de pulso distal ao torniquete (radial para braço, pedioso/poplíteo para perna). Dor intensa é esperada e não é critério de eficácia. Posição correta é necessária mas insuficiente. Pele vermelha no membro distal indicaria fluxo preservado — ou seja, torniquete ineficaz."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a principal limitação da compressão manual como técnica de controle de hemorragia?",
+        "alternativas": [
+          "A. A compressão manual não é eficaz para artérias de grande calibre",
+          "B. A fadiga muscular do socorrista reduz progressivamente a pressão aplicada, comprometendo a eficácia ao longo do tempo",
+          "C. A compressão manual só pode ser aplicada na artéria femoral",
+          "D. A compressão manual é uma técnica exclusiva para profissionais de saúde"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A principal limitação da compressão manual é o esgotamento físico: manter pressão eficaz por mais de 2 a 3 minutos é extremamente difícil sem revezamento. À medida que o socorrista fatiga, a pressão diminui, permitindo ressangramento. Por isso, a compressão manual é uma medida de ponte — válida enquanto não há torniquete disponível, mas que deve ser substituída assim que possível."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS",
+      "titulo": "Stop The Bleed® Instructor Course 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Tactical Combat Casualty Care Guidelines 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS/ACSF",
+    "diretriz": "Stop The Bleed® Program",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M01-A03",
+  "aula_anterior": "NT-ESC-STB-001-M01-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,212 @@
+{
+  "id": "NT-TAT-002-M01-A01",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M01",
+  "sequencia": 1,
+  "titulo": "TECC vs TCCC — Aplicação Civil e Diferenças-Chave",
+  "subtitulo": "Como o TCCC militar foi adaptado para forças de segurança pública",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Descrever as diferenças fundamentais entre TCCC (Tactical Combat Casualty Care) e TECC (Tactical Emergency Casualty Care)",
+    "Mapear as correspondências entre as fases militares e civis: CUF→Hot Zone, TFC→Warm Zone, TACEVAC→Cold Zone",
+    "Identificar a estrutura legal e ética que rege a aplicação do TECC em contexto de segurança pública civil",
+    "Reconhecer os contextos operacionais em que o TECC é aplicado: SWAT, BOPE, ROTA, bombeiros táticos e paramédicos táticos"
+  ],
+  "materiais": [
+    "Slides comparativos TCCC vs TECC",
+    "Mapa de fases e correspondências",
+    "Fluxograma de estrutura legal do TECC",
+    "Linha do tempo histórica (TCCC 1996 → C-TECC 2011 → Hartford Consensus 2013)",
+    "Quadro comparativo de autoridade militar vs civil"
+  ],
+  "conteudo": {
+    "introducao": "O Tactical Emergency Casualty Care (TECC) representa a adaptação mais rigorosa e cientificamente fundamentada do cuidado de trauma em ambientes táticos para o contexto civil. Enquanto o TCCC (Tactical Combat Casualty Care) foi desenvolvido para o teatro de guerra — onde médicos militares operam sob Regras de Engajamento (ROE) e possuem autoridade de combate —, o TECC reconhece que policiais, bombeiros táticos e paramédicos civis atuam sob um conjunto completamente diferente de constrangimentos legais, éticos e operacionais. Compreender essas diferenças não é apenas academicamente relevante: é a base para tomar decisões corretas em campo.",
+    "contexto_clinico": "Em incidentes táticos civis — atiradores ativos, operações policiais de alto risco, incidentes com reféns ou eventos de múltiplas vítimas —, o operador de segurança pública frequentemente é o primeiro a ter acesso à vítima. Nesse intervalo crítico antes da chegada do EMS, as ações corretas podem determinar a diferença entre vida e morte. O TECC estrutura essas ações de forma que qualquer operador treinado saiba exatamente o que fazer, quando fazer e — crucialmente — o que NÃO fazer em cada zona de risco.",
+    "mnemonica": {
+      "acronimo": "TECC",
+      "descricao": "Tactical Emergency Casualty Care — cuidado de baixa para emergências táticas em ambiente civil"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Origem e Contexto Histórico do TECC",
+        "descricao": "O Tactical Combat Casualty Care (TCCC) foi criado em 1996 pelos médicos militares Frank Butler e John Hagmann, publicado originalmente no Military Medicine. Seu objetivo era reduzir mortes evitáveis no campo de batalha — na época, hemorragia não controlada representava 60% das mortes potencialmente evitáveis em combate. O TCCC tornou-se padrão nas forças armadas americanas e de aliados da OTAN, com evidências sólidas de redução de mortalidade em conflitos como Iraque e Afeganistão. Em 2011, o Committee for Tactical Emergency Casualty Care (C-TECC) foi formado com o propósito específico de adaptar os princípios do TCCC para operações de segurança pública civil. O C-TECC reconheceu que policiais de SWAT, bombeiros táticos, paramédicos táticos e equipes de EMS em zonas de risco precisavam de um framework adaptado à realidade civil: regulações de saúde, direitos civis, ausência de autoridade de combate e integração obrigatória com sistemas de EMS estabelecidos. As aplicações práticas incluem: unidades SWAT e GIR (Grupo de Intervenção Rápida), BOPE e COE no contexto brasileiro, ROTA e Rondas Ostensivas, bombeiros com função tática, paramédicos táticos (TEMS — Tactical Emergency Medical Support), e qualquer operador que possa se encontrar em zona de risco com vítimas.",
+        "dica_instrutor": "Use a linha do tempo visual para ancorar historicamente. Pergunte à turma: 'Quantos de vocês já foram o primeiro a chegar em uma vítima antes do SAMU?' Isso personaliza a relevância do TECC.",
+        "erros_comuns": [
+          "Confundir TECC com TCCC e aplicar regras militares em contexto civil",
+          "Acreditar que TECC é apenas para paramédicos táticos — todos os operadores precisam do nível básico",
+          "Ignorar que o C-TECC atualiza as diretrizes periodicamente (verificar sempre a versão mais recente)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Diferenças Fundamentais entre TCCC e TECC",
+        "descricao": "As diferenças entre TCCC e TECC vão muito além da nomenclatura — elas refletem contextos operacionais, legais e éticos fundamentalmente distintos. Em relação à autoridade: o operador militar age sob Regras de Engajamento (ROE) e pode empregar força letal; o operador civil age sob lei ordinária, Código de Processo Penal, regulamentações de saúde pública e é responsabilizado pela Justiça civil e criminal. Em relação à integração com saúde: no contexto militar, o médico de combate muitas vezes é a única fonte de cuidado disponível por horas ou dias; no contexto civil, o TECC opera em integração obrigatória com SAMU, SIATE, bombeiros e hospitais — o objetivo é estabilizar e entregar para o sistema, não ser o sistema. Em relação ao comando: o TCCC opera sob cadeia de comando militar; o TECC usa o ICS (Incident Command System) — um sistema padronizado de gerenciamento de incidentes usado por polícia, bombeiros e EMS civil, permitindo comando unificado entre agências. Em relação ao escopo legal de intervenções: no TCCC militar, procedimentos avançados (intubação, cricotirotomia, acesso IO) são realizados por médicos de combate sob protocolo militar; no TECC civil, o escopo de intervenção depende da habilitação legal de cada operador — policiais sem formação médica podem realizar apenas bleeding control; bombeiros têm escopo ampliado; paramédicos táticos têm escopo completo. Em relação a responsabilidade e documentação: no TECC civil, toda intervenção deve ser documentada e o profissional responde legalmente pelas suas ações — a ausência de documentação pode ser interpretada como ausência de cuidado em processos judiciais.",
+        "dica_instrutor": "O quadro comparativo lado a lado é muito eficaz aqui. Enfatize que 'civil não significa menos eficaz — significa diferente contexto com diferentes ferramentas'.",
+        "erros_comuns": [
+          "Assumir que o operador civil tem as mesmas permissões que o médico de combate militar",
+          "Subestimar a importância da documentação no contexto civil",
+          "Ignorar que o ICS determina quem tem autoridade médica em cena"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Fases TECC vs TCCC — Mapeamento Completo",
+        "descricao": "O TCCC organiza o cuidado em três fases: Care Under Fire (CUF), Tactical Field Care (TFC) e Tactical Evacuation Care (TACEVAC). O TECC mapeia essas fases diretamente para o contexto civil, mantendo os mesmos princípios fisiológicos mas adaptando o contexto operacional. Hot Zone (equivalente ao CUF): ameaça ativa não controlada. Operador sob fogo ou risco imediato. Apenas controle de hemorragia de extremidade com torniquete e extração — exatamente como no CUF. O princípio é o mesmo: não se exponha para tratar; extraia primeiro, trate depois. Warm Zone (equivalente ao TFC): ameaça potencial mas temporariamente controlada. Pode-se realizar o protocolo MARCH completo com atenção à segurança. Equivale ao Tactical Field Care — onde a maioria do tratamento salvador de vida ocorre. Cold Zone (equivalente ao TACEVAC): zona segura, sem ameaça. EMS completo, avaliação detalhada, cuidado definitivo pré-hospitalar, transporte para hospital. Equivale ao TACEVAC — mas com integração explícita com SAMU e protocolo de handoff estruturado. A correspondência é intencional: operadores treinados em TCCC reconhecem imediatamente a estrutura do TECC, facilitando interoperabilidade em operações conjuntas militares-civis (como controle de fronteiras, apoio em desastres). A diferença mais crítica: na Hot Zone civil, o operador é legalmente um first responder, não um profissional de saúde — suas ações são julgadas pelo padrão de 'o que um operador razoavelmente treinado faria', não pelo padrão de cuidado médico.",
+        "dica_instrutor": "Use um diagrama de três colunas: TCCC à esquerda, TECC à direita, princípios compartilhados no centro. Isso reforça que a fisiologia não muda — apenas o contexto.",
+        "erros_comuns": [
+          "Tratar as fases como rígidas — na prática, podem ocorrer transições rápidas",
+          "Esquecer que TACEVAC inclui cuidado durante o transporte, não apenas a extração",
+          "Confundir Warm Zone com zona segura — ainda há risco potencial"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Hartford Consensus — A Revolução do Bleeding Control Civil",
+        "descricao": "O Hartford Consensus foi criado em 2013 após dois eventos que mudaram permanentemente a abordagem americana ao trauma em massa: o atentado à Maratona de Boston (abril de 2013) e o massacre da Escola Sandy Hook (dezembro de 2012). Em ambos os casos, pessoas morreram de hemorragias controláveis antes que o EMS chegasse. O Hartford Consensus reuniu especialistas médicos, policiais e de resposta a emergências para criar um framework que permitisse que forças de segurança (policiais) recebessem treinamento básico em controle de hemorragia para atuação imediata em cenas de atirador ativo. O resultado foi o protocolo THREAT: Threat Suppression (controle tático da ameaça) → Hemorrhage Control (controle imediato de hemorragia por qualquer responder treinado) → Rapid Extrication (extração rápida para zona segura) → Assessment by EMS (avaliação médica completa) → Transport (transporte para hospital). O Hartford Consensus também impulsionou o movimento Stop The Bleed®, que treina civis comuns em bleeding control básico — torniquete, packing, pressão. No Brasil, o contexto é diretamente relevante: estudos de trauma em grandes centros urbanos (São Paulo, Rio de Janeiro) mostram que hemorragia é a principal causa de morte evitável no trauma penetrante. Operadores policiais e bombeiros que chegam primeiro à cena são a janela de oportunidade para salvar essas vidas.",
+        "dica_instrutor": "Mostre dados reais: quantos minutos o SAMU leva em média na sua cidade? Esse número é o tempo em que o operador é o único recurso disponível. Torna muito concreto o porquê do TECC.",
+        "erros_comuns": [
+          "Confundir Hartford Consensus com Stop The Bleed — STB é um programa derivado, não o protocolo completo",
+          "Ignorar que THREAT é uma sequência — pular etapas compromete segurança",
+          "Assumir que EMS pode entrar em Hot Zone sem autorização tática"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Estrutura Legal do TECC no Brasil",
+        "descricao": "No contexto jurídico brasileiro, o operador de segurança pública (policial militar, civil, federal, bombeiro militar) que atua em zona de risco age como first responder com base em alguns pilares legais importantes. O Código Penal (art. 135) tipifica como crime a omissão de socorro — mas a lei reconhece excludentes de ilicitude quando a prestação do socorro colocaria em risco a própria vida do socorrista (art. 136 do CP). Isso significa que um policial que decide não entrar em Hot Zone sem cobertura adequada não está omitindo socorro — está agindo dentro dos limites legais. A Lei 8.080/90 (Lei Orgânica da Saúde) e as resoluções do CFM e COFEN estabelecem o escopo de prática de cada profissional de saúde — bombeiros e paramédicos têm escopo específico, policiais sem formação paramédica têm escopo mais limitado. O TECC opera dentro desses escopos: treinamento TECC não transforma um policial em paramédico, mas confere ferramentas dentro do seu escopo legal de atuação como first responder. Documentação é crítica: o Boletim de Ocorrência deve registrar todas as ações de primeiro atendimento. Em caso de investigação (IPM, sindicância, ação judicial), a documentação de que o operador seguiu protocolo TECC é proteção legal. As Leis Estaduais de Regulação de EMS (que variam por estado) determinam quem pode operar o quê — é responsabilidade de cada operador conhecer a regulamentação do seu estado. No âmbito federal, portarias do Ministério da Saúde (especialmente as que regulamentam SAMU e APH) são referência para protocolos pré-hospitalares.",
+        "dica_instrutor": "Reforce que 'fazer a coisa certa com treinamento documentado' é proteção legal. Operadores que seguem protocolo TECC têm base legal sólida. Incentive que cada turma verifique a regulamentação específica do seu estado.",
+        "erros_comuns": [
+          "Acreditar que treinamento TECC confere habilitação médica plena",
+          "Ignorar a importância da documentação por considerar 'burocracia'",
+          "Não conhecer o escopo legal de atuação do próprio cargo/função"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "TECC é a adaptação civil do TCCC, criado em 2011 pelo C-TECC para forças de segurança pública",
+      "As três fases do TECC (Hot/Warm/Cold) correspondem às fases do TCCC (CUF/TFC/TACEVAC)",
+      "O TECC opera sob lei civil, integrado com EMS e usando ICS — diferente do contexto militar",
+      "Hartford Consensus (2013) estabeleceu o protocolo THREAT para integração polícia-EMS em atiradores ativos",
+      "No Brasil, operadores agem como first responders dentro do seu escopo legal — TECC fornece ferramentas dentro desse escopo",
+      "Documentação de ações TECC é proteção legal para o operador"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique procedimentos do escopo de paramédico/médico se você não possui essa habilitação legal — independentemente do que o TCCC militar permitiria. O contexto civil tem regras diferentes."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "As diretrizes C-TECC são atualizadas periodicamente. Verifique sempre a versão mais recente em c-tecc.org antes de treinar ou operar."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O ICS (Incident Command System) determina a cadeia de comando em cena. Conheça sua posição no ICS antes de qualquer incidente tático."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Identificar corretamente as três zonas TECC em cenário apresentado pelo instrutor",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Descrever verbalmente as diferenças entre TCCC e TECC em 2 minutos sem consulta",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Mapear o protocolo THREAT na sequência correta a partir de cenário de atirador ativo",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Identificar o escopo legal de intervenção do próprio cargo/função em contexto TECC",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "O TECC foi criado pelo C-TECC em que ano, e com qual objetivo principal?",
+        "alternativas": [
+          "1996, para reduzir mortes em combate militar",
+          "2011, para adaptar o TCCC ao contexto de segurança pública civil",
+          "2013, como resposta direta ao Hartford Consensus",
+          "2001, após os ataques do 11 de setembro"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O C-TECC foi formado em 2011 especificamente para adaptar os princípios do TCCC (criado em 1996) para operações de segurança pública civil, reconhecendo as diferenças de contexto legal, operacional e ético entre ambientes militares e civis."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual fase do TECC corresponde ao 'Tactical Field Care' (TFC) do TCCC?",
+        "alternativas": [
+          "Hot Zone",
+          "Cold Zone",
+          "Warm Zone",
+          "Extraction Zone"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A Warm Zone do TECC corresponde ao Tactical Field Care (TFC) do TCCC — em ambos os contextos, é a fase onde a ameaça está temporariamente controlada e o protocolo MARCH completo pode ser executado com atenção à segurança."
+      },
+      {
+        "id": 3,
+        "pergunta": "Em relação ao Hartford Consensus, qual afirmação está CORRETA?",
+        "alternativas": [
+          "Foi criado em 2001 após o 11 de setembro para operações militares urbanas",
+          "Estabelece que apenas paramédicos podem realizar controle de hemorragia em cenas de atirador ativo",
+          "Foi criado em 2013 após a Maratona de Boston e Sandy Hook, propondo o protocolo THREAT",
+          "Proíbe policiais de realizar qualquer intervenção médica em zonas táticas"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O Hartford Consensus foi criado em 2013 após a Maratona de Boston e o massacre de Sandy Hook, estabelecendo o protocolo THREAT que propõe integração entre forças policiais e EMS, com policiais realizando bleeding control imediato em vítimas de atirador ativo."
+      },
+      {
+        "id": 4,
+        "pergunta": "No contexto legal brasileiro, por que é importante documentar intervenções TECC realizadas em campo?",
+        "alternativas": [
+          "Apenas por exigência burocrática das corporações, sem implicação legal real",
+          "Porque a documentação comprova que o operador seguiu protocolo estabelecido, constituindo proteção legal em investigações",
+          "Somente paramédicos e médicos são legalmente obrigados a documentar",
+          "A documentação é importante apenas para fins estatísticos de saúde pública"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No contexto jurídico civil brasileiro, a documentação das intervenções TECC realizadas em campo comprova que o operador seguiu protocolo estabelecido e agiu dentro do seu escopo legal de atuação, constituindo proteção legal essencial em eventuais investigações, sindicâncias ou ações judiciais."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus IV — Trunks, Transfers, and Targets: Converting the Military Lessons of TCCC to the Civilian Sector",
+      "ano": 2023
+    },
+    {
+      "org": "Butler FK, Hagmann J",
+      "titulo": "Tactical Combat Casualty Care in Special Operations — original publication",
+      "ano": 1996
+    },
+    {
+      "org": "Journal of the American College of Surgeons",
+      "titulo": "Hartford Consensus — Principles and Practices for Hemorrhage Control in Mass Casualty Events",
+      "ano": 2013
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M01-A02",
+  "aula_anterior": null,
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "NT-ESC-001-M02-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M02",
+  "sequencia": 5,
+  "titulo": "Avaliação Secundária — Histórico e Exame Físico",
+  "subtitulo": "Da cabeça aos pés de forma sistemática",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Coletar histórico clínico completo utilizando o mnemônico SAMPLA",
+    "Executar exame físico céfalo-caudal de forma sistemática e estruturada",
+    "Identificar e registrar os sinais vitais: PA, FC, FR, Temperatura e SpO₂ (se oxímetro disponível)",
+    "Comunicar os achados da avaliação secundária ao SAMU de forma clara e objetiva"
+  ],
+  "materiais": [
+    "Luvas de procedimento",
+    "Lanterna ou luz do celular",
+    "Relógio ou cronômetro",
+    "Oxímetro de pulso (se disponível)",
+    "Caneta e papel ou aplicativo para registro de dados"
+  ],
+  "conteudo": {
+    "introducao": "A avaliação secundária é realizada APÓS a avaliação primária (ABCDE) estar concluída e as ameaças imediatas à vida controladas. É um exame mais detalhado, sistemático e metódico, com dois componentes principais: (1) coleta do histórico clínico usando o mnemônico SAMPLA e (2) exame físico céfalo-caudal. O objetivo é identificar lesões ou condições que não foram detectadas na avaliação primária e fornecer ao SAMU informações precisas sobre o estado da vítima. Enquanto a avaliação primária dura 60-90 segundos, a avaliação secundária pode levar de 3 a 10 minutos dependendo da complexidade do caso.",
+    "contexto_clinico": "Estudos do ATLS demonstram que até 30% das lesões traumáticas significativas podem ser perdidas se apenas a avaliação primária for realizada. A avaliação secundária estruturada reduz dramaticamente essa taxa de lesões ocultas. O SAMPLA é amplamente adotado pelos sistemas pré-hospitalares no Brasil (SAMU) e internacionalmente (EMS, paramedics). O exame céfalo-caudal segue o princípio de avaliar cada região do corpo em sequência fixa, garantindo que nenhuma área seja negligenciada mesmo em situações de estresse elevado.",
+    "mnemonica": {
+      "acronimo": "SAMPLA",
+      "descricao": "S — Sinais e Sintomas (o que está sentindo agora?) | A — Alergias (tem alergia a medicamentos, alimentos ou látex?) | M — Medicações em uso (usa algum remédio regularmente?) | P — Passado médico (tem doenças crônicas, cirurgias anteriores?) | L — Líquidos e última refeição (quando comeu ou bebeu pela última vez?) | A — Ambiente e evento (como aconteceu o acidente ou início dos sintomas?)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Confirmar estabilidade após avaliação primária",
+        "descricao": "Antes de iniciar a avaliação secundária, confirme que todas as prioridades do ABCDE foram endereçadas: hemorragias massivas controladas, via aérea pérvia, respiração presente e adequada, pulso palpável. Só inicie a avaliação secundária quando a vítima estiver em condição estável ou com suporte suficiente. Se a condição da vítima deteriorar durante a avaliação secundária (queda do nível de consciência, parada respiratória, nova hemorragia), INTERROMPA e retorne ao ABCDE imediatamente. Reavalie os sinais vitais básicos como ponto de partida: a vítima está consciente, respirando e com pulso? O ambiente está seguro para você e para a vítima? Existe risco de explosão, tráfego, estrutura instável? Documente o horário de início da avaliação secundária — essa informação será importante para o SAMU calcular o tempo de evolução.",
+        "dica_instrutor": "Enfatize que a avaliação secundária é sempre subordinada à primária. Se qualquer parâmetro do ABCDE deteriorar durante o exame céfalo-caudal, o socorrista deve interromper e reassessar. Exercite essa transição no simulacro.",
+        "erros_comuns": [
+          "Iniciar avaliação secundária antes de estabilizar as prioridades do ABCDE",
+          "Não interromper o exame secundário quando a vítima piora",
+          "Esquecer de registrar o horário de início do exame"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Coletar histórico SAMPLA",
+        "descricao": "Aplique sistematicamente cada letra do SAMPLA. S — Sinais e Sintomas: pergunte 'O que você está sentindo agora? Tem dor? Onde? De 0 a 10, qual a intensidade? A dor irradia para algum lugar? A dor é constante ou vai e vem? Tem falta de ar, tontura, enjoo, formigamentos?'. A — Alergias: 'Tem alergia a algum remédio, alimento ou material como látex (borracha)? Já teve reação alérgica grave antes?'. M — Medicações: 'Toma algum remédio regularmente? Tomou algum remédio hoje? Usa anticoagulante (warfarina, xarelto), insulina, betabloqueador, AAS?'. P — Passado médico: 'Tem alguma doença crônica como diabetes, hipertensão, doença cardíaca, epilepsia? Já fez alguma cirurgia? Está grávida (se mulher em idade fértil)?'. L — Líquidos e última refeição: 'Quando comeu pela última vez? O que comeu? Bebeu álcool ou alguma outra substância?'. A — Ambiente e evento: 'Como aconteceu? Caiu de que altura? Bateu a cabeça? Perdeu a consciência? Quando começou a dor (se for clínico)?'. Registre todas as respostas. Se a vítima estiver inconsciente, interrogue familiares ou testemunhas usando as mesmas perguntas.",
+        "dica_instrutor": "Pratique o SAMPLA com role-play: um aluno faz a vítima com cartão de caso clínico e o outro aplica o mnemônico. Treine tanto vítimas conscientes quanto inconscientes (com familiar).",
+        "erros_comuns": [
+          "Pular letras do SAMPLA sob pressão de tempo",
+          "Não perguntar sobre anticoagulantes — relevante para risco de sangramento interno",
+          "Não perguntar sobre gravidez em mulheres em idade fértil",
+          "Aceitar 'não tenho nada' sem aprofundar as perguntas"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Verificar sinais vitais",
+        "descricao": "Afira e registre os cinco sinais vitais principais. FC — Frequência cardíaca: palpe o pulso radial (punho, lado do polegar) contando batimentos por 30 segundos e multiplique por 2 (ou 15 segundos × 4). Normal: 60-100 bpm. Bradicardia (<60 bpm) pode indicar bloqueio cardíaco ou intoxicação por betabloqueador. Taquicardia (>100 bpm) sugere dor, ansiedade, hipovolemia, febre. FR — Frequência respiratória: observe as elevações do tórax por 30 segundos e multiplique por 2 SEM avisar a vítima (muda o padrão quando consciente). Normal: 12-20 irpm. Taquipneia (>20) pode indicar dor, ansiedade, choque, pneumotórax. Bradipneia (<12) é sinal grave de depressão neurológica. Temperatura: normal 36,0-37,5°C. Febre (>37,8°C) sugere infecção; hipotermia (<35°C) agrava coagulopatia e choque. Se não houver termômetro, avalie a temperatura da pele comparativamente. PA — Pressão arterial: se houver esfigmomanômetro, afira. Normal: sistólica 90-140 mmHg. Hipotensão (<90 mmHg sistólica) = choque. SpO₂ — Saturação periférica de oxigênio: se houver oxímetro de pulso, acoplar ao dedo indicador. Normal: ≥95%. SpO₂ 90-94% = hipoxemia moderada; <90% = grave, considerar suporte ventilatório. Atenção: esmalte nas unhas, hipotermia periférica e má perfusão podem falsear leitura do oxímetro.",
+        "dica_instrutor": "Ensine os alunos a palpar o pulso radial em si mesmos e nos colegas antes do manequim. Demonstre a técnica de contar FR sem avisar a vítima. Se possível, disponibilize oxímetros de pulso para prática.",
+        "erros_comuns": [
+          "Contar FC por apenas 10 segundos (resultado impreciso em arritmias)",
+          "Avisar a vítima que vai medir FR — altera o padrão respiratório",
+          "Não registrar o horário da aferição dos sinais vitais",
+          "Confiar cegamente no oxímetro em vítimas com hipotermia ou má perfusão periférica"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Exame físico céfalo-caudal — Cabeça e pescoço",
+        "descricao": "Inicie o exame físico pela cabeça e desça sistematicamente. Cabeça: inspecione e palpe o couro cabeludo com os dedos (lacerações ocultas, hematomas, afundamentos ósseos, crepitação — sinal de fratura de crânio). Examine a face: assimetria, equimose periorbital (olhos de guaxinim — sinal de fratura de base de crânio), hematoma retroauricular (sinal de Battle), sangramento pelo nariz (epistaxe) ou ouvido (hemotímpano — sinal de fratura de base de crânio), líquor pelo nariz. Examine olhos: pupilas (PIRL — isocóricas, redondas e reativas à luz), esclerótica (hemorragia subconjuntival). Boca: sangue, dentes quebrados, corpo estranho, hálito etílico, hálito cetônico (diabético). Pescoço: inspecione e palpe suavemente as vértebras cervicais (dor na linha média = suspeita de fratura cervical — imobilize). Veias jugulares distendidas (sinal de pneumotórax hipertensivo ou tamponamento cardíaco). Traqueia desviada (pneumotórax hipertensivo). Hematoma cervical expansivo (lesão vascular). Se suspeita de trauma cervical: mantenha a cabeça em posição neutra durante todo o exame.",
+        "dica_instrutor": "Demonstre a palpação do couro cabeludo e as manobras de avaliação pupilar. Mostre imagens dos sinais de Battle e olhos de guaxinim. Ressalte que esses sinais aparecem horas após o trauma.",
+        "erros_comuns": [
+          "Não palpar o couro cabeludo — lacerações ocultas sob os cabelos sangram muito",
+          "Mover a cabeça de vítima com suspeita de trauma durante exame cervical",
+          "Não verificar pupilas novamente na avaliação secundária (podem ter mudado)"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Exame físico céfalo-caudal — Tórax, abdome, pelve e membros",
+        "descricao": "Tórax: inspecione — simetria da expansão, paradoxo respiratório (segmento move-se inversamente = tórax flácido), ferimentos abertos, equimoses, marcas de cinto de segurança. Palpe — crepitação das costelas (fratura), dor à palpação do esterno. Ausculte (se estetoscópio disponível) — murmúrio vesicular presente e simétrico; ausência unilateral sugere pneumotórax ou hemotórax. Abdome: inspecione — distensão, rigidez, equimoses (sinal de Grey-Turner no flanco = hematoma retroperitoneal). Palpe suavemente os quatro quadrantes — dor, defesa muscular (guarda), rigidez em tábua (peritonite). Qualquer dor abdominal pós-trauma = suspeita de lesão intra-abdominal → SAMU. NÃO palpe com força — pode aumentar o sangramento interno. Pelve: comprima suavemente as cristas ilíacas bilateralmente e o sínfise púbica — dor ou instabilidade = suspeita de fratura de pelve (hemorragia interna grave potencial). Membros superiores e inferiores: inspecione — deformidade (fratura), encurtamento, angulação, laceração, hematoma. Palpe — dor à palpação, crepitação. Verifique pulso distal, sensibilidade e mobilidade (Pulso-Sensibilidade-Mobilidade — PSM) em cada membro. Dorso: em traumatizado, vire em bloco (log-roll) com assistência — palpe coluna vertebral da cervical ao sacro, procure dor na linha média.",
+        "dica_instrutor": "Use manequim completo para o exame. Pratique a compressão pélvica e o log-roll com três alunos. Reforce que abdome rígido após trauma é emergência — SAMU imediato.",
+        "erros_comuns": [
+          "Não verificar pulso distal em membros suspeitos de fratura",
+          "Palpar abdome com força excessiva em suspeita de lesão interna",
+          "Não realizar log-roll para examinar o dorso em vítimas de trauma",
+          "Esquecer de examinar a pelve — fratura pélvica pode causar choque hemorrágico grave"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Registrar e comunicar ao SAMU",
+        "descricao": "Após completar a avaliação secundária, consolide todas as informações e prepare o relato para o SAMU (192). Use a estrutura SBAR adaptada ao pré-hospitalar: Situação — 'Tenho uma vítima do sexo masculino, aproximadamente 35 anos, vítima de colisão automobilística'. Background (SAMPLA) — 'Queixa de dor torácica à esquerda (8/10), nega alergias, usa anti-hipertensivo, hipertenso há 5 anos, comeu há 2 horas, colidiu em velocidade moderada sem airbag'. Avaliação (sinais vitais + achados) — 'PA 90/60 mmHg, FC 118 bpm, FR 22 irpm, SpO₂ 93%. Exame: crepitação em arcos costais esquerdos, abdome levemente doloroso no quadrante superior esquerdo, sem outras alterações'. Resposta esperada — 'O que devo fazer enquanto o SAMU não chega?'. Mantenha a vítima aquecida, monitorada e imóvel (se suspeita de trauma). Repita os sinais vitais a cada 5 minutos em vítimas instáveis e a cada 15 minutos em estáveis. Registre cada aferição com o horário correspondente. Não mova a vítima até a chegada do SAMU, a não ser que haja risco imediato no local.",
+        "dica_instrutor": "Pratique o relato ao SAMU com o aluno ligando para um colega que simula o regulador médico. Avalie clareza, objetividade e completude das informações transmitidas.",
+        "erros_comuns": [
+          "Fornecer informações desordenadas ao SAMU (dificulta triagem médica)",
+          "Não registrar o horário dos sinais vitais",
+          "Mover a vítima antes da chegada do SAMU sem indicação",
+          "Desligar o celular após chamar o SAMU — permaneça em linha se solicitado"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "A avaliação secundária só inicia APÓS a primária (ABCDE) estar concluída",
+      "SAMPLA: Sinais/Sintomas, Alergias, Medicações, Passado médico, Líquidos/refeição, Ambiente",
+      "Sinais vitais normais: FC 60-100 bpm, FR 12-20 irpm, Temp 36-37,5°C, SpO₂ ≥95%",
+      "Exame céfalo-caudal em sequência fixa: cabeça → pescoço → tórax → abdome → pelve → membros → dorso",
+      "Sinal de Battle e olhos de guaxinim = sinais de fratura de base de crânio",
+      "Qualquer dor abdominal pós-trauma = suspeita de lesão interna → SAMU urgente",
+      "Repita sinais vitais a cada 5 min (instável) ou 15 min (estável)"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Se durante a avaliação secundária a vítima perder consciência, parar de respirar ou apresentar nova hemorragia — INTERROMPA imediatamente e reinicie o ABCDE."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Dor abdominal difusa com rigidez muscular ('barriga em tábua') após trauma é sinal de peritonite ou hemorragia interna grave. NÃO palpe com força — acione o SAMU."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Suspeita de trauma cervical: mantenha a cabeça em posição neutra durante todo o exame secundário. Não force movimentos cervicais."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O oxímetro de pulso pode apresentar leituras falsamente elevadas em intoxicação por monóxido de carbono (CO). Em incêndios ou exposição a gases, não confie no SpO₂ isoladamente."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Aplica o SAMPLA completo (todas as 6 letras) ao coletar o histórico", "peso": "Obrigatório" },
+      { "criterio": "Afere FC, FR e identifica valores normais e alterados", "peso": "Obrigatório" },
+      { "criterio": "Executa exame físico céfalo-caudal em sequência correta", "peso": "Essencial" },
+      { "criterio": "Identifica ao menos dois achados clínicos significativos no cenário simulado", "peso": "Essencial" },
+      { "criterio": "Comunica os achados ao SAMU de forma estruturada e objetiva", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a ordem correta para a avaliação de uma vítima de trauma?",
+        "alternativas": [
+          "Avaliação secundária → SAMPLA → Avaliação primária",
+          "SAMPLA → Avaliação primária → Exame físico",
+          "Avaliação primária (ABCDE) → Avaliação secundária (SAMPLA + exame físico)",
+          "Exame físico céfalo-caudal → Sinais vitais → SAMPLA"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A avaliação primária (ABCDE) identifica ameaças imediatas à vida e SEMPRE precede a avaliação secundária. Só após controlar as prioridades do ABCDE o socorrista realiza o SAMPLA e o exame físico detalhado."
+      },
+      {
+        "id": 2,
+        "pergunta": "A letra 'M' do SAMPLA refere-se a:",
+        "alternativas": [
+          "Mecanismo do trauma",
+          "Medicações em uso",
+          "Mobilidade dos membros",
+          "Memória e nível de consciência"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "M = Medicações em uso. É fundamental perguntar sobre anticoagulantes, insulina, betabloqueadores e outros medicamentos que podem influenciar a apresentação clínica e o tratamento hospitalar."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima de queda da própria altura apresenta hematoma retroauricular (atrás da orelha) e saída de líquido pelo nariz. Esses sinais sugerem:",
+        "alternativas": [
+          "Fratura de nariz (nariz quebrado)",
+          "Fratura de base de crânio",
+          "Lesão de coluna cervical",
+          "Hematoma epidural"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O hematoma retroauricular (sinal de Battle) e a saída de líquor pelo nariz (rinorreia liquórica) são sinais clássicos de fratura de base de crânio, conforme o ATLS 10ª edição."
+      },
+      {
+        "id": 4,
+        "pergunta": "Ao avaliar a frequência respiratória, você deve:",
+        "alternativas": [
+          "Avisar a vítima que irá contar a respiração para ela cooperar",
+          "Observar as elevações do tórax por 30 segundos sem informar a vítima",
+          "Contar por 10 segundos e multiplicar por 6 para mais agilidade",
+          "Usar sempre o estetoscópio para maior precisão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Avisar a vítima altera conscientemente o padrão respiratório. A técnica correta é observar os movimentos do tórax silenciosamente por 30 segundos e multiplicar por 2, para obter o valor real."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons",
+      "titulo": "ATLS — Advanced Trauma Life Support Student Manual, 10th Edition",
+      "ano": 2018
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Ministério da Saúde / SAMU Brasil",
+      "titulo": "Manual de Regulação Médica das Urgências",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS / ATLS",
+    "diretriz": "Advanced Trauma Life Support (ATLS) 10th Edition",
+    "versao": "10ª Edição",
+    "ano": 2018
+  },
+  "proxima_aula": "NT-ESC-001-M02-A03",
+  "aula_anterior": "NT-ESC-001-M02-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

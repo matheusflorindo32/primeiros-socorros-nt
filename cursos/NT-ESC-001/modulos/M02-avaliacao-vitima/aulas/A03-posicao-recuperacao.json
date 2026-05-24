@@ -1,0 +1,205 @@
+{
+  "id": "NT-ESC-001-M02-A03",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M02",
+  "sequencia": 6,
+  "titulo": "Posição de Recuperação (PLS) e Transporte Básico",
+  "subtitulo": "Protegendo a via aérea em vítimas inconscientes que respiram",
+  "duracao_minutos": 30,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Executar corretamente a Posição Lateral de Segurança (PLS) em vítima inconsciente que está respirando",
+    "Manter a via aérea aberta e monitorar a vítima na PLS",
+    "Identificar as contraindicações absolutas e relativas da PLS",
+    "Executar a remoção de capacete com dois socorristas de forma segura"
+  ],
+  "materiais": [
+    "Manequim de treinamento adulto",
+    "Cobertor ou manta térmica",
+    "Capacete de motociclista (para treino de remoção)"
+  ],
+  "conteudo": {
+    "introducao": "A Posição Lateral de Segurança (PLS), também chamada de posição de recuperação, é uma medida fundamental para proteger a via aérea de vítimas inconscientes que ainda respiram espontaneamente. Uma vítima inconsciente em decúbito dorsal (deitada de costas) corre sério risco de obstrução da via aérea por queda da língua e de aspiração de vômito — complicação potencialmente fatal. A PLS resolve ambos os problemas ao virar a vítima para o lado, permitindo que secreções e vômito drenem pela gravidade. Esta aula também aborda a remoção de capacete, situação frequente no atendimento a motociclistas traumatizados.",
+    "contexto_clinico": "Segundo as Diretrizes AHA 2020 e as ERC Guidelines 2021, a PLS é recomendada para todas as vítimas inconscientes adultas e pediátricas que apresentem respiração espontânea adequada e nas quais não se suspeite de trauma de coluna vertebral. Estima-se que a aspiração de conteúdo gástrico ocorra em 5-10% das vítimas inconscientes mantidas em decúbito dorsal sem suporte de via aérea avançada. A PLS reduz significativamente essa incidência. A remoção de capacete, por outro lado, é contraindicada exceto em situações específicas, pois o capacete oferece certa estabilidade à coluna cervical.",
+    "mnemonica": {
+      "acronimo": "PLS",
+      "descricao": "P — Posição (lateral, esquerda de preferência) | L — Lateral (vítima virada para o lado, não de costas) | S — de Segurança (via aérea protegida, drenagem de secreções garantida)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Avaliar indicações da PLS",
+        "descricao": "Antes de aplicar a PLS, confirme que a vítima preenche os critérios corretos. INDICAÇÕES: (1) Vítima inconsciente (não responde a estímulos verbais ou dolorosos) E (2) Está respirando espontaneamente e adequadamente (avaliado pelo VOS por 5-10 segundos) E (3) Sem suspeita de trauma de coluna vertebral (caída da própria altura, desmaio clínico, convulsão). A PLS é indicada para vítimas de desmaio, intoxicação, pós-convulsão, hipoglicemia grave e outras causas não traumáticas de inconsciência. Se a vítima está consciente mas sonolenta, posicione em decúbito lateral supervisionado (não se aplica a PLS formal, mas evite o dorsal). Documente o horário em que a PLS foi aplicada — a vítima deve ser reposicionada para o lado oposto a cada 30 minutos se o socorro demorar, para evitar compressão do nervo radial e síndrome compartimental.",
+        "dica_instrutor": "Crie cenários distintos: (1) vítima desmaiada em calçada, sem trauma → PLS indicada; (2) vítima caída de moto → PLS contraindicada. Faça os alunos identificar o cenário correto antes de executar.",
+        "erros_comuns": [
+          "Aplicar PLS em vítima de trauma com suspeita de lesão cervical",
+          "Aplicar PLS em vítima que não está respirando — a vítima em PCR precisa de RCP, não de PLS",
+          "Não confirmar a respiração antes de posicionar"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica da PLS — Passo a Passo",
+        "descricao": "Posicione-se ajoelhado ao lado da vítima, de preferência no lado esquerdo. Passo 1 — Preparar o braço mais próximo: estenda o braço da vítima que está do seu lado em ângulo reto com o corpo, com o cotovelo dobrado e a palma da mão voltada para cima (posição de parar). Isso servirá de suporte para a cabeça. Passo 2 — Preparar o braço oposto: pegue o braço do lado oposto e coloque a dorso da mão sob a bochecha do mesmo lado (da vítima) — isso manterá a cabeça inclinada para facilitar a drenagem. Passo 3 — Posicionar a perna: com a outra mão, puxe o joelho da perna oposta (a de cima) para cima, dobrando-o em ângulo reto com o corpo. O pé deve permanecer apoiado no chão. Passo 4 — Virar a vítima: segurando o joelho dobrado com uma mão e o ombro com a outra, vire a vítima suavemente em sua direção (decúbito lateral). Passo 5 — Ajustar a posição: ajuste a mão sob a bochecha para manter a cabeça ligeiramente inclinada para trás (extensão leve) e a boca levemente aberta para baixo, facilitando a drenagem. O joelho dobrado deve tocar o chão, funcionando como base de sustentação para evitar que a vítima role para a frente. Passo 6 — Verificar a via aérea: após posicionar, confirme que a boca está levemente aberta, sem obstrução, e que a vítima continua respirando. Cubra a vítima com cobertor para evitar hipotermia.",
+        "dica_instrutor": "Pratique em duplas com o manequim. Depois peça que os alunos pratiquem entre si com supervisão. Enfatize a suavidade dos movimentos e a importância de ajustar a mão sob a bochecha para manter a extensão leve da cabeça.",
+        "erros_comuns": [
+          "Virar a vítima sem dobrar o joelho — vítima rola de volta",
+          "Não verificar se a vítima continua respirando após a PLS",
+          "Deixar a boca fechada — impede drenagem de secreções e vômito",
+          "Posicionar muito rápido e com força — risco de lesão musculoesquelética"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Manutenção e monitoramento na PLS",
+        "descricao": "Após posicionar a vítima em PLS, o socorrista não pode se afastar. A monitorização contínua é obrigatória. A cada 1-2 minutos: confirme que a vítima ainda está respirando (observe movimentos do tórax ou sinta fluxo de ar). Verifique se vomitou — se houver vômito, limpe a boca com dedo em gancho envolvido em pano ou com pano dobrado, sempre mantendo a cabeça para o lado. Verifique se a mão sob a bochecha ainda está mantendo a inclinação adequada da cabeça. Observe coloração da pele (palidez crescente, cianose). Se a vítima parar de respirar em qualquer momento: retorne imediatamente ao decúbito dorsal e inicie RCP. Se a vítima recuperar a consciência: mantenha na PLS ou ajude-a a sentar gradualmente, conforme o conforto. Realize reavaliação completa (ABCDE). Troque o lado da PLS a cada 30 minutos para evitar compressão do nervo radial (que pode causar paralisia temporária do membro). Mantenha o SAMU informado sobre qualquer mudança na condição da vítima.",
+        "dica_instrutor": "Simule uma vítima que vomita durante a PLS. Peça ao aluno que limpe a via aérea sem tirar a vítima da posição lateral. Depois simule a vítima parando de respirar e o aluno iniciando RCP.",
+        "erros_comuns": [
+          "Deixar a vítima sozinha na PLS e se afastar",
+          "Não trocar de lado a cada 30 minutos",
+          "Não reconhecer quando a vítima para de respirar na PLS",
+          "Não limpar a boca em caso de vômito"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Contraindicações da PLS",
+        "descricao": "Existem situações em que a PLS é contraindicada ou deve ser modificada. CONTRAINDICAÇÕES ABSOLUTAS: (1) Parada cardiorrespiratória (PCR): a vítima deve estar em decúbito dorsal para receber RCP. Nunca aplique PLS em vítima sem pulso ou sem respiração. (2) Trauma com suspeita de lesão de coluna vertebral: queda de altura superior à própria estatura, acidente motociclístico, mergulho em água rasa, projétil de arma de fogo próximo à coluna. Nesses casos, a vítima deve ser mantida em decúbito dorsal com a cabeça em posição neutra e manobra jaw-thrust para abrir a via aérea. CONTRAINDICAÇÃO RELATIVA / MODIFICAÇÃO: (3) Gestante no segundo ou terceiro trimestre: o peso do útero sobre a veia cava inferior pode causar hipotensão supina (síndrome hipotensiva supina). Nesses casos, posicione a gestante em DECÚBITO LATERAL DIREITO, que é a posição de preferência na gestação, pois alivia a compressão da veia cava. Atenção: o ensino popular equivocado indica lateral esquerdo para gestante — a recomendação correta e mais aceita atualmente é lateral esquerdo para maximizar o débito cardíaco fetal, mas o objetivo principal é tirar do dorsal. Se houver suspeita de trauma em gestante, mantenha imóvel e chame SAMU.",
+        "dica_instrutor": "Crie cards de cenário: PCR → decúbito dorsal + RCP; trauma cervical → dorsal + jaw-thrust; gestante → lateral esquerdo se clínico, lateral se necessário. Os alunos devem decidir rapidamente a conduta correta para cada card.",
+        "erros_comuns": [
+          "Aplicar PLS em vítima de PCR em vez de iniciar RCP",
+          "Não modificar a posição em gestante — risco de síndrome hipotensiva supina",
+          "Tentar aplicar PLS em vítima com suspeita de trauma cervical"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Remoção de capacete com dois socorristas",
+        "descricao": "A remoção de capacete é indicada APENAS quando: (1) o capacete impede a avaliação ou abertura da via aérea, (2) a vítima não está respirando e a ventilação é impossível com o capacete, (3) há parada cardiorrespiratória. Em todos os outros casos, deixe o capacete no lugar — ele oferece certa estabilidade cervical. TÉCNICA COM DOIS SOCORRISTAS: Socorrista 1 (na cabeça): posiciona-se atrás ou ao lado da cabeça e assume controle inline da coluna cervical com ambas as mãos — uma mão sustenta a mandíbula e a outra o occipital. Socorrista 2 (nos pés): abre a viseira, solta a presilha do queixo, afasta as laterais do capacete levemente para destravar. Segura o capacete pelos lados e traciona suavemente para cima e para fora enquanto inclina levemente o capacete posterior para passar pelo nariz. Socorrista 1: durante a remoção, acompanha o movimento do capacete mantendo controle cervical e após a remoção assume controle com ambas as mãos na cabeça exposta. Socorrista 2: após a remoção, imobiliza o tronco se necessário. A sequência inteira deve ser lenta, coordenada e comunicada verbalmente entre os dois socorristas ('pronto?', 'pode puxar', 'segurando'). Após a remoção: avalie imediatamente via aérea e inicie medidas conforme necessário.",
+        "dica_instrutor": "Treine a remoção com capacete real e boneco. Enfatize a comunicação verbal entre os socorristas durante toda a manobra. Demonstre primeiro, depois peça que os alunos façam em duplas.",
+        "erros_comuns": [
+          "Remover o capacete com apenas um socorrista — risco de lesão cervical",
+          "Não soltar a presilha do queixo antes de tentar retirar o capacete",
+          "Remover o capacete desnecessariamente em vítima estável",
+          "Perder o controle cervical durante a transferência entre os socorristas"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PLS = Posição Lateral de Segurança: para inconsciente que RESPIRA e SEM suspeita de trauma",
+      "Técnica: braço estendido → dorso da mão sob bochecha → joelho dobrado → virar suavemente",
+      "Boca levemente aberta para baixo = drenagem de secreções e vômito",
+      "Monitorar a cada 1-2 minutos: respiração, coloração, vômito",
+      "PCR durante PLS: retornar ao dorsal e iniciar RCP imediatamente",
+      "Contraindicação absoluta: trauma de coluna e PCR",
+      "Gestante: decúbito lateral esquerdo (alivia compressão da veia cava inferior)",
+      "Remoção de capacete: sempre com dois socorristas coordenados"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Nunca aplique PLS em vítima sem pulso ou sem respiração. Vítima em PCR deve estar em decúbito DORSAL para receber RCP eficaz. A PLS em PCR é uma contraindicação absoluta."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Não aplique PLS em vítima de trauma com suspeita de lesão cervical. Manter em decúbito dorsal com cabeça em posição neutra e usar jaw-thrust para abrir a via aérea."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A vítima na PLS nunca deve ser deixada desacompanhada. Se parar de respirar, retorne imediatamente ao dorsal e inicie RCP. Monitore continuamente."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Troque o lado da PLS a cada 30 minutos para evitar compressão do nervo radial e síndrome compartimental no membro que está por baixo."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Avalia indicações antes de aplicar a PLS (inconsciente + respirando + sem trauma)", "peso": "Obrigatório" },
+      { "criterio": "Executa a técnica da PLS em sequência correta (braço → mão bochecha → joelho → girar)", "peso": "Obrigatório" },
+      { "criterio": "Confirma via aérea aberta e respiração após posicionar", "peso": "Essencial" },
+      { "criterio": "Identifica corretamente as contraindicações da PLS nos cenários apresentados", "peso": "Essencial" },
+      { "criterio": "Participa da remoção de capacete como um dos dois socorristas com comunicação adequada", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma mulher é encontrada inconsciente após desmaio em supermercado. Ela está respirando normalmente. Qual a conduta correta?",
+        "alternativas": [
+          "Iniciar RCP imediatamente",
+          "Manter em decúbito dorsal e aguardar o SAMU",
+          "Aplicar a Posição Lateral de Segurança (PLS)",
+          "Sentar a vítima para facilitar a respiração"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Vítima inconsciente + respirando + sem suspeita de trauma = indicação clássica de PLS. A PLS protege a via aérea contra queda da língua e aspiração de vômito. RCP é indicada apenas em PCR."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um motociclista cai de moto em alta velocidade e está inconsciente, mas respirando. Qual a conduta correta?",
+        "alternativas": [
+          "Aplicar PLS imediatamente para proteger a via aérea",
+          "Remover o capacete sozinho para avaliar a via aérea",
+          "Manter em decúbito dorsal com cabeça em posição neutra e jaw-thrust",
+          "Sentar o motociclista para facilitar a respiração"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Trauma de alta energia + inconsciente = suspeita de lesão cervical. PLS está CONTRAINDICADA. A conduta correta é manter imóvel com cabeça neutra e usar jaw-thrust para manter a via aérea aberta sem mover a coluna."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma gestante de 7 meses desmaia e fica inconsciente, mas respirando. Como posicioná-la?",
+        "alternativas": [
+          "Decúbito dorsal — mais seguro para o bebê",
+          "Decúbito lateral esquerdo — alivia a compressão da veia cava",
+          "Decúbito lateral direito — a gestante nunca deve ficar do lado esquerdo",
+          "Posição de Trendelenburg (pernas elevadas)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A gestante no segundo e terceiro trimestre deve ser posicionada em decúbito lateral esquerdo para aliviar a compressão da veia cava inferior pelo útero, prevenindo a síndrome hipotensiva supina e garantindo perfusão adequada ao feto."
+      },
+      {
+        "id": 4,
+        "pergunta": "Durante a PLS, a vítima vomita. Qual a conduta correta?",
+        "alternativas": [
+          "Retornar a vítima ao decúbito dorsal e limpar a boca",
+          "Manter na PLS e limpar a boca com dedo em gancho ou pano, mantendo a cabeça lateralizada",
+          "Sentar a vítima imediatamente",
+          "Iniciar RCP pois o vômito indica parada cardíaca"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Manter a PLS durante o vômito é a conduta correta — a posição lateral facilita a drenagem. Limpe a boca com dedo em gancho envolvido em pano ou com pano dobrado, sempre mantendo a cabeça lateralizada para baixo para o vômito drenar por gravidade."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ERC — European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021: Basic Life Support",
+      "ano": 2021,
+      "doi": "10.1016/j.resuscitation.2021.02.009"
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ERC",
+    "diretriz": "AHA Guidelines for CPR and ECC 2020 / ERC Guidelines 2021",
+    "versao": "2020/2021",
+    "ano": 2021
+  },
+  "proxima_aula": "NT-ESC-001-M03-A01",
+  "aula_anterior": "NT-ESC-001-M02-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

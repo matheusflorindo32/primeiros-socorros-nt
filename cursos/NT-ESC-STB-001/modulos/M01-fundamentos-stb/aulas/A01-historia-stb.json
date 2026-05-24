@@ -1,0 +1,187 @@
+{
+  "id": "NT-ESC-STB-001-M01-A01",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M01",
+  "sequencia": 1,
+  "titulo": "História e Filosofia do Stop The Bleed® — Missão e Impacto",
+  "subtitulo": "Como tragédias nacionais criaram o maior programa de treinamento de leigos dos EUA",
+  "duracao_minutos": 45,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de narrar a origem do Stop The Bleed® a partir dos eventos de Sandy Hook (2012) e Boston Marathon (2013)",
+    "Ao final desta aula o aluno será capaz de explicar os 3 princípios fundamentais do programa: Call, Safe e Bleed",
+    "Ao final desta aula o aluno será capaz de identificar a relevância do bystander effect na sobrevivência de vítimas de hemorragia",
+    "Ao final desta aula o aluno será capaz de contextualizar a chegada e o crescimento do STB no Brasil a partir de 2017"
+  ],
+  "materiais": [
+    "Slides com linha do tempo histórica (Sandy Hook 2012, Boston 2013, lançamento STB 2015)",
+    "Vídeo oficial ACS Stop The Bleed® (disponível em bleedingcontrol.org)",
+    "Mapa mural com dados de mortalidade por hemorragia traumática",
+    "Flipchart ou quadro branco para os 3 princípios Call-Safe-Bleed"
+  ],
+  "conteudo": {
+    "introducao": "Às 9h35 da manhã de 14 de dezembro de 2012, 20 crianças e 6 adultos foram mortos em Sandy Hook Elementary School, em Newtown, Connecticut. Imagens perturbadoras mostrariam depois que algumas vítimas — ainda vivas no momento da chegada dos primeiros socorristas — morreram por hemorragia que poderia ter sido controlada. Sobreviventes sangravam a poucos metros de adultos que, paralisados pelo medo e pela falta de conhecimento, não sabiam o que fazer. Menos de quatro meses depois, em 15 de abril de 2013, duas bombas explodiram perto da linha de chegada da Boston Marathon, deixando 264 pessoas feridas e 3 mortas. Dezenas sofreram amputações traumáticas. E, no entanto, nenhum dos amputados morreu. A diferença foi o que aconteceu nos primeiros minutos: corredores, espectadores e voluntários improvisaram torniquetes com cintos, faixas de tecido e qualquer coisa à mão. Eles não tinham treinamento formal. Eles tinham instinto e improviso — e isso salvou vidas. Esses dois eventos, tão próximos no tempo e tão opostos nos resultados, plantaram a semente do que se tornaria o maior programa de treinamento de controle de hemorragia para leigos da história. O Stop The Bleed® nasceu dessa lição: o conhecimento é a diferença entre a vida e a morte.",
+    "contexto_clinico": "Hemorragia traumática é a principal causa de morte evitável em trauma. Estudos do Committee on Tactical Combat Casualty Care (CoTCCC) e do American College of Surgeons (ACS) mostram que até 40% das mortes por trauma poderiam ser evitadas com controle precoce da hemorragia. Em cenários de trauma civil — acidentes de trânsito, violência urbana, acidentes de trabalho — a janela de intervenção antes da chegada do Serviço Médico de Urgência (SAMU/192) é de 4 a 10 minutos na maioria das cidades brasileiras. Uma ferida arterial femoral mata em 3 a 5 minutos. O tempo de resposta médio do SAMU nas capitais brasileiras é de 12 a 18 minutos. Essa equação letal é o coração do argumento do STB.",
+    "mnemonica": {
+      "acronimo": "CALL — SAFE — BLEED",
+      "descricao": "CALL: Ligue para os serviços de emergência (192/SAMU, 193/Bombeiros, 190/Polícia). Informe localização, número de vítimas e natureza do evento. SAFE: Garanta a segurança da cena antes de se aproximar. Uma cena insegura gera mais vítimas — inclusive você. Se houver risco ativo (violência, incêndio, estrutura instável), espere o apoio profissional. BLEED: Controle o sangramento utilizando as técnicas aprendidas: pressão direta, empacotamento de ferida (wound packing) ou torniquete."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Sandy Hook e a lição não aprendida — quando o não-saber mata",
+        "descricao": "Em 14 de dezembro de 2012, o atirador Adam Lanza entrou na Sandy Hook Elementary School com rifles semiautomáticos e matou 20 crianças entre 6 e 7 anos e 6 adultos da equipe escolar. Socorristas chegaram em minutos — mas morreram vítimas que tinham ferimentos hemorrágicos controláveis. Pais, professores e funcionários que estavam próximos das vítimas não sabiam o que fazer. Não havia torniquetes na escola. Não havia treinamento de controle de hemorragia para os adultos presentes. O silêncio perverso da ignorância pesou sobre cada minuto que passou sem intervenção. Para o instrutor de STB, Sandy Hook é o argumento mais poderoso e mais sombrio de por que treinamos leigos: não porque queremos que eles assumam o papel de médicos, mas porque a janela entre o incidente e a chegada do socorro profissional é larga o suficiente para matar. O trauma hemorrágico controlável — feridas em extremidades, lacerações profundas, amputações parciais — é tratável por qualquer pessoa treinada. Sandy Hook nos lembrou que a falta de treinamento é uma escolha que a sociedade faz coletivamente, e que essa escolha tem consequências fatais.",
+        "dica_instrutor": "Use este passo como abertura emocional da aula, não como dado estatístico frio. Pergunte: 'Se você estivesse lá e soubesse o que aprenderemos hoje, o que poderia ter sido diferente?' Deixe a pergunta suspensa por alguns segundos antes de continuar.",
+        "erros_comuns": [
+          "Apresentar Sandy Hook de forma excessivamente clínica, perdendo o impacto emocional que motiva o aprendizado",
+          "Entrar em detalhes gráficos desnecessários sobre as vítimas — o ponto é a inação por falta de conhecimento, não os ferimentos em si",
+          "Ignorar que alguns alunos podem ter conexões pessoais com eventos similares — esteja preparado para pausas emocionais"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Boston Marathon e a prova de conceito — leigos salvam vidas",
+        "descricao": "Às 14h49 de 15 de abril de 2013, duas bombas explodiram próximas à linha de chegada da Boston Marathon. O resultado imediato foi caótico: 264 feridos, dezenas com amputações traumáticas por fragmentos das bombas, sangue nas ruas, gritos. E, no entanto, aconteceu algo extraordinário. Corredores que haviam acabado de completar 42 quilômetros viraram torniquetes improvisados com as próprias roupas. Espectadores arrancaram cintos e amarraram membros sangrentos. Sem treinamento formal, sem kits de primeiros socorros, sem protocolo — apenas instinto humano guiado por uma lógica simples: se o sangue sair, a pessoa morre, então eu preciso parar o sangue. O resultado foi histórico: a taxa de sobrevivência de vítimas com amputações traumáticas foi de 100% — a mais alta já registrada em um evento de massa com esse perfil de lesão. Médicos militares e especialistas em trauma ficaram atônitos. O que Boston provou, definitivamente, é que leigos sem treinamento formal, usando improviso inteligente, salvaram vidas que o protocolo médico esperaria que fossem perdidas. A pergunta que os líderes da medicina de emergência americana passaram a fazer foi: 'Se o improviso salva, o que o treinamento pode fazer?'",
+        "dica_instrutor": "Mostre fotos da linha de chegada de Boston e as imagens dos improvised tourniquets — são públicas e impactantes. Pergunte: 'O que esses corredores tinham de diferente do povo de Sandy Hook?' A resposta é: estavam presentes, agiram, e o improviso funcionou. O STB é o improviso sistematizado.",
+        "erros_comuns": [
+          "Romantizar Boston sem reconhecer que improviso tem limitações — torniquetes mal feitos podem falhar",
+          "Não conectar explicitamente a lição de Boston com o argumento central do STB: treinamento melhora o que o improviso já provou funcionar"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Criação do Stop The Bleed® (2015) — da tragédia ao programa nacional",
+        "descricao": "Em resposta direta às lições de Sandy Hook e Boston, e a um crescente corpo de evidências sobre mortalidade evitável por hemorragia, a Casa Branca, o Departamento de Segurança Nacional dos EUA e o American College of Surgeons (ACS) lançaram formalmente o programa Stop The Bleed® em outubro de 2015. A meta declarada era audaciosa: treinar 20 milhões de americanos em controle de hemorragia básico até 2020. O modelo pedagógico adotado foi deliberadamente simples: curso de 2 horas, três técnicas práticas, aplicável por qualquer pessoa acima de 10 anos. A analogia oficial usada pelo ACS captura a filosofia com elegância: 'Assim como ensinamos RCP a leigos nos anos 1970 e isso salvou milhões de vidas, precisamos ensinar controle de hemorragia. A hemorragia externa controlável é a RCP do trauma.' O programa se expandiu rapidamente para escolas, empresas, forças policiais, militares e comunidades. Em 2022, a versão mais recente do Instructor Course foi publicada, refinando os critérios de certificação e padronizando o currículo. A American College of Surgeons Foundation (ACSF) tornou-se a mantenedora oficial do programa, com estrutura de licenciamento de instrutores em múltiplos países.",
+        "dica_instrutor": "A analogia com RCP é poderosa. Pergunte aos alunos quantos deles sabem fazer RCP — normalmente a maioria levanta a mão. Então pergunte quantos sabem controlar uma hemorragia. O contraste motiva. Complete: 'Hoje vamos mudar esse número.'",
+        "erros_comuns": [
+          "Apresentar o STB como programa exclusivamente americano sem contextualizar sua expansão global e brasileira",
+          "Não mencionar que o programa é licenciado — instrutores precisam de certificação oficial para ministrar cursos reconhecidos"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Os 3 Princípios do STB — Call, Safe, Bleed",
+        "descricao": "A genialidade do Stop The Bleed® reside em sua simplicidade estrutural. Em vez de sobrecarregar leigos com algoritmos complexos, o programa organiza a resposta de emergência em três ações sequenciais, memorizáveis e executáveis mesmo sob estresse agudo: CALL: a primeira ação sempre é acionar os serviços de emergência. No Brasil, isso significa ligar 192 (SAMU), 193 (Bombeiros) ou 190 (Polícia Militar) dependendo da natureza e localização do evento. Informe localização exata, número de vítimas e tipo de evento. Não assuma que alguém já ligou — confirme verbalmente. SAFE: antes de se aproximar da vítima, avalie a segurança da cena. Uma cena insegura converte socorristas em vítimas. Se houver tiroteio ativo, risco de colapso estrutural, incêndio ou qualquer ameaça não controlada, reposicione-se e espere profissionais. Se a cena for segura, use equipamentos de proteção individual (luvas) se disponíveis. BLEED: aplique as técnicas de controle de hemorragia. A sequência de decisão é: avalie se é possível aplicar torniquete (extremidade com sangramento arterial) → se não for possível (região juncional, tronco), use wound packing com curativo hemostático → pressão direta para feridas superficiais ou como medida inicial em qualquer hemorragia. Os três princípios são simples o suficiente para serem repetidos por uma criança de 10 anos e eficazes o suficiente para salvar vidas em cenários de trauma real.",
+        "dica_instrutor": "Escreva CALL-SAFE-BLEED no flipchart em letras grandes no início da aula e não apague até o final. Referencie esse mnemônico em cada técnica ensinada. Ao final, pergunte: 'Alguém consegue me dizer os 3 princípios sem olhar?' A retenção começa na repetição.",
+        "erros_comuns": [
+          "Inverter a ordem — alunos frequentemente querem ir direto ao BLEED sem CALL ou SAFE",
+          "Não adaptar os números de emergência para a realidade brasileira (192/SAMU ao invés de 911)",
+          "Subestimar o SAFE — em cenas de violência urbana, o socorrista leigo deve esperar autorização de segurança"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Stop The Bleed® no Brasil — chegada, crescimento e desafios",
+        "descricao": "O Stop The Bleed® chegou ao Brasil a partir de 2017, inicialmente por meio de instituições militares e profissionais de saúde que haviam sido certificados nos Estados Unidos. A expansão inicial foi orgânica: médicos e paramédicos brasileiros que participavam de missões de paz da ONU ou faziam intercâmbio com o exército americano trouxeram o programa de volta. A partir de 2018-2019, cursos corporativos, escolares e militares começaram a multiplicar-se em grandes centros urbanos como São Paulo, Rio de Janeiro e Brasília. O programa encontrou terreno fértil em um país com altíssimas taxas de violência urbana e trauma por acidentes de trânsito — ambas as principais causas de morte por hemorragia controlável em ambiente pré-hospitalar. Os desafios específicos para o contexto brasileiro são concretos: o torniquete CAT Gen7 (padrão CoTCCC) ainda é importado e caro para a realidade de renda média brasileira (R$150-300 por unidade em 2026). A solução tem sido a adoção de torniquetes nacionais de custo menor e a ênfase em técnicas de improviso quando o equipamento não está disponível. Hemostáticos como QuikClot e Celox, igualmente importados, têm equivalentes nacionais em desenvolvimento. O desafio logístico não é motivo para não treinar — ao contrário, é argumento para treinar mais: quanto mais pessoas souberem as técnicas, mais criativas serão as soluções com o que está disponível.",
+        "dica_instrutor": "Conecte com a realidade local dos alunos. Se são de São Paulo, mencione acidentes na Marginal. Se são de cidades menores, mencione acidentes rurais onde o SAMU leva 30 minutos. A janela de intervenção do leigo é maior fora das capitais — e portanto mais crítica.",
+        "erros_comuns": [
+          "Apresentar o STB como programa exclusivamente para contextos de tiroteio em massa — a maioria das aplicações reais no Brasil são acidentes de trânsito",
+          "Não mencionar as alternativas brasileiras de equipamento, criando a impressão de que sem CAT Gen7 importado o treinamento não serve",
+          "Ignorar a realidade de comunidades periféricas com tempo de resposta de emergência muito maior que a média"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Sandy Hook (2012) demonstrou que a falta de conhecimento em controle de hemorragia é letal mesmo quando socorristas estão próximos",
+      "Boston Marathon (2013) provou que leigos sem treinamento formal, usando improviso, podem salvar vidas com hemorragia traumática grave",
+      "O Stop The Bleed® foi lançado em outubro de 2015 pela Casa Branca e ACS como resposta sistematizada a essas lições",
+      "Os 3 princípios — CALL, SAFE, BLEED — são a estrutura memorável que guia qualquer leigo em uma cena de hemorragia",
+      "O STB chegou ao Brasil em 2017 e cresce em contexto corporativo, escolar e militar, enfrentando o desafio do acesso a equipamentos"
+    ],
+    "alertas": [
+      {
+        "tipo": "atencao",
+        "texto": "Ao ensinar Sandy Hook e Boston, esteja preparado para reações emocionais dos alunos. Esses eventos são sensíveis. Normalize a emoção: 'É normal se sentir perturbado por isso — é exatamente essa perturbação que nos motiva a aprender.'"
+      },
+      {
+        "tipo": "nota",
+        "texto": "O princípio SAFE é frequentemente subestimado em treinamentos civis, mas é crítico: um socorrista ferido é mais um problema, não uma solução. Reforce que esperar por segurança não é covardia — é protocolo."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Nunca certifique um instrutor STB que não conheça com precisão os números de emergência locais (SAMU 192, Bombeiros 193) e os critérios de segurança de cena. Erros nessa fase da resposta podem ser fatais antes mesmo de qualquer técnica de controle de hemorragia ser aplicada."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno consegue recitar os 3 princípios CALL-SAFE-BLEED sem consulta e na ordem correta",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno identifica corretamente os números de emergência do Brasil (SAMU 192, Bombeiros 193)",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Aluno consegue explicar por que a segurança de cena precede qualquer intervenção médica",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual evento histórico demonstrou que leigos sem treinamento formal podem salvar vidas com hemorragia traumática grave usando improviso?",
+        "alternativas": [
+          "A. Sandy Hook Elementary School (2012)",
+          "B. Boston Marathon (2013)",
+          "C. Lançamento do programa STB pela Casa Branca (2015)",
+          "D. Furacão Katrina (2005)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A Boston Marathon de 2013 foi o evento que provou a eficácia do controle de hemorragia por leigos sem treinamento formal. A taxa de sobrevivência de amputados traumáticos foi de 100% — resultado histórico atribuído diretamente à ação de espectadores e corredores que improvisaram torniquetes. Sandy Hook, ao contrário, demonstrou as consequências fatais da falta de conhecimento."
+      },
+      {
+        "id": 2,
+        "pergunta": "No protocolo Stop The Bleed®, qual é a ordem correta dos 3 princípios de resposta a uma emergência hemorrágica?",
+        "alternativas": [
+          "A. Bleed → Safe → Call",
+          "B. Safe → Call → Bleed",
+          "C. Call → Safe → Bleed",
+          "D. Call → Bleed → Safe"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A ordem correta é CALL (acionar emergência) → SAFE (garantir segurança da cena) → BLEED (controlar o sangramento). Essa sequência é inviolável: sem acionar o suporte profissional e sem garantir que a cena é segura para aproximação, as ações subsequentes de controle de hemorragia podem ser ineficazes ou perigosas para o próprio socorrista."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a justificativa clínica central do programa Stop The Bleed® para o treinamento de leigos?",
+        "alternativas": [
+          "A. Leigos podem substituir paramédicos em cenas de trauma complexo",
+          "B. A hemorragia traumática controlável é a principal causa de morte evitável em trauma, e a janela de intervenção do leigo antecede a chegada do socorro profissional",
+          "C. Torniquetes são mais eficazes quando aplicados por pessoas sem treinamento médico formal",
+          "D. O SAMU não tem capacidade de responder a cenas de trauma"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A justificativa central é epidemiológica: até 40% das mortes por trauma são evitáveis com controle precoce da hemorragia (ACS/CoTCCC), e o tempo de resposta do SAMU no Brasil é de 12-18 minutos nas capitais — enquanto uma artéria femoral rompida pode matar em 3-5 minutos. O leigo treinado preenche essa janela crítica, não substitui o profissional."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS",
+      "titulo": "Stop The Bleed® Instructor Course 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Tactical Combat Casualty Care Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "ACS",
+      "titulo": "Hemorrhage Control — Bridging the Gap Between Battlefield and Civilian Trauma",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS/ACSF",
+    "diretriz": "Stop The Bleed® Program",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M01-A02",
+  "aula_anterior": null,
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

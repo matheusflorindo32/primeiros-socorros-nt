@@ -1,0 +1,245 @@
+{
+  "id": "NT-TAT-001-M02-A02",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M02",
+  "sequencia": 5,
+  "titulo": "Torniquete em CUF — Aplicação Rápida com Uma Mão em Menos de 60 Segundos",
+  "subtitulo": "Domínio técnico do dispositivo que mais salva vidas em combate",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Aplicar torniquete CAT Gen7 em menos de 60 segundos em membro superior e inferior, confirmando eficácia por ausência de pulso distal e cessação do sangramento",
+    "Registrar horário de aplicação do torniquete no dispositivo e na testa do ferido com marcador permanente",
+    "Comparar indicações, vantagens e desvantagens do CAT Gen7 versus SOFTT-W, selecionando o dispositivo adequado para cada cenário",
+    "Executar a conversão do torniquete de CUF para posicionamento de TFC quando o ambiente o permitir",
+    "Realizar aplicação com mão não dominante e em posição de baixo perfil"
+  ],
+  "materiais": [
+    "Torniquete CAT Gen7 (mínimo 2 por participante — um para treino, um de referência)",
+    "Torniquete SOFTT-W (1 por participante para comparação)",
+    "Marcador permanente preto resistente à água (Sharpie ou equivalente)",
+    "Manequim de treinamento com membro articulado e simulador de hemorragia",
+    "Cronômetro (1 por dupla de alunos)",
+    "Garrote de látex para demonstração de pulso distal",
+    "Formulário de registro de torniquete (cartão TCCC)",
+    "Fita adesiva para simulação de lacerações no manequim"
+  ],
+  "conteudo": {
+    "introducao": "O torniquete é o dispositivo que salva mais vidas em combate moderno. A análise de Kragh et al. (2008), publicada no Journal of Trauma, demonstrou que o uso de torniquete antes de um estado de choque hemodinâmico estabelecido resultou em sobrevida de 96% versus 4% quando aplicado após o choque. Esses números transformaram o debate histórico sobre tourniquets: durante décadas, a medicina civil relutou em usá-los por medo de lesão isquêmica do membro. O conflito contemporâneo — especialmente nas guerras do Iraque e Afeganistão — forneceu evidência irrefutável de que o torniquete salva vidas em proporção que supera amplamente o risco de lesão isquêmica, especialmente quando aplicado corretamente e convertido dentro de 2 horas. Esta aula transforma o conhecimento teórico em habilidade psicomotora automatizada: o objetivo não é que o aluno saiba COMO aplicar o torniquete — é que ele o faça REFLEXIVAMENTE, sem pensar, em menos de 60 segundos, sob qualquer condição.",
+    "contexto_clinico": "A artéria femoral, principal vaso da coxa, transporta aproximadamente 500ml de sangue por minuto. Uma laceração arterial femoral causa morte por exsanguinação em 3-5 minutos sem intervenção. Em combate, projéteis de alto calibre e fragmentos de explosivos frequentemente causam lacerações vasculares de grande magnitude, com sangramento que excede a capacidade de controle por pressão direta. O torniquete pneumático ou de windlass, quando aplicado corretamente na raiz do membro, comprime mecanicamente todos os vasos — artérias e veias — interrompendo completamente o fluxo sanguíneo distal à lesão. A eficácia é confirmada por dois critérios simultâneos: cessação visual do sangramento ativo E ausência do pulso distal palpável. A ausência de apenas um desses critérios indica aplicação insuficiente.",
+    "mnemonica": {
+      "acronimo": "LAFC-H",
+      "descricao": "L = Laço (posicionar e puxar ao máximo) | A = Alto e firme (posicionamento proximal) | F = Fixar windlass (clip e fita de segurança) | C = Confirmar (ausência de pulso distal) | H = Hora (registrar com marcador permanente)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Posicionamento Alto e Firme — A Base do Torniquete Eficaz",
+        "descricao": "O posicionamento correto do torniquete determina em grande medida sua eficácia. A regra geral do CoTCCC 2023 é: ALTO E FIRME. 'Alto' significa o mais proximal possível no membro — na raiz da coxa ou na raiz do braço — independentemente de onde está a lesão. 'Firme' significa sobre a pele ou uniforme, sem roupas volumosas entre o torniquete e o membro. Para hemorragia de extremidade em combate (onde a localização exata frequentemente não é identificável durante CUF), a regra é raiz do membro imediatamente. Para situações em que a ferida é visível e o ambiente permite precisão (TFC), o torniquete pode ser posicionado 5-7 centímetros proximal à ferida — essa distância garante que o dispositivo está acima da lesão mas minimiza a extensão de tecido isquemiado. O posicionamento na raiz do membro é sempre seguro e é o padrão de CUF. O posicionamento em junta (joelho, cotovelo) é ineficaz — a estrutura óssea impede a compressão vascular adequada. Nunca posicionar sobre articulação. Para amputações traumáticas, o torniquete vai na raiz do membro remanescente, o mais alto possível acima do coto.",
+        "dica_instrutor": "Marque fisicamente no manequim as zonas permitidas (verde) e proibidas (vermelho) para posicionamento do torniquete. Zona vermelha inclui todas as articulações e a região juncional (virilha/axila — para essas usa-se torniquete juncional específico). O aluno deve identificar a zona verde instintivamente antes de aplicar.",
+        "erros_comuns": [
+          "Posicionar o torniquete sobre joelho ou cotovelo — ineficaz por estrutura óssea",
+          "Posicionar muito distalmente à ferida, deixando tecido vascular proximal à ferida sem compressão",
+          "Aplicar sobre jaqueta grossa ou equipamento volumoso — reduz eficácia de compressão",
+          "Em amputação, tentar posicionar distalmente ao coto — deve ser na raiz do membro remanescente"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica CAT Gen7 — Seis Etapas Sequenciais",
+        "descricao": "O CAT (Combat Application Tourniquet) Geração 7 é o torniquete mais estudado e validado em combate contemporâneo, com versão aprovada pelo Departamento de Defesa americano e adotado pelo CoTCCC como padrão. A aplicação completa segue seis etapas: (1) LAÇO: inserir o membro no laço formado pela fita, puxar a extremidade livre da fita de velcro com a máxima força possível em direção à argola — a fita deve estar tensa ao ponto de resistência máxima. (2) VELCRO: dobrar a fita sobre si mesma e prender no velcro com máxima superposição, garantindo que não se solte durante a torção do windlass. (3) WINDLASS: girar o bastão windlass no sentido horário (ou qualquer sentido que aumente a tensão) até que o sangramento cesse E o pulso distal desapareça — em geral 3-5 rotações completas, mas o critério é clínico, não numérico. (4) CLIP: encaixar o windlass no clip de segurança plástico integrado ao dispositivo — isso impede que o windlass se solte espontaneamente durante transporte. (5) FITA DE SEGURANÇA: dobrar a fita bege de segurança sobre o windlass e prender no velcro oposto — segunda camada de segurança. (6) HORÁRIO: registrar a hora exata de aplicação com marcador permanente no campo branco do CAT rotulado 'TIME'. Também registrar na testa do ferido ou no dorso da mão se cartão TCCC não estiver disponível.",
+        "dica_instrutor": "Ensine o conceito de 'torção até o fim': muitos alunos param de girar o windlass quando percebem resistência — mas resistência não é o critério de parada. O critério é AUSÊNCIA DE PULSO DISTAL + CESSAÇÃO DO SANGRAMENTO. Demonstre no manequim com sensor de pulso artificial: mostre quando o pulso some após número variável de rotações dependendo do diâmetro do membro.",
+        "erros_comuns": [
+          "Parar de girar o windlass quando sente resistência, sem confirmar ausência de pulso distal",
+          "Não encaixar o windlass no clip de segurança — soltura durante transporte resulta em ressangramento",
+          "Não registrar o horário ou registrar horário aproximado — imprecisão compromete o manejo de isquemia",
+          "Dobrar a fita de segurança incorretamente, deixando o windlass exposto e vulnerável a soltura acidental"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Confirmação de Eficácia — Dois Critérios Obrigatórios",
+        "descricao": "A confirmação de eficácia do torniquete é etapa não negociável — é o passo que distingue um torniquete que salva a vida de um torniquete que apenas retarda o sangramento sem controlá-lo. Dois critérios SIMULTÂNEOS devem ser atendidos: (1) CESSAÇÃO DO SANGRAMENTO: avaliação visual direta da ferida — o sangramento ativo deve ter cessado completamente. Redução do sangramento não é suficiente. Se o sangramento continua após 5 rotações do windlass, aplicar segundo torniquete 2-3 centímetros proximal ao primeiro — nunca afrouxar o primeiro. (2) AUSÊNCIA DE PULSO DISTAL: palpação do pulso distal ao torniquete. Para membro superior: artéria radial (face anterior do punho, lado do polegar). Para membro inferior: artéria pediosa dorsal (dorso do pé, entre 1º e 2º metatarso) ou artéria tibial posterior (atrás do maléolo medial). O pulso deve estar AUSENTE — qualquer pulsatilidade indica pressão insuficiente e requer mais rotações do windlass. Em ambiente de baixa luminosidade ou com luvas grossas, a palpação do pulso pode ser desafiadora — nesse caso, o critério visual de cessação do sangramento é o parâmetro primário.",
+        "dica_instrutor": "Use estetoscópio Doppler portátil para demonstrar objetivamente quando o pulso cessa — o aluno ouve a diferença entre pulso presente e ausente à medida que o windlass é girado. Isso cria feedback imediato e calibra a sensação de 'torniquete apertado o suficiente'. Sem Doppler, palpação bilateral comparativa é a técnica ensinada.",
+        "erros_comuns": [
+          "Confirmar apenas um dos critérios (sangramento parou mas não verificou pulso, ou vice-versa)",
+          "Não verificar pulso por medo de fazer o ferido sentir dor durante a palpação",
+          "Afrouxar o primeiro torniquete quando o sangramento persiste, em vez de adicionar segundo proximal",
+          "Confundir redução do sangramento com cessação — gotas de sangramento residual ainda indicam insuficiência"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "CAT Gen7 versus SOFTT-W — Indicações e Diferenças Técnicas",
+        "descricao": "O CAT Gen7 e o SOFTT-W (Special Operations Forces Tactical Tourniquet – Wide) são os dois torniquetes aprovados pelo CoTCCC e mais utilizados em operações militares modernas. Conhecer as diferenças permite selecionar o dispositivo ideal para cada cenário. O CAT Gen7 usa mecanismo de WINDLASS — um bastão rígido que é girado para aumentar a tensão na fita. Vantagens: aplicação muito rápida (possível com uma mão), mecanismo simples e intuitivo, menor volume e peso, mais fácil de aplicar em membros de diâmetro reduzido. Limitações: windlass pode quebrar sob estresse extremo, menos eficaz em coxas muito musculosas ou obesas onde a largura da fita (3.8cm) distribui menos pressão. O SOFTT-W usa mecanismo de RODA DE TENSÃO (tribander) — uma roda dentada que tensiona a fita conforme girada. A fita é mais larga (3.8cm) e o mecanismo aplica pressão mais gradual e distribuída. Vantagens: melhor performance em membros de grande diâmetro (coxas musculosas, braços de atletas), mecanismo mais robusto em condições extremas. Limitações: aplicação mais lenta, mais difícil com uma mão, maior volume no coldre. Regra prática CoTCCC 2023: para membros de diâmetro normal, CAT é preferido por velocidade. Para coxas musculosas ou diâmetro >35cm, considerar SOFTT-W ou dois CATs sobrepostos.",
+        "dica_instrutor": "Demonstre side-by-side: aplicar CAT e SOFTT-W no mesmo manequim, cronometrando cada um. Discuta: em qual cenário a diferença de 15-20 segundos de aplicação é crítica? Em qual o maior diâmetro de cobertura do SOFTT-W compensa? Troque os dispositivos entre os alunos e faça ambos aplicarem os dois modelos.",
+        "erros_comuns": [
+          "Usar SOFTT-W como primeira escolha universal sem considerar situação e tempo disponível",
+          "Não conhecer o mecanismo de roda do SOFTT-W e tentar girar como windlass do CAT",
+          "Não ter ambos os dispositivos no kit e desconhecer o alternativo quando o principal não está disponível",
+          "Usar torniquete improvisado (cinto, cordão) quando o dispositivo aprovado está disponível — improviso tem eficácia muito menor"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Registro de Horário — Componente Crítico de Continuidade de Cuidado",
+        "descricao": "O registro do horário de aplicação do torniquete é etapa de igual importância às etapas técnicas de aplicação — e é frequentemente negligenciada sob estresse. O horário determina: (a) Tempo de isquemia acumulado — torniquetes com mais de 2 horas aumentam significativamente o risco de lesão neuromuscular permanente; o protocolo médico para evacuação inclui alerta específico quando TQ >2h. (b) Janela para conversão — em TFC, quando o ambiente permite, torniquetes podem ser reavaliados e, se a ferida permitir hemostasia alternativa (wound packing), o torniquete pode ser convertido para reduzir isquemia. (c) Comunicação handoff — o médico ou paramédico que recebe o ferido precisa saber o horário exato para calcular o manejo. O registro correto usa: (1) Campo TIME no CAT com marcador permanente, legível após sangue e condições adversas. (2) Testa do ferido com marcador — convenção universal que garante que mesmo se o cartão TCCC se perder, a informação está no paciente. (3) Cartão TCCC na bolsa do ferido. (4) Relatório verbal MIST para a equipe. Nunca escrever 'agora' ou 'aprox.' — hora exata em formato HH:MM.",
+        "dica_instrutor": "Exercício de registro sob estresse: após aplicação do torniquete com cronômetro, o aluno tem 10 segundos para registrar o horário corretamente no CAT e na 'testa' do manequim. Apresente cenários onde o marcador está com tampa fechada, com luvas de latex, ou em ambiente escuro — todos os obstáculos reais que o operador encontrará.",
+        "erros_comuns": [
+          "Não registrar o horário por considerar que 'vai lembrar' ou 'vai comunicar verbalmente'",
+          "Registrar horário aproximado ('±14h30') em vez de exato",
+          "Escrever apenas no cartão TCCC sem registrar no torniquete — cartão pode ser perdido",
+          "Usar lápis ou marcador não permanente — apaga com sangue e suor"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Conversão do Torniquete — CUF para TFC",
+        "descricao": "A conversão do torniquete de CUF para TFC é o processo de reavaliação e potencial ajuste do dispositivo quando o ambiente transita de fogo ativo para área de cobertura com tempo disponível. A conversão NUNCA significa remoção do torniquete sem hemostasia alternativa confirmada. O processo inclui: (1) REAVALIAÇÃO DA NECESSIDADE: é possível controlar o sangramento desta ferida com wound packing + bandagem compressiva sem torniquete? Se a ferida é distal e pequena, pode ser possível. Se é proximal ou arterial de grande calibre, o torniquete permanece. (2) AJUSTE DE POSICIONAMENTO: se o torniquete de CUF foi colocado na raiz do membro (5-10 cm muito proximal à ferida real), pode ser possível reposicioná-lo 5-7cm acima da ferida para minimizar isquemia — sem afrouxar o torniquete existente; aplicar o novo em posição correta, confirmar eficácia, ENTÃO remover o original. (3) SEGUNDO TORNIQUETE: se wound packing foi realizado como alternativa e o torniquete original está sendo removido como teste, ter segundo torniquete PRONTO para reaplicação imediata se o sangramento recomeçar. A regra CoTCCC para remoção de torniquete em campo: somente se ferida é claramente distal, sangramento parece venoso (não arterial), wound packing eficaz foi realizado, pulso distal estava presente antes do torniquete, e recurso médico avançado está disponível ou chegará em <30 minutos.",
+        "dica_instrutor": "Simule a conversão com dois torniquetes no manequim: aplique o de CUF (raiz do membro), então realize a conversão para posição de TFC (7cm acima da ferida) sem jamais afrouxar o original antes de confirmar o novo. O aluno deve verbalizar cada decisão: 'verificando se wound packing é suficiente... não, ferida arterial proximal... torniquete permanece na posição de TFC...'",
+        "erros_comuns": [
+          "Remover torniquete de CUF sem ter hemostasia alternativa confirmada e funcionando",
+          "Afrouxar o torniquete original antes de aplicar o novo na posição de conversão",
+          "Converter torniquete sem novo registro de horário — o horário original é mantido (é o de aplicação inicial)",
+          "Tentar converter torniquete de membro superior em ferida arterial proximal — risco de ressangramento letal"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Torniquete FROUXO é pior que nenhum torniquete: comprime veias sem parar artérias, acumula sangue no membro distal e aumenta o sangramento. Deve ser apertado até ausência de pulso distal.",
+      "Dois critérios simultâneos de eficácia: (1) Cessação visual do sangramento + (2) Ausência de pulso distal palpável. Ambos obrigatórios.",
+      "Horário de aplicação é tão importante quanto a técnica: sem horário, o médico receptor não pode calcular tempo de isquemia, risco de lesão neuromuscular e janela para reavaliação.",
+      "CAT para a maioria dos cenários. SOFTT-W para coxas musculosas ou diâmetro >35cm. Nunca torniquete improvisado quando o aprovado está disponível.",
+      "Torniquetes salvam membros assim como salvam vidas: um torniquete bem aplicado, convertido para wound packing dentro de 2 horas, frequentemente resulta em salvamento do membro. Um torniquete recusado por medo de isquemia resulta em morte."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "TORNIQUETE FROUXO MATA. Um torniquete que não comprime adequadamente permite fluxo arterial contínuo enquanto obstrue o retorno venoso — resultado: sangramento AUMENTADO. Se o sangramento não cessa após 3 rotações do windlass, continue girando. Se não é possível mais apertar, adicione segundo torniquete 2-3cm proximal ao primeiro."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Mais de 2 horas de torniquete aumenta drasticamente o risco de lesão neuromuscular permanente — síndrome compartimental, paralisia, necrose. MAS a vida tem prioridade absoluta sobre o membro. Nunca remova um torniquete eficaz por medo de isquemia. A remoção é decisão médica, não do socorrista de campo."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "NUNCA aplique torniquete em ferida de virilha, axila ou pescoço. Essas são regiões juncionais onde o torniquete de extremidade é anatomicamente impossível. Para hemorragia juncional, use wound packing com hemostático + torniquete juncional (JETT/SAM) — abordado no módulo M de Hemorragia Massiva em TFC."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O CoTCCC 2023 confirmou que torniquetes comerciais aprovados (CAT, SOFTT-W, MAT) são significativamente superiores a qualquer improviso. Cintos, cordões e improvidos têm eficácia documentada muito menor e risco de lesão por pressão pontual. Sempre carregue torniquete aprovado em posição de acesso rápido (coxa ou braço — não na mochila)."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aplica torniquete CAT Gen7 em membro inferior (coxa) em menos de 60 segundos com confirmação de ambos os critérios de eficácia (cessação de sangramento + ausência de pulso distal)",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Registra horário de aplicação no CAT e na testa do manequim com marcador permanente, com horário exato e legível",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Aplica CAT Gen7 em membro superior em menos de 60 segundos com mão não dominante como mão de trabalho",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Descreve verbalmente as diferenças entre CAT Gen7 e SOFTT-W e indica quando usar cada um",
+        "peso": "10%"
+      },
+      {
+        "criterio": "Executa conversão de torniquete de CUF para TFC sem afrouxar o original antes do novo estar confirmado",
+        "peso": "15%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Após aplicar o torniquete CAT Gen7, você nota que o sangramento reduziu significativamente mas não cessou completamente, e o pulso radial ainda é palpável. Qual é a conduta correta?",
+        "alternativas": [
+          "Aceitar o resultado — redução do sangramento é suficiente em combate",
+          "Remover o torniquete e tentar novamente desde o início com novo posicionamento",
+          "Continuar girando o windlass até cessação completa do sangramento e ausência de pulso, ou aplicar segundo torniquete 2-3cm proximal",
+          "Aplicar wound packing sobre o torniquete frouxo como medida complementar"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Torniquete com sangramento residual e pulso distal presente indica pressão insuficiente. A conduta é continuar girando o windlass ou, se o máximo de tensão foi atingido, aplicar segundo torniquete 2-3cm proximal ao primeiro. NUNCA aceitar sangramento residual como suficiente — torniquete frouxo comprime veias sem parar artérias, piorando o resultado."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a diferença principal entre o mecanismo de tensão do CAT Gen7 e do SOFTT-W, e em que cenário o SOFTT-W seria preferido?",
+        "alternativas": [
+          "CAT usa roda de tensão; SOFTT-W usa windlass. SOFTT-W é preferido para membros de pequeno diâmetro",
+          "CAT usa windlass (bastão giratório); SOFTT-W usa roda de tensão (tribander). SOFTT-W é preferido para coxas musculosas com diâmetro >35cm",
+          "Ambos usam windlass, mas o SOFTT-W tem windlass duplo. SOFTT-W é preferido para crianças",
+          "Não há diferença de mecanismo — a diferença é apenas na largura da fita"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "CAT Gen7 usa mecanismo de windlass (bastão rígido giratório). SOFTT-W usa roda de tensão/tribander que tensiona a fita gradualmente. O SOFTT-W tem fita mais larga que distribui melhor a pressão em grandes diâmetros — é preferido para coxas musculosas (>35cm de diâmetro) onde o CAT pode não gerar pressão suficiente com segurança estrutural."
+      },
+      {
+        "id": 3,
+        "pergunta": "Por que o horário de aplicação do torniquete deve ser registrado com marcador PERMANENTE tanto no dispositivo quanto na testa do ferido?",
+        "alternativas": [
+          "Para fins apenas administrativos e de relatório pós-missão",
+          "Para calcular o tempo de isquemia, alertar a equipe médica receptora sobre risco de lesão neuromuscular e guiar a decisão de conversão ou remoção do torniquete",
+          "Para identificar qual operador aplicou o torniquete em caso de investigação",
+          "Apenas para o cartão TCCC — registrar na testa não é necessário"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O horário é crítico para: calcular tempo de isquemia (>2h aumenta risco de lesão neuromuscular permanente), guiar a decisão médica de conversão, e garantir que a informação persiste mesmo se o cartão TCCC se perder. O marcador permanente no dispositivo e na testa do ferido garante redundância de informação — convenção universal em TCCC."
+      },
+      {
+        "id": 4,
+        "pergunta": "Durante a conversão do torniquete de CUF para TFC, quando é SEGURO remover o torniquete original?",
+        "alternativas": [
+          "Imediatamente após aplicar o torniquete de TFC em posição mais distal",
+          "Somente após confirmar que o novo torniquete é eficaz (ausência de pulso distal + cessação de sangramento) OU após wound packing eficaz confirmar hemostasia alternativa",
+          "Após 30 minutos de aplicação, independentemente das condições",
+          "Nunca — torniquete não pode ser removido em campo, somente em ambiente hospitalar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O torniquete original NUNCA deve ser afrouxado antes que o novo esteja confirmado como eficaz. O princípio é: aplique o novo → confirme eficácia → ENTÃO remova o original. Alternativamente, se wound packing com hemostático foi aplicado e o sangramento está controlado sem torniquete, a remoção pode ser considerada — mas somente com recurso médico avançado disponível ou chegando em <30 minutos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Kragh JF Jr, Walters TJ, Baer DG et al.",
+      "titulo": "Practical use of emergency tourniquets to stop bleeding in major limb trauma. Journal of Trauma",
+      "ano": 2008
+    },
+    {
+      "org": "Kragh JF Jr, O'Neill ML, Walters TJ et al.",
+      "titulo": "The military emergency tourniquet program's lessons learned with devices and designs. Military Medicine",
+      "ano": 2011
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Beekley AC, Sebesta JA, Blackbourne LH et al.",
+      "titulo": "Prehospital tourniquet use in Operation Iraqi Freedom. Journal of Trauma",
+      "ano": 2008
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M02-A03",
+  "aula_anterior": "NT-TAT-001-M02-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

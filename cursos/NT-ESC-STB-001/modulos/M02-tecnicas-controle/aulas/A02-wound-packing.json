@@ -1,0 +1,216 @@
+{
+  "id": "NT-ESC-STB-001-M02-A02",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M02",
+  "sequencia": 5,
+  "titulo": "Técnica 2 — Empacotamento de Ferida (Wound Packing)",
+  "subtitulo": "Como controlar hemorragia cavitária quando o torniquete não alcança",
+  "duracao_minutos": 90,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de identificar quando o wound packing é indicado versus pressão direta simples ou torniquete",
+    "Ao final desta aula o aluno será capaz de executar a técnica de empacotamento em Z em simulador cavitário com hemostático em gaze",
+    "Ao final desta aula o aluno será capaz de aplicar pressão final eficaz por 3 minutos após o packing completo",
+    "Ao final desta aula o aluno será capaz de instruir sobre a contraindicação absoluta de remoção do packing no ambiente pré-hospitalar",
+    "Ao final desta aula o aluno será capaz de ensinar wound packing a leigos usando simulador realístico com feedback tátil"
+  ],
+  "materiais": [
+    "QuikClot Combat Gauze z-fold (pelo menos 2 embalagens por estação)",
+    "Gaze simples 7,5cm (para prática de técnica sem desperdiçar hemostático)",
+    "Manequim cavitário (TraumaFX, ZeroPoint ou equivalente com cavidade acessível)",
+    "Israeli Bandage tamanho 4 polegadas (para cobertura final)",
+    "Luvas nitrílicas (caixa)",
+    "Sangue artificial para calibrar a ferida cavitária",
+    "Timer visível",
+    "Tesoura trauma"
+  ],
+  "conteudo": {
+    "introducao": "O wound packing — empacotamento de ferida — é a técnica de controle de hemorragia mais contraintuitiva do currículo Stop The Bleed®. A ideia de enfiar a mão dentro de uma ferida e empacotar gaze até não caber mais vai contra todos os instintos de quem não foi treinado. E é exatamente por isso que ela precisa ser ensinada com cuidado, demonstrada com clareza, praticada com repetição e explicada com a fisiologia que a fundamenta. O wound packing funciona porque preenche mecanicamente o espaço morto criado pela ferida cavitária, substituindo o volume de sangue que estaria se acumulando por gaze que, em contato com o sangue, ativa a hemostasia. A gaze hemostática com kaolin ou chitosan acelera esse processo de forma dramaticamente mais eficaz do que gaze simples. Quando corretamente empacotada e mantida sob pressão por 3 minutos, a gaze hemostática forma um tampão biológico-mecânico que sustenta a hemostasia mesmo após a remoção da pressão manual. Esta é a técnica que salva vidas em feridas de virilha, axila, pescoço e qualquer outra região juncional onde o torniquete não pode ser aplicado.",
+    "contexto_clinico": "O wound packing foi incorporado ao treinamento de leigos pelo ACS Stop The Bleed® após décadas de uso exclusivo militar. No contexto CoTCCC, o packing com QuikClot Combat Gauze é o padrão para controle de hemorragia em regiões juncionais (virilha, axila, pescoço) onde o torniquete não pode ser aplicado. Dados do Trauma Registry of the American College of Surgeons mostram que feridas juncionais representam 13% das mortes evitáveis por hemorragia em trauma civil — e que a grande maioria poderia ser controlada por wound packing realizado no pré-hospitalar.",
+    "mnemonica": {
+      "acronimo": "IPEZ — Inserir, Pachegar em Z, Encher completamente, Zero espaço + pressão",
+      "descricao": "Os quatro elementos do wound packing correto: Inserir a ponta da gaze no ponto mais profundo da ferida. Pachegar em Z (dobras de vai e vem) de dentro para fora. Encher completamente a cavidade até a gaze ficar acima do nível da pele. Zero espaço vazio + 3 minutos de pressão firme."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Quando usar wound packing — indicações e regiões juncionais",
+        "descricao": "O wound packing é indicado quando duas condições se apresentam simultaneamente: a ferida é cavitária (tem profundidade e volume internos além da superfície visível) e o torniquete não pode ser aplicado naquela região. As principais indicações são: feridas penetrantes profundas em região juncional (virilha/inguinal, axila, pescoço), feridas penetrantes profundas em extremidade onde a pressão direta simples não controla o sangramento (ferida profunda em coxa, ferida perfurante por objeto pontiagudo), e feridas cavitárias em extremidade como medida complementar antes do torniquete em lesões complexas. As regiões juncionais são críticas porque representam a transição entre o tronco (onde torniquete não é aplicável) e as extremidades (onde ele é aplicável). A artéria femoral, ao emergir do abdome pela virilha, percorre uma região que o torniquete não alcança de forma eficaz — a ferida está alta demais para um torniquete de coxa standard. O mesmo se aplica à artéria axilar na axila. Para feridas penetrantes de tronco (tórax, abdome), o wound packing com hemostático está CONTRAINDICADO — a reação do hemostático em cavidade torácica ou abdominal aberta pode causar queimadura tecidual. Nessas regiões, pressão direta é a única técnica indicada para o leigo.",
+        "dica_instrutor": "Desenhe um esquema de corpo humano no quadro e marque as regiões onde cada técnica é indicada: verde (torniquete) nos membros, amarelo (packing) nas regiões juncionais e feridas cavitárias de extremidade, vermelho (pressão direta somente) no tórax e abdome. Esse mapa visual de decisão é altamente retido.",
+        "erros_comuns": [
+          "Usar wound packing com hemostático em feridas de tórax ou abdome — risco grave de queimadura por reação exotérmica",
+          "Não identificar corretamente que uma ferida aparentemente pequena pode ser profundamente cavitária",
+          "Aplicar wound packing em feridas superficiais rasas — pressão direta simples é suficiente e menos invasiva"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Preparação e abertura do hemostático — assepsia prática em campo",
+        "descricao": "Antes de iniciar o packing, o socorrista deve preparar o material hemostático adequadamente. A abertura do QuikClot Combat Gauze z-fold requer atenção a dois aspectos: integridade da embalagem e técnica de abertura sem contaminação excessiva. Verificar que a embalagem está selada — se a vedação estiver comprometida, o material pode estar contaminado e a eficácia do hemostático comprometida. Abrir a embalagem puxando as bordas seladas em direções opostas — não cortar com tesoura pois fragmentos de embalagem podem contaminar a gaze. A gaze z-fold vem dobrada em acordeão — não desdobrar completamente. A ideia é usar as dobras pré-existentes como guia para o empacotamento em Z dentro da ferida. A 'ponta livre' da gaze (a extremidade que ficará mais superficial) deve ser identificada antes do início do packing para facilitar o controle durante a inserção. Em campo sem condições ideais de assepsia, o objetivo é 'tão limpo quanto possível, não cirurgicamente estéril' — a prioridade absoluta é controlar o sangramento. Luvas nitrílicas devem ser usadas sempre que disponíveis. Se as mãos estiverem sujas (barro, graxa, óleo), tentar limpar com água ou qualquer líquido disponível antes de abrir a gaze, mas não atrasar o packing por mais de 15 a 30 segundos para isso.",
+        "dica_instrutor": "Pratique a abertura da embalagem com luvas na mão — é mais difícil do que parece e deve ser treinado. Algumas turmas pela primeira vez demoram 30 segundos só para abrir o pacote. Esse tempo conta em emergência real.",
+        "erros_comuns": [
+          "Usar embalagem com vedação comprometida sem verificar",
+          "Desdobrar completamente a gaze antes de iniciar o packing — perde o controle do material",
+          "Não identificar a ponta livre antes de iniciar — cria confusão durante o empacotamento"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Técnica de empacotamento em Z — como preencher a cavidade corretamente",
+        "descricao": "A técnica de wound packing em Z é o núcleo desta aula e requer prática extensiva para ser executada corretamente. O socorrista começa comprimindo levemente a borda da ferida com o polegar ou dedo indicador da mão não dominante para manter a abertura visível enquanto inicia o packing — mas não comprime a ferida fechada, pois precisa de acesso. Com a mão dominante, pega a ponta da gaze hemostática e a insere no ponto MAIS PROFUNDO da ferida que consegue alcançar com o dedo. Esse é o passo crítico: inserir no ponto mais profundo é fundamental para garantir que o hemostático atinge o ponto de sangramento. A tentação de apenas colocar a gaze na abertura da ferida (packing superficial) é o erro mais comum. Após inserir a ponta no ponto mais profundo, inicia o movimento de Z: avança a gaze para dentro, recua levemente para sobrepor, avança novamente — criando um padrão vai-e-vem que preenche a cavidade de dentro para fora de forma compacta e sem espaços vazios. A gaze deve ser inserida com o dedo indicador como guia, garantindo que cada dobra fique compactada contra as paredes da cavidade. O processo continua até dois critérios serem atingidos: (1) a gaze preenche completamente a cavidade e não há espaço vazio percebido tatilmente, e (2) a gaze começa a aparecer acima da superfície da pele — o que indica preenchimento total. Frequentemente, um único rolo de QuikClot z-fold (91cm) não é suficiente para uma ferida profunda — nesse caso, iniciar um segundo rolo inserindo sua ponta adjacente à ponta do primeiro, continuar o packing sem deixar espaço entre os dois. O preenchimento incompleto é a principal causa de falha no packing.",
+        "dica_instrutor": "Use o simulador cavitário transparente (se disponível) para que os alunos vejam o packing acontecendo internamente. Se não disponível, use manequim com cavidade aberta e demonstre palpando externamente para mostrar como a firmeza aumenta à medida que a cavidade é preenchida.",
+        "erros_comuns": [
+          "Packing superficial — inserir a gaze apenas na abertura da ferida sem alcançar o ponto mais profundo",
+          "Deixar espaços vazios durante o empacotamento — qualquer espaço vazio se preenche com sangue",
+          "Não usar o dedo como guia durante o packing — gaze não compactada tem muito menos eficácia hemostática"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Pressão final e cobertura com bandagem compressiva",
+        "descricao": "Após o preenchimento completo da cavidade com gaze hemostática, o socorrista deve aplicar pressão direta firme sobre o packing por exatamente 3 MINUTOS CONTÍNUOS. Esse tempo não é arbitrário: os 3 minutos são o tempo mínimo para ativação plena do agente hemostático (kaolin ou chitosan) em contato com o sangue e para o início da formação de coágulo estável na interface gaze-tecido. Contar em voz alta é recomendado tanto para o socorrista manter o foco quanto para o paciente consciente saber que o processo está progredindo: '1, 2, 3... 1 minuto... 1 minuto e 30... 2 minutos... 3 minutos.' A pressão deve ser firme e direta sobre a superfície da ferida empacotada — não ao redor. Após os 3 minutos, o socorrista pode transferir para compressão mecânica com Israeli Bandage: posicionar o almofadão do Israeli Bandage diretamente sobre a gaze que está saliente na superfície da ferida, envolver o membro ou a região anatômica com a bandagem elástica, e fixar com a trava. O Israeli Bandage deve ser aplicado com tensão suficiente para manter compressão sobre o packing sem causar isquemia do tecido saudável ao redor. Verificar periodicamente se o sangue está vazando pelo curativo — se vazamento ativo, retornar à pressão manual.",
+        "dica_instrutor": "Use o timer em voz alta com a turma: 'Todo mundo junto — 1 minuto. 2 minutos. 3 minutos.' O ritual coletivo de contagem reforça a importância do tempo e facilita a memorização do critério.",
+        "erros_comuns": [
+          "Aplicar pressão por menos de 3 minutos — pressão de 1-2 minutos é insuficiente para ativação plena do hemostático",
+          "Aplicar pressão ao redor da ferida em vez de diretamente sobre o packing",
+          "Não fixar o Israeli Bandage com tensão suficiente — curativo frouxo não mantém compressão adequada"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Nunca remover o packing — e o que isso significa para o ensino",
+        "descricao": "Um dos aspectos mais importantes a ensinar sobre wound packing é o que NÃO fazer: nunca remover o packing no ambiente pré-hospitalar. Após a formação do coágulo, o hemostático em gaze fica integrado à rede de fibrina — as fibras do coágulo crescem dentro e ao redor da gaze, tornando o conjunto uma unidade biológica-mecânica coesa. A remoção brusca dessa unidade desfaz o coágulo e causa ressangramento catastrófico — frequentemente pior do que o sangramento original, pois os vasos lesionados foram abertos novamente com o coágulo protetivo removido. Quem remove o packing é o cirurgião no centro cirúrgico, com acesso a controle vascular, sutura e transfusão disponíveis imediatamente. A orientação correta para o aluno STB é: uma vez empacotado, não toca. Se o Israeli Bandage frouxar, apertar por fora. Se o sangue vazar, adicionar mais curativo por fora e pressionar. Nunca reavaliar o packing levantando a gaze. Para o instrutor, isso implica uma responsabilidade pedagógica: o aluno deve entender o motivo dessa instrução, não apenas segui-la cegamente. Quando o aluno entende que a remoção causa ressangramento por destruição do coágulo, a instrução de 'não remover' ganha sentido fisiológico e é muito mais provável de ser seguida mesmo em situação de pânico.",
+        "dica_instrutor": "Pergunte: 'E se o packing parecer estar falhando e o sangue continua vazando?' Resposta: mais pressão por fora, nunca remoção por dentro. Essa pergunta quase sempre aparece organicamente nos alunos — antecipá-la mostra domínio do material.",
+        "erros_comuns": [
+          "Não enfatizar suficientemente a contraindicação de remoção do packing",
+          "Não explicar o mecanismo (integração do coágulo à gaze) que justifica a contraindicação — alunos que entendem o porquê seguem melhor a instrução",
+          "Confundir 'adicionar curativo por fora' com 'remover e repachar' — são ações completamente diferentes"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Como ensinar wound packing a leigos — simulador e gerenciamento de repulsa",
+        "descricao": "O wound packing é a técnica mais difícil de ensinar do currículo STB porque envolve inserir os dedos dentro de uma ferida sangrante — comportamento que ativa repulsa intensa na maioria dos não-treinados. O instrutor deve antecipar e gerenciar ativamente essa resposta. A sequência pedagógica recomendada é: primeiro, demonstração completa pelo instrutor no simulador cavitário com verbalização de cada passo e da fisiologia ('Estou inserindo no ponto mais profundo porque é lá que está o vaso sangrando'). Segundo, prática com gaze simples (sem hemostático) para que o aluno aprenda a técnica sem gastar material caro. Terceiro, prática com hemostático real no simulador. O feedback tátil é essencial — o aluno deve sentir a diferença entre cavidade vazia (mole, sem resistência) e cavidade preenchida (firme, resistente). Se o simulador não der feedback adequado, o instrutor pode usar luva de borracha cheia de espuma de poliuretano como ferida improvisada — apertar para criar resistência quando o packing está completo. Para alunos que demonstram repulsa intensa ao inserir os dedos no simulador: normalizar a resposta ('Isso é completamente normal na primeira vez'), permitir observação da tentativa de outro aluno antes de tentar, oferecer repetição com tempo. Em 90% dos casos, a repulsa diminui significativamente após a segunda tentativa.",
+        "dica_instrutor": "Diga aos alunos: 'Você já colocou o dedo em um buraco na parede para checar se havia fiação? O gesto é o mesmo — é a reprogramação do contexto que estamos fazendo.' O reframing ajuda a dissociar o ato do visceral da cena.",
+        "erros_comuns": [
+          "Fazer o packing muito rapidamente na demonstração sem verbalizar os passos",
+          "Não dar tempo suficiente de prática — wound packing requer repetição para automatismo",
+          "Ridicularizar ou minimizar a repulsa dos alunos ao sangue ou à ferida — isso fecha a disponibilidade de aprendizado"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Wound packing é indicado em feridas cavitárias profundas e regiões juncionais onde o torniquete não alcança",
+      "A técnica em Z deve inserir a gaze no ponto MAIS PROFUNDO da ferida e preencher de dentro para fora sem espaços vazios",
+      "Pressão firme por 3 MINUTOS CONTÍNUOS após o packing completo é obrigatória para ativação do hemostático",
+      "Nunca remover o packing no ambiente pré-hospitalar — a remoção destrói o coágulo e causa ressangramento catastrófico",
+      "Hemostáticos estão CONTRAINDICADOS em feridas de tórax, abdome, olhos e crânio — reação exotérmica causa lesão grave"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "CONTRAINDICAÇÃO ABSOLUTA: Hemostáticos em gaze (QuikClot, Celox, HemCon) NUNCA devem ser inseridos em cavidades torácicas, abdominais, orbitárias (olho) ou cranianas abertas. A reação exotérmica do kaolin e a expansão do gel de chitosan causam queimadura tecidual grave nessas regiões fechadas. Uso restrito a extremidades, pescoço e regiões juncionais."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA remover o packing no ambiente pré-hospitalar. O hemostático em gaze integra-se ao coágulo formado e sua remoção causa ressangramento catastrófico. Somente o cirurgião no centro cirúrgico deve remover o packing, com controle vascular e sutura disponíveis."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Packing superficial (inserir gaze apenas na abertura sem alcançar o ponto mais profundo) é a principal causa de falha técnica. O socorrista deve usar o dedo como guia para garantir que a gaze alcança o ponto de sangramento mais profundo."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno insere a ponta da gaze no ponto mais profundo da ferida simulada usando o dedo como guia",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno completa o empacotamento em Z sem espaços vazios até a gaze aparecer acima da superfície",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno aplica pressão firme e contínua por 3 minutos cronometrados após o packing",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno verbaliza a contraindicação de remoção do packing e explica o motivo fisiológico",
+        "peso": "Essencial"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um ferido apresenta ferida penetrante profunda na virilha esquerda com sangramento arterial abundante. Qual técnica é mais indicada?",
+        "alternativas": [
+          "A. Pressão direta com curativo 10x10 por 15 minutos",
+          "B. Wound packing com hemostático em gaze e pressão de 3 minutos",
+          "C. Torniquete posicionado na coxa esquerda a 5cm acima da ferida",
+          "D. Israeli Bandage diretamente sobre a ferida sem packing"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A virilha é uma região juncional — o torniquete de coxa standard não consegue alcançar essa região com eficácia (a ferida está muito alta). A pressão direta simples não controla hemorragia arterial profunda com cavidade. O wound packing com hemostático é a técnica indicada: preenche a cavidade, leva o hemostático ao ponto mais profundo de sangramento e cria o tampão mecânico-biológico necessário."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante o wound packing, após usar um rolo completo de QuikClot Combat Gauze, a cavidade ainda não está completamente preenchida. O que fazer?",
+        "alternativas": [
+          "A. Aplicar pressão com o material já inserido e cobrir com Israeli Bandage",
+          "B. Iniciar um segundo rolo de hemostático inserindo sua ponta adjacente ao primeiro e continuar o packing",
+          "C. Remover o primeiro rolo e reempacotar com técnica diferente",
+          "D. Aplicar torniquete acima da ferida como técnica complementar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Quando um único rolo de hemostático não preenche completamente a cavidade, a solução é iniciar um segundo rolo adjacente ao primeiro — nunca remover o material já inserido. O preenchimento incompleto é a principal causa de falha do packing. A ponta do segundo rolo deve ser inserida adjacente à ponta do primeiro para garantir continuidade do tampão hemostático."
+      },
+      {
+        "id": 3,
+        "pergunta": "Quanto tempo de pressão firme deve ser aplicado sobre o wound packing após o preenchimento completo da ferida?",
+        "alternativas": [
+          "A. 1 minuto — tempo suficiente para ativação inicial do hemostático",
+          "B. 5 minutos — para garantir coagulação completa",
+          "C. 3 minutos contínuos — padrão ACS/CoTCCC para ativação do hemostático",
+          "D. 10 a 15 minutos — mesmo protocolo da pressão direta simples"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O padrão ACS/CoTCCC para pressão após wound packing com hemostático é de 3 minutos contínuos. Esse tempo foi estabelecido a partir de estudos de eficácia dos agentes hemostáticos: 3 minutos de pressão contínua são suficientes para ativação plena do kaolin (QuikClot) e do chitosan (Celox) e para início da formação de coágulo estável na interface gaze-tecido."
+      },
+      {
+        "id": 4,
+        "pergunta": "Em qual das seguintes situações o wound packing com hemostático está CONTRAINDICADO?",
+        "alternativas": [
+          "A. Ferida penetrante profunda na axila com sangramento arterial",
+          "B. Ferida penetrante abdominal com evisceração e sangramento ativo",
+          "C. Ferida cavitária profunda na face medial da coxa",
+          "D. Ferida penetrante no pescoço com sangramento venoso abundante"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Ferida abdominal penetrante é contraindicação absoluta para wound packing com hemostático. O abdome é uma cavidade fechada onde a reação do kaolin ou a expansão do gel de chitosan pode causar queimadura química grave em estruturas abdominais (intestino, peritônio, vasos). Em feridas abdominais, a única técnica STB indicada é pressão direta sobre o externo. Axila, coxa medial e pescoço são regiões onde o packing é indicado e seguro."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS",
+      "titulo": "Stop The Bleed® Instructor Course 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Tactical Combat Casualty Care Guidelines 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS/ACSF",
+    "diretriz": "Stop The Bleed® Program",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M02-A03",
+  "aula_anterior": "NT-ESC-STB-001-M02-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,225 @@
+{
+  "id": "NT-TAT-001-M01-A03",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M01",
+  "sequencia": 3,
+  "titulo": "Protocolo MARCH — Visão Geral e Prioridades",
+  "subtitulo": "A sequência que maximiza a sobrevivência em campo tático",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Memorizar e explicar cada letra do acrônimo MARCH, detalhando a intervenção correspondente",
+    "Justificar a diferença fundamental entre o MARCH tático e o ABCDE do atendimento civil, com base nas evidências CoTCCC",
+    "Identificar e descrever o acrônimo estendido MARCH-PAWS utilizado em operações especiais",
+    "Aplicar a lógica de priorização do MARCH em cenários táticos simulados com múltiplas lesões"
+  ],
+  "materiais": [
+    "Cartão de referência rápida MARCH (plastificado, tamanho bolso)",
+    "Quadro branco ou flip chart para mnemônico",
+    "Manequim de treinamento tático",
+    "Apresentação de slides com casos reais de combate",
+    "Cartão MARCH-PAWS plastificado"
+  ],
+  "conteudo": {
+    "introducao": "O protocolo MARCH representa a espinha dorsal do Tactical Combat Casualty Care (TCCC), sendo a sequência sistematizada de intervenções que, quando executada corretamente, demonstrou reduzir em até 24% a mortalidade evitável em combate. Desenvolvido pelo Dr. Frank Butler e pela academia de medicina militar americana ao longo dos anos 1990, o MARCH foi validado por décadas de conflito em Afeganistão, Iraque e demais teatros de operações contemporâneos. O protocolo reflete uma mudança paradigmática fundamental: no ambiente tático de alta energia, hemorragia massiva — e não obstrução de via aérea — é a principal causa de morte evitável. Esta realidade, comprovada por análises de necropsias de combatentes americanos e aliados, fundamenta a decisão de reorganizar as prioridades do socorrista tático em relação ao algoritmo ABCDE tradicional do ambiente hospitalar. Compreender o MARCH não é apenas memorizar um acrônimo; é internalizar uma filosofia de priorização baseada em evidências de campo de batalha.",
+    "contexto_clinico": "A análise de mortes em combate conduzida por Eastridge et al. (2012), publicada no Journal of Trauma and Acute Care Surgery, estudou 4.596 mortes em combate de soldados americanos entre 2001 e 2011. Os resultados demonstraram que 87% das mortes ocorreram antes de chegada a um hospital de campanha. Das mortes consideradas potencialmente evitáveis, 90% foram causadas por hemorragia — principalmente de extremidades (31%) e hemorragia juncional de virilha e axila (18,5%). Apenas 2,9% das mortes potencialmente evitáveis foram causadas por obstrução de via aérea. Esses dados validam empiricamente a colocação do 'M' (Massive Hemorrhage) à frente do 'A' (Airway) no protocolo tático. Em ambiente hospitalar, o ABCDE é correto porque há equipe multidisciplinar, múltiplas mãos disponíveis e equipamento avançado. Em campo, um único socorrista com recursos limitados deve priorizar a intervenção que salva mais vidas no menor tempo: controle hemorrágico.",
+    "mnemonica": {
+      "acronimo": "M-A-R-C-H",
+      "descricao": "M = Massive Hemorrhage (Hemorragia Massiva) | A = Airway (Via Aérea) | R = Respiration (Respiração/Tórax) | C = Circulation (Circulação e Reposição) | H = Hypothermia / Head Injury (Hipotermia e Trauma Cranioencefálico)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "M — Massive Hemorrhage: Controle Imediato da Hemorragia Massiva",
+        "descricao": "A hemorragia massiva representa a prioridade absoluta e inegociável no protocolo MARCH. Em combate, um ferimento arterial de grande calibre — como a artéria femoral, braquial ou poplítea — pode levar à morte por exsanguinação em apenas 3 a 5 minutos, muito antes que qualquer problema de via aérea comprometa a vida. A avaliação começa com uma inspeção corporal rápida e sistemática, conhecida como 'blood sweep': o socorrista passa as mãos por todo o corpo do ferido — cabeça, pescoço, tronco, virilhas, extremidades — procurando ativamente por sangue quente e úmido que indique hemorragia ativa. Ferimentos de entrada e saída devem ser identificados. A intervenção segue imediatamente a detecção: torniquete para hemorragia de extremidade (aplicado alto e firme, a 5-7 cm proximal à ferida), wound packing com agente hemostático (QuikClot Combat Gauze aprovado pelo CoTCCC 2023) para feridas cavitárias de junção, e pressão direta manual quando os outros métodos não são aplicáveis. O conceito-chave é que nenhuma outra intervenção — nem via aérea, nem respiração — tem valor se o paciente exsanguinar em 3 minutos. Controle hemorrágico é o primeiro ato reflexo do operador tático treinado.",
+        "dica_instrutor": "Utilize o exercício 'blood sweep às cegas' com os alunos de olhos fechados em manequim com simuladores de hemorragia (esponjas encharcadas em lugares não óbvios). O objetivo é desenvolver o toque como sentido primário de detecção hemorrágica, pois em ambientes com pouca iluminação ou em posição de baixo perfil, a visão pode não ser confiável.",
+        "erros_comuns": [
+          "Pular o blood sweep e presumir ausência de hemorragia sem inspeção ativa",
+          "Aplicar o torniquete distalmente à ferida, reduzindo a eficácia",
+          "Gastar tempo avaliando via aérea antes de controlar hemorragia ativa visível",
+          "Não identificar hemorragia juncional (virilha/axila) que não responde a torniquete de extremidade"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "A — Airway: Garantia de Via Aérea Pérvia",
+        "descricao": "Somente após o controle hemorrágico estar assegurado, o socorrista tático direciona atenção para a via aérea. Em combate, a perda de consciência secundária a trauma cranioencefálico, hipóxia por ferimento torácico ou simplesmente ao choque hemorrágico resulta em frequente comprometimento da via aérea pela língua e tecidos moles da orofaringe. A avaliação da via aérea começa pela pergunta verbal ('você está bem?') — paciente que responde com voz inteligível tem via aérea pérvia naquele momento. O paciente inconsciente requer inspeção visual e manobras posicionais. As intervenções escalonadas são: (1) posicionamento — inclinação lateral ou posição de recuperação lateral de combate (PLS) para drenar secreções e prevenir broncoaspiração; (2) chin-lift ou jaw-thrust manual quando o posicionamento não é suficiente; (3) cânula nasofaríngea (NPA, nasopharyngeal airway) em tamanhos 28-32 French, lubrificada, inserida perpendicularmente ao plano do rosto com o chanfro voltado para o septo — dispositivo tolerado mesmo em pacientes semiconscientes; (4) via aérea cirúrgica (cricotireoidotomia) como último recurso quando todos os demais métodos falham. É fundamental compreender que a NPA não exige laringoscópio, não requer paralisia neuromuscular e pode ser inserida em ambientes com luz mínima e com uma mão, tornando-a a ferramenta de eleição no campo tático.",
+        "dica_instrutor": "Pratique inserção de NPA em manequins com narinas obstruídas por gel simulando edema — assim os alunos aprendem a resistência real e a importância de lubrificar adequadamente e tentar a outra narina quando encontram resistência. Enfatize que a NPA é o dispositivo mais subutilizado e mais valioso da bolsa do socorrista tático.",
+        "erros_comuns": [
+          "Tentar intubação orotraqueal sem material e ambiente adequados em campo",
+          "Inserir a NPA com angulação superior (para cima) em vez de perpendicular ao rosto",
+          "Não posicionar o paciente em PLS após garantir a NPA, permitindo broncoaspiração",
+          "Usar NPA sem lubrificante, causando epistaxe e falha de inserção"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "R — Respiration: Avaliação e Tratamento Torácico",
+        "descricao": "Com via aérea pérvia garantida, o socorrista avalia a respiração, focando especificamente nas causas torácicas de morte evitável em combate. O pneumotórax hipertensivo é a segunda causa de morte potencialmente evitável no campo de batalha, responsável por 5% das mortes evitáveis analisadas por Eastridge et al. O diagnóstico em campo é clínico: o operador não dispõe de raio-X ou ultrassom. Os sinais são dispneia rapidamente progressiva, hipotensão com taquicardia e hiperressonância (som timpânico) associada à ausência ou redução do murmúrio vesicular no lado afetado. Desvio de traqueia e distensão jugular são sinais tardios e de difícil detecção no campo. A regra prática do CoTCCC é clara: qualquer ferimento torácico com deterioração clínica rápida deve ser descomprimido. A descompressão com agulha (14G, 8cm de comprimento, cateter sobre agulha) é realizada no 2° espaço intercostal na linha médio-clavicular (clássico) ou no 4°-5° espaço intercostal na linha axilar anterior (sítio preferido pelo CoTCCC 2023 em pacientes com parede torácica espessa). A ferida torácica aberta ('sucking chest wound') requer selante valvulado (HyFin Vent ou HALO Chest Seal) imediatamente após sua identificação — antes mesmo da descompressão com agulha, pois o selante impede a entrada adicional de ar enquanto a válvula permite a saída. O hemotórax maciço em campo é manejado conservadoramente: sem acesso a drenagem de tórax em campo, a posição semi-sentada e reposição criteriosamente podem ser feitas durante o transporte.",
+        "dica_instrutor": "Use estetoscópio e simuladores de sons respiratórios para treinar a diferenciação de murmúrio vesicular presente vs. ausente. Em campo, o ruído ambiente impossibilita ausculta — ensine os alunos a palpar a expansão torácica bilateral como método alternativo de avaliação. O manequim de pneumotórax com câmara insuflável é ideal para demonstrar o achado clínico.",
+        "erros_comuns": [
+          "Aguardar todos os sinais clássicos (tríade completa) antes de descomprimir — perda de tempo letal",
+          "Usar agulha curta (<8cm) que não penetra a parede torácica em pacientes musculosos ou obesos",
+          "Aplicar selante não valvulado vedando completamente, transformando pneumotórax aberto em hipertensivo",
+          "Não reconhecer deterioração após selante como indicação de descompressão com agulha"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "C — Circulation: Acesso Vascular, Fluidos e Ácido Tranexâmico",
+        "descricao": "O componente C do MARCH abrange todo o manejo circulatório além do controle hemorrágico inicial (já tratado no M). Nesta fase, com hemorragia controlada, via aérea pérvia e tórax avaliado, o socorrista estabelece acesso vascular e inicia ressuscitação criteriosamente guiada. O acesso venoso periférico (cateter 18G, preferencialmente antecubital) é a primeira escolha; quando não disponível em 60 segundos após duas tentativas, acesso intraósseo (IO) com dispositivo EZ-IO nos sítios tibial proximal, umeral proximal ou esternal (kit FAST1) é equivalente e frequentemente superior em velocidade de estabelecimento (10-20 segundos). A ressuscitação segue o princípio da hipotensão permissiva: o alvo é manter pulso radial palpável — que corresponde a uma pressão arterial sistólica aproximada de 80-90 mmHg — e NÃO normalizar a pressão arterial. A hipotensão permissiva preserva o coágulo in situ, evita a diluição de fatores de coagulação e reduz o risco de ressangramento. A exceção absoluta é o trauma cranioencefálico grave: nesses pacientes, manter TAS acima de 90 mmHg é imperativo para garantir pressão de perfusão cerebral. O ácido tranexâmico (TXA, 1g IV/IO em 10 minutos) deve ser administrado o mais precocemente possível e SEMPRE dentro das primeiras 3 horas após o trauma — a janela terapêutica é inegociável, com evidências demonstrando que TXA administrado após 3 horas aumenta a mortalidade por efeito pró-trombótico paradoxal.",
+        "dica_instrutor": "O exercício de cálculo de tempo de TXA é fundamental: apresente cenários onde o aluno recebe informação de que o trauma ocorreu há 2h45min — ele deve entender a urgência de administrar o TXA IMEDIATAMENTE, pois há apenas 15 minutos dentro da janela. Use cronômetro em simulações para criar senso real de urgência temporal.",
+        "erros_comuns": [
+          "Infundir fluidos agressivamente tentando normalizar pressão arterial (hipotensão hiperresuscitada)",
+          "Esquecer de registrar o horário do trauma, impossibilitando calcular se está dentro da janela de TXA",
+          "Administrar TXA após 3 horas do trauma por desconhecer a contraindicação",
+          "Não usar acesso IO quando IV periférico falha, atrasando a reposição e a administração de TXA"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "H — Hypothermia / Head Injury: Prevenção da Tríade Letal e Manejo do TCE",
+        "descricao": "O componente final do MARCH aborda dois problemas distintos mas igualmente críticos: a hipotermia e o trauma cranioencefálico. A hipotermia em contexto de trauma não é simplesmente desconforto — ela é um dos vértices da chamada Tríade Letal do Trauma, juntamente com acidose metabólica e coagulopatia. As três condições se retroalimentam sinergicamente: hipotermia prejudica a função enzimática dos fatores de coagulação, levando a coagulopatia, que perpetua o sangramento, que aprofunda o choque e a acidose, que agrava a hipotermia. Temperatura corporal abaixo de 34°C praticamente cessa a cascata de coagulação. Em campo, a prevenção é a única intervenção viável: remover roupas molhadas, cobrir com manta aluminizada de sobrevivência (cobertor de emergência), proteger do vento e do chão frio, e administrar fluidos aquecidos quando disponíveis. O trauma cranioencefálico requer atenção especial a três pontos: (1) hipóxia é devastadora no TCE — manter via aérea pérvia e, se possível, suplementação de oxigênio; (2) hipotensão é igualmente devastadora — manter TAS >90 mmHg (exceção à hipotensão permissiva); (3) opioides são CONTRAINDICADOS no TCE confirmado ou suspeito, pois causam sedação, miose, supressão respiratória e mascaram a avaliação neurológica. Analgesia alternativa para TCE com dor: cetamina em doses subanestésicas (50mg IM) é a opção aprovada pelo CoTCCC 2023, pois mantém drive respiratório e pressão de perfusão cerebral.",
+        "dica_instrutor": "Demonstre a tríade letal com um diagrama circular de setas mostrando como cada elemento piora os outros dois. A compreensão do ciclo vicioso é o que motiva a prevenção proativa em vez de tratamento reativo da hipotermia. Simulação com termômetro axilar e cobertores: alunos aferem temperatura de um colega após exercício físico em ambiente frio, aplicam manta e reaferem após 5 minutos.",
+        "erros_comuns": [
+          "Administrar morfina ou fentanil em paciente com TCE suspeitado",
+          "Infundir fluidos gelados de temperatura ambiente em vez de aquecidos, piorando hipotermia",
+          "Não remover roupas molhadas antes de cobrir com manta — o isolamento da umidade mantém a perda térmica",
+          "Manter hipotensão permissiva em paciente com TCE — TAS<90 deve ser corrigida urgentemente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "MARCH versus ABCDE: no ambiente civil hospitalar, A (via aérea) vem primeiro porque há recursos e equipe para todas as prioridades simultaneamente. Em campo tático, M (hemorragia massiva) vem primeiro porque mata mais rápido e o socorrista opera sozinho com recursos limitados.",
+      "A análise de Eastridge et al. (2012) de 4.596 mortes em combate demonstrou que 90% das mortes evitáveis foram causadas por hemorragia — validação empírica da prioridade do M.",
+      "MARCH-PAWS é a extensão do protocolo para operações especiais: P = Pain (Analgesia — cetamina IM, analgesia multimodal), A = Antibiotics (Moxifloxacino 400mg VO ou Ertapenem IM para profilaxia de feridas de combate), W = Wound Care (documentação e curativo definitivo), S = Splinting (imobilização de fraturas para conforto e prevenção de embolia gordurosa durante transporte).",
+      "A Tríade Letal — Hipotermia + Acidose + Coagulopatia — é o inimigo sistêmico que o protocolo MARCH combate em múltiplas frentes: M controla hemorragia prevenindo acidose, C usa hipotensão permissiva preservando coágulos, H previne hipotermia ativamente.",
+      "Registro de horários é componente crítico do MARCH: hora do torniquete (para calcular tempo de isquemia), hora do trauma (para janela de TXA), hora dos medicamentos (para evitar doses duplas no handoff)."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA pular o passo M para chegar ao A. Hemorragia massiva causa morte em 3-5 minutos por exsanguinação — muito antes que qualquer comprometimento de via aérea cause morte. O profissional que vai direto para 'abrir a via aérea' em um ferido com torniquete necessário está causando dano por omissão."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Administração de TXA após 3 horas do trauma está CONTRAINDICADA e aumenta a mortalidade. O horário do trauma deve ser obtido e registrado IMEDIATAMENTE. Se o horário for desconhecido, o benefício clínico deve ser cuidadosamente avaliado — em caso de dúvida, consultar protocolo médico local."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "MARCH-PAWS é extensão para operações especiais, não protocolo base do TCCC. Em contexto de emergência com tempo limitado, o MARCH completo tem prioridade absoluta. PAWS é executado quando o ambiente e o tempo permitem cuidado mais completo (fase TFC — Tactical Field Care)."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O CoTCCC (Committee on Tactical Combat Casualty Care) revisa suas diretrizes anualmente. As diretrizes de 2023 introduziram o sítio da linha axilar anterior como localização preferida para descompressão com agulha em pacientes com parede torácica espessa, e atualizaram as indicações de cetamina. Sempre verifique a versão mais atual das diretrizes."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Recita o acrônimo MARCH completo com a intervenção correspondente a cada letra em menos de 30 segundos sem consulta",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Justifica verbalmente por que M precede A no contexto tático versus ABCDE civil, citando dado epidemiológico de suporte",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Identifica corretamente a prioridade de intervenção em cenário simulado com múltiplas lesões (hemorragia + VA comprometida)",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Descreve todos os componentes do MARCH-PAWS e indica quando cada componente do PAWS seria aplicado",
+        "peso": "25%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente apresenta ferimento por projétil na coxa esquerda com hemorragia arterial ativa e está inconsciente com via aérea parcialmente obstruída pela língua. Qual é a PRIMEIRA intervenção segundo o protocolo MARCH?",
+        "alternativas": [
+          "Inserir NPA (cânula nasofaríngea) para garantir via aérea pérvia",
+          "Aplicar torniquete alto e firme na coxa esquerda para controle hemorrágico",
+          "Posicionar em decúbito lateral de recuperação para drenagem de secreções",
+          "Estabelecer acesso intraósseo e iniciar infusão de fluidos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Segundo o protocolo MARCH, M (Massive Hemorrhage) é a primeira prioridade absoluta. Hemorragia arterial femoral causa morte em 3-5 minutos. A via aérea comprometida, embora grave, é a segunda prioridade. O torniquete deve ser aplicado ANTES de qualquer manejo de via aérea."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual dado epidemiológico do estudo de Eastridge et al. (2012) fundamenta a prioridade do 'M' sobre o 'A' no protocolo MARCH?",
+        "alternativas": [
+          "50% das mortes evitáveis foram causadas por obstrução de via aérea em combate",
+          "Pneumotórax hipertensivo foi responsável por 45% das mortes potencialmente evitáveis",
+          "90% das mortes potencialmente evitáveis foram causadas por hemorragia",
+          "Trauma cranioencefálico foi a principal causa de morte evitável em combate"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O estudo de Eastridge et al. (2012) analisou 4.596 mortes em combate e demonstrou que 90% das mortes potencialmente evitáveis foram causadas por hemorragia (principalmente de extremidades e regiões juncionais). Isso fundamenta empiricamente a posição do M como primeira prioridade no protocolo MARCH."
+      },
+      {
+        "id": 3,
+        "pergunta": "O componente 'H' do protocolo MARCH aborda a Tríade Letal do Trauma. Quais são os três elementos que compõem essa tríade?",
+        "alternativas": [
+          "Hipóxia, Hipotensão e Hipoglicemia",
+          "Hipotermia, Acidose e Coagulopatia",
+          "Hemorragia, Hipotermia e Hipotensão",
+          "Coagulopatia, Choque e Comprometimento de via aérea"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A Tríade Letal do Trauma é composta por Hipotermia + Acidose + Coagulopatia. As três condições se retroalimentam: hipotermia prejudica os fatores de coagulação, gerando coagulopatia, que perpetua o sangramento, causando acidose por hipoperfusão, que por sua vez piora a hipotermia. O protocolo MARCH combate a tríade em múltiplas frentes."
+      },
+      {
+        "id": 4,
+        "pergunta": "No contexto do MARCH-PAWS, a letra 'A' corresponde a Antibiotics. Qual é a justificativa para antibioticoprofilaxia precoce em feridas de combate?",
+        "alternativas": [
+          "Prevenir infecção por vírus em feridas abertas",
+          "Tratar pneumonia aspirativa que ocorre após perda de consciência",
+          "Reduzir a incidência de infecções por contaminação de feridas de combate, que frequentemente envolvem solo, fragmentos e materiais orgânicos",
+          "Prevenir endocardite bacteriana secundária ao acesso intraósseo"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Feridas de combate causadas por projéteis, explosões e fragmentos frequentemente introduzem contaminação maciça de solo, tecido necrótico e material orgânico. A antibioticoprofilaxia precoce (Moxifloxacino 400mg VO se possível deglutir, ou Ertapenem IM) reduz significativamente o risco de infecções graves, gangrena gasosa e sepse — especialmente relevante quando a evacuação para cuidado definitivo pode demorar horas ou dias."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Eastridge BJ et al.",
+      "titulo": "Death on the battlefield (2001-2011): Implications for the future of combat casualty care. Journal of Trauma and Acute Care Surgery",
+      "ano": 2012
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Butler FK Jr, Hagmann J, Butler EG",
+      "titulo": "Tactical combat casualty care in special operations. Military Medicine",
+      "ano": 1996
+    },
+    {
+      "org": "Joint Trauma System — Defense Center of Excellence for Trauma",
+      "titulo": "Clinical Practice Guideline: Hemorrhage Control, Fluid Resuscitation and Transfusion",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M02-A01",
+  "aula_anterior": "NT-TAT-001-M01-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

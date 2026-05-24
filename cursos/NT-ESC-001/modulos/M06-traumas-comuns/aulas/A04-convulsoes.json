@@ -1,0 +1,216 @@
+{
+  "id": "NT-ESC-001-M06-A04",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M06",
+  "sequencia": 18,
+  "titulo": "Crises Convulsivas — Reconhecimento e Conduta",
+  "subtitulo": "Proteger, posicionar, cronometrar — e saber quando chamar o SAMU",
+  "duracao_minutos": 30,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de descrever as três fases de uma crise tônico-clônica generalizada — fase tônica, fase clônica e fase pós-ictal — com suas características e durações esperadas",
+    "Ao final desta aula o aluno será capaz de executar corretamente as medidas de proteção durante a crise: afastar objetos, proteger a cabeça, posicionar de lado quando possível",
+    "Ao final desta aula o aluno será capaz de desfazer os principais mitos sobre crises convulsivas — língua engolida, contenção física, medicação sem prescrição — explicando por que cada prática é incorreta e prejudicial",
+    "Ao final desta aula o aluno será capaz de posicionar a vítima em PLS (Posição Lateral de Segurança) corretamente na fase pós-ictal",
+    "Ao final desta aula o aluno será capaz de identificar as indicações precisas de acionamento imediato do SAMU em crise convulsiva, incluindo status epilepticus"
+  ],
+  "materiais": [
+    "Tapete ou colchonete para prática de PLS",
+    "Manequim ou voluntário para simulação de posicionamento pós-ictal",
+    "Cronômetro para prática de cronometragem da crise",
+    "Cartaz com os mitos da convulsão versus conduta correta (para fixação visual)"
+  ],
+  "conteudo": {
+    "introducao": "Crises convulsivas afetam aproximadamente 3% da população geral durante a vida, sendo a epilepsia a doença neurológica crônica mais comum no mundo depois da enxaqueca. A crise convulsiva é uma das emergências mais visualmente impressionantes que o socorrista leigo pode testemunhar: movimentos involuntários violentos, perda de consciência, espuma na boca, incontinência urinária. Toda essa dramaticidade gera pânico e leva a intervenções incorretas que, invariavelmente, causam mais dano do que benefício. O mito mais perigoso é a tentativa de 'segurar a língua' — inserir o dedo, caneta, colher ou qualquer objeto na boca de quem está convulsionando. Essa ação é impossível de realizar com segurança, causa fraturas de dentes, lacerações de boca e língua do socorrista, e risco de aspiração para a vítima. A conduta correta em crise convulsiva é paradoxalmente simples: PROTEGER, POSICIONAR, CRONOMETRAR, POSIÇÃO LATERAL DE SEGURANÇA e LIGAR 192 SE NECESSÁRIO.",
+    "contexto_clinico": "Status epilepticus — crise convulsiva com duração superior a 5 minutos ou múltiplas crises sem recuperação da consciência — é uma emergência neurológica grave com mortalidade de 10-20% e risco significativo de lesão cerebral permanente por hipóxia, hipertermia e acidose metabólica. Cada minuto de convulsão contínua aumenta a resistência ao tratamento medicamentoso e o risco de dano neuronal irreversível. A resposta temporal é crítica: após 5 minutos, o SAMU deve ser acionado urgentemente. Crises em grupos de risco específicos — gestantes, diabéticos, pós-trauma, lactentes febris — têm causas tratáveis e requerem avaliação médica mesmo quando a crise cessa espontaneamente.",
+    "mnemonica": {
+      "acronimo": "P-P-C-PLS",
+      "descricao": "P = PROTEGER: afastar objetos duros/pontiagudos ao redor, colocar algo macio sob a cabeça, nunca segurar. P = POSICIONAR: de lado se possível para drenar secreções, proteger a cabeça. C = CRONOMETRAR: marcar início e duração da crise — informação vital para o SAMU e equipe médica. PLS = POSIÇÃO LATERAL DE SEGURANÇA: após as sacudidas cessarem, posicionar em PLS para proteger a via aérea."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Fases da crise tônico-clônica generalizada — o que esperar",
+        "descricao": "A crise tônico-clônica generalizada — o tipo mais frequente e o que mais causa alarme — ocorre em três fases distintas. FASE TÔNICA (10 a 20 segundos): inicia abruptamente com contração muscular rígida e generalizada de todo o corpo. A musculatura respiratória também se contrai, impedindo a respiração por alguns segundos, o que pode causar cianose (coloração azulada) dos lábios. A pessoa perde a consciência instantaneamente e pode cair — o risco de trauma por queda é real nessa fase. A mandíbula pode se fechar com força, podendo causar mordedura de língua LATERAL (não na ponta, não na base). FASE CLÔNICA (1 a 3 minutos, raramente até 5): sacudidas rítmicas e simétricas dos quatro membros, de início com alta frequência e depois desacelerando progressivamente até cessar. A saliva batida pela movimentação da mandíbula forma espuma na boca — não indica envenenamento, não é sinal de perigo em si. Pode ocorrer incontinência urinária ou fecal por relaxamento dos esfíncteres. A respiração reinicia de forma irregular durante essa fase. FASE PÓS-ICTAL (5 a 30 minutos, podendo ser mais longa): após cessarem as sacudidas, a pessoa entra em estado de sonolência profunda, confusão mental, desorientação e cefaleia intensa. Não consegue responder a perguntas de forma coerente por vários minutos. Pode ser interpretada como 'morta' ou 'em coma' por quem não conhece essa fase. Recupera progressivamente a consciência plena ao longo de minutos a dezenas de minutos.",
+        "dica_instrutor": "Se possível, exiba um vídeo educativo de crise tônico-clônica (há vídeos aprovados para treinamento disponíveis em plataformas médicas) para que os alunos saibam exatamente o que esperar visualmente. O impacto visual reduz a reação de pânico quando a situação real ocorrer.",
+        "erros_comuns": [
+          "Confundir a fase pós-ictal (sonolência, confusão) com inconsciência prolongada ou morte — é esperada e transitória",
+          "Achar que a espuma na boca indica intoxicação ou que a vítima está 'engolindo algo' — é saliva batida pela movimentação",
+          "Não reconhecer o início da fase tônica (rigidez) como início da crise — pode parecer que a pessoa 'parou de se mover'",
+          "Cronometrar apenas a fase clônica (sacudidas) e não o início da fase tônica — isso subestima a duração real da crise"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Durante a crise — medidas de proteção corretas",
+        "descricao": "Durante a crise convulsiva, o papel do socorrista é proteger a vítima de traumas secundários — não interromper a crise, pois isso está fora do alcance do leigo. As medidas de proteção corretas são: (1) AFASTAR OBJETOS: rapidamente remova objetos duros, cortantes ou quentes do raio de alcance dos membros em sacudida — mesa, cadeira, vidro, radiador. Se possível, afaste a vítima do objeto ou o objeto da vítima. (2) PROTEGER A CABEÇA: posicionar algo macio sob a cabeça — almofada, mochila, blusa dobrada, mão própria do socorrista. A cabeça bate repetidamente no chão durante a fase clônica e pode causar trauma craniano secundário. (3) POSICIONAR DE LADO SE POSSÍVEL: se a vítima não estiver em risco de trauma e você conseguir posicioná-la de lado sem esforço e sem resistência muscular excessiva, faça isso para permitir que a saliva drene pela boca ao invés de ser aspirada. NÃO force o posicionamento se houver resistência muscular intensa — aguarde as sacudidas diminuírem. (4) AFROUXAR ROUPAS: desabotoar colar, gravata, cinto apertado — facilita a respiração durante e após a crise. (5) CRONOMETRAR: marque o horário de início e monitore a duração. Se ultrapassar 5 minutos: ACIONAR SAMU IMEDIATAMENTE. (6) PERMANECER COM A VÍTIMA: nunca deixe a vítima sozinha durante a crise — ela pode cair, obstruir a via aérea ou sofrer outro trauma.",
+        "dica_instrutor": "Simule uma crise com voluntário no chão. Distribua os alunos ao redor: um protege a cabeça, outro afasta os objetos, outro cronometra. Faça a simulação durar 3 minutos reais para que os alunos sintam o tempo — 3 minutos de crise parece muito mais longo quando vivenciado do que quando lido.",
+        "erros_comuns": [
+          "Tentar imobilizar os membros em sacudida para 'ajudar a passar mais rápido' — não funciona e pode causar fraturas nos membros do paciente e no socorrista",
+          "Não proteger a cabeça por focar nos membros em sacudida — o trauma craniano secundário é uma complicação prevenível",
+          "Afastar a multidão mas esquecer de cronometrar a crise — a duração é a informação mais importante para o médico",
+          "Deixar a vítima sozinha para buscar ajuda — permaneça e envie outra pessoa"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "O que NÃO fazer durante a crise — desfazendo os mitos",
+        "descricao": "A lista do que NÃO fazer durante uma crise convulsiva é tão importante quanto a lista do que fazer. Esses 'mitos' são perigosos porque são praticados de boa-fé mas causam dano real. MITO 1 — 'SEGURAR A PESSOA PARA A CRISE NÃO AGRAVAR': FALSO. Segurar os membros em crise não interrompe a crise — ela é resultado de descarga elétrica cerebral que não pode ser controlada externamente. A tentativa de segurar causa: fraturas nos membros (especialmente úmero e clavícula), luxações articulares, e lesões no socorrista. A única contenção válida é SUAVE, para afastar a vítima de objetos perigosos. MITO 2 — 'A PESSOA PODE ENGOLIR A LÍNGUA': ANATOMICAMENTE IMPOSSÍVEL. A língua é ancorada ao assoalho da boca pelo frênulo lingual e por músculos (genioglosso, hioglosso). Ela não pode ser 'engolida'. A preocupação real é a língua cair em direção à faringe posterior em vítima inconsciente em decúbito dorsal — isso é obstrução de via aérea, não deglutição, e é resolvido pelo posicionamento lateral, não por introdução de objeto na boca. COLOCAR ALGO NA BOCA CAUSA: fratura de dentes, lacerações da mucosa oral e da gengiva, risco de aspiração do objeto ou de fragmento de dente, risco de mordida grave no dedo do socorrista (a mordida de mandíbula em crise pode ser de até 1.200 N de força). MITO 3 — 'DAR ÁGUA NO ROSTO PARA ACORDAR': ineficaz para interromper a crise, e se a vítima aspirar água enquanto inconsciente, pode causar pneumonia aspirativa. MITO 4 — 'MEDICAR SEM PRESCRIÇÃO': qualquer medicação (inclusive Diazepam retal, Midazolam nasal) requer prescrição e treinamento — o socorrista leigo não deve medicar.",
+        "dica_instrutor": "Peça para um voluntário demonstrar 'o que NÃO fazer' — simule a tentativa de colocar a caneta na boca do manequim em crise. Mostre visualmente por que é perigoso. O contraste com a conduta correta cria memória emocional eficaz.",
+        "erros_comuns": [
+          "Colocar dedo, colher, caneta ou qualquer objeto na boca da vítima 'para não engolir a língua' — causa mais trauma do que previne",
+          "Tentar forçar a boca aberta quando a mandíbula está travada em crise — força desnecessária, risco de fratura",
+          "Dar café, açúcar ou qualquer alimento durante a crise — risco de aspiração",
+          "Aplicar tapinha no rosto ou chacoalhar a vítima para 'acordar' — não interrompe a crise e pode causar trauma cervical"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Fase pós-ictal — posição lateral de segurança e apoio à vítima",
+        "descricao": "Quando as sacudidas da fase clônica cessam, a vítima entra na fase pós-ictal: inconsciente ou semi-inconsciente, com tônus muscular flácido, respiração irregular mas presente, e sem resposta verbal coerente. Essa é a fase crítica para a via aérea: a musculatura da língua e da faringe está relaxada, e em posição supina (deitada de costas) a língua cai em direção à hipofaringe, podendo obstruir completamente a via aérea. A solução é a POSIÇÃO LATERAL DE SEGURANÇA (PLS). COMO EXECUTAR A PLS: (1) Ajoelhe-se ao lado da vítima. (2) Posicione o braço mais próximo de você em ângulo reto com o corpo da vítima, cotovelo dobrado, mão voltada para cima (como um 'L'). (3) Puxe o braço mais distante cruzando sobre o tórax, com o dorso da mão da vítima encostado na bochecha do lado que ficará por cima. (4) Com a outra mão, dobre o joelho mais distante, posicionando o pé no chão. (5) Segurando a bochecha com uma mão e o joelho com a outra, role suavemente a vítima para o lado em sua direção. (6) Ajuste: joelho de cima dobrado em 90° para estabilizar a posição, cabeça inclinada ligeiramente para trás para manter a via aérea aberta, boca levemente aberta para que a saliva drene. (7) Verificar a via aérea — remover vômito ou secreção com o dedo em forma de gancho se visível. APÓS CESSAR A CRISE: apresente-se, explique o que aconteceu, permaneça ao lado até recuperação completa ou chegada do SAMU. A vítima estará confusa e assustada — voz calma e tranquilizadora é importante.",
+        "dica_instrutor": "Todos os alunos devem praticar a PLS em manequim ou voluntário. Verifique que a posição é estável (não rola de volta ao decúbito dorsal), que a cabeça está em posição neutra e que a boca está levemente aberta. A PLS feita errada não protege a via aérea.",
+        "erros_comuns": [
+          "Sentar a vítima abruptamente logo após a crise — o sistema cardiovascular ainda está em recuperação e pode causar hipotensão ortostática e novo desmaio",
+          "Não verificar a via aérea ao posicionar em PLS — vômito ou saliva excessiva pode obstruir mesmo em posição lateral",
+          "Deixar a vítima em decúbito dorsal (de costas) na fase pós-ictal por achar que já passou o risco — a queda da língua ocorre exatamente nessa fase flácida",
+          "Falar alto ou sacudir a vítima confusa na fase pós-ictal — pode aumentar a agitação e a desorientação"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Quando acionar o SAMU — indicações precisas",
+        "descricao": "Nem toda crise convulsiva requer acionamento do SAMU. Pessoas com epilepsia conhecida frequentemente apresentam crises que se resolvem espontaneamente em 1-3 minutos, sem complicações, e retornam ao estado normal — essas pessoas geralmente não precisam de atendimento de emergência para cada crise típica. Porém, existem situações específicas que requerem acionamento imediato do SAMU 192: (1) PRIMEIRA CRISE NA VIDA: toda primeira crise deve ser investigada — pode indicar tumor cerebral, encefalite, AVC, intoxicação, hipoglicemia, hiponatremia. (2) STATUS EPILEPTICUS — duração acima de 5 minutos: a crise não está cedendo espontaneamente. Cada minuto aumenta a resistência ao tratamento. O SAMU deve ser acionado se a crise ultrapassar 5 minutos. (3) MÚLTIPLAS CRISES SEM RECUPERAÇÃO: duas ou mais crises sem que a vítima recupere consciência entre elas (status epilepticus não convulsivo ou em cluster). (4) CRISE EM GESTANTE: pode indicar eclâmpsia — emergência obstétrica com risco de vida para mãe e feto. (5) TRAUMA ASSOCIADO: a vítima bateu a cabeça ou sofreu trauma significativo durante a crise. (6) CRISE EM DIABÉTICO: pode ser por hipoglicemia grave. (7) NÃO RECUPERA A CONSCIÊNCIA EM 10 MINUTOS APÓS O FIM DA CRISE: fase pós-ictal muito prolongada pode indicar AVC, hipoglicemia, intoxicação ou lesão cerebral. (8) CRISE EM LACTENTE COM FEBRE: convulsão febril é comum mas requer avaliação para excluir meningite. (9) CRISE DIFERENTE DO PADRÃO HABITUAL em epiléptico conhecido: pode indicar intercorrência aguda.",
+        "dica_instrutor": "Apresente 5 casos: epiléptico conhecido com crise de 2 min típica (não ligar 192), primeira crise em adulto de 40 anos (ligar), crise de 7 min que não para (ligar urgente), gestante com crise (ligar), diabético com crise e sem resposta ao açúcar (ligar). Os alunos devem decidir em 15 segundos para cada caso.",
+        "erros_comuns": [
+          "Não acionar SAMU em crise de mais de 5 minutos por achar que 'vai parar sozinha'",
+          "Não acionar SAMU em primeira crise por achar que 'foi só um susto'",
+          "Acionar SAMU em toda crise de epiléptico conhecido com crise típica de curta duração — sobrecarrega o sistema",
+          "Esquecer de informar a duração da crise ao acionar o SAMU — essa informação muda a prioridade e a medicação pré-hospitalar"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Crise tônico-clônica: fase tônica (rigidez, 10-20 seg) → fase clônica (sacudidas, 1-3 min) → pós-ictal (sonolência/confusão, 5-30 min)",
+      "PROTEGER: afastar objetos, proteger cabeça com algo macio, posicionar de lado se possível",
+      "NUNCA colocar nada na boca — a língua NÃO pode ser engolida — é um mito anatômico",
+      "NUNCA segurar os membros com força — não interrompe a crise e causa fraturas",
+      "CRONOMETRAR sempre — se mais de 5 minutos: acionar SAMU imediatamente (status epilepticus)",
+      "Após a crise: Posição Lateral de Segurança (PLS) para proteger a via aérea na fase pós-ictal",
+      "Acionar SAMU: primeira crise, crise >5 min, crise em gestante, sem recuperação da consciência em 10 min",
+      "Fase pós-ictal NÃO é óbito — é recuperação esperada após descarga elétrica cerebral"
+    ],
+    "alertas": [
+      {
+        "tipo": "atencao",
+        "texto": "A LÍNGUA NÃO PODE SER ENGOLIDA — MITO PERIGOSO: A língua é ancorada anatomicamente e não pode ser deglutida. Inserir objetos na boca durante a crise causa fraturas de dentes, lacerações de mucosa, risco de aspiração de fragmentos e mordida grave no socorrista. O posicionamento lateral previne a obstrução de via aérea sem necessidade de colocar nada na boca."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "STATUS EPILEPTICUS — EMERGÊNCIA NEUROLÓGICA: Crise convulsiva com mais de 5 minutos de duração ou múltiplas crises sem recuperação da consciência é status epilepticus. Mortalidade de 10-20% e risco de lesão cerebral permanente. Acionar o SAMU IMEDIATAMENTE ao atingir 5 minutos — não aguardar mais."
+      },
+      {
+        "tipo": "nota",
+        "texto": "EPILÉPTICO CONHECIDO COM CRISE TÍPICA: Pessoas com epilepsia frequentemente conhecem seu padrão de crise. Se a crise for típica, de curta duração (menos de 5 minutos) e a pessoa recuperar a consciência normalmente, nem sempre o SAMU é necessário. Respeite o plano de crise estabelecido pelo neurologista da pessoa, se disponível."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Descreve as 3 fases da crise tônico-clônica com características e duração aproximada de cada fase",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Executa as medidas de proteção corretas durante simulação de crise: afasta objetos, protege a cabeça, não segura membros",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Verbaliza claramente que NUNCA deve colocar objeto na boca e explica o motivo anatômico",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa a PLS corretamente após a fase clônica com posição estável e via aérea protegida",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Identifica corretamente as indicações de acionamento do SAMU em cenários simulados (primeira crise, >5 min, gestante)",
+        "peso": "Essencial"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante uma crise convulsiva, um colega de trabalho está convulsionando no chão. Alguém do grupo começa a tentar segurar os braços e pernas da vítima com força. Por que essa ação é incorreta?",
+        "alternativas": [
+          "É correta — segurar os membros impede que a vítima se machuque durante as sacudidas",
+          "É incorreta — segurar não interrompe a crise (que é causada por descarga elétrica cerebral) e pode causar fraturas e luxações",
+          "É correta apenas se a crise durar mais de 2 minutos — antes disso, deixar livre",
+          "É incorreta apenas se a vítima for epiléptica conhecida — em primeira crise, pode segurar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. A crise convulsiva é resultado de descarga elétrica anormal no cérebro — não pode ser interrompida por contenção física externa. Tentar segurar os membros não tem nenhum efeito sobre a crise e expõe a vítima a: fraturas nos membros (especialmente úmero, fêmur), luxações articulares, e trauma por resistência contra a força muscular involuntária da crise. A única contenção válida é suave e tem o objetivo de afastar a vítima de objetos perigosos — não de 'parar' o movimento."
+      },
+      {
+        "id": 2,
+        "pergunta": "Após 2 minutos de sacudidas, a crise cessa. A vítima está agora com os olhos semiabertos, sonolenta, sem responder às perguntas e com tônus muscular flácido. Você verifica que ela está respirando. O que você deve fazer?",
+        "alternativas": [
+          "Sentar a vítima para facilitar a respiração e dar água para hidratar",
+          "Verificar o pulso — se presente, é status epilepticus e acionar SAMU",
+          "Posicionar em PLS (Posição Lateral de Segurança) para proteger a via aérea, verificar a boca e permanecer ao lado",
+          "Iniciar RCP pois a vítima está inconsciente e sem resposta verbal"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. A descrição corresponde à fase pós-ictal — estado de sonolência, confusão e flacidez muscular esperado após uma crise convulsiva. A vítima está respirando (não é PCR). A conduta é posicionar em PLS para prevenir que a língua flácida obstrua a via aérea e para permitir drenagem de saliva. Verificar a boca por vômito ou secreção. Permanecer ao lado até recuperação completa. Sentar abruptamente (alternativa A) pode causar hipotensão ortostática e queda. RCP (alternativa D) está contraindicada se há respiração."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma criança de 30 anos está em sua 15ª convulsão, conhecida epiléptica, mas desta vez a crise dura 7 minutos e ainda não cessou. Qual é a conduta correta?",
+        "alternativas": [
+          "Aguardar — epilépticos conhecidos frequentemente têm crises longas que cessam espontaneamente",
+          "Colocar o remédio habitual da criança embaixo da língua para interromper a crise",
+          "Acionar o SAMU imediatamente — crise acima de 5 minutos é status epilepticus, independentemente do histórico de epilepsia",
+          "Colocar gelo na nuca para interromper a crise"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Status epilepticus é definido como crise com duração acima de 5 minutos (ou múltiplas crises sem recuperação) — e é uma emergência neurológica grave INDEPENDENTEMENTE de a vítima ter epilepsia prévia. O SAMU deve ser acionado imediatamente ao atingir 5 minutos. Crise de epiléptico conhecido que dura mais de 5 minutos está fora do padrão habitual e requer avaliação médica urgente. Administrar medicação sem prescrição (alternativa B) e gelo (alternativa D) são intervenções incorretas e potencialmente prejudiciais."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association / American Red Cross",
+      "titulo": "First Aid, CPR and AED Essentials — Seizures: Recognition and Response",
+      "ano": 2021
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2020 International Consensus on First Aid Science with Treatment Recommendations — Seizures",
+      "ano": 2020
+    },
+    {
+      "org": "Epilepsy Foundation of America",
+      "titulo": "First Aid for Seizures — Evidence-Based Guidelines for Bystanders",
+      "ano": 2022
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021 — First Aid: Seizures",
+      "ano": 2021
+    },
+    {
+      "org": "Sociedade Brasileira de Neurologia",
+      "titulo": "Consenso Brasileiro sobre Tratamento do Estado de Mal Epiléptico — Protocolo de Primeira Linha",
+      "ano": 2021
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M06-A05",
+  "aula_anterior": "NT-ESC-001-M06-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

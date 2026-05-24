@@ -1,0 +1,215 @@
+{
+  "id": "NT-ESC-STB-001-M02-A01",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M02",
+  "sequencia": 4,
+  "titulo": "Técnica 1 — Pressão Direta com Curativo",
+  "subtitulo": "A primeira linha de defesa: simples, eficaz e ensinável a qualquer pessoa",
+  "duracao_minutos": 60,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de aplicar pressão direta corretamente em ferida hemorrágica utilizando curativo adequado",
+    "Ao final desta aula o aluno será capaz de identificar quando usar pressão direta versus torniquete ou wound packing",
+    "Ao final desta aula o aluno será capaz de sustentar pressão eficaz por 10 a 15 minutos sem levantar o curativo",
+    "Ao final desta aula o aluno será capaz de substituir pressão manual por bandagem compressiva (Israeli Bandage) para liberação das mãos",
+    "Ao final desta aula o aluno será capaz de ensinar essa técnica a leigos usando demonstração em manequim com feedback realístico"
+  ],
+  "materiais": [
+    "Curativos 10x10cm (pelo menos 6 por estação de treino)",
+    "Ataduras de crepe 10cm (2 por estação)",
+    "Israeli Bandage tamanho 4 polegadas (1 por estação, reutilizável)",
+    "Manequim de ferida sangrante (com bomba de sangue artificial ou simulação visual)",
+    "Timer visível (cronômetro de parede ou display)",
+    "Luvas nitrílicas (caixa)",
+    "Sangue artificial (água + corante vermelho + espessante) para simulação"
+  ],
+  "conteudo": {
+    "introducao": "A pressão direta é a técnica mais antiga, mais simples e mais universalmente aplicável de controle de hemorragia. É a primeira coisa que qualquer ser humano intuitivamente faz ao ver sangue: pressionar. A diferença entre o instinto de pressionar e a técnica treinada de pressão direta está em três elementos críticos: a posição correta das mãos, a força adequada de compressão e, sobretudo, a disciplina de manter a pressão sem interrompê-la. É esse terceiro elemento — a manutenção da pressão por tempo suficiente para formação do coágulo — que diferencia leigos treinados de leigos não treinados. Estudos de coagulação mostram que um coágulo inicial começa a se formar em 3 a 7 minutos de pressão contínua em feridas venosas e capilares. Para feridas arteriais, o processo é mais lento e pode requerer até 15 minutos de pressão contínua. Levantar o curativo para 'verificar' a ferida — comportamento instintivo e comum em não-treinados — destrói o coágulo em formação e reinicia o processo do zero. Esta aula equipa o instrutor para ensinar pressão direta de forma que essa compreensão fisiológica se converta em comportamento correto sob estresse.",
+    "contexto_clinico": "A pressão direta é a técnica indicada pelo ACS Stop The Bleed® como primeira intervenção em hemorragias não-arteriais de extremidade, feridas rasas em qualquer localização, e como medida inicial em qualquer hemorragia enquanto decide-se sobre torniquete ou packing. Em feridas de tórax e abdome, pressão direta é a única técnica STB aplicável — torniquete e packing com hemostático são contraindicados nessas regiões. No protocolo CoTCCC, a pressão direta com curativo compressivo é o passo 1 na hierarquia de controle de hemorragia de extremidade, antes do torniquete (que é reservado para hemorragia arterial não controlada por pressão).",
+    "mnemonica": {
+      "acronimo": "PCMS — Posicionar, Comprimir, Manter, Substituir",
+      "descricao": "Os quatro passos da pressão direta: Posicionar o curativo sobre a ferida (tamanho correto, cobrindo completamente). Comprimir com palma ou punho, ambas as mãos se possível, pressão firme. Manter por 10-15 minutos sem levantar. Substituir pressão manual por bandagem compressiva quando necessário."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Quando usar pressão direta — indicações e limites",
+        "descricao": "A pressão direta é a técnica de primeira linha em hemorragias que não apresentam características de sangramento arterial de extremidade (pulsátil, vermelho-vivo, de grande volume). As indicações primárias são: hemorragia venosa ou capilar de extremidade, feridas lacerantes rasas em qualquer parte do corpo, feridas em couro cabeludo (que sangram muito pelo alto suprimento vascular mas raramente são arteriais), feridas em tórax e abdome onde outras técnicas são contraindicadas, e como medida inicial em qualquer hemorragia enquanto avalia-se a necessidade de torniquete ou packing. Os limites da pressão direta são igualmente importantes: ela não é eficaz como medida definitiva em hemorragia arterial de extremidade (o volume e a pressão do sangramento superam a capacidade de coagulação mesmo com pressão adequada), não é sustentável por longos períodos sem revezamento de socorristas, e não pode ser aplicada de forma eficaz em feridas cavitárias profundas (onde o packing é mais indicado). O instrutor deve treinar os alunos a fazer essa avaliação rapidamente: se o sangue é pulsátil e de grande volume, começa com pressão direta ao mesmo tempo em que prepara o torniquete — não espera falhar na pressão para então buscar o torniquete.",
+        "dica_instrutor": "Apresente três cenários rápidos para os alunos decidirem: (1) corte profundo no antebraço, sangue escuro fluindo — pressão direta. (2) Perna com sangue pulsátil após acidente de moto — torniquete. (3) Ferida penetrante no ombro — packing + pressão. Faça esse exercício de triagem de técnica no início da aula para ativar raciocínio clínico.",
+        "erros_comuns": [
+          "Aplicar pressão direta como única técnica em hemorragia arterial de extremidade — perda de tempo crítico",
+          "Não avaliar se a ferida é cavitária antes de optar por pressão simples — ferida profunda requer packing",
+          "Considerar pressão direta como técnica inferior — em sua indicação correta, é tão eficaz quanto torniquete"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Seleção e preparação do curativo — tamanho e dobramento",
+        "descricao": "A seleção do curativo correto é o primeiro passo técnico e é frequentemente subestimado. O curativo deve ter dimensão suficiente para cobrir completamente a ferida com margem de pelo menos 2 a 3 centímetros em todas as direções. Um curativo muito pequeno não cobre adequadamente as bordas da ferida e permite vazamento lateral. Curativos 10x10cm são adequados para a maioria das feridas de extremidade. Feridas maiores requerem curativos maiores ou múltiplos curativos justapostos. O dobramento do curativo aumenta sua espessura e capacidade de absorção: dobrar um curativo 10x10 em quatro cria uma almofada de quatro camadas de 5x5cm com muito maior capacidade de pressão local do que o curativo espalhado. Para feridas de grande área, espalhar o curativo ao máximo distribui a pressão de forma mais uniforme. A técnica de dobramento correto deve ser demonstrada pelo instrutor: segurar o curativo pelas bordas com as duas mãos, dobrar ao meio duas vezes, palpar a espessura resultante. Em situações de campo sem material de primeiros socorros, qualquer tecido limpo e absorvente pode ser usado — o princípio é o mesmo, apenas a eficiência de absorção é menor. Na ausência de qualquer material, as mãos nuas (de preferência com luvas ou cobertas por plástico) são mais eficazes do que nenhuma intervenção.",
+        "dica_instrutor": "Demonstre o dobramento em três tamanhos diferentes de curativo para que os alunos percebam a diferença na espessura e pressão resultante. Depois peça que cada aluno prepare seu curativo antes de colocá-lo no manequim.",
+        "erros_comuns": [
+          "Usar curativo menor do que a ferida — pressão desigual nas bordas permite sangramento periférico",
+          "Não dobrar o curativo para aumentar espessura — curativo fino comprime menos eficazmente",
+          "Usar curativos secos em embalagem violada — contaminação aumenta risco de infecção"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Técnica de pressão — posição das mãos, força e área de contato",
+        "descricao": "A aplicação da pressão direta segue uma técnica específica que maximiza a compressão efetiva sobre a ferida. Após posicionar o curativo sobre a ferida, o socorrista deve comprimir com a PALMA da mão dominante — não com os dedos espalhados. A palma proporciona maior área de contato e maior força de compressão do que os dedos. Para feridas de pequena área, o punho fechado aumenta ainda mais a pressão localizada — o punho transmite toda a força em uma área menor, criando pressão específica mais intensa. Se o socorrista tiver tamanho e posição que permitam, colocar AMBAS as mãos sobre o curativo dobra a força aplicada. Em caso de ferida de membro inferior, posicionar o peso do próprio corpo sobre o punho (cotovelo estendido, ombro acima da ferida) permite manter compressão muito maior por muito mais tempo com menor fadiga muscular. A pressão deve ser FIRME e IMEDIATA — não hesitante, não gradual. O instinto de afastar as mãos por repulsa ao sangue deve ser conscientemente suprimido. Uma forma de ajudar os alunos com esse instinto é focá-los no timer: 'Você não está olhando para a ferida, você está olhando para o timer. 1 minuto. 2 minutos. Mantenha a pressão.' Durante toda a compressão, o socorrista NÃO deve levantar o curativo para verificar a ferida — nenhuma informação obtida por essa verificação justifica a perturbação do coágulo em formação.",
+        "dica_instrutor": "Use uma balança de cozinha ou de banheiro no manequim para demonstrar a diferença de força entre pressão com dedos espalhados e pressão com palma e punho. O contraste visual de quantos quilogramas de força são aplicados é extremamente didático e motivador.",
+        "erros_comuns": [
+          "Pressionar com as pontas dos dedos espalhados em vez da palma ou punho",
+          "Aplicar pressão de forma hesitante e gradual em vez de imediata e firme",
+          "Levantar as mãos para verificar visualmente se o sangramento parou — destruindo o coágulo em formação"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Sustentação da pressão por 10 a 15 minutos — disciplina e revezamento",
+        "descricao": "A fase mais crítica da pressão direta é também a mais simples na teoria e a mais difícil na prática: manter a pressão contínua, sem interrupção, por 10 a 15 minutos. Em estudos de simulação com leigos, o comportamento mais comum observado é levantar o curativo entre 1 e 3 minutos para verificar se o sangramento parou — comportamento que invariavelmente reinicia o processo de coagulação do zero. A fisiologia explica por quê: a formação de um coágulo hemostático estável envolve a cascata de coagulação completa, que requer entre 3 e 10 minutos de condições favoráveis (pressão sustentada, temperatura local adequada, ativação plaquetária contínua). Qualquer perturbação mecânica do coágulo em formação — incluindo a remoção do curativo — dissolve as ligações de fibrina ainda frágeis e o processo recomeça. O protocolo STB recomenda 10 a 15 minutos de pressão contínua como padrão mínimo. A forma de tornar isso viável é a contagem em voz alta ou o uso de timer visível: 'Comprimos juntos — 1, 2, 3... 1 minuto... 2 minutos...' Quando há mais de um socorrista disponível, o revezamento é uma opção válida desde que a troca seja feita sem levantar o curativo: o segundo socorrista posiciona as mãos sobre as do primeiro e assume a pressão, o primeiro retira as mãos por baixo. Se o sangue atravessar o curativo, não levantar — adicionar um segundo curativo POR CIMA do primeiro e comprimir ainda mais forte. Retirar o primeiro curativo removeria o coágulo parcialmente formado.",
+        "dica_instrutor": "Faça os alunos praticarem 3 minutos cronometrados no manequim em silêncio, olhando apenas para o timer. Ao final, pergunte como se sentiram — muitos relatarão ansiedade para verificar, cansaço de braços, e dificuldade de manter a atenção. Isso abre a discussão sobre treinamento mental.",
+        "erros_comuns": [
+          "Levantar o curativo para verificar o sangramento antes dos 10 minutos mínimos",
+          "Remover o primeiro curativo quando saturado de sangue em vez de adicionar por cima",
+          "Não usar timer — estimativas mentais de tempo são sistematicamente subestimadas sob estresse"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Transferir para compressão mecânica — Israeli Bandage",
+        "descricao": "Em situações onde o socorrista precisa liberar as mãos — para atender outra vítima, para acionar emergência, por fadiga — a pressão manual pode ser substituída por compressão mecânica com uma bandagem compressiva. O Israeli Bandage (Emergency Bandage) é o padrão recomendado pelo STB para essa substituição. Ele combina um almofadão absorvente com bandagem elástica e um gancho ou clipe que permite manter tensão após a aplicação. A técnica de substituição é: manter a pressão manual enquanto posiciona o almofadão do Israeli Bandage sobre o curativo existente (sem removê-lo). Enrolar a bandagem elástica ao redor do membro com tensão progressiva. Usar o gancho (bar clasp) para dobrar a bandagem sobre si mesma e criar pressão adicional. Fixar a extremidade da bandagem sob as voltas anteriores para garantir que não afrouxa. Verificar que o curativo não se moveu durante a transferência. A desvantagem da compressão mecânica é que ela distribui a pressão ao redor do membro — diferente da pressão focal manual diretamente sobre a ferida. Em feridas de área pequena com sangramento ativo intenso, a compressão manual pode ser mais eficaz e deve ser retomada quando possível. A compressão mecânica é uma solução de bridging — não é superior à manual, é uma alternativa viável quando o socorrista não pode manter pressão.",
+        "dica_instrutor": "Demonstre a substituição no manequim sem pausar a compressão em nenhum momento. Enfatize: 'Nunca há um momento de zero pressão durante a transferência.' Peça aos alunos para praticarem a transferência em duplas.",
+        "erros_comuns": [
+          "Remover o curativo original antes de posicionar o Israeli Bandage",
+          "Perder a pressão durante a transferência para o Israeli Bandage",
+          "Não verificar a tensão da bandagem após fixação — Israeli Bandage frouxo não mantém pressão eficaz"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Como ensinar pressão direta a leigos — demonstração, prática e feedback",
+        "descricao": "A pressão direta é a técnica mais ensinável do STB exatamente por sua aparente simplicidade — mas essa aparência encobre os erros mais frequentes (levantar o curativo, pressão insuficiente, falta de tempo). O instrutor deve estruturar o ensino em três etapas: primeira, a demonstração completa no manequim hemorrágico com verbalização dos passos ('Estou posicionando o curativo... comprindo com a palma... olhando para o timer, não para a ferida... 15 minutos de pressão'). Segunda, a prática guiada onde cada aluno executa no manequim com o instrutor ao lado dando orientações em tempo real. Terceira, a prática independente com critério binário: o aluno mantém a pressão sem interrupção por 3 minutos simulados (representando os 15 minutos reais). O feedback mais eficaz é imediato e específico: se o aluno levantar o curativo, o instrutor aponta: 'Você levantou após 45 segundos. Na vida real, o coágulo estava começando a se formar. Vamos reiniciar.' Se a pressão foi insuficiente: 'Eu consegui mover o curativo com um dedo. A pressão precisa ser firme o suficiente para resistir à pressão arterial do paciente.' A simulação com sangue artificial (água + corante + espessante) aumenta o realismo e ajuda os alunos a identificarem quando o sangramento realmente parou versus quando está apenas diminuindo.",
+        "dica_instrutor": "Use o método 'teach-back': após demonstrar, peça a um aluno que demonstre para o restante da turma enquanto verbaliza os passos. Isso força integração do conhecimento e identifica lacunas de forma que a simples prática individual não faz.",
+        "erros_comuns": [
+          "Demonstrar a técnica rapidamente sem verbalizar cada decisão — o aluno vê o que fazer mas não entende o porquê",
+          "Não usar simulação de sangue — praticar em manequim seco não ativa a resposta emocional real",
+          "Dar feedback de forma vaga ('bom trabalho', 'quase lá') em vez de específico e orientado para critérios objetivos"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Pressão direta é a primeira técnica em qualquer hemorragia não-arterial e em feridas onde torniquete não pode ser aplicado",
+      "A pressão deve ser feita com palma ou punho (não dedos espalhados), firme e imediata, por 10-15 minutos sem interrupção",
+      "Nunca levantar o curativo para verificar — adicionar mais curativo POR CIMA se saturar, e comprimir mais forte",
+      "A transferência para Israeli Bandage deve ser feita sem interromper a pressão em nenhum momento",
+      "O maior erro do leigo não-treinado é levantar o curativo entre 1-3 minutos — treinamento correto grava a regra dos 15 minutos"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA remover o curativo original quando ele satura de sangue. Remover o curativo remove o coágulo em formação e reinicia a hemorragia. Sempre adicionar mais curativo POR CIMA e aumentar a pressão."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Pressão direta não é eficaz como medida definitiva em hemorragia arterial de extremidade. Se o sangramento é pulsátil e de grande volume, prepare o torniquete simultaneamente com a aplicação da pressão inicial."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em feridas de tórax com objeto penetrante (faca, barra de ferro), NUNCA remover o objeto. Aplicar pressão ao redor do objeto, não sobre ele. O objeto está tampando o orifício e sua remoção pode causar sangramento catastrófico."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno posiciona curativo de tamanho adequado sobre a ferida do manequim, cobrindo completamente com margem de 2-3cm",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno aplica pressão com palma ou punho, firmemente, sem levantar o curativo durante todo o período de 3 minutos cronometrados",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno adiciona curativo adicional por cima quando simulação de saturação ocorre, sem remover o original",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Aluno executa transferência para Israeli Bandage sem interromper a pressão em nenhum momento",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante a aplicação de pressão direta, o curativo começa a saturar de sangue após 4 minutos. Qual é a ação correta?",
+        "alternativas": [
+          "A. Remover o curativo saturado e substituir por um novo, limpando a ferida antes",
+          "B. Levantar levemente o curativo para avaliar a ferida e então adicionar mais material",
+          "C. Adicionar mais curativo POR CIMA do saturado sem remover o original, e comprimir mais forte",
+          "D. Parar a pressão direta e iniciar wound packing com hemostático"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Quando o curativo satura, a ação correta é adicionar mais curativo POR CIMA sem remover o original. Remover o curativo original destrói o coágulo em formação — que é parcialmente responsável pela redução do sangramento — e reinicia o processo hemostático do zero. A pressão deve também ser aumentada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o leigo não treinado tipicamente levanta o curativo após 1 a 3 minutos de pressão direta?",
+        "alternativas": [
+          "A. Porque foi ensinado incorretamente que verificar a ferida a cada minuto é protocolo padrão",
+          "B. Por instinto de verificação visual do resultado, sem entender que perturba o coágulo em formação",
+          "C. Porque a pressão direta por mais de 3 minutos causa isquemia tecidual prejudicial",
+          "D. Para limpar o curativo saturado e aplicar novo curativo seco"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O leigo não treinado levanta o curativo por instinto de verificação visual — quer saber se o sangramento parou. Esse comportamento é intuitivo mas tecnicamente destrutivo: o coágulo em formação começa a se desenvolver nos primeiros minutos e é muito frágil até a polimerização completa da fibrina. A perturbação mecânica dissolve essas ligações frágeis e o processo começa do zero."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a posição das mãos que fornece maior força de compressão durante a pressão direta?",
+        "alternativas": [
+          "A. Dedos espalhados sobre o curativo para distribuir a pressão uniformemente",
+          "B. Duas pontas de dedos no centro da ferida para concentrar a pressão",
+          "C. Palma ou punho fechado, com cotovelo estendido e peso do corpo sobre a ferida",
+          "D. Palma plana de apenas uma mão para não causar desconforto ao paciente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O punho fechado com cotovelo estendido e peso corporal sobre a ferida fornece a maior força de compressão sustentável. O punho concentra a força em área menor (maior pressão específica), o cotovelo estendido transmite o peso do ombro e tronco, e o peso corporal substitui a força muscular do braço — permitindo sustentação por mais tempo com menor fadiga."
+      },
+      {
+        "id": 4,
+        "pergunta": "Em qual situação a pressão direta é a técnica MAIS INDICADA como medida definitiva de controle de hemorragia?",
+        "alternativas": [
+          "A. Amputação traumática de antebraço com sangramento pulsátil abundante",
+          "B. Ferida penetrante no tórax com sangramento ativo moderado",
+          "C. Laceração venosa profunda em coxa com sangramento contínuo escuro",
+          "D. Hemorragia arterial femoral visível na virilha após ferida penetrante"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Ferida penetrante no tórax com sangramento moderado é a indicação mais correta de pressão direta como medida definitiva, pois tórax e abdome são as únicas regiões onde pressão direta é a técnica disponível — torniquete é anatomicamente inviável e hemostático está contraindicado em cavidades abertas. As outras opções envolvem hemorragia arterial de extremidade onde o torniquete é superior."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS",
+      "titulo": "Stop The Bleed® Instructor Course 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Tactical Combat Casualty Care Guidelines 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS/ACSF",
+    "diretriz": "Stop The Bleed® Program",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M02-A02",
+  "aula_anterior": "NT-ESC-STB-001-M01-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,277 @@
+{
+  "id": "NT-ESC-001-M04-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M04",
+  "sequencia": 11,
+  "titulo": "OVACE em Bebês e Lactentes",
+  "subtitulo": "Técnica específica para menores de 1 ano",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de diferenciar os sinais de OVACE em bebês dos sinais em adultos e crianças maiores",
+    "Ao final desta aula o aluno será capaz de posicionar o lactente corretamente no antebraço para execução das manobras de desobstrução",
+    "Ao final desta aula o aluno será capaz de executar 5 tapas dorsais com técnica correta em lactente (base da palma, entre escápulas, cabeça mais baixa)",
+    "Ao final desta aula o aluno será capaz de executar 5 compressões torácicas com 2 dedos na linha intermamilar, profundidade de 4 cm",
+    "Ao final desta aula o aluno será capaz de inspecionar a boca após cada ciclo SEM realizar varredura digital às cegas",
+    "Ao final desta aula o aluno será capaz de iniciar RCP pediátrica adaptada se o lactente perder a consciência durante a manobra",
+    "Ao final desta aula o aluno será capaz de aplicar técnica adaptada de Heimlich em crianças de 1 a 8 anos com menor força e posição agachada"
+  ],
+  "materiais": [
+    "Manequim de lactente (bebê) para treinamento de OVACE",
+    "Manequim de criança (1-8 anos)",
+    "Toalha ou almofada para simular o apoio do antebraço",
+    "Vídeo demonstrativo AHA 2020 — Infant Choking",
+    "Ficha de avaliação prática pediátrica",
+    "Slides comparativos: anatomia da via aérea do lactente vs adulto"
+  ],
+  "conteudo": {
+    "introducao": "A OVACE em lactentes (menores de 1 ano) requer uma abordagem completamente distinta da utilizada em adultos e crianças maiores. A anatomia da via aérea do bebê é proporcionalmente mais estreita, a musculatura torácica é menos desenvolvida e o risco de dano tecidual com técnicas incorretas é muito maior. A Manobra de Heimlich abdominal está ABSOLUTAMENTE CONTRAINDICADA em lactentes — o risco de ruptura de vísceras abdominais (fígado, baço, estômago) com as compressões abdominais é inaceitavelmente alto. A técnica preconizada pela AHA 2020 e pelo PALS (Pediatric Advanced Life Support) combina tapas dorsais (golpes nas costas) com compressões torácicas — nunca abdominais — em ciclos de 5+5, posicionando o bebê em decúbito ventral (barriga para baixo) com a cabeça mais baixa que o corpo para favorecer a saída do objeto por gravidade. O treinamento desta técnica é especialmente relevante para pais, avós, educadores infantis, babás e qualquer pessoa que cuide de bebês, pois a janela de tempo para intervenção eficaz é muito estreita.",
+    "contexto_clinico": "Lactentes são particularmente vulneráveis a OVACE porque exploram o mundo com a boca, têm reflexo de deglutição ainda imaturo e não têm capacidade cognitiva para reconhecer o perigo de objetos pequenos. Os principais agentes causadores de OVACE em bebês incluem: pedaços de alimentos (uvas cortadas ao meio, cenoura crua, pipoca, amendoim), brinquedos ou partes de brinquedos, moedas, tampas, botões de pressão e pilhas tipo botão (estas últimas constituem emergência adicional por lesão química). Nos EUA, OVACE é a principal causa de morte acidental em crianças menores de 1 ano. No Brasil, não há dados epidemiológicos robustos, mas a realidade é similar. Adicionalmente, a OVACE em lactentes frequentemente ocorre de forma silenciosa — o bebê pode estar sozinho em um carrinho ou berço, e o cuidador só percebe o engasgo quando o bebê já está em sofrimento avançado ou inconsciente. Portanto, a supervisão constante é a medida preventiva mais importante.",
+    "mnemonica": {
+      "acronimo": "5-5-VER: Cinco tapas, Cinco compressões, VERificar a boca",
+      "descricao": "O ciclo básico de desobstrução em lactentes segue sempre a sequência: 5 tapas dorsais (com bebê de barriga para baixo, cabeça mais baixa) + 5 compressões torácicas (com bebê virado de barriga para cima) + verificar a boca visualmente. Este ciclo se repete continuamente até a desobstrução ou até o bebê perder a consciência. A mnemônica 5-5-VER serve como guia mental para manter o socorrista na sequência correta sem pular etapas, especialmente em situação de estresse agudo."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecimento de OVACE em Lactente",
+        "descricao": "O reconhecimento da OVACE em bebês é desafiador porque eles não conseguem verbalizar o desconforto e o sinal universal de engasgo (mãos na garganta) não ocorre nesta faixa etária. Os sinais a observar são: choro sem emissão de som (choro silencioso) ou choro muito fraco e agudo — o bebê tenta chorar mas não consegue produzir volume de ar suficiente; ausência de respiração audível ou respiração extremamente laboriosa com movimentos paradoxais do tórax; esforço respiratório visível com retração intercostal, retrações supraesternais e uso de musculatura acessória; coloração perioral cianótica (arroxeada ao redor da boca e nos lábios) — sinal tardio e grave; expressão facial de angústia com olhos arregalados; opistótono (arqueamento do corpo) em tentativa de abrir a via aérea. É fundamental diferenciar a OVACE de outros problemas respiratórios comuns no lactente como broncoespasmo, laringite, pneumonia e asma — nestes casos há ruídos respiratórios (sibilos, estridor) e a instalação geralmente é mais gradual. Na OVACE, a instalação é súbita, frequentemente observada pelo cuidador, com relato de manipulação de objeto ou alimentação imediatamente antes do episódio.",
+        "dica_instrutor": "Mostre imagens ou vídeos curtos de lactentes com obstrução (material educacional certificado) para que os alunos internalizem os sinais visuais. Demonstre no manequim como simular os sinais: nenhuma saída de ar pela boca/nariz, tórax que não se movimenta. Pergunte: 'O que você veria diferente em um bebê que apenas chora de fome versus um bebê com engasgo?'",
+        "erros_comuns": [
+          "Confundir choro normal com choro sem som da OVACE",
+          "Esperar que o bebê faça o sinal universal de engasgo (mãos na garganta) — este sinal não ocorre em lactentes",
+          "Atrasar a intervenção enquanto tenta identificar o objeto causador — aja enquanto busca identificar",
+          "Não chamar o SAMU imediatamente ou não pedir para alguém chamar enquanto realiza as manobras"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Posicionamento do Lactente no Antebraço — Decúbito Ventral",
+        "descricao": "O posicionamento correto do bebê é o fundamento de toda a técnica. Um posicionamento inadequado torna as manobras ineficazes e pode causar lesões adicionais. Sente-se ou fique de joelhos para ter maior estabilidade — a queda do bebê seria uma catástrofe adicional. Posicione o bebê em decúbito ventral (barriga para baixo) sobre seu antebraço não-dominante. A cabeça do bebê deve estar posicionada mais baixa que o tronco — incline levemente o antebraço para baixo para criar este ângulo. A diferença de altura facilita a saída do objeto por ação da gravidade durante as manobras. Apoie o queixo do bebê com seus dedos, abrindo a via aérea e evitando que a cabeça caia para frente bloqueando a saída do objeto. Não aperte o pescoço ou a mandíbula do bebê — o suporte é suave mas firme. Mantenha os dedos ABAIXO da mandíbula, não na garganta. O tronco do bebê deve estar apoiado sobre todo o comprimento do seu antebraço, com as pernas do bebê para um dos lados do seu cotovelo. Esta posição distribui o peso do bebê de forma segura e libera sua mão dominante para aplicar os tapas dorsais. Se o bebê for muito grande para um único antebraço (bebê próximo de 1 ano), use a coxa como suporte adicional sentando-se com a perna levantada.",
+        "dica_instrutor": "Demonstre o posicionamento no manequim de forma lenta antes de demonstrar na velocidade real. Peça a cada aluno que pratique o posicionamento antes de qualquer manobra. Enfatize: a cabeça DEVE estar mais baixa que o tronco — use um nível visual (bancada, fita no chão) como referência. Avalie se os alunos estão pressionando acidentalmente a garganta do bebê.",
+        "erros_comuns": [
+          "Manter o bebê horizontal em vez de inclinado com a cabeça para baixo",
+          "Segurar o bebê segurando o pescoço em vez de apoiar o queixo por baixo",
+          "Não ter base de suporte estável — risco de queda do bebê",
+          "Posicionar o bebê de costas (decúbito dorsal) para os tapas — a posição correta é de barriga para baixo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "5 Tapas Dorsais — Técnica e Força Correta",
+        "descricao": "Com o bebê posicionado em decúbito ventral sobre o antebraço não-dominante e a cabeça mais baixa, use a base da palma da mão dominante para aplicar os tapas dorsais. A base da palma é a região calcaneana da mão — a parte mais grossa e firme, próxima ao pulso — não os dedos, não a palma inteira, não o punho fechado. Os tapas devem ser aplicados na região interescapular — entre as duas escápulas (omoplatas). Esta é a região que, quando comprimida, gera maior transmissão de pressão intratorácica. Aplique 5 tapas sucessivos, firmes e rápidos, cada um como um movimento completo e independente — não são carícias ou palmadinhas suaves. A força deve ser calibrada para um bebê: suficiente para gerar pressão, mas considerando a fragilidade estrutural do lactente. Clinicamente, a força correta produz um som audível e mobilização visível do corpo do bebê a cada tapa. Após cada tapa, retire brevemente a mão para permitir que o tórax reexpanda e crie um novo gradiente de pressão para o tapa seguinte. Após os 5 tapas dorsais, imediatamente passe para o passo seguinte: virar o bebê para cima e realizar as compressões torácicas. Não espere entre as etapas — a sequência deve ser contínua.",
+        "dica_instrutor": "Demonstre a força correta no manequim instrumentado se disponível — o objetivo é gerar pressão suficiente sem causar trauma. Mostre a diferença entre tapa eficaz (base da palma, movimento seco e rápido) e tapa ineficaz (palmadinhas suaves com toda a mão). Peça aos alunos praticarem a identificação da base da palma na própria mão antes de usar no manequim.",
+        "erros_comuns": [
+          "Aplicar tapas suaves demais por medo de machucar o bebê — tapas ineficazes não desobstruem",
+          "Usar os dedos ou a palma inteira em vez da base da palma",
+          "Aplicar tapas na região lombar (abaixo das escápulas) em vez da região interescapular",
+          "Manter a mão encostada nas costas do bebê entre os tapas em vez de retirar brevemente"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Virando o Bebê para Cima — Transição Segura",
+        "descricao": "Após os 5 tapas dorsais, é necessário virar o bebê para realizar as compressões torácicas. Esta transição deve ser realizada com cuidado para não soltar o bebê e para proteger a cabeça e o pescoço. Mantenha o suporte da mão livre sob a nuca e a cabeça do bebê (não no pescoço) enquanto o bebê ainda está de barriga para baixo. 'Sandwiche' o bebê entre os dois antebraços: o antebraço não-dominante (que o sustentava) por cima, o antebraço dominante por baixo (sob a nuca). Mantenha os polegares e dedos nas laterais da cabeça do bebê para controle da cabeça. Gire o conjunto para que o bebê fique agora em decúbito dorsal (de costas) sobre o antebraço dominante. A cabeça deve continuar mais baixa que o tronco — mantenha o antebraço inclinado. O bebê agora está na posição para compressões torácicas, com sua nuca apoiada na palma da mão dominante e o corpo sobre o antebraço. Esta manobra de viragem, quando treinada, leva menos de 3 segundos. Não passe o bebê de uma posição para outra separando as mãos e segurando apenas pelo tronco — há risco real de queda.",
+        "dica_instrutor": "A transição é a parte mais difícil para os alunos. Decomponha em três momentos: (1) apoiar nuca com mão livre, (2) sandwiche entre os antebraços, (3) girar juntos. Pratique sem o manequim primeiro — os alunos aprendem o movimento com um objeto inerte qualquer antes de usar o bebê manequim.",
+        "erros_comuns": [
+          "Soltar o suporte da cabeça durante a viragem — risco de trauma cervical",
+          "Segurar o bebê pelo tronco ou pelas pernas durante a viragem",
+          "Perder tempo na transição — deve ser fluida e rápida"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "5 Compressões Torácicas com 2 Dedos — Técnica e Profundidade",
+        "descricao": "Com o bebê agora em decúbito dorsal (de costas) sobre o antebraço dominante, com a cabeça mais baixa que o tronco, posicione 2 dedos (indicador e médio, ou médio e anular) no centro do esterno, um dedo abaixo da linha intermamilar imaginária — a linha horizontal que passa pelos dois mamilos do bebê. Este é o ponto de compressão, idêntico ao utilizado na RCP pediátrica. Aplique 5 compressões rápidas e precisas, comprimindo o esterno para baixo aproximadamente 4 cm (cerca de 1/3 do diâmetro anteroposterior do tórax do lactente). Cada compressão deve ser firme, rápida e com retorno completo do esterno — não mantenha pressão contínua. As 5 compressões devem ser aplicadas em rápida sucessão, com força suficiente para gerar pressão intratorácica que expele o corpo estranho. A frequência é mais lenta que as compressões de RCP — não há necessidade de 100-120/min; o objetivo aqui é pressão, não fluxo sanguíneo. ATENÇÃO: nunca comprima o processo xifoide (ponta do esterno) ou as costelas lateralmente — estes pontos causam lesões sem gerar pressão eficaz na via aérea.",
+        "dica_instrutor": "Use um manequim instrumentado para feedback de profundidade se disponível. Demonstre visualmente a linha intermamilar e o ponto correto de 2 dedos. Peça aos alunos identificarem o xifoide no manequim antes de posicionar os dedos para garantir que ficam ACIMA dele. Compare com as compressões de RCP — explique que aqui a velocidade importa menos que a força individual de cada compressão.",
+        "erros_comuns": [
+          "Posicionar os dedos sobre o processo xifoide — risco de ruptura e ineficácia",
+          "Comprimir com apenas 1 dedo — força insuficiente",
+          "Não permitir o recuo completo do esterno entre as compressões",
+          "Comprimir muito superficialmente por medo — 4 cm é a profundidade necessária para gerar pressão eficaz"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Verificação Visual da Boca — NUNCA Varredura às Cegas",
+        "descricao": "Após cada ciclo completo de 5 tapas + 5 compressões, é mandatório inspecionar visualmente a boca do bebê antes de iniciar o próximo ciclo ou tentar ventilar. Abra delicadamente a boca do bebê abrindo o queixo com o polegar e o indicador. Olhe ATIVAMENTE para dentro da boca com boa iluminação — use lanterna do celular se o ambiente for escuro. Se um objeto for CLARAMENTE VISÍVEL na boca ou na parte posterior da garganta, remova-o com os dedos (pinça com polegar e indicador). NUNCA realize varredura digital às cegas — inserir o dedo na garganta do bebê sem ver o objeto é altamente contraindicado pela AHA 2020, pois pode empurrar o objeto mais fundo na via aérea, convertendo uma obstrução parcial em completa ou deslocando o objeto de uma posição onde poderia ser expelido para uma posição irrecuperável sem equipamento especializado. Após verificar a boca: se o objeto foi removido, tente 2 ventilações de resgate (boca-boca-nariz) e observe se o tórax eleva; se a via aérea estiver desobstruída, o bebê deve respirar espontaneamente; se ainda obstruída, reinicie o ciclo 5+5 imediatamente.",
+        "dica_instrutor": "Este é o passo onde ocorrem mais erros de conduta. Dramatize a diferença entre 'ver e remover' versus 'varredura às cegas' — use objetos no manequim para demonstrar como o objeto pode ser deslocado para mais fundo por um dedo às cegas. Ressalte que a AHA 2020 é explícita na contraindicação da varredura às cegas em lactentes.",
+        "erros_comuns": [
+          "Inserir o dedo na garganta sem ver o objeto — varredura às cegas expressamente proibida",
+          "Não inspecionar a boca após cada ciclo, realizando múltiplos ciclos sem verificar",
+          "Esquecer a inspeção visual quando o bebê está em sofrimento e o socorrista está em pânico"
+        ]
+      },
+      {
+        "numero": 7,
+        "titulo": "Bebê Inconsciente — Transição para RCP Pediátrica",
+        "descricao": "Se o bebê perder a consciência durante as manobras de desobstrução — o que pode ocorrer rapidamente pela hipóxia — a sequência muda imediatamente. Deite o bebê em superfície plana e firme (no chão, em mesa resistente). Acione o SAMU (192) ou delegue o acionamento a um observador. Inicie o protocolo de RCP pediátrica adaptado para OVACE: com 1 socorrista, faça 30 compressões torácicas (2 dedos no centro do esterno, abaixo da linha intermamilar, 4 cm de profundidade, 100-120/min). Após as 30 compressões, abra a boca e inspecione — se ver o objeto, remova-o. Tente 2 ventilações de resgate (boca-boca-nariz: cobrir TANTO a boca quanto o nariz do bebê com sua boca, insuflar suavemente apenas o suficiente para elevar o tórax — volume pequeno, pulmões de bebê). Se o tórax não elevar, o objeto ainda está obstruindo — reinicie 30 compressões imediatamente. Com 2 socorristas, use a proporção 15:2 (15 compressões + 2 ventilações) e considere o método dos dois polegares para compressões (mais eficaz com 2 socorristas): ambos os polegares no centro do esterno, dedos envolvendo o tórax, comprimindo 4 cm. Continue até desobstrução (tórax eleva com ventilação), chegada do SAMU, ou exaustão do socorrista.",
+        "dica_instrutor": "Pratique a transição das manobras de OVACE para a RCP em cenário simulado completo. Enfatize que com bebê inconsciente, as compressões cardíacas da RCP TAMBÉM geram pressão que pode expelir o objeto — não é apenas manutenção circulatória. Treine a ventilação boca-boca-nariz no manequim de lactente.",
+        "erros_comuns": [
+          "Continuar fazendo tapas dorsais com o bebê inconsciente em vez de passar para RCP no solo",
+          "Ventilar com força excessiva no lactente — risco de insuflação gástrica e aspiração",
+          "Não cobrir simultaneamente boca E nariz do bebê durante a ventilação de resgate",
+          "Esquecer de verificar a boca antes de cada tentativa de ventilação"
+        ]
+      },
+      {
+        "numero": 8,
+        "titulo": "Crianças de 1 a 8 Anos — Técnica de Heimlich Adaptada",
+        "descricao": "Para crianças entre 1 e 8 anos, a técnica muda novamente, aproximando-se mais do Heimlich de adultos, mas com adaptações importantes para o tamanho e fragilidade corporal desta faixa etária. A Manobra de Heimlich abdominal É indicada nesta faixa etária (diferentemente dos lactentes), mas com ajuste de força e posicionamento. O socorrista deve se posicionar atrás da criança, ajoelhado ou agachado para que seus braços fiquem na altura correta (epigástrio da criança). O posicionamento do punho é idêntico ao do adulto: no epigástrio, entre umbigo e processo xifoide, com o lado do polegar voltado para o abdome. As compressões são aplicadas para dentro e para cima, mas com força calibrada para o tamanho da criança — significativamente menor que em um adulto, mas não tão fraca que seja ineficaz. A alternância 5 golpes dorsais + 5 compressões abdominais deve ser mantida. Em crianças desta faixa etária, o socorrista consegue frequentemente aplicar a manobra com uma única mão cobrindo a outra, ou até mesmo com um braço apenas em crianças muito pequenas próximas de 1 ano. A chave é nunca aplicar força excessiva — costelas de crianças são mais elásticas, mas fraturas são possíveis. Acionar o SAMU e alternar as manobras são sempre prioridade.",
+        "dica_instrutor": "Use o manequim de criança (menor que o adulto) para demonstrar o posicionamento agachado. Peça aos alunos simularem a diferença de força entre aplicar em adulto e em criança de 3 anos. Demonstre a posição ajoelhada atrás da criança para altura adequada.",
+        "erros_comuns": [
+          "Usar força de adulto em criança pequena — risco de lesão interna",
+          "Posicionar-se de pé atrás da criança — a altura incorreta leva ao posicionamento errado do punho",
+          "Aplicar compressões abdominais em crianças menores de 1 ano — PROIBIDO, usar a técnica do lactente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "A Manobra de Heimlich abdominal é ABSOLUTAMENTE CONTRAINDICADA em lactentes (< 1 ano) — risco de ruptura de vísceras",
+      "A técnica do lactente é: 5 tapas dorsais (barriga para baixo, cabeça mais baixa) + 5 compressões TORÁCICAS (não abdominais)",
+      "Sempre verificar a boca visualmente após cada ciclo — NUNCA fazer varredura digital às cegas",
+      "A linha divisória é 1 ano de idade: abaixo de 1 ano → técnica de lactente; acima de 1 ano → Heimlich adaptado",
+      "Se o lactente perder a consciência: RCP pediátrica (30:2 com 1 socorrista, 15:2 com 2), ventilação boca-boca-nariz",
+      "Crianças de 1 a 8 anos: Heimlich igual ao adulto, mas com menor força e socorrista agachado/ajoelhado",
+      "Toda suspeita de OVACE em lactente — mesmo após desobstrução — deve ser avaliada em pronto-socorro"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "A Manobra de Heimlich abdominal está ABSOLUTAMENTE CONTRAINDICADA em bebês menores de 1 ano. As compressões abdominais nesta faixa etária causam risco grave de ruptura hepática, esplênica e gástrica. Utilize EXCLUSIVAMENTE a técnica de 5 tapas dorsais + 5 compressões TORÁCICAS."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA realize varredura digital às cegas na boca de um lactente. Esta manobra, condenada pela AHA 2020 e PALS 2020, pode deslocar o objeto de uma posição superficial para uma posição mais profunda, agravando irrecuperavelmente a obstrução. Apenas remova o que for claramente visível a olho nu."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Pilhas tipo botão são emergência química além da mecânica — causam necrose por corrente elétrica em poucas horas. Em caso de suspeita de ingestão de pilha botão, acione emergência imediatamente e informe ao médico — não tente manobras de desobstrução se a criança respirar — vá direto ao pronto-socorro."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A cabeça do bebê DEVE estar mais baixa que o tronco durante os tapas dorsais. A inclinação de apenas 10-15 graus já é suficiente para favorecer a saída do objeto por gravidade. Em posição horizontal ou com cabeça elevada, a eficácia das manobras é drasticamente reduzida."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Bebês próximos de completar 1 ano (10-12 meses) apresentam um desafio de classificação. Como referência prática: use a técnica de lactente para todos os bebês que ainda não deambulam (andam). A técnica de criança é para quem já anda com segurança. Em caso de dúvida, use sempre a técnica do lactente — é mais segura."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Reconhece os sinais de OVACE em lactente (choro sem som, cianose, esforço respiratório silencioso) sem aguardar sinal universal",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Posiciona o lactente em decúbito ventral com cabeça mais baixa que o tronco, apoiando queixo (não pescoço) com os dedos",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aplica 5 tapas dorsais com base da palma na região interescapular, com força adequada",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Realiza a viragem do bebê com segurança, sustentando nuca e cabeça durante a transição",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Posiciona 2 dedos corretamente no centro do esterno (abaixo da linha intermamilar, acima do xifoide) e comprime 4 cm",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Inspeciona a boca VISUALMENTE após cada ciclo sem realizar varredura digital às cegas",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Ao simular bebê inconsciente, transiciona para RCP pediátrica com ventilação boca-boca-nariz correta",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Aciona o SAMU durante a simulação ou delega o acionamento",
+        "peso": "Essencial"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um bebê de 8 meses começa a apresentar esforço respiratório silencioso e cianose perioral enquanto brincava no chão. Qual é a PRIMEIRA ação correta?",
+        "alternativas": [
+          "Aplicar a Manobra de Heimlich abdominal imediatamente, igual ao adulto",
+          "Posicionar o bebê de barriga para baixo no antebraço com cabeça mais baixa e iniciar 5 tapas dorsais enquanto alguém aciona o SAMU",
+          "Colocar o dedo na boca do bebê para tentar remover o objeto às cegas",
+          "Deitar o bebê no chão e iniciar RCP com 30 compressões imediatamente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O lactente com sinais de obstrução completa (esforço silencioso, cianose) requer a técnica específica: decúbito ventral no antebraço, cabeça mais baixa, 5 tapas dorsais com base da palma entre as escápulas, simultaneamente ao acionamento do SAMU. A Manobra de Heimlich abdominal está CONTRAINDICADA em menores de 1 ano. A varredura digital às cegas está expressamente proibida. A RCP só é iniciada se o bebê perder a consciência."
+      },
+      {
+        "id": 2,
+        "pergunta": "Após 3 ciclos de 5 tapas dorsais + 5 compressões torácicas em um lactente com OVACE, você abre a boca do bebê e consegue VER o objeto (uma uva) na parte posterior da boca. O que fazer?",
+        "alternativas": [
+          "Não tocar no objeto e continuar os ciclos de desobstrução",
+          "Inserir o dedo em movimento circular para tentar remover o objeto",
+          "Remover o objeto visível com os dedos (pinça entre polegar e indicador)",
+          "Tentar uma ventilação forte para tentar expelir o objeto"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Quando o objeto é CLARAMENTE VISÍVEL na boca do lactente, ele deve ser removido com os dedos (polegar e indicador em pinça). Esta é a única situação em que a remoção digital é indicada. A distinção fundamental é: remoção do que é VISTO é recomendada; varredura às CEGAS é contraindicada. Continuar os ciclos com o objeto visível seria uma oportunidade perdida de desobstrução rápida."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a principal diferença técnica entre a desobstrução de OVACE em lactente (< 1 ano) e em criança (1-8 anos)?",
+        "alternativas": [
+          "No lactente, usam-se 10 tapas dorsais; na criança, apenas 5 tapas",
+          "No lactente, usa-se compressão TORÁCICA; na criança, usa-se compressão ABDOMINAL (Heimlich)",
+          "No lactente, o socorrista usa a palma inteira; na criança, usa o punho fechado",
+          "No lactente, não são indicados tapas dorsais; apenas compressões torácicas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A diferença mais crítica é o PONTO de compressão: em lactentes menores de 1 ano, as compressões são TORÁCICAS (2 dedos no esterno), pois compressões abdominais causam risco grave de ruptura de vísceras. A partir de 1 ano, é indicada a Manobra de Heimlich com compressões ABDOMINAIS no epigástrio, com força ajustada ao tamanho da criança. Em ambos os casos, os tapas dorsais fazem parte do protocolo (5 tapas em ambos)."
+      },
+      {
+        "id": 4,
+        "pergunta": "Um lactente com OVACE perde a consciência durante as manobras. Qual sequência deve ser adotada?",
+        "alternativas": [
+          "Continuar fazendo tapas dorsais com o bebê no colo, mais forte",
+          "Deitar o bebê, acionar SAMU, iniciar RCP (30 compressões → inspecionar boca → tentar ventilação boca-boca-nariz → repetir)",
+          "Deitar o bebê e apenas realizar ventilações de resgate até o SAMU chegar",
+          "Posicionar em PLS (posição lateral de segurança) e aguardar socorro"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Com o lactente inconsciente, as manobras de OVACE específicas são abandonadas e inicia-se o protocolo de RCP adaptado para OVACE pediátrica: deitar em superfície plana, acionar SAMU, 30 compressões torácicas (100-120/min, 4 cm de profundidade) → inspecionar boca visualmente → remover se visível → tentar 2 ventilações boca-boca-nariz → reiniciar se tórax não elevar. As próprias compressões da RCP geram pressão que pode expelir o objeto. A PLS não é indicada — o bebê inconsciente com obstrução precisa de RCP ativa."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 AHA Guidelines for CPR and ECC — Pediatric Basic and Advanced Life Support",
+      "ano": 2020,
+      "url": "https://doi.org/10.1161/CIR.0000000000000901"
+    },
+    {
+      "org": "American Heart Association / American Academy of Pediatrics",
+      "titulo": "PALS (Pediatric Advanced Life Support) Provider Manual, 2020 Edition",
+      "ano": 2020,
+      "url": "https://www.heart.org/en/cpr/resuscitation-science/pals"
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 ILCOR CoSTR — Pediatric Life Support: Foreign Body Airway Obstruction in Infants",
+      "ano": 2023,
+      "url": "https://doi.org/10.1161/CIR.0000000000001177"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "American Heart Association / ILCOR",
+    "diretriz": "Pediatric Basic Life Support — Infant FBAO",
+    "versao": "AHA 2020 + PALS 2020 + ILCOR CoSTR 2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M05-A01",
+  "aula_anterior": "NT-ESC-001-M04-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

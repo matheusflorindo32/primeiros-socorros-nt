@@ -1,0 +1,304 @@
+{
+  "id": "NT-ESC-001-M05-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M05",
+  "sequencia": 12,
+  "titulo": "RCP em Adultos — Protocolo C-A-B (AHA 2020)",
+  "subtitulo": "Compressões antes da via aérea — o padrão que salva mais vidas",
+  "duracao_minutos": 90,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de reconhecer Parada Cardiorrespiratória (PCR) em menos de 10 segundos",
+    "Ao final desta aula o aluno será capaz de executar compressões torácicas de alta qualidade com taxa de 100-120/min, profundidade de 5-6 cm e recuo completo do tórax",
+    "Ao final desta aula o aluno será capaz de manter interrupções das compressões abaixo de 10 segundos durante toda a RCP",
+    "Ao final desta aula o aluno será capaz de realizar ventilações eficazes com selagem completa e volume visivelmente suficiente para elevar o tórax",
+    "Ao final desta aula o aluno será capaz de executar a sequência completa C-A-B (Compressões → Via Aérea → Respiração) como um único socorrista",
+    "Ao final desta aula o aluno será capaz de executar RCP a dois socorristas com troca eficiente a cada 2 minutos",
+    "Ao final desta aula o aluno será capaz de realizar e defender o protocolo de RCP somente com compressões (Hands-Only CPR) como alternativa válida"
+  ],
+  "materiais": [
+    "Manequim de adulto para RCP com feedback de profundidade e taxa (tipo Little Anne QCPR ou similar)",
+    "Escudo facial ou máscara de barreira para ventilação",
+    "Metrônomo (físico ou aplicativo de celular) calibrado para 110 bpm",
+    "Cronômetro para medir duração dos ciclos e interrupções",
+    "Luvas de procedimento (opcional mas recomendado para higiene do manequim)",
+    "Slides com gráfico da sobrevida x tempo sem RCP",
+    "Vídeo AHA 2020 — Adult CPR demonstration"
+  ],
+  "conteudo": {
+    "introducao": "A Ressuscitação Cardiopulmonar (RCP) é o conjunto de manobras que substituem artificialmente as funções do coração e dos pulmões durante uma Parada Cardiorrespiratória (PCR), mantendo um fluxo mínimo de sangue oxigenado para o cérebro e outros órgãos vitais até que o ritmo cardíaco seja restaurado espontaneamente ou por desfibrilação. Sem RCP, o dano cerebral irreversível começa em 4 a 6 minutos após a parada, e a morte biológica ocorre em 8 a 10 minutos. Com RCP de alta qualidade iniciada imediatamente, a sobrevida aumenta em 2 a 3 vezes em relação à ausência de intervenção. A AHA (American Heart Association) e o ILCOR (International Liaison Committee on Resuscitation) revisaram as diretrizes em 2020, consolidando a sequência C-A-B (Compressões → Via Aérea → Respiração) como padrão universal, em substituição à antiga A-B-C (Via Aérea → Respiração → Compressões). Esta mudança, baseada em evidências de estudos populacionais, demonstrou que o início imediato de compressões sem demora para abertura de via aérea resulta em melhor perfusão coronariana e cerebral, especialmente nos primeiros minutos da PCR de causa cardíaca.",
+    "contexto_clinico": "No Brasil, estima-se que 200.000 a 300.000 pessoas sofram PCR por ano, com taxa de sobrevida hospitalar abaixo de 10% e extra-hospitalar ainda menor — em torno de 3 a 5%. Nos países com maior acesso a DEA e maior treinamento de leigos (como EUA, Japão e países escandinavos), as taxas de sobrevida extra-hospitalar chegam a 20-30%. A PCR de etiologia cardíaca representa aproximadamente 70-80% de todos os casos em adultos, sendo a fibrilação ventricular (FV) o ritmo inicial mais comum e o mais responsivo à desfibrilação e à RCP. Em ritmos de FV, cada minuto sem desfibrilação reduz a sobrevida em 7-10%. Portanto, a cadeia de sobrevida — que inclui reconhecimento precoce, acionamento do SAMU, RCP imediata, DEA precoce e suporte avançado — deve funcionar como um sistema integrado. O socorrista leigo bem treinado é o primeiro e mais crítico elo desta cadeia.",
+    "mnemonica": {
+      "acronimo": "C-A-B: Compressões → Airway (Via Aérea) → Breathing (Respiração)",
+      "descricao": "A sequência C-A-B representa a ordem de prioridade das ações na RCP de adultos desde 2010 (AHA) e reafirmada em 2020. A mudança histórica de A-B-C para C-A-B reflete a evidência de que o início imediato de compressões cardíacas gera perfusão coronariana e cerebral crítica antes mesmo de qualquer outra intervenção. Em adultos com PCR de causa cardíaca, os primeiros minutos são dominados pela necessidade de compressões — o oxigênio residual no sangue é suficiente para os primeiros 2-3 minutos de RCP se as compressões gerarem fluxo adequado. Um complemento útil para o socorrista único: 'C primeiro, A segundo, B terceiro — não pare as compressões por mais de 10 segundos em nenhum momento.'"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecimento da PCR — Menos de 10 Segundos",
+        "descricao": "O reconhecimento rápido da PCR é crucial porque cada segundo de atraso reduz a chance de sobrevida. Ao se aproximar de uma possível vítima de PCR, avalie a cena para garantir que é segura — risco de explosão, fios elétricos, trânsito ou substâncias químicas podem matar o socorrista antes de ajudar a vítima. Avaliada a segurança, aproxime-se e avalie a vítima simultaneamente em dois parâmetros: consciência e respiração. Para consciência: chacoalhe os ombros da vítima com firmeza e chame em voz alta: 'Você está bem? Você está bem?' — este estímulo duplo (tátil e verbal) é mais eficaz que apenas um. Para respiração: observe o tórax da vítima por 5 a 10 segundos — o tórax eleva? Há movimentação de ar? ATENÇÃO CRÍTICA: o GASPING (boquejos irregulares, agônicos, com intervalos variáveis e ruídos guturais) é um sinal de PCR, NÃO de respiração adequada. O gasping é o equivalente a respiração agonal — a vítima ESTÁ em PCR. Muitos socorristas cometem o erro fatal de confundir gasping com respiração e não iniciam a RCP. Em caso de dúvida (vítima não responde, respiração ausente ou anormal), TRATE COMO PCR E INICIE A RCP. O critério da AHA 2020 é: sem resposta + ausência de respiração normal (ou apenas gasping) = PCR — inicie RCP.",
+        "dica_instrutor": "Simule uma vítima com gasping para que os alunos pratiquem reconhecê-lo como PCR. Cronometrar o tempo de reconhecimento é útil — o objetivo é menos de 10 segundos da aproximação à decisão de iniciar RCP. Use manequim que emita sons ou instrua um aluno a simular gasping audível.",
+        "erros_comuns": [
+          "Confundir gasping (respiração agonal) com respiração adequada — erro fatal mais comum",
+          "Verificar pulso carotídeo como primeiro parâmetro — verificação de pulso por leigos não é recomendada (AHA 2020), pois demora mais de 10 segundos e tem baixa acurácia",
+          "Gastar mais de 10 segundos em avaliação antes de iniciar RCP",
+          "Não avaliar a segurança da cena antes de se aproximar"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Acionar o Sistema de Emergência — Delegação Eficaz",
+        "descricao": "Imediatamente após reconhecer a PCR, acione o sistema de emergência E inicie as compressões simultaneamente. Se estiver SOZINHO: use o viva-voz do celular para ligar ao SAMU (192) enquanto inicia as compressões — nunca atrase as compressões para fazer a ligação. Se houver OUTRAS PESSOAS: delegue de forma específica e direta. Nunca diga 'Alguém ligue para o SAMU!' — neste cenário, a responsabilidade difusa impede que qualquer um aja (efeito do observador / bystander effect). Em vez disso, aponte diretamente para uma pessoa específica: 'Você, de camisa vermelha, ligue para o SAMU 192 agora e diga que temos uma PCR aqui!' E para outra pessoa: 'Você, de óculos, traga o DEA do corredor ao lado!' A delegação específica (apontando para uma pessoa e dando uma tarefa única e clara) é a única estratégia eficaz em situações de grupo. Ao ligar ao SAMU, informe: localização exata (endereço completo, ponto de referência, andar), número de vítimas, estado da vítima (inconsciente, não respira), e que RCP está sendo realizada. O SAMU pode orientar por telefone — ative o viva-voz e siga as instruções do operador enquanto continua as compressões.",
+        "dica_instrutor": "Encene o efeito do observador: anuncie 'alguém ajude!' e veja que ninguém age. Depois aponte para um aluno específico e dê tarefa clara — a diferença é imediata. Esta é uma lição de comportamento humano em grupo que os alunos nunca esquecem.",
+        "erros_comuns": [
+          "Chamar socorro de forma genérica ('alguém ajude!') sem designar uma pessoa específica",
+          "Atrasar o início das compressões para completar a ligação ao SAMU",
+          "Não informar a localização exata ao SAMU",
+          "Desligar o telefone antes que o operador dê orientação completa"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Posicionamento do Socorrista — Base Ergonômica para Qualidade",
+        "descricao": "O posicionamento correto do socorrista é determinante para a qualidade das compressões e para a resistência ao longo dos ciclos. Coloque a vítima em decúbito dorsal (de costas) em superfície PLANA e FIRME — chão, mesa, prancha. Nunca realize RCP em cama, sofá ou colchão, pois superfícies macias absorvem a energia das compressões e reduzem drasticamente a transferência de pressão ao coração. Posicione-se ao lado da vítima, na altura dos ombros dela, de joelhos no chão (ou em pé ao lado de uma mesa/maca). Suas pernas devem estar afastadas na largura dos ombros para boa base de apoio. Seus braços devem estar estendidos e PERPENDICULARES ao esterno da vítima — nunca em ângulo oblíquo. Os joelhos permanecem fixos no chão enquanto o movimento vem do quadril e do tronco. Esta posição — braços estendidos, tronco sobre a vítima, peso do corpo acima das mãos — utiliza o peso corporal para auxiliar nas compressões, reduzindo a fadiga muscular dos braços. Braços dobrados ou posição lateral compromete a profundidade e causa fadiga precoce em menos de 2 minutos.",
+        "dica_instrutor": "Use um prumo ou nível visual para verificar se os braços dos alunos estão perpendiculares ao esterno. Demonstre como um socorrista em posição incorreta (braços em ângulo) comprime de forma ineficaz mesmo com muito esforço. Faça os alunos manterem 2 minutos de compressão e observem quando a qualidade começa a cair.",
+        "erros_comuns": [
+          "Realizar RCP em cama ou sofá — superfície mole absorve energia das compressões",
+          "Posicionar-se na altura do abdome ou quadril da vítima — ângulo incorreto das compressões",
+          "Dobrar os cotovelos durante as compressões — perda de força e aumento de fadiga",
+          "Cruzar os pés ou ter base instável — risco de desequilíbrio durante as compressões"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Compressões Torácicas de Alta Qualidade — Os 5 Componentes Críticos",
+        "descricao": "A qualidade das compressões torácicas é o principal determinante do desfecho neurológico em PCR. A AHA 2020 define 5 componentes críticos que TODOS devem ser atingidos simultaneamente para RCP de alta qualidade. COMPONENTE 1 — LOCALIZAÇÃO: posicione o calcanhar de uma mão no CENTRO do esterno (metade inferior), na linha intermamilar. Coloque a outra mão sobre a primeira, entrelaçando os dedos e mantendo-os levantados para não pressionar as costelas. COMPONENTE 2 — PROFUNDIDADE: comprima entre 5 e 6 cm (aproximadamente 2 polegadas). Compressões rasas (< 5 cm) são a causa mais comum de RCP ineficaz. Compressões excessivamente profundas (> 6 cm) aumentam o risco de lesões sem benefício adicional. COMPONENTE 3 — TAXA: 100 a 120 compressões por minuto. Use um metrônomo, aplicativo ou cante mentalmente 'Stayin' Alive' dos Bee Gees (100-110 bpm) ou 'Another One Bites the Dust' do Queen (110 bpm) para manter a cadência. Compressões muito lentas (< 100/min) reduzem o débito cardíaco artificial; muito rápidas (> 120/min) reduzem o tempo de enchimento ventricular. COMPONENTE 4 — RECUO COMPLETO: após cada compressão, permita o retorno COMPLETO do tórax ao volume original antes da próxima compressão. Não apoie o peso corporal sobre o tórax entre as compressões. O recuo completo é necessário para que o coração se reencha de sangue — sem recuo, o débito cardíaco artificial cai drasticamente. COMPONENTE 5 — INTERRUPÇÕES MÍNIMAS: minimize qualquer interrupção das compressões. Cada pausa (para verificar pulso, ventilar, posicionar o DEA) deve ser menor que 10 segundos. A fração de compressões (proporção do tempo total com compressões ativas) deve ser > 60%, idealmente > 80%.",
+        "dica_instrutor": "Use manequim com feedback em tempo real se disponível — o feedback imediato é a forma mais eficaz de corrigir profundidade e taxa. Se não disponível, use cronômetro e régua para medir. Peça que alunos avaliem uns aos outros em duplas. Enfatize que os 5 componentes são TODOS obrigatórios — atingir 4 de 5 ainda significa RCP inadequada.",
+        "erros_comuns": [
+          "Compressões rasas (< 5 cm) — causa mais comum de RCP ineficaz, especialmente em mulheres socorristas com menor força",
+          "Não permitir recuo completo do tórax — apoiar o peso entre as compressões anula o enchimento cardíaco",
+          "Taxa muito rápida (> 120/min) — reduz profundidade de cada compressão e tempo de enchimento",
+          "Posição incorreta das mãos (sobre o xifoide ou sobre costelas) — ineficácia e risco de lesão",
+          "Interrupções longas para verificar pulso ou para posicionar equipamentos"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Abertura da Via Aérea — Head-Tilt/Chin-Lift e Jaw-Thrust",
+        "descricao": "Após 30 compressões, abre-se a via aérea para as ventilações. A técnica padrão para socorristas leigos é o Head-Tilt/Chin-Lift (inclinação da cabeça com elevação do queixo): com uma mão na testa da vítima, pressione suavemente para trás inclinando a cabeça em extensão; com os dedos da outra mão sob o queixo (na região óssea, não nas partes moles), eleve o queixo para cima, tracionando a mandíbula para frente e abrindo a via aérea. Esta manobra desloca a língua para frente e para cima, afastando-a da parede posterior da faringe onde ela frequentemente bloqueia a passagem de ar em vítimas inconscientes. Em vítimas com suspeita de trauma de coluna cervical, use a técnica Jaw-Thrust (tração da mandíbula): posicione-se acima da cabeça da vítima, coloque os polegares nas bochechas e os indicadores sob os ângulos da mandíbula, tracione a mandíbula para frente e para cima SEM inclinar a cabeça — isto mantém a coluna cervical em posição neutra. O Jaw-Thrust é mais difícil de executar e requer treino específico — para socorristas leigos sem treinamento em trauma, a AHA 2020 permite o Head-Tilt/Chin-Lift mesmo em trauma se a via aérea não puder ser aberta de outra forma (via aérea tem prioridade sobre coluna quando necessário).",
+        "dica_instrutor": "Demonstre visivelmente a obstrução da via aérea com a língua (usando manequim com língua flexível) e depois a abertura com Head-Tilt/Chin-Lift. Muitos alunos fazem extensão insuficiente — a cabeça deve ir bem para trás (sniffing position). Treine o Jaw-Thrust como habilidade adicional.",
+        "erros_comuns": [
+          "Extensão insuficiente da cabeça — via aérea permanece parcialmente obstruída",
+          "Pressionar as partes moles sob o queixo (região do pescoço) em vez dos ossos — pode obstruir a via aérea",
+          "Não sustentar a posição da cabeça durante as ventilações — a via aérea fecha novamente",
+          "Usar Head-Tilt em vítima com trauma cervical quando Jaw-Thrust seria indicado"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Ventilações de Resgate — Técnica Correta e Volume Adequado",
+        "descricao": "Após abrir a via aérea com Head-Tilt/Chin-Lift, realize as ventilações de resgate. Cada ventilação deve seguir esta sequência: selagem completa (cubra toda a boca da vítima com sua boca, sem escape de ar), insufle suavemente por 1 segundo, observando se o tórax se eleva visivelmente. O volume necessário é o que causa elevação perceptível do tórax — aproximadamente 500-600 mL em adulto médio. Não é necessário encher os pulmões completamente. Após a primeira ventilação, retire a boca para permitir que o ar expire passivamente, e realize a segunda ventilação imediatamente. Cada série são 2 ventilações, cada uma com 1 segundo de insuflação. Em caso de disponibilidade de máscara de barreira (pocket mask) ou máscara facial com válvula unidirecional, utilize-a para proteção do socorrista e melhor vedação. NUNCA interrompa as ventilações por mais de 10 segundos. Se a primeira ventilação não elevar o tórax (via aérea não aberta adequadamente), reposicione a cabeça e tente novamente UMA VEZ. Se a segunda também falhar, não continue tentando ventilar — reinicie as compressões imediatamente. A Hands-Only CPR (só compressões) é uma alternativa válida se o socorrista não quiser ou não conseguir ventilar.",
+        "dica_instrutor": "Demonstre no manequim o volume correto: tórax eleva suavemente, não infla como balão. Mostre o que acontece com ventilação excessiva (insuflação gástrica simulada). Pratique com e sem máscara de barreira. Enfatize que 2 ventilações em 1 segundo cada = menos de 5 segundos no total — tempo mínimo de interrupção.",
+        "erros_comuns": [
+          "Ventilar com volume excessivo (soprar 'com tudo') — causa insuflação gástrica e risco de vômito/aspiração",
+          "Ventilar muito rápido (menos de 1 segundo) — impede distribuição alveolar adequada",
+          "Vedação incompleta da boca — ar escapa pelas laterais e a ventilação é ineficaz",
+          "Manter o nariz da vítima aberto durante a ventilação boca-a-boca — ar sai pelo nariz",
+          "Interromper as compressões por mais de 10 segundos para as ventilações"
+        ]
+      },
+      {
+        "numero": 7,
+        "titulo": "Sequência Completa 30:2 — Um Ciclo Completo de RCP",
+        "descricao": "A sequência padrão de RCP para adultos com 1 socorrista é 30 compressões seguidas de 2 ventilações, formando 1 ciclo. Na prática: (1) 30 compressões torácicas a 100-120/min, profundidade 5-6 cm, recuo completo — leva aproximadamente 18-20 segundos; (2) Abertura da via aérea com Head-Tilt/Chin-Lift — 2-3 segundos; (3) 2 ventilações de 1 segundo cada — 5-7 segundos; (4) Retorno imediato às compressões — menos de 2 segundos de transição. Um ciclo completo de 30:2 deve levar em torno de 25-30 segundos. A razão 30:2 foi estabelecida pela AHA com base em modelagem matemática e estudos clínicos que demonstraram equilíbrio ótimo entre débito cardíaco artificial (compressões) e oxigenação (ventilações). Com via aérea avançada posicionada por profissionais (tubo orotraqueal, máscara laríngea), as ventilações são desacopladas das compressões — profissionais ventilam 10/min assincronicamente enquanto compressões são contínuas a 100-120/min. Continue a sequência 30:2 sem interrupção até: DEA disponível e pronto para análise, vítima apresentar respiração espontânea ou movimentos propositais, equipe avançada do SAMU assumir o atendimento, ou exaustão do socorrista.",
+        "dica_instrutor": "Cronometrar um ciclo completo é uma atividade de treinamento eficaz. O objetivo é 30 compressões em ~18s + 2 ventilações em ~5s = ciclo em ~25s. Alunos frequentemente subestimam o ritmo necessário. Usar metrônomo durante o treinamento e gradualmente remover o suporte é a melhor progressão pedagógica.",
+        "erros_comuns": [
+          "Perder mais de 10 segundos na transição entre compressões e ventilações",
+          "Fazer apenas 20 ou 25 compressões por preguiça de contar — contar em voz alta em pares (2-4-6-8-10...) ajuda",
+          "Parar para verificar pulso após cada ciclo — nunca verificar pulso sem indicação clara de recuperação"
+        ]
+      },
+      {
+        "numero": 8,
+        "titulo": "RCP Somente com Compressões (Hands-Only CPR)",
+        "descricao": "A RCP somente com compressões (Hands-Only CPR ou Compressão-Only CPR) é uma modalidade validada pela AHA 2020 para uso por socorristas leigos em adultos. Esta modalidade consiste em compressões contínuas a 100-120/min, sem interrupções para ventilações, mantidas até a chegada do DEA ou do SAMU. A Hands-Only CPR é igualmente eficaz à RCP convencional (30:2) nos primeiros 4 a 5 minutos da PCR de etiologia cardíaca, porque o sangue ainda contém oxigênio residual suficiente para perfundir o coração e o cérebro se as compressões forem de alta qualidade. A AHA recomenda a Hands-Only CPR nas seguintes situações: socorrista não treinado em ventilações; socorrista relutante em fazer contato boca-a-boca (receio de infecção, questões estéticas); vítima adulta com PCR de origem cardíaca presumida; ambiente com alto nível de estresse onde manter a sequência 30:2 é difícil. IMPORTANTE: A Hands-Only CPR NÃO é indicada para PCR de causa não-cardíaca em adultos (afogamento, overdose, asfixia) onde a ventilação é crítica desde o início. Também não é recomendada para crianças e bebês, onde a causa da PCR é predominantemente respiratória. A simplicidade da Hands-Only CPR aumenta a probabilidade de que leigos iniciem e mantenham a RCP — o que é mais importante do que a perfeição técnica.",
+        "dica_instrutor": "Faça uma analogia: Hands-Only é melhor do que nada, e RCP 30:2 treinada é melhor do que Hands-Only. A mensagem central é: qualquer RCP é melhor do que nenhuma RCP. Mostre a evidência do Rea et al. (2010) que demonstrou sobrevida similar entre Hands-Only e convencional nos primeiros minutos.",
+        "erros_comuns": [
+          "Usar Hands-Only em vítima de afogamento, asfixia ou overdose — nestas causas, a ventilação é crítica",
+          "Interromper as compressões para 'descansar' durante a Hands-Only — compressões contínuas são o ponto fundamental",
+          "Achar que Hands-Only é inferior e não realizá-la por falta de confiança nas ventilações — qualquer RCP é melhor que nenhuma"
+        ]
+      },
+      {
+        "numero": 9,
+        "titulo": "RCP a Dois Socorristas e Troca de Posição",
+        "descricao": "Quando dois ou mais socorristas estão disponíveis, a RCP deve ser dividida em funções para melhor qualidade e menor fadiga. Socorrista 1: compressões torácicas, posicionado ao lado da vítima (posição padrão). Socorrista 2: ventilações, posicionado acima da cabeça da vítima, mantendo a via aérea aberta com Head-Tilt/Chin-Lift durante as compressões (não precisa pressionar a cabeça o tempo todo, apenas manter a posição) e realizando as 2 ventilações quando o Socorrista 1 anuncia 'Ventilando!' após 30 compressões. A troca de posição deve ocorrer a cada 2 minutos (equivalente a 5 ciclos de 30:2), pois a fadiga muscular começa antes de 2 minutos e reduz a qualidade das compressões progressivamente — um socorrista fatigado comprimi menos profundamente sem perceber. A troca deve ser anunciada previamente ('Vou trocar na próxima pausa') e executada na transição entre ventilação e compressão, com interrupção máxima de 5 segundos. O Socorrista 2 assume a posição de compressão imediatamente após as ventilações finais do ciclo, e o Socorrista 1 assume a ventilação e abertura de via aérea. Um terceiro socorrista pode operar o DEA e monitorar a qualidade da RCP simultaneamente.",
+        "dica_instrutor": "Pratique a troca em tempo real com cronômetro — o objetivo é menos de 5 segundos de interrupção durante a troca. Muitos alunos demoram 15-20 segundos na primeira troca por falta de comunicação. A comunicação verbal prévia ('Trocaremos no próximo ciclo') é fundamental.",
+        "erros_comuns": [
+          "Trocar de posição sem aviso prévio, gerando confusão e interrupções longas",
+          "Trocar a cada 5 minutos — a fadiga já comprometeu a qualidade muito antes disso",
+          "O socorrista de ventilação 'ajudar' nas compressões pressionando também o tórax — conflito de movimento"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PCR = sem resposta + ausência de respiração normal (gasping = PCR, não respiração adequada)",
+      "Iniciar compressões em até 10 segundos após reconhecer a PCR — C-A-B, nunca A-B-C",
+      "Cinco componentes da compressão de alta qualidade: localização (centro do esterno), profundidade (5-6 cm), taxa (100-120/min), recuo completo, interrupções < 10 segundos",
+      "A frase 'Stayin' Alive' dos Bee Gees tem 100-110 bpm — ritmo ideal para manter a taxa de compressão",
+      "Nunca parar compressões por mais de 10 segundos — cada segundo de pausa reduz a sobrevida",
+      "Delegue o SAMU a uma pessoa ESPECÍFICA (apontando) — nunca chame socorro genérico",
+      "Hands-Only CPR (só compressões) é válida e recomendada para leigos em adultos com PCR de causa cardíaca",
+      "Troca de socorristas a cada 2 minutos — fadiga começa antes e reduz qualidade imperceptivelmente",
+      "Costelas quebradas durante RCP NÃO são sinal de erro — são sinal de compressão adequada. A vida vale mais que costelas."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "GASPING (boquejos agônicos irregulares) é um sinal de PCR, NÃO de respiração adequada. Este é o erro mais frequente e mais fatal no reconhecimento da PCR por leigos. Qualquer respiração anormal ou ausente em vítima irresponsiva = tratar como PCR e iniciar RCP imediatamente."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Nunca realize RCP em cama, sofá ou colchão. Superfícies macias absorvem a energia das compressões, reduzindo a pressão de perfusão coronariana para zero. Se a vítima estiver na cama, coloque-a no chão antes de iniciar — os 5 segundos extras valem a pena."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Compressões rasas (< 5 cm) são a causa mais comum de RCP ineficaz — estima-se que > 50% das RCPs realizadas em ambiente real sejam rasas demais. A profundidade correta parece excessiva no manequim e é frequentemente subestimada na vítima real. Use metrônomo e peça feedback verbal de observadores."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Fraturas de costelas durante a RCP são esperadas e aceitáveis — ocorrem em 30-80% das RCPs eficazes, especialmente em idosos. A sensação de 'estalo' ou crepitação NÃO deve fazer o socorrista parar ou reduzir a força das compressões. A prioridade absoluta é manter a perfusão cerebral."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A AHA 2020 reafirma que a Hands-Only CPR (compressões sem ventilações) realizada por leigos em adultos com PCR testemunhada de causa cardíaca tem taxa de sobrevida equivalente à RCP convencional 30:2 nos primeiros 4-5 minutos. Isso significa que um leigo que sabe apenas fazer compressões pode salvar uma vida — e nenhum leigo deve se sentir incapaz de agir."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Reconhece PCR em menos de 10 segundos, incluindo identificação de gasping como sinal de PCR",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aciona o SAMU de forma específica (delegando a pessoa identificada), sem atrasar o início das compressões",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Posiciona as mãos corretamente no centro do esterno (metade inferior, linha intermamilar) com dedos entrelaçados e levantados",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa compressões com profundidade de 5-6 cm (avaliado por feedback do manequim ou régua) em pelo menos 80% das compressões",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Mantém taxa de 100-120 compressões por minuto durante ciclo completo de 2 minutos",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Permite recuo completo do tórax entre as compressões (não apoia peso entre compressões)",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Realiza Head-Tilt/Chin-Lift corretamente e executa 2 ventilações com elevação visível do tórax do manequim",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Mantém interrupções das compressões abaixo de 10 segundos em todos os momentos",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Realiza troca de socorristas com interrupção máxima de 5 segundos (avaliado em RCP a dois)",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você encontra um homem de 55 anos no chão, irresponsivo. Ao observar, percebe que ele faz boquejos irregulares com sons guturais a cada 5-10 segundos. Qual é a conduta correta?",
+        "alternativas": [
+          "Colocá-lo em posição lateral de segurança, pois está respirando (boquejos presentes)",
+          "Tratar como PCR — gasping é sinal de parada, iniciar RCP imediatamente",
+          "Aguardar 30 segundos para ver se melhora antes de iniciar RCP",
+          "Verificar o pulso carotídeo por até 1 minuto para confirmar a PCR"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O gasping (boquejos agônicos, irregulares, com sons guturais) é um sinal de PCR, não de respiração adequada. É a respiração agonal que ocorre nos primeiros minutos da parada cardíaca. A AHA 2020 é explícita: vítima irresponsiva com gasping deve ser tratada como PCR com início imediato de RCP. O erro de confundir gasping com respiração é uma das causas mais comuns de atraso fatal na RCP."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a RCP em adulto, qual é o conjunto COMPLETO de parâmetros para compressão de alta qualidade segundo a AHA 2020?",
+        "alternativas": [
+          "Profundidade 3-4 cm, taxa 60-80/min, qualquer posição das mãos sobre o peito",
+          "Profundidade 5-6 cm, taxa 100-120/min, recuo completo, interrupções < 10s, centro do esterno",
+          "Profundidade 5-6 cm, taxa 80-100/min, recuo de 50%, interrupções < 20s",
+          "Profundidade 7-8 cm, taxa 100-120/min, qualquer posição central"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os 5 componentes da compressão de alta qualidade pela AHA 2020 são: (1) Localização: centro do esterno; (2) Profundidade: 5-6 cm; (3) Taxa: 100-120/min; (4) Recuo COMPLETO do tórax entre as compressões; (5) Interrupções mínimas (< 10 segundos). Todos os cinco devem ser cumpridos simultaneamente para RCP eficaz. A profundidade correta é 5-6 cm — nem mais, nem menos."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está realizando RCP sozinho em uma vítima adulta de PCR há 3 minutos. Não sabe fazer ventilações e está hesitante. Qual é a melhor conduta?",
+        "alternativas": [
+          "Parar e aguardar alguém que saiba fazer ventilações, pois RCP sem ventilação é ineficaz",
+          "Fazer compressões contínuas a 100-120/min sem ventilações (Hands-Only CPR) — igualmente válida nos primeiros minutos",
+          "Fazer compressões mas ventilar com sopros rápidos e superficiais para ao menos tentar",
+          "Fazer apenas 15 compressões por minuto para economizar energia e continuar por mais tempo"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A Hands-Only CPR (compressões sem ventilações) é validada pela AHA 2020 como igualmente eficaz à RCP 30:2 nos primeiros 4-5 minutos em adultos com PCR de causa cardíaca. O socorrista que não sabe ou não quer ventilar DEVE iniciar compressões contínuas imediatamente — qualquer RCP é infinitamente melhor que nenhuma RCP. O sangue ainda tem oxigênio residual suficiente nos primeiros minutos."
+      },
+      {
+        "id": 4,
+        "pergunta": "Após 2 minutos de RCP, você percebe que suas compressões estão ficando mais rasas e lentas. Qual a conduta correta?",
+        "alternativas": [
+          "Continuar sem mudar — a qualidade inevitavelmente piora e não há solução",
+          "Parar por 1 minuto para descansar e depois reiniciar com mais qualidade",
+          "Trocar de posição com o segundo socorrista ou pedir que alguém assuma as compressões imediatamente",
+          "Reduzir a profundidade intencionalmente para 3 cm para conseguir manter o ritmo mais tempo"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A fadiga do socorrista começa em torno de 90 segundos a 2 minutos de compressões contínuas, causando redução progressiva da profundidade e da qualidade que frequentemente não é percebida pelo próprio socorrista. A AHA recomenda troca de socorristas a cada 2 minutos exatamente por isso. Interromper a RCP para descanso não é uma opção — a troca deve ser feita com o mínimo de interrupção possível (< 5 segundos)."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 AHA Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "url": "https://doi.org/10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 ILCOR Consensus on Science with Treatment Recommendations — BLS/ALS Adult",
+      "ano": 2023,
+      "url": "https://doi.org/10.1161/CIR.0000000000001177"
+    },
+    {
+      "org": "American Heart Association",
+      "titulo": "Hands-Only CPR — Science Advisory",
+      "ano": 2023,
+      "url": "https://www.heart.org/en/cpr/hands-only-cpr"
+    },
+    {
+      "org": "Rea TD et al.",
+      "titulo": "CPR with Chest Compression Alone or with Rescue Breathing — NEJM",
+      "ano": 2010,
+      "url": "https://doi.org/10.1056/NEJMoa0908268"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "American Heart Association / ILCOR",
+    "diretriz": "Guidelines for CPR and ECC — Adult BLS",
+    "versao": "AHA 2020 + ILCOR CoSTR 2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M05-A02",
+  "aula_anterior": "NT-ESC-001-M04-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

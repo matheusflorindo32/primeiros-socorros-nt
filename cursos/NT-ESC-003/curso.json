@@ -1,0 +1,95 @@
+{
+  "id": "NT-ESC-003",
+  "titulo": "SBV — Suporte Básico de Vida e Uso do DEA",
+  "subtitulo": "BLS de Alta Performance para Profissionais e Socorristas",
+  "nivel": "intermediario",
+  "codigo": "NT-ESC-003",
+  "versao": "2.1",
+  "status": "publicado",
+  "ultima_revisao": "2026-05-24",
+  "duracao_horas": 20,
+  "carga_teorica_horas": 8,
+  "carga_pratica_horas": 12,
+  "publico_alvo": "Profissionais de saúde, bombeiros, policiais, brigadistas, socorristas com nível básico",
+  "descricao_longa": "Curso completo de Suporte Básico de Vida (SBV/BLS) alinhado às diretrizes AHA 2020 e ILCOR 2023. Abrange RCP de alta qualidade para adultos e crianças, manejo de vias aéreas com dispositivos, uso do DEA em diversas situações e situações especiais de reanimação.",
+  "pre_requisitos": ["NT-ESC-001 ou equivalente"],
+  "objetivos_gerais": [
+    "Executar RCP de alta qualidade com compressões de frequência e profundidade corretas",
+    "Manejar via aérea com máscara de bolso e bolsa-válvula-máscara (BVM)",
+    "Operar DEA com competência em adultos, crianças e situações especiais",
+    "Coordenar equipe de 2 socorristas em PCR",
+    "Reconhecer e manejar PCR em grávidas, afogados e vítimas de hipotermia",
+    "Reconhecer PCR por overdose de opioides e administrar Naloxona"
+  ],
+  "certificado": {
+    "nome": "BLS Provider — Suporte Básico de Vida NT",
+    "validade_anos": 2,
+    "carga_horaria": 20,
+    "norma_referencia": "AHA 2020 BLS Provider"
+  },
+  "diretrizes": [
+    { "org": "AHA", "diretriz": "BLS Provider Manual 2020 + Focused Updates 2023", "modulos_afetados": ["M01","M02","M03","M04","M05"] },
+    { "org": "ILCOR", "diretriz": "CoSTR 2023", "modulos_afetados": ["M02","M05"] },
+    { "org": "ERC", "diretriz": "European Resuscitation Council Guidelines 2021", "modulos_afetados": ["M03","M05"] }
+  ],
+  "modulos": [
+    {
+      "id": "NT-ESC-003-M01",
+      "sequencia": 1,
+      "titulo": "Fundamentos do SBV e Cadeia de Sobrevivência",
+      "duracao_horas": 2,
+      "aulas": [
+        { "id": "NT-ESC-003-M01-A01", "sequencia": 1, "titulo": "Cadeia de Sobrevivência AHA 2020 — Extra e Intra-hospitalar", "path": "modulos/M01-fundamentos-sbv/aulas/A01-cadeia-sobrevivencia.json" },
+        { "id": "NT-ESC-003-M01-A02", "sequencia": 2, "titulo": "Reconhecimento da PCR — Algoritmo BLS 2020", "path": "modulos/M01-fundamentos-sbv/aulas/A02-reconhecimento-pcr.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-003-M02",
+      "sequencia": 2,
+      "titulo": "RCP de Alta Qualidade",
+      "duracao_horas": 5,
+      "aulas": [
+        { "id": "NT-ESC-003-M02-A01", "sequencia": 3, "titulo": "Compressões Torácicas de Alta Qualidade — Técnica e Métricas", "path": "modulos/M02-rcp-alta-qualidade/aulas/A01-compressoes-alta-qualidade.json" },
+        { "id": "NT-ESC-003-M02-A02", "sequencia": 4, "titulo": "Ventilações de Resgate — Técnica e Dispositivos", "path": "modulos/M02-rcp-alta-qualidade/aulas/A02-ventilacoes.json" },
+        { "id": "NT-ESC-003-M02-A03", "sequencia": 5, "titulo": "RCP com 2 Socorristas — Coordenação e Troca", "path": "modulos/M02-rcp-alta-qualidade/aulas/A03-rcp-2-socorristas.json" },
+        { "id": "NT-ESC-003-M02-A04", "sequencia": 6, "titulo": "RCP Pediátrica de Alta Qualidade — 1 e 2 Socorristas", "path": "modulos/M02-rcp-alta-qualidade/aulas/A04-rcp-pediatrica.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-003-M03",
+      "sequencia": 3,
+      "titulo": "Manejo de Vias Aéreas",
+      "duracao_horas": 4,
+      "aulas": [
+        { "id": "NT-ESC-003-M03-A01", "sequencia": 7, "titulo": "Abertura de Via Aérea — Manobras Manuais e Cânulas", "path": "modulos/M03-vias-aereas/aulas/A01-abertura-via-aerea.json" },
+        { "id": "NT-ESC-003-M03-A02", "sequencia": 8, "titulo": "Ventilação com BVM — Bolsa-Válvula-Máscara", "path": "modulos/M03-vias-aereas/aulas/A02-bvm.json" },
+        { "id": "NT-ESC-003-M03-A03", "sequencia": 9, "titulo": "Aspiração de Via Aérea — Técnica e Indicações", "path": "modulos/M03-vias-aereas/aulas/A03-aspiracao.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-003-M04",
+      "sequencia": 4,
+      "titulo": "Desfibrilador Externo Automático (DEA)",
+      "duracao_horas": 5,
+      "aulas": [
+        { "id": "NT-ESC-003-M04-A01", "sequencia": 10, "titulo": "Eletrofisiologia Básica — Por que o Coração Para?", "path": "modulos/M04-dea/aulas/A01-eletrofisiologia.json" },
+        { "id": "NT-ESC-003-M04-A02", "sequencia": 11, "titulo": "Tipos de DEA e Especificações Técnicas", "path": "modulos/M04-dea/aulas/A02-tipos-dea.json" },
+        { "id": "NT-ESC-003-M04-A03", "sequencia": 12, "titulo": "Uso do DEA — Protocolo Integrado com RCP", "path": "modulos/M04-dea/aulas/A03-uso-dea-avancado.json" },
+        { "id": "NT-ESC-003-M04-A04", "sequencia": 13, "titulo": "DEA em Crianças, Lactentes e Situações Especiais", "path": "modulos/M04-dea/aulas/A04-dea-pediatrico.json" },
+        { "id": "NT-ESC-003-M04-A05", "sequencia": 14, "titulo": "Algoritmo Integrado BLS + DEA — Simulação Completa", "path": "modulos/M04-dea/aulas/A05-algoritmo-integrado.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-003-M05",
+      "sequencia": 5,
+      "titulo": "Situações Especiais de RCP",
+      "duracao_horas": 4,
+      "aulas": [
+        { "id": "NT-ESC-003-M05-A01", "sequencia": 15, "titulo": "RCP em Grávidas — Adaptações e Parto de Emergência", "path": "modulos/M05-situacoes-especiais/aulas/A01-rcp-gravidas.json" },
+        { "id": "NT-ESC-003-M05-A02", "sequencia": 16, "titulo": "RCP em Afogamento — Protocolo de Resgate Aquático", "path": "modulos/M05-situacoes-especiais/aulas/A02-rcp-afogamento.json" },
+        { "id": "NT-ESC-003-M05-A03", "sequencia": 17, "titulo": "PCR por Hipotermia — Ninguém Está Morto até Estar Quente", "path": "modulos/M05-situacoes-especiais/aulas/A03-hipotermia.json" },
+        { "id": "NT-ESC-003-M05-A04", "sequencia": 18, "titulo": "PCR por Overdose de Opioides — Naloxona (Narcan)", "path": "modulos/M05-situacoes-especiais/aulas/A04-overdose-naloxona.json" }
+      ]
+    }
+  ]
+}

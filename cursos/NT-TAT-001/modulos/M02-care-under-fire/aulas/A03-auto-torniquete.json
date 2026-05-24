@@ -1,0 +1,189 @@
+{
+  "id": "NT-TAT-001-M02-A03",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M02",
+  "sequencia": 6,
+  "titulo": "Autoaplicação de Torniquete e Cobertura Imediata",
+  "subtitulo": "Tratar a si mesmo enquanto o combate continua",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Aplicar torniquete CAT Gen7 unilateralmente em membro superior com a mão contralateral, em menos de 60 segundos",
+    "Aplicar torniquete CAT Gen7 unilateralmente em membro inferior, sentado ou deitado, em menos de 60 segundos",
+    "Simular autoaplicação de torniquete com mão não dominante como mão ferida (usando luva grossa ou mão amarrada)",
+    "Manter posição de baixo perfil durante a autoaplicação, sem expor o corpo ao fogo",
+    "Distinguir as situações em que self-aid é preferível a buddy-aid e vice-versa"
+  ],
+  "materiais": [
+    "Torniquete CAT Gen7 (2 por participante)",
+    "Luvas grossas de borracha (para simular mão não dominante ferida/não funcional)",
+    "Ataduras de imobilização temporária de mão (para simular lesão unilateral)",
+    "Cronômetro",
+    "Barreira de baixo perfil (colchão no chão, barreira simulada com mesas)",
+    "Manequim para prática de buddy-aid",
+    "Marcador permanente"
+  ],
+  "conteudo": {
+    "introducao": "A autoaplicação de torniquete — self-aid — é uma das habilidades mais críticas e mais frequentemente subutilizadas no treinamento tático. O combatente ferido que ainda está consciente e com pelo menos uma extremidade funcional tem a capacidade de controlar sua própria hemorragia de extremidade enquanto o restante da equipe mantém combate ou cobertura. Cada segundo que um companheiro gasta para se deslocar até o ferido e aplicar o torniquete é um segundo em que o companheiro está fora do combate, exposto, e incapaz de suprir fogo de supressão. O self-aid eficaz resolve o problema hemorrágico sem comprometer a capacidade de combate da equipe. Esta aula traz um paradoxo de treinamento: embora a habilidade seja simples conceitualmente, é extraordinariamente difícil executar sob estresse, com dor real, possivelmente com sangramento ativo na própria mão, em posição de baixo perfil, no escuro, com luvas. É por isso que o treinamento deve ser repetitivo, progressivamente mais desafiador e executado sob condições simuladas de estresse máximo.",
+    "contexto_clinico": "Análises de sobreviventes de ferimentos em combate documentam que combatentes capazes de autoaplicar torniquete têm sobrevida significativamente maior do que aqueles que aguardam buddy-aid ou evacuação. O tempo médio de chegada do buddy-aid é de 45-90 segundos em cenários táticos — tempo suficiente para exsanguinação crítica de uma ferida arterial femoral. O self-aid eficaz pode ser executado em 30-45 segundos por operadores treinados, eliminando completamente essa janela de vulnerabilidade. A autoaplicação no braço é tecnicamente mais simples pois o operador usa a mão contralateral. A autoaplicação na coxa é mais desafiadora pois requer força bilateral de tração e posicionamento sentado ou deitado que pode ser difícil sob fogo.",
+    "mnemonica": {
+      "acronimo": "TRATE E MOVA",
+      "descricao": "TRATE = execute o torniquete de self-aid AGORA, sem esperar | E = e (continue a ação) | MOVA = mova para cobertura enquanto trata ou imediatamente após — NUNCA pare de mover para tratar, exceto em TFC"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Autoaplicação no Braço — Técnica com Mão Única e Dentes",
+        "descricao": "A autoaplicação no membro superior é realizada com a mão contralateral como mão de trabalho. O processo começa com o operador reconhecendo hemorragia ativa no braço — jato de sangue, formigamento rápido com perda de força, visão de sangue abundante. A sequência é: (1) RETIRAR O TORNIQUETE do coldre ou bolso com a mão boa. O CAT deve estar no coldre de acesso rápido no colete, NUNCA na mochila. (2) INSERIR O BRAÇO LESADO no laço do CAT com a mão boa — pode ser necessário usar os dentes para segurar a ponta da fita enquanto insere o membro. (3) PUXAR A FITA: com a mão boa, puxar a extremidade livre da fita ao máximo. Se necessário, segurar com os dentes enquanto a mão boa fecha o velcro. (4) FECHAR O VELCRO: prender a fita sobre si mesma com máxima sobreposição. (5) GIRAR WINDLASS: com a mão boa, girar o windlass no sentido que aperta — 3-5 rotações até que o sangramento cesse. Usar o joelho como apoio para o braço lesado se necessário para estabilidade. (6) ENCAIXAR CLIP e fita de segurança com a mão boa. (7) REGISTRAR HORÁRIO no torniquete com marcador que deve estar no bolso de acesso rápido. Posicionar na raiz do braço. A técnica pode requerer uso dos dentes para segurar a fita enquanto a mão boa gira o windlass — isso é ensinado explicitamente e é aceitável.",
+        "dica_instrutor": "Realize o exercício com a mão dominante do aluno imobilizada com atadura — ele deve executar toda a autoaplicação apenas com a mão não dominante e dentes. Cronometre. Após a prática inicial, adicione estímulo de estresse (música alta, instrutor gritando) e repita. O objetivo é tempo <60 segundos mesmo com mão dominante comprometida. Faça o aluno verbalizar cada passo enquanto executa.",
+        "erros_comuns": [
+          "Tentar aplicar torniquete no braço ferido usando o próprio braço ferido — impossível e perigoso",
+          "Não posicionar na raiz do braço, colocando na metade distal onde é menos eficaz",
+          "Não usar os dentes para auxiliar quando necessário por 'vergonha' — técnica válida e documentada",
+          "Soltar a fita antes de fechar o velcro por falta de prática com mão única"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Autoaplicação na Coxa — Sentado ou Deitado",
+        "descricao": "A autoaplicação na coxa é mais desafiadora que no braço pela distância do membro ao tronco, pelo diâmetro maior da coxa e pela necessidade de força bilateral de tração. O processo começa com o operador sentando ou deitando — posição em pé durante self-aid na coxa em CUF expõe demais o perfil. A sequência adaptada para autoaplicação é: (1) SENTAR ou deitar em posição de baixo perfil, utilizando cobertura disponível. (2) RETIRAR O TORNIQUETE do coldre. (3) INSERIR A COXA LESADA no laço: abrir o laço ao máximo com ambas as mãos, inserir a coxa pela ponta distal (joelho) e deslizar o torniquete para a raiz da coxa. (4) PUXAR A FITA com ambas as mãos com força máxima — para coxa, a força de tração necessária é significativamente maior que para braço. Usar o peso do corpo para criar alavanca: sentar sobre o torniquete momentaneamente enquanto puxa, ou apoiar o calcanhar da perna lesada no chão para tensão. (5) FECHAR O VELCRO com máxima sobreposição. (6) GIRAR WINDLASS: para coxa musculosa, esperar mais rotações (5-8) até cessação do sangramento. (7) ENCAIXAR CLIP e fita de segurança. (8) REGISTRAR HORÁRIO. Após a aplicação: verificar cessação do sangramento visualmente (pulso poplíteo em autoaplicação é de difícil palpação). Retomar movimento para cobertura.",
+        "dica_instrutor": "Use manequim de coxa com diferentes diâmetros para simular coxas musculosas versus coxas de porte médio. O aluno aprende que o número de rotações varia e o critério clínico é cessação de sangramento, não número fixo de rotações. Exercício adicional: autoaplicação na coxa com luva de borracha em uma das mãos simulando mão lesada.",
+        "erros_comuns": [
+          "Não sentar ou deitar antes de tentar aplicar na coxa — aplicação em pé é mais lenta e instável",
+          "Não usar peso do corpo para auxiliar na tensão da fita na coxa — força de braço sozinha frequentemente insuficiente",
+          "Parar de girar windlass com poucas rotações — coxa requer mais rotações que braço por maior diâmetro",
+          "Não verificar visualmente cessação do sangramento após aplicação"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Posição de Baixo Perfil Durante Self-Aid — Nunca se Expor para Tratar",
+        "descricao": "O princípio mais frequentemente violado durante self-aid treinamentos é a manutenção de posição de baixo perfil. Em treinamento convencional, o aluno fica de pé ou ajoelhado durante a aplicação do torniquete. Em combate real, isso significa exposição de 50-70% do corpo ao fogo inimigo. A posição correta durante self-aid em CUF é: detrás de cobertura, deitado, ou agachado ao máximo possível. A autoaplicação deve ser possível em qualquer posição — incluindo em decúbito dorsal, decúbito lateral, e em defiladeiro atrás de vegetação ou muro baixo. Os exercícios de posição de baixo perfil incluem: aplicação deitado em decúbito dorsal (o mais restritivo e mais próximo de condições reais); aplicação deitado em decúbito lateral; aplicação agachado atrás de barreira baixa; e aplicação em decúbito ventral (de bruços) — o mais difícil, pois exige torção do tronco para acessar a coxa. Todos os quatro posicionamentos devem ser treinados até automatismo. A regra é: NUNCA levante para aplicar o torniquete. Aplique na posição em que está, adapte a técnica à posição.",
+        "dica_instrutor": "Monte circuito de 4 estações com diferentes posições (dorsal, lateral, agachado, ventral). O aluno roda pelo circuito aplicando torniquete em cada posição com cronômetro. Penalize exposição: se o aluno levanta acima de 30cm do chão durante CUF simulada, conta como 'atingido' e o exercício recomeça. Isso cria condicionamento comportamental de baixo perfil.",
+        "erros_comuns": [
+          "Ajoelhar ou ficar de pé para ter melhor acesso ao membro durante self-aid em CUF",
+          "Interromper o movimento para tratar, parando em área descoberta",
+          "Não adaptar a técnica à posição — tentar aplicar técnica de pé enquanto está deitado"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Buddy-Aid — Quando o Parceiro Intervém",
+        "descricao": "O buddy-aid é a aplicação do torniquete por um companheiro quando o ferido é incapaz de realizar o self-aid. As situações que justificam buddy-aid em vez de self-aid incluem: (a) perda de consciência — o ferido não pode autoaplicar; (b) múltiplos ferimentos simultâneos que comprometem ambas as extremidades funcionais; (c) estresse extremo que causa colapso funcional (incapacidade de executar tarefas motoras finas); (d) ferimento na única mão funcional. O processo de buddy-aid é idêntico ao da aplicação padrão com ambas as mãos, com diferença que o socorrista aplica enquanto mantém consciência situacional do ambiente de ameaça. Considerações táticas do buddy-aid: (1) o socorrista que executa buddy-aid está temporariamente fora do combate — exige que outro membro da equipe mantenha fogo de supressão; (2) a comunicação antes de executar buddy-aid inclui: 'APLICO TORNIQUETE — COBRIR!' para avisar a equipe; (3) buddy-aid em CUF deve ser executado em posição de baixo perfil junto ao ferido, não em pé. Após o buddy-aid: o socorrista retorna imediatamente ao combate. O ferido consciente é instruído a comunicar qualquer sangramento recorrente.",
+        "dica_instrutor": "Exercício integrado: um aluno simula estar ferido e incapaz (olhos fechados, braço imobilizado). O companheiro executa buddy-aid sob fogo simulado enquanto verbaliza comunicação para a equipe. Cronometre ambos: o ferido recebe o torniquete e o socorrista retorna ao combate. Meta: <30 segundos para toda a sequência.",
+        "erros_comuns": [
+          "Ambos os combatentes param o combate para o buddy-aid, deixando a equipe sem cobertura",
+          "Não comunicar para a equipe antes de executar buddy-aid — cria lacuna de fogo inesperada",
+          "Executar buddy-aid em posição exposta, criando uma segunda vítima potencial"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Self-aid é prioridade quando o ferido está consciente e com pelo menos uma extremidade funcional — poupa um combatente de sair do combate e minimiza exposição adicional.",
+      "Autoaplicação no braço usa mão contralateral + dentes quando necessário. Autoaplicação na coxa usa peso do corpo como alavanca e posição sentada/deitada.",
+      "NUNCA se levanta para aplicar torniquete durante CUF. A técnica deve funcionar em decúbito dorsal, lateral, ventral e agachado — todos os quatro posicionamentos são treinados.",
+      "Buddy-aid é indicado quando o ferido está inconsciente, tem múltiplos ferimentos incapacitantes ou apresenta colapso funcional por estresse extremo.",
+      "TRATE E MOVA: o torniquete não paralisa o combatente — após aplicação eficaz, o operador pode continuar combatendo ou movendo para cobertura. O torniquete é um dispositivo de restauração de capacidade operacional."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Não aplique o torniquete no membro ferido usando o próprio membro ferido como mão de trabalho — isso é impossível e a tentativa desperdiça tempo crítico. Use a mão contralateral sã. Se ambos os membros superiores estiverem lesados, chame por buddy-aid imediatamente."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Torniquete no coldre de acesso rápido é requisito tático, não opcional. Torniquete na mochila ou no fundo do kit médico não serve para self-aid. Posição padrão: coldre na face anteromedial da coxa não dominante ou no braço não dominante, de acesso rápido com uma mão."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O treinamento de self-aid deve incluir condições adversas: escuridão com óculos de visão noturna, luvas de combate, uniforme completo com colete, posição deitada em terreno irregular. Habilidade desenvolvida apenas em ambiente de treinamento limpo não transfere para o combate real."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aplica torniquete no braço (membro superior) com mão não dominante como mão ativa em menos de 60 segundos, com confirmação de eficácia",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Aplica torniquete na coxa (membro inferior) em posição deitada sem se levantar acima de 30cm do chão em menos de 60 segundos",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Distingue verbalmente 4 situações que indicam self-aid versus buddy-aid e justifica cada uma",
+        "peso": "30%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente recebe ferimento por fragmento de explosão na coxa direita com hemorragia maciça. Está consciente, com a mão direita parcialmente funcional e a esquerda intacta. Qual é a conduta mais adequada durante CUF?",
+        "alternativas": [
+          "Chamar por buddy-aid imediatamente e aguardar na posição",
+          "Solicitar evacuação médica antes de qualquer outra ação",
+          "Executar self-aid: deitar em posição de baixo perfil, inserir a coxa direita no laço do CAT com ambas as mãos, tracionar fita e girar windlass com a mão esquerda",
+          "Tentar wound packing na coxa antes do torniquete para avaliar a gravidade"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Com consciência preservada e ao menos uma mão funcional, self-aid é a conduta prioritária. Poupa um combatente do buddy-aid e evita exposição adicional. A técnica inclui deitar em baixo perfil, inserir a coxa no laço, tracionar a fita com as duas mãos (usando a mão direita parcialmente funcional como apoio) e girar o windlass com a mão esquerda. Buddy-aid seria indicado apenas se ambas as mãos fossem completamente não funcionais ou em inconsciência."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a autoaplicação de torniquete no braço esquerdo (com o direito como mão de trabalho), o aluno encontra dificuldade para puxar a fita com força suficiente enquanto mantém o laço posicionado. Qual técnica auxiliar é ensinada pelo TCCC?",
+        "alternativas": [
+          "Abandonar a aplicação e aguardar buddy-aid",
+          "Usar os dentes para segurar a ponta do torniquete enquanto a mão direita puxa e fecha o velcro",
+          "Aplicar o torniquete frouxo e compensar com mais rotações do windlass",
+          "Usar o joelho para comprimir a artéria enquanto aplica o torniquete"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O uso dos dentes para segurar a fita durante a autoaplicação é uma técnica válida, ensinada explicitamente no TCCC e documentada em estudos de eficácia de self-aid. Permite que a mão de trabalho execute a tração da fita enquanto os dentes mantêm o posicionamento. Aplicar frouxo e compensar com windlass não é adequado — torniquete frouxo comprime veias sem parar artérias."
+      },
+      {
+        "id": 3,
+        "pergunta": "Em qual situação o buddy-aid é CLARAMENTE preferível ao self-aid para aplicação de torniquete?",
+        "alternativas": [
+          "Quando o ferido está consciente e com ambas as mãos funcionais, mas sob estresse",
+          "Quando a ferida está na coxa — autoaplicação na coxa é tecnicamente impossível",
+          "Quando o ferido está inconsciente ou apresenta ferimentos incapacitantes em ambos os membros superiores",
+          "Buddy-aid é sempre preferível a self-aid por maior precisão técnica"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Buddy-aid é indicado quando o ferido está inconsciente (incapaz de executar qualquer ação), tem ferimentos incapacitantes em ambos os membros superiores simultaneamente, ou apresenta colapso funcional completo. Em todos os demais casos — incluindo coxa lesada — self-aid é preferível e tecnicamente executável. Autoaplicação na coxa é mais difícil mas possível com treinamento adequado."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Walters TJ, Wenke JC, Kauvar DS et al.",
+      "titulo": "Effectiveness of self-applied tourniquets in human volunteers. Prehospital Emergency Care",
+      "ano": 2005
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Kragh JF Jr, Dubick MA",
+      "titulo": "Battlefield tourniquet use in the wars in Afghanistan and Iraq: there should be a way to save every soldier's life. JAMA Surgery",
+      "ano": 2017
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M03-A01",
+  "aula_anterior": "NT-TAT-001-M02-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

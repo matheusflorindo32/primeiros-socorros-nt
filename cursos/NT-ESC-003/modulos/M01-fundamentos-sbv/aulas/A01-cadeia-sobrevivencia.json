@@ -1,0 +1,201 @@
+{
+  "id": "NT-ESC-003-M01-A01",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M01",
+  "sequencia": 1,
+  "titulo": "Cadeia de Sobrevivência AHA 2020 — Extra e Intra-hospitalar",
+  "subtitulo": "Os 5 elos que salvam vidas e a novidade do elo Recuperação",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Identificar e descrever os 5 elos da Cadeia de Sobrevivência extra-hospitalar conforme AHA 2020",
+    "Diferenciar a Cadeia de Sobrevivência extra-hospitalar da intra-hospitalar",
+    "Explicar a importância e o conteúdo do novo elo 'Recuperação' introduzido em 2020",
+    "Correlacionar o impacto temporal da RCP na sobrevivência do paciente em PCR",
+    "Identificar quais elos da Cadeia competem ao Suporte Básico de Vida (BLS Provider)"
+  ],
+  "materiais": [
+    "Flip chart ou projetor para apresentação dos elos",
+    "Cartão de referência rápida da Cadeia de Sobrevivência AHA 2020",
+    "Gráfico de sobrevivência por minuto sem RCP"
+  ],
+  "conteudo": {
+    "introducao": "A Cadeia de Sobrevivência é o modelo conceitual central do Suporte Básico de Vida e representa a sequência de ações essenciais que, quando executadas de forma rápida e coordenada, maximizam a chance de sobrevivência de uma vítima em Parada Cardiorrespiratória (PCR). A metáfora da 'cadeia' é deliberada: assim como uma corrente física, toda a Cadeia de Sobrevivência é tão forte quanto seu elo mais fraco. A falha em qualquer elo — seja não reconhecer a PCR, demorar a iniciar RCP, ou não ter um DEA disponível — compromete dramaticamente o desfecho do paciente. A grande inovação das diretrizes AHA 2020 foi a formalização de duas cadeias distintas — extra-hospitalar e intra-hospitalar — reconhecendo que os cenários, os recursos e os atores envolvidos são fundamentalmente diferentes. Além disso, um quinto elo completamente novo foi adicionado: o elo da Recuperação, que reconhece que sobreviver à PCR é apenas o começo de uma jornada de reabilitação.",
+    "contexto_clinico": "No Brasil, estima-se que ocorram entre 200.000 e 400.000 paradas cardiorrespiratórias extra-hospitalares por ano, com taxa de sobrevivência média inferior a 10%. Nos países com sistemas de emergência bem estruturados e alta taxa de RCP por leigos, essa sobrevivência pode chegar a 30-40%. A diferença está precisamente na efetividade de cada elo da Cadeia de Sobrevivência. O dado mais impactante para qualquer socorrista compreender é que cada minuto que passa sem RCP reduz a probabilidade de sobrevivência em aproximadamente 10%. Isso significa que em 10 minutos sem nenhuma intervenção, a sobrevivência é virtualmente zero. Em contraste, a RCP imediata iniciada por leigos pode dobrar ou triplicar as chances de sobrevivência. Nenhuma outra intervenção em medicina de emergência tem um efeito tão tempo-dependente e tão acessível a pessoas sem formação médica avançada.",
+    "mnemonica": {
+      "acronimo": "RRIDE-R",
+      "descricao": "Reconhecer → RCP imediata → Rápida desfibrilação → Intervenção avançada (SAV/SAMU) → DEA (Desfibrilação) → Recuperação. Para a cadeia extra-hospitalar: os primeiros 3 elos são responsabilidade do BLS Provider e do leigo treinado."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Elo 1 — Reconhecer a PCR e Acionar o Sistema de Emergência (192/SAMU)",
+        "descricao": "O primeiro elo da Cadeia de Sobrevivência extra-hospitalar é simultaneamente o mais simples e o mais crítico: qualquer pessoa presente deve reconhecer que algo está errado e imediatamente acionar o serviço de emergência. No Brasil, o número é 192 (SAMU) ou 193 (Bombeiros). O reconhecimento correto da PCR envolve identificar uma vítima que está irresponsiva (não responde ao estímulo verbal e tátil) e que não respira normalmente ou apresenta gasping (respiração agônica). A AHA 2020 é enfática: não é necessário verificar pulso para iniciar RCP — se a vítima está inconsciente e não respira normalmente, deve-se assumir que é uma PCR e agir. O acionamento do SAMU deve ser simultâneo ou imediatamente após o reconhecimento. Muitos leigos hesitam em acionar a emergência por medo de 'chamar à toa' — essa hesitação custa vidas. O operador do SAMU é treinado para guiar o leigo por telefone durante todo o processo, incluindo orientações de como realizar compressões cardíacas.",
+        "dica_instrutor": "Use o exercício de 'um minuto' em sala: peça aos alunos para ficarem em silêncio por 60 segundos e contar internamente. Depois explique que a cada minuto que passou, uma vítima sem RCP perdeu 10% de chance de sobreviver. Isso torna tangível o impacto temporal.",
+        "erros_comuns": [
+          "Perder tempo tentando verificar pulso por mais de 10 segundos",
+          "Chamar pelo SAMU somente após iniciar a RCP em vez de simultaneamente",
+          "Não se comunicar claramente o endereço ao acionar a emergência",
+          "Confundir gasping com respiração normal e não iniciar RCP"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Elo 2 — RCP Imediata de Alta Qualidade pelo Leigo",
+        "descricao": "O segundo elo é a RCP imediata iniciada pela primeira pessoa que chega à cena. Este é o elo mais poderoso e mais negligenciado da cadeia. A RCP iniciada por leigos antes da chegada do SAMU é o fator isolado que mais impacta a sobrevivência. Compressões de alta qualidade mantêm fluxo sanguíneo mínimo para o cérebro e coração, preservando viabilidade tecidual até que a desfibrilação ou SAV possa ser realizada. A RCP de alta qualidade, conforme AHA 2020, requer: frequência de 100-120 compressões por minuto, profundidade de 5-6cm no adulto, recuo completo do tórax após cada compressão, minimização de interrupções (menos de 10 segundos), e relação 30 compressões para 2 ventilações. Para leigos sem treinamento, a AHA aceita RCP somente com compressões (hands-only CPR), que é igualmente eficaz nas primeiras dezenas de minutos de PCR de origem cardíaca. A combinação de compressões de alta qualidade com ventilações continua sendo o padrão para socorristas treinados.",
+        "dica_instrutor": "Demonstre fisicamente a diferença entre compressões de qualidade e compressões inadequadas no manequim. Deixe os alunos sentir a diferença na palma da mão ao pressionar. Muitos alunos subestimam a profundidade necessária (5-6cm é mais profundo do que imaginam).",
+        "erros_comuns": [
+          "Iniciar RCP somente quando o manequim ou paciente 'parece' precisar — a indecisão custa tempo",
+          "Realizar compressões muito superficiais por medo de machucar",
+          "Fazer pausas longas entre as séries de 30 compressões",
+          "Não contar em voz alta, perdendo o controle da frequência"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Elo 3 — Desfibrilação Rápida com DEA",
+        "descricao": "O terceiro elo é o acesso e uso rápido do Desfibrilador Externo Automático (DEA). O DEA é um dispositivo seguro, portátil e projetado para uso por leigos, capaz de analisar o ritmo cardíaco e aplicar um choque elétrico quando o ritmo é chocável (Fibrilação Ventricular ou Taquicardia Ventricular sem pulso). Esses ritmos respondem exclusivamente ao choque — a RCP sozinha não converte FV. Para cada minuto de atraso na desfibrilação em FV, a sobrevivência cai 7-10%. A disponibilidade de DEAs em locais públicos (lei 13.722/2018 no Brasil) e o acesso rápido a esses dispositivos são determinantes críticos do desfecho. Em locais com DEA disponível em menos de 3 minutos, a sobrevivência pode ultrapassar 70%. O BLS Provider é responsável por saber localizar DEAs no ambiente de trabalho, conhecer como operá-los e integrá-los ao algoritmo de RCP sem interromper as compressões por mais de 10 segundos.",
+        "dica_instrutor": "Se possível, leve os alunos ao local onde há um DEA real no estabelecimento. Mostre como verificar seu estado de funcionamento. Pergunte: 'Quantos de vocês sabem onde fica o DEA mais próximo do local de trabalho?' — normalmente poucos sabem.",
+        "erros_comuns": [
+          "Interromper as compressões por tempo prolongado para buscar ou posicionar o DEA",
+          "Hesitar em usar o DEA por medo de 'errar' — o DEA não aplica choque em ritmos normais",
+          "Não anunciar a varredura de segurança antes de aplicar o choque",
+          "Aguardar a análise do DEA em vez de continuar RCP"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Elo 4 — Suporte Avançado de Vida (SAV) pelo SAMU/Paramédico",
+        "descricao": "O quarto elo representa a chegada e intervenção da equipe de Suporte Avançado de Vida — no Brasil, tipicamente o SAMU com médico ou paramédico avançado. Neste elo, são realizadas intervenções além do escopo do BLS: intubação orotraqueal ou dispositivos supraglóticos, acesso venoso ou intraósseo, administração de fármacos (adrenalina, amiodarona), monitoramento cardíaco com desfibrilador manual, capnografia para confirmação de intubação e qualidade de RCP, e tomada de decisão sobre causas reversíveis de PCR (os Hs e Ts). A eficácia do SAV depende diretamente da qualidade com que o BLS foi realizado nos elos anteriores — equipes de SAV que chegam a uma cena onde o BLS foi executado corretamente encontram um paciente em condições muito melhores do que quando o BLS foi ausente ou de baixa qualidade. O BLS Provider deve facilitar a transição para o SAV: informar o tempo de parada, ritmos identificados pelo DEA, número de choques, e garantir acesso ao paciente.",
+        "dica_instrutor": "Reforce que o papel do BLS Provider não termina com a chegada do SAMU — a comunicação estruturada (SBAR: Situação, Background, Avaliação, Recomendação) da passagem de caso é parte essencial do trabalho.",
+        "erros_comuns": [
+          "Interromper a RCP ao ver a ambulância chegar",
+          "Não comunicar ao SAMU o tempo exato de parada e intervenções realizadas",
+          "Ceder o controle da cena desordenadamente, criando confusão durante a transição"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Elo 5 — Recuperação (NOVIDADE AHA 2020): Reabilitação Pós-PCR",
+        "descricao": "O quinto elo é a grande inovação das diretrizes AHA 2020 e representa um reconhecimento fundamental: sobreviver à PCR não é o final da jornada — é o começo de uma recuperação complexa. Sobreviventes de PCR frequentemente enfrentam sequelas neurológicas (déficits cognitivos, memória, concentração), psicológicas (ansiedade, depressão, TEPT — incluindo os socorristas que presenciaram o evento), físicas (fraqueza, dor torácica pós-RCP, costelas fraturadas), e cardíacas (disfunção ventricular). O elo de Recuperação inclui: reabilitação neurológica e cognitiva estruturada, suporte psicológico ao sobrevivente e à família, manejo das causas subjacentes da PCR, avaliação para dispositivos cardíacos (CDI, marcapasso), programa de reabilitação cardíaca supervisionada, e suporte a cuidadores. Para o BLS Provider, este elo ressalta que a empatia, o acompanhamento emocional e a orientação pós-evento são tão importantes quanto as compressões de qualidade. Familiares de sobreviventes devem ser orientados sobre os recursos disponíveis e as possíveis sequelas esperadas.",
+        "dica_instrutor": "Compartilhe (com permissão) depoimentos de sobreviventes de PCR sobre os desafios da recuperação. Isso humaniza o algoritmo e motiva os alunos a compreenderem o impacto duradouro de sua intervenção. Mencione que os próprios socorristas podem precisar de suporte após vivenciar uma PCR.",
+        "erros_comuns": [
+          "Considerar que o trabalho do socorrista termina quando o paciente volta a circular",
+          "Não orientar a família sobre possíveis sequelas neurológicas",
+          "Negligenciar o próprio suporte psicológico após vivenciar uma PCR em ambiente de trabalho"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "AHA 2020 formalizou DUAS cadeias distintas: extra-hospitalar (5 elos) e intra-hospitalar (5 elos diferentes)",
+      "O elo da Recuperação é completamente novo em 2020 — reconhece sequelas pós-PCR e necessidade de reabilitação estruturada",
+      "Cada minuto sem RCP = redução de aproximadamente 10% na sobrevivência",
+      "RCP imediata por leigos pode DOBRAR ou TRIPLICAR a sobrevivência",
+      "O BLS Provider é responsável primariamente pelos elos 1, 2 e 3 da cadeia extra-hospitalar",
+      "A cadeia intra-hospitalar começa com vigilância e sistemas de alerta precoce (elo 1 diferente)",
+      "DEA disponível em menos de 3 minutos pode resultar em sobrevivência superior a 70%"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Cada minuto de atraso na desfibrilação durante FV reduz a sobrevivência em 7-10%. Em 10 minutos sem desfibrilação em FV, a sobrevivência é próxima de zero. Localizar e acionar o DEA é prioridade IMEDIATA."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Gasping (suspiros agônicos) NÃO é respiração normal. Vítima inconsciente com gasping deve ser tratada como PCR e RCP deve ser iniciada imediatamente. Esta é uma das principais causas de falha no primeiro elo."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A cadeia extra-hospitalar e a intra-hospitalar diferem principalmente no primeiro elo: extra = reconhecimento pela comunidade; intra = vigilância contínua e sistemas de alerta precoce pela equipe de saúde. O BLS Provider deve conhecer ambas."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Listar verbalmente os 5 elos da Cadeia de Sobrevivência extra-hospitalar na ordem correta sem consulta",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Explicar a diferença entre a cadeia extra-hospitalar e intra-hospitalar com pelo menos 2 exemplos",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Descrever o elo Recuperação e citar pelo menos 3 tipos de sequelas que sobreviventes de PCR podem apresentar",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Calcular corretamente a redução de sobrevivência para um paciente sem RCP por 6 minutos (aprox. 60% de redução)",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a principal novidade da AHA 2020 em relação à estrutura da Cadeia de Sobrevivência?",
+        "alternativas": [
+          "A inclusão de um sexto elo relacionado à vacinação preventiva",
+          "A separação em duas cadeias distintas (extra e intra-hospitalar) e a adição do elo Recuperação",
+          "A remoção do elo de desfibrilação para simplificação do algoritmo",
+          "A unificação de todas as cadeias em um único fluxograma universal"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A AHA 2020 formalizou duas cadeias distintas reconhecendo que os cenários extra e intra-hospitalares têm atores, recursos e necessidades diferentes. Adicionalmente, o elo 'Recuperação' foi introduzido como quinto elo para reconhecer as sequelas pós-PCR e a necessidade de reabilitação estruturada — ambas são novidades relevantes e simultâneas da atualização 2020."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um paciente em FV permanece sem qualquer intervenção por 5 minutos. Qual é a estimativa de redução na probabilidade de sobrevivência?",
+        "alternativas": [
+          "Aproximadamente 10% de redução total",
+          "Aproximadamente 25% de redução total",
+          "Aproximadamente 50% de redução total",
+          "Aproximadamente 75% de redução total"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A taxa de redução de sobrevivência sem RCP é de aproximadamente 10% por minuto. Em 5 minutos sem intervenção, a redução acumulada é de aproximadamente 50%. Com RCP imediata, essa queda é significativamente atenuada — por isso a RCP por leigos é tão crítica antes da chegada do SAMU."
+      },
+      {
+        "id": 3,
+        "pergunta": "Quais elos da Cadeia de Sobrevivência extra-hospitalar são de responsabilidade primária do BLS Provider?",
+        "alternativas": [
+          "Somente o elo 1 (reconhecimento e acionamento)",
+          "Elos 1, 2 e 3 (reconhecimento, RCP e desfibrilação com DEA)",
+          "Elos 1, 2, 3 e 4 (incluindo SAV)",
+          "Todos os 5 elos igualmente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O BLS Provider é treinado e responsável pelos três primeiros elos: (1) reconhecer PCR e acionar socorro, (2) iniciar RCP de alta qualidade, e (3) usar o DEA para desfibrilação precoce. O elo 4 (SAV) requer treinamento avançado e medicamentos além do escopo BLS, e o elo 5 (Recuperação) ocorre no contexto hospitalar e pós-hospitalar."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA",
+      "titulo": "2020 AHA Guidelines for CPR and ECC — Part 2: Evidence Evaluation and Guidelines Development",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "AHA",
+      "titulo": "Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for CPR and ECC",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 International Consensus on CPR and ECC Science with Treatment Recommendations",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001179"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "BLS Provider 2020 + Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M01-A02",
+  "aula_anterior": null,
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

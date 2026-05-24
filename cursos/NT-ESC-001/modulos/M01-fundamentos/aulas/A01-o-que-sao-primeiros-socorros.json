@@ -1,0 +1,184 @@
+{
+  "id": "NT-ESC-001-M01-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M01",
+  "sequencia": 1,
+  "titulo": "O que são Primeiros Socorros — Missão, Limites e Legislação",
+  "subtitulo": "Entendendo seu papel como socorrista leigo",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Definir primeiros socorros e distinguir de atendimento médico definitivo",
+    "Compreender os limites legais e éticos do socorrista leigo no Brasil",
+    "Descrever a cadeia de sobrevivência em emergências civis",
+    "Reconhecer a importância dos primeiros 4 minutos em parada cardiorrespiratória",
+    "Identificar os princípios básicos: proteger, alertar, socorrer (PAS)"
+  ],
+  "materiais": [],
+  "conteudo": {
+    "introducao": "Primeiros Socorros são as medidas imediatas prestadas a uma vítima de acidente ou mal súbito até a chegada do atendimento especializado. Não substituem o médico — são a ponte entre o incidente e o cuidado definitivo. Estatísticas brasileiras mostram que paradas cardiorrespiratórias fora do hospital matam mais de 200.000 pessoas por ano no Brasil; a maioria poderia sobreviver com RCP precoce. Você pode fazer a diferença.",
+    "contexto_clinico": "O cérebro começa a sofrer danos irreversíveis após 4-6 minutos sem oxigênio. O SAMU leva em média 8-12 minutos para chegar. O socorrista leigo bem treinado preenche esse gap crítico.",
+    "mnemonica": {
+      "acronimo": "PAS",
+      "descricao": "P — Proteger a cena e a si mesmo | A — Alertar o socorro especializado (192/193) | S — Socorrer a vítima com os recursos disponíveis"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Compreender o conceito e objetivo",
+        "descricao": "Primeiros socorros são intervenções IMEDIATAS, TEMPORÁRIAS e LEIGOS. Seu objetivo é: (1) preservar a vida, (2) evitar agravamento, (3) promover recuperação. Você NÃO precisa de equipamento médico sofisticado — suas mãos e conhecimento já salvam vidas.",
+        "dica_instrutor": "Pergunte aos alunos: 'Você já viu alguém passar mal? O que fez?' Ative a emoção antes da técnica.",
+        "erros_comuns": [
+          "Tentar realizar procedimentos além da capacitação (ex: colocar soro venoso sem treinamento)",
+          "Mover a vítima desnecessariamente antes de avaliar a cena"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Conhecer a legislação brasileira relevante",
+        "descricao": "No Brasil, a omissão de socorro é crime (Art. 135 do Código Penal). Quem pode prestar socorro e não o faz pode ser responsabilizado. Por outro lado, o socorrista leigo que age de boa-fé e dentro de sua capacitação está protegido pelo Bom Samaritano (PL aprovado em 2019 — Lei 13.722/2018 para DEA, e princípio ético consolidado). Você tem o DEVER MORAL e PROTEÇÃO LEGAL para agir.",
+        "dica_instrutor": "Mostre o texto do Art. 135 CP. Discuta casos reais onde a omissão causou tragédias.",
+        "erros_comuns": [
+          "Acreditar que 'não sou médico, não posso fazer nada'",
+          "Ter medo de processos judiciais ao agir de boa-fé"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Entender a Cadeia de Sobrevivência",
+        "descricao": "A AHA (2020) define duas cadeias: Intra-hospitalar e Extra-hospitalar. Para o socorrista leigo, a cadeia extra-hospitalar tem 5 elos: (1) Reconhecer e Acionar; (2) RCP de Alta Qualidade; (3) Desfibrilação Precoce com DEA; (4) Suporte Avançado de Vida; (5) Recuperação. Cada elo fortalecido aumenta a sobrevida.",
+        "dica_instrutor": "Desenhe/projete a cadeia. Explique que cada elo tem um responsável e que o leigo cobre os 3 primeiros.",
+        "erros_comuns": [
+          "Pular o acionamento do socorro por achar que consegue resolver sozinho",
+          "Esperar o SAMU para começar a RCP"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Aplicar o Princípio PAS na prática",
+        "descricao": "P — PROTEGER: avalie se há risco para você (tráfego, gás, fogo, eletricidade). Se a cena for insegura, NÃO entre. A — ALERTAR: ligue 192 (SAMU) ou 193 (Bombeiros) imediatamente. Informe: localização exata, natureza da emergência, número de vítimas, seu nome e telefone. S — SOCORRER: aplique o que aprendeu dentro dos seus limites.",
+        "dica_instrutor": "Faça uma simulação de ligação para o SAMU em sala. Peça a um aluno para ligar e treinar o script de comunicação.",
+        "erros_comuns": [
+          "Entrar em cena insegura sem avaliação prévia",
+          "Desligar o telefone antes de confirmar com o SAMU o que fazer"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Conhecer os limites do socorrista leigo",
+        "descricao": "O socorrista leigo PODE: realizar RCP, controlar hemorragia, usar DEA, aplicar curativo, estabilizar fraturas com materiais improvisados, acionar o socorro. O socorrista leigo NÃO DEVE: administrar medicamentos IV, realizar procedimentos invasivos (exceto os especificamente treinados), remover objetos penetrantes, dar alimento/líquido a inconsciente.",
+        "dica_instrutor": "Use uma tabela visual 'Pode / Não Pode'. Enfatize que respeitar os limites protege o socorrista e a vítima.",
+        "erros_comuns": [
+          "Remover objeto penetrante por achismo",
+          "Dar água a vítima com rebaixamento de consciência"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "PAS: Proteger, Alertar, Socorrer — sempre nessa ordem",
+      "O objetivo dos primeiros socorros é preservar a vida até o socorro especializado",
+      "Omissão de socorro é crime no Brasil (Art. 135 CP)",
+      "A cadeia de sobrevivência mostra que o socorrista leigo cobre os 3 primeiros elos",
+      "Os primeiros 4 minutos são críticos em parada cardiorrespiratória",
+      "Agir de boa-fé dentro da capacitação oferece proteção legal"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA entre em cena insegura. Uma vítima a mais não resolve o problema — cria dois problemas."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em caso de parada cardiorrespiratória, COMECE A RCP IMEDIATAMENTE — não espere o SAMU chegar."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O SAMU (192) orienta o socorrista por telefone em tempo real. Fique na linha!"
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é o objetivo PRINCIPAL dos primeiros socorros?",
+        "alternativas": [
+          "Curar a vítima definitivamente",
+          "Preservar a vida até a chegada do socorro especializado",
+          "Substituir o atendimento médico",
+          "Realizar diagnóstico clínico"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Primeiros socorros são medidas TEMPORÁRIAS para preservar a vida e evitar agravamento até o cuidado definitivo."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a ordem correta do princípio PAS?",
+        "alternativas": [
+          "Socorrer, Alertar, Proteger",
+          "Alertar, Proteger, Socorrer",
+          "Proteger, Alertar, Socorrer",
+          "Proteger, Socorrer, Alertar"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A segurança pessoal sempre vem primeiro (Proteger). Sem isso, o socorrista vira mais uma vítima."
+      },
+      {
+        "id": 3,
+        "pergunta": "Após quantos minutos o cérebro começa a sofrer danos irreversíveis por falta de oxigênio?",
+        "alternativas": [
+          "1-2 minutos",
+          "4-6 minutos",
+          "10-15 minutos",
+          "20-30 minutos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O cérebro é o órgão mais sensível à hipóxia. Danos irreversíveis iniciam em 4-6 minutos sem perfusão."
+      },
+      {
+        "id": 4,
+        "pergunta": "O socorrista leigo pode ser responsabilizado legalmente por NÃO prestar socorro quando poderia?",
+        "alternativas": [
+          "Não, é uma escolha pessoal",
+          "Sim, pela Lei do Bom Samaritano",
+          "Sim, pelo Art. 135 do Código Penal (omissão de socorro)",
+          "Não, apenas profissionais de saúde têm essa obrigação"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Art. 135 CP pune a omissão de socorro. A Lei do Bom Samaritano, ao contrário, PROTEGE quem age de boa-fé."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC",
+      "ano": 2020,
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "Presidência da República — Brasil",
+      "titulo": "Código Penal Brasileiro — Art. 135 (Omissão de Socorro)",
+      "ano": 1940,
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "org": "Presidência da República — Brasil",
+      "titulo": "Lei 13.722/2018 — Capacitação em Suporte Básico de Vida (DEA em locais de uso público)",
+      "ano": 2018,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13722.htm"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines",
+    "versao": "2020 + Focused Update 2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M01-A02",
+  "aula_anterior": null,
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

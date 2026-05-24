@@ -1,0 +1,193 @@
+{
+  "id": "NT-TAT-002-M02-A01",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M02",
+  "sequencia": 4,
+  "titulo": "Intervenções Permitidas na Hot Zone",
+  "subtitulo": "Três ações, zero concessões — o protocolo mínimo que salva vidas",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Enumerar as três únicas intervenções permitidas em Hot Zone e justificar cada uma com base em evidência",
+    "Executar cada intervenção dentro dos limites de tempo exigidos sem se expor desnecessariamente",
+    "Aplicar o princípio de 'mover para tratar' em vez de 'tratar no local' em ambiente hostil",
+    "Comunicar situação tática e médica para o comandante e EMS durante operação em Hot Zone"
+  ],
+  "materiais": [
+    "CAT Gen7 e SOFTT-W para prática",
+    "Manequim de treinamento (mínimo 65kg)",
+    "Marcador permanente para registro de horário",
+    "Colete tático ou similar para prática de extração por equipamento",
+    "Cronômetro para medição de tempo de intervenção"
+  ],
+  "conteudo": {
+    "introducao": "Hot Zone — três intervenções, não quatro, não duas. Essa simplicidade aparente é o resultado de anos de análise de incidentes táticos reais, evidências de combate e pesquisa em medicina de emergência pré-hospitalar. Cada intervenção permitida tem uma justificativa baseada em evidência: pode salvar vida, pode ser executada em menos de 60 segundos, pode ser feita com mínima exposição tática. Tudo que não se enquadra nesses três critérios não é feito em Hot Zone. Ponto final. O objetivo não é tratar a vítima na Hot Zone — é sobreviver com ela até alcançar a Warm Zone.",
+    "contexto_clinico": "Análises de mortalidade em incidentes táticos mostram que hemorragia de extremidade não controlada é a principal causa de morte evitável em ambientes táticos civis. Um torniquete aplicado em 60 segundos na Hot Zone pode ser a diferença entre uma vítima viva que chega à Warm Zone e uma vítima em colapso circulatório. Todas as outras intervenções — por mais que também salvem vidas — têm seu lugar na Warm ou Cold Zone, onde podem ser realizadas com segurança.",
+    "mnemonica": {
+      "acronimo": "TXE",
+      "descricao": "T = Torniquete em extremidade | X = eXtração imediata | E = Evacuar para Warm Zone — as três ações da Hot Zone"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecer Hot Zone e Avaliar Acesso à Vítima",
+        "descricao": "Antes de qualquer ação, o operador deve confirmar que está em Hot Zone (ameaça ativa) e avaliar rapidamente se pode acessar a vítima com segurança. Essa avaliação deve ser feita em menos de 5 segundos e responder: há cobertura suficiente para meu deslocamento até a vítima? qual é a distância? há outra ameaça que eu não esteja vendo? Se o acesso à vítima requer cruzar linha de fogo sem cobertura, a resposta correta é NÃO ir — a vida do operador não deve ser sacrificada por uma tentativa de resgate que provavelmente resultará em dois mortos em vez de um. Isso é duro de ouvir, mas é a realidade operacional. Se o acesso é possível com cobertura, o operador desloca-se em baixo perfil, usando cobertura e ocultamento, mantendo atenção ao seu setor mesmo enquanto se aproxima da vítima. Ao chegar na vítima: avaliação de 10 segundos — vítima consciente? consegue se mover? há hemorragia de extremidade visível? Self-aid: se a vítima estiver consciente, oriente-a a aplicar seu próprio torniquete enquanto você mantém vigilância do setor. A vítima treinada aplicando seu próprio torniquete libera o operador para manter segurança — isso é trabalho em equipe eficiente.",
+        "dica_instrutor": "Mostre o mapa de cobertura de um cenário e peça que cada aluno identifique rotas seguras de acesso à vítima. Enfatize que 'ir sem cobertura' é uma decisão que cria duas vítimas.",
+        "erros_comuns": [
+          "Correr até a vítima sem avaliar rotas de cobertura — reflexo emocional de querer ajudar imediatamente",
+          "Focar 100% na vítima e esquecer de manter atenção ao setor",
+          "Não considerar a opção de self-aid para vítimas conscientes e capazes"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Torniquete em Hemorragia de Extremidade (máximo 60 segundos)",
+        "descricao": "A única intervenção médica permitida em Hot Zone é a aplicação de torniquete em hemorragia de extremidade visível. O critério para aplicar é simples: hemorragia ativa em extremidade (braço ou perna) com sangramento que não pode ser controlado por pressão manual durante extração. A técnica é a mesma do TCCC: alça o torniquete na extremidade afetada o mais proximalmente possível (mais para cima, próximo da virilha ou axila), aciona o mecanismo até a hemorragia cessar (ou até o grau de dor indicar oclusão arterial), trava e registra horário. Na Hot Zone, o registro do horário é feito no torniquete ou na testa da vítima com marcador — nunca apenas mental. Tempo máximo: 60 segundos para aplicação e registro. Se você exceder 60 segundos, algo está errado — você está exposto em zona de risco por tempo excessivo. Praticou torniquete até que sua média seja 30 segundos. Na Hot Zone, seu tempo se tornará 45-60 segundos sob estresse — que ainda é aceitável. Se você praticou até 60 segundos em treino, na Hot Zone real levará 90+ segundos. Atenção especial: hemorragias em pescoço, axila, virilha e abdome NÃO são tratadas na Hot Zone — torniquete não é aplicável nessas regiões e o wound packing leva mais de 60 segundos. Essas hemorragias são priorizadas na Warm Zone.",
+        "dica_instrutor": "Teste cronometrado: cada aluno aplica 10 torniquetes consecutivos. O objetivo é média abaixo de 40 segundos e nenhum acima de 60 segundos. Repita até que todos atinjam o critério.",
+        "erros_comuns": [
+          "Aplicar torniquete muito distalmente (muito baixo na extremidade) — perde eficácia",
+          "Não travar o mecanismo após aplicação — torniquete que solta é inútil",
+          "Esquecer de registrar o horário por considerá-lo detalhe menor",
+          "Tentar realizar wound packing em extremidade quando torniquete seria mais rápido e eficaz"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Extração Imediata — Técnicas e Prioridades",
+        "descricao": "Com o torniquete aplicado (ou na ausência de hemorragia de extremidade imediata), a prioridade absoluta é extrair a vítima da Hot Zone. Extração não precisa ser médica — precisa ser rápida. As técnicas principais em ordem de preferência: Drag pelo colete/farda (mais rápido, um operador): segurar o colete ou a farda na região dorsal e arrastar a vítima na direção oposta à ameaça. Mantém o operador em baixo perfil e libera uma mão para arma. Drag pelos braços (dois operadores): cada operador segura um braço e arrasta — mais rápido para distâncias maiores. Fireman's carry (um operador, vítima consciente cooperando): para distâncias longas quando não há cobertura para o drag. Leva mais tempo para começar mas é mais rápido para distâncias de 20m+. Drag com colete/tarp/capote: coloca a vítima sobre o material e arrasta — reduz atrito, bom para vítimas pesadas. Duas pessoas nos pés/axilas: para terreno aberto sem cobertura, a técnica mais rápida em velocidade absoluta. Após iniciar a extração: não pare a menos que seja absolutamente necessário. Vítima que para na metade da extração está no pior lugar possível — ainda em zona de risco, agora mais visível. Distância mínima para parar e avaliar: 5 metros ou até primeira cobertura sólida disponível, o que vier primeiro.",
+        "dica_instrutor": "Exercício obrigatório: extrair manequim de 70kg por 20 metros em cada técnica, cronometrado. Depois repetir com aluno vestindo EPC e usando apenas uma mão (simulando segurar arma). Isso revela quão diferente é a extração real.",
+        "erros_comuns": [
+          "Parar no meio da extração para realizar avaliação médica — continuar movendo e avaliar ao chegar na cobertura",
+          "Tentar carregar a vítima em posição ortopédica durante extração de Hot Zone",
+          "Extrair pela direção mais curta em vez da mais segura",
+          "Abandonar a vítima para buscar ajuda sem primeiro movê-la para cobertura"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Mover para Warm Zone e Comunicar Status",
+        "descricao": "Uma vez fora da Hot Zone imediata, o operador deve: 1) confirmar que alcançou cobertura ou transicionou para Warm Zone; 2) fazer avaliação rápida (5-10 segundos) — vítima viva? torniquete eficaz (sangramento cessou)? via aérea patente?; 3) comunicar via rádio ao ICS e EMS: localização da vítima, status tático (quente ou morna), número de vítimas e condições gerais; 4) se em Warm Zone, iniciar protocolo MARCH completo. A comunicação é crítica: EMS precisa saber que há vítimas na Warm Zone para iniciar deslocamento para staging adequado. O comandante tático precisa saber onde estão as vítimas para coordenar cobertura e extração de outros operadores. O relatório mínimo de comunicação é: 'Vítima [descrição breve] na [localização], torniquete aplicado às [horário], consciente/inconsciente, hemorragia controlada/não controlada, em Warm Zone ponto [referência]. Preciso de EMS na Warm Zone.'",
+        "dica_instrutor": "Pratique comunicação de rádio sob estresse físico (após corrida de 30 metros). A turma frequentemente percebe que fala de forma truncada e ininteligível quando está cansada — isso é exatamente o que acontece em campo.",
+        "erros_comuns": [
+          "Omitir a comunicação por estar focado no cuidado da vítima",
+          "Dar informação excessiva e confusa no rádio em vez de relatório estruturado e breve",
+          "Não informar o horário do torniquete na comunicação inicial"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Self-Aid — Autoaplicação em Hot Zone",
+        "descricao": "O operador pode ser a vítima. Self-aid em Hot Zone segue os mesmos princípios: somente torniquete em extremidade e mover para cobertura/Warm Zone. Autoaplicação de torniquete em braço: usar a mão não dominante para posicionar o torniquete na extremidade dominante, tracionar com os dentes se necessário para fixar, acionar com a mão dominante. Requer prática intensiva — a maioria das pessoas nunca aplicou torniquete em si mesma antes de treinar. Autoaplicação em perna: mais fácil mecanicamente, mais urgente clinicamente (femoral sangra mais rápido). Apoiar a coxa, posicionar torniquete no mais alto possível, acionar até dor intensa (sinal de oclusão arterial). Após autoaplicação: comunicar imediatamente sua posição e condição via rádio. Tentar se mover para cobertura — não ficar parado em campo aberto aguardando resgate. Limites do self-aid: hemorragia em axila, virilha ou pescoço não pode ser autotratada com torniquete. Nesses casos: pressão manual máxima no local, comunicar posição, aguardar resgate.",
+        "dica_instrutor": "TODOS os alunos devem praticar autoaplicação de torniquete em ambas as extremidades, em ambos os braços. Incluir aplicação com luvas de combate e em posição de baixo perfil (deitado).",
+        "erros_comuns": [
+          "Nunca ter praticado self-aid — a primeira vez em campo real é muito tarde para aprender",
+          "Aplicar torniquete muito frouxo por relutância à dor da autoaplicação",
+          "Não comunicar posição após self-aid por considerar que alguém 'já viu'"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Três e APENAS três intervenções em Hot Zone: torniquete em extremidade, extração, self-aid",
+      "Torniquete deve ser aplicado em no máximo 60 segundos — treine até atingir média de 30-40 segundos",
+      "Extração não precisa ser médica — precisa ser rápida. Mova a vítima e depois trate",
+      "Comunicação imediata após extração é obrigatória — EMS e ICS precisam saber",
+      "Self-aid é uma competência obrigatória — pratique autoaplicação de torniquete regularmente",
+      "Hemorragias em pescoço, axila, virilha e abdome são tratadas na Warm Zone, não na Hot Zone"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA tente realizar wound packing, avaliação de via aérea ou qualquer outro procedimento em Hot Zone. O tempo necessário para esses procedimentos o mantém exposto à ameaça por tempo excessivo."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA atravesse linha de fogo sem cobertura para alcançar uma vítima. Um operador ferido cria duas vítimas e reduz a capacidade de resposta total."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O registro do horário do torniquete é fundamental mesmo em Hot Zone. Use marcador na testa da vítima se necessário — torniquetes aplicados por mais de 2 horas têm risco elevado de lesão isquêmica."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aplicar torniquete CAT em membro inferior em menos de 60 segundos com registro de horário",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Executar extração por arraste de manequim de 65kg+ por 10 metros em menos de 30 segundos",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Realizar autoaplicação de torniquete em membro inferior com eficácia (oclusão confirmada por ausência de pulso distal)",
+        "peso": "30%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você está em Hot Zone e encontra uma vítima com ferimento por arma de fogo no abdome com sangramento abdominal ativo. Qual é a intervenção correta?",
+        "alternativas": [
+          "Realizar wound packing no abdome imediatamente com gaze hemostática disponível",
+          "Aplicar pressão direta com a mão enquanto realiza extração para Warm Zone",
+          "Extrair a vítima para Warm Zone sem tentar controlar a hemorragia abdominal em Hot Zone",
+          "Aplicar curativo compressivo abdominal e aguardar EMS na Hot Zone"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Hemorragia abdominal não pode ser controlada com torniquete e wound packing adequado leva mais de 60 segundos — ambas as intervenções estão além do escopo da Hot Zone. A ação correta é extração imediata para Warm Zone, onde o wound packing abdominal pode ser realizado com segurança. Pressão manual durante a extração pode ser aplicada se não comprometer o movimento, mas não é o foco principal."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é o tempo máximo aceitável para aplicação de torniquete em Hot Zone, e por quê?",
+        "alternativas": [
+          "30 segundos, porque acima disso o torniquete perde eficácia",
+          "60 segundos, porque acima disso o operador fica exposto à ameaça por tempo excessivo sem justificativa tática",
+          "2 minutos, que é o tempo padrão para aplicação de torniquete em qualquer contexto",
+          "Não há limite de tempo — o importante é que seja aplicado corretamente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O limite de 60 segundos para torniquete em Hot Zone não é fisiológico — é tático. Acima desse tempo, o operador permanece estacionário em zona de ameaça ativa sem justificativa que compense o risco. O torniquete não perde eficácia com o tempo de aplicação, mas o operador aumenta exponencialmente seu risco a cada segundo na Hot Zone."
+      },
+      {
+        "id": 3,
+        "pergunta": "Após extrair uma vítima da Hot Zone para a Warm Zone e verificar que o torniquete está eficaz, qual é a próxima ação prioritária?",
+        "alternativas": [
+          "Iniciar acesso venoso para reposição volêmica imediata",
+          "Comunicar ao ICS e EMS a localização da vítima, status e horário do torniquete, e iniciar protocolo MARCH",
+          "Transportar a vítima diretamente para o hospital sem aguardar EMS",
+          "Remover o torniquete e aplicar wound packing para evitar lesão isquêmica"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Após a extração bem-sucedida para Warm Zone, a prioridade é comunicar ao ICS e EMS a situação (localização, condição da vítima, horário do torniquete) para coordenar o cuidado continuado, e então iniciar protocolo MARCH completo. Nunca remover torniquete sem substituição adequada — o risco de hemorragia fatal supera o risco de lesão isquêmica no curto prazo."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus IV — Hemorrhage Control in the Hot Zone",
+      "ano": 2023
+    },
+    {
+      "org": "PHTLS",
+      "titulo": "Prehospital Trauma Life Support — Military 10th Edition, Tactical Medicine Chapter",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M02-A02",
+  "aula_anterior": "NT-TAT-002-M01-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

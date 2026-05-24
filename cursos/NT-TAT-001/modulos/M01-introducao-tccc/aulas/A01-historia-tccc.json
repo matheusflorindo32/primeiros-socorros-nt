@@ -1,0 +1,228 @@
+{
+  "id": "NT-TAT-001-M01-A01",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M01",
+  "sequencia": 1,
+  "titulo": "História do TCCC — Do Campo de Batalha ao Padrão Ouro",
+  "subtitulo": "Como conflitos armados revolucionaram o atendimento pré-hospitalar",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Historiar a evolução cronológica do TCCC desde o conflito do Vietnã até as guerras do Afeganistão e Iraque, identificando os marcos que motivaram cada mudança de protocolo",
+    "Identificar e descrever as três causas evitáveis de morte em combate (Preventable Causes of Death on the Battlefield) conforme definidas pelo CoTCCC",
+    "Descrever o impacto quantitativo do TCCC na sobrevivência de feridos em conflitos modernos, com dados epidemiológicos do Joint Trauma System",
+    "Reconhecer o papel do CoTCCC (Committee on Tactical Combat Casualty Care) na padronização e atualização contínua das diretrizes baseadas em evidências",
+    "Relacionar o TCCC aos seus derivados civis: C-TECC, Hartford Consensus e campanha Stop The Bleed"
+  ],
+  "materiais": [
+    "Apostila impressa: Linha do Tempo do TCCC 1987–2023",
+    "Infográfico: Trilogia Butler — 3 Causas Evitáveis de Morte",
+    "Gráfico de barras: Redução de mortalidade por hemorragia de extremidade (1997–2009)",
+    "Organograma: Estrutura do CoTCCC e processo de revisão de diretrizes",
+    "Quadro comparativo: TCCC vs C-TECC vs PHTLS"
+  ],
+  "conteudo": {
+    "introducao": "O Tactical Combat Casualty Care (TCCC) representa a maior revolução na medicina pré-hospitalar militar desde a Segunda Guerra Mundial. Antes de 1996, soldados morriam de ferimentos que hoje são considerados completamente tratáveis — não por falta de equipamento, mas por falta de protocolo adequado ao ambiente hostil do campo de batalha. Esta aula apresenta a jornada histórica que transformou a maneira como operadores, paramédicos e médicos entendem o trauma em ambientes táticos, estabelecendo as bases conceituais sobre as quais todo o programa NT-TAT-001 é construído. Entender de onde veio o TCCC é fundamental para internalizar o porquê de cada protocolo — pois cada diretriz foi escrita com o sangue de combatentes que morreram de causas que hoje sabemos evitar.",
+    "contexto_clinico": "O cenário que precipitou a criação do TCCC foi a Batalha de Mogadíscio, em outubro de 1993 — imortalizata pelo livro e filme 'Black Hawk Down'. Naquele conflito urbano na Somália, 18 soldados americanos morreram. Uma análise post-mortem conduzida pelo Dr. Frank Butler e pelo Dr. George Hagmann revelou que pelo menos 3 dessas mortes eram potencialmente preveníveis com técnicas de controle de hemorragia disponíveis à época, porém não padronizadas nem treinadas adequadamente. O dado mais chocante: soldados morreram de hemorragia em extremidades — braços e pernas — ferimentos que um torniquete simples teria controlado. A investigação desses óbitos revelou que a doutrina médica militar vigente, baseada no ATLS (Advanced Trauma Life Support) civil, era inadequada para o ambiente tático. O ATLS foi desenvolvido para salas de emergência equipadas e protegidas — não para becos de Mogadíscio sob fogo intenso.",
+    "mnemonica": {
+      "acronimo": "TCCC",
+      "descricao": "Tactical Combat Casualty Care — cada letra representa um princípio fundador: T=Tático (o ambiente define o protocolo), C=Combat (guerra é o contexto original), C=Casualty (a vítima é o foco), C=Care (cuidado baseado em evidências). A sequência também representa a evolução histórica: do ambiente tático hostil, passando pelo reconhecimento do combate como contexto único, chegando à vítima individual, e culminando no cuidado padronizado."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Evolução histórica pré-TCCC: As lições não aprendidas do Vietnã",
+        "descricao": "O conflito do Vietnã (1955–1975) gerou dados epidemiológicos pioneiros sobre mortalidade em combate. O estudo de Maughon (1970) analisou 2.600 mortes de combatentes americanos e identificou que aproximadamente 9% morreram de ferimentos potencialmente tratáveis no campo. O grande ensinamento do Vietnã foi a importância da evacuação rápida — o sistema de helicópteros reduziu drasticamente o tempo entre ferimento e cirurgia, estabelecendo o conceito de 'hora de ouro' em trauma. Entretanto, o foco excessivo na evacuação rápida criou um problema paradoxal: a doutrina médica de campo ficou estagnada, pois se assumia que bastava chegar rápido ao hospital. O treinamento de primeiros socorros para combatentes foi simplificado ao extremo, e os procedimentos médicos avançados foram reservados exclusivamente a profissionais de saúde. Isso criou um vácuo de competências: soldados não tinham habilidades para tratar ferimentos graves nos primeiros minutos críticos, e os profissionais de saúde frequentemente não chegavam ao ferido a tempo. A lição do Vietnã, portanto, foi parcialmente aplicada — melhorou-se a logística de evacuação, mas negligenciou-se o cuidado no local do ferimento.",
+        "dica_instrutor": "Use o gráfico de mortalidade do Vietnã para mostrar visualmente a distribuição das causas de morte. Pergunte aos alunos: 'Se 9% das mortes eram preveníveis em 1970, o que impediu que esse número chegasse a zero?' A discussão deve levar naturalmente à ausência de protocolo padronizado.",
+        "erros_comuns": [
+          "Confundir 'hora de ouro' com o conceito TCCC — são filosofias diferentes e em alguns aspectos opostas",
+          "Acreditar que o Vietnã não contribuiu para o desenvolvimento do TCCC — na verdade foi o ponto de partida epidemiológico",
+          "Subestimar a importância do contexto histórico para compreender as prioridades táticas modernas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Mogadíscio 1993 — O catalisador do TCCC moderno",
+        "descricao": "A Batalha de Mogadíscio, em 3 e 4 de outubro de 1993, foi o evento singular que precipitou a criação formal do TCCC. Durante 18 horas de combate urbano intenso no coração da capital da Somália, forças especiais americanas (Rangers e Delta Force) sofreram 18 mortos e 73 feridos. A análise post-mortem conduzida pelos Drs. Frank Butler Jr. e George Hagmann, publicada em 1996 no Military Medicine, revelou dados alarmantes: dos 18 óbitos, pelo menos 3 (17%) eram potencialmente preveníveis. As causas dessas mortes preveníveis foram: hemorragia não controlada em extremidades (que responderia a torniquetes), pneumotórax hipertensivo não descomprimido (tratável com agulha 14G) e obstrução de via aérea (tratável com posicionamento ou NPA). O Dr. Butler identificou o problema fundamental: a doutrina ATLS era excelente para ambientes hospitalares controlados, mas era completamente inadequada para situações onde o socorrista está sob fogo, tem recursos limitados, e precisa tomar decisões táticas simultâneas às decisões médicas. A partir dessa análise, Butler e Hagmann propuseram uma nova abordagem trifásica: Care Under Fire, Tactical Field Care e CASEVAC Care — a semente do TCCC moderno. O artigo de 1996 é considerado o documento fundador do TCCC.",
+        "dica_instrutor": "Se disponível, exiba o mapa da rua principal de Mogadíscio onde ocorreu o conflito. Faça os alunos visualizarem o cenário: ruas estreitas, fogo cruzado, feridos dispersos, impossibilidade de evacuação imediata. Pergunte: 'Nessa situação, qual seria sua primeira prioridade como operador ferido?' Essa reflexão prepara mentalmente para os conceitos de CUF.",
+        "erros_comuns": [
+          "Citar Mogadíscio como 'a batalha onde o TCCC foi criado' — o TCCC foi criado APÓS a análise de Mogadíscio, não durante",
+          "Assumir que apenas militares contribuíram para o TCCC — os Drs. Butler e Hagmann tinham formação tanto militar quanto médica acadêmica",
+          "Ignorar que análises de mortalidade em combate são a principal ferramenta de desenvolvimento do TCCC até hoje"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "A Trilogia Butler — As três causas evitáveis de morte em combate",
+        "descricao": "O coração intelectual do TCCC é a identificação das três causas evitáveis de morte no campo de batalha, conhecidas como 'Trilogia Butler' ou 'Preventable Causes of Death on the Battlefield'. Esses dados foram consolidados pela análise de múltiplos conflitos e são a justificativa científica para toda a estrutura do protocolo MARCH. A PRIMEIRA causa, e a mais prevalente, é a hemorragia de extremidades controlável por torniquete, responsável por aproximadamente 60% das mortes preveníveis. Braços e pernas amputados ou com lacerações vasculares maiores podem matar em 3–5 minutos por choque hipovolêmico. A solução é simples e eficaz: torniquete aplicado corretamente. A SEGUNDA causa é o pneumotórax hipertensivo, responsável por aproximadamente 33% das mortes preveníveis. O ar acumulado na cavidade pleural comprime o mediastino, compromete o retorno venoso e causa colapso cardiovascular progressivo. Mata em 5–15 minutos se não tratado. A solução: descompressão com agulha 14G. A TERCEIRA causa, responsável por aproximadamente 7% das mortes preveníveis, é a obstrução de via aérea por relaxamento muscular em vítimas inconscientes. A língua cai para trás e obstrui a faringe. Solução: posicionamento (PLS de combate) ou NPA. A elegância da Trilogia Butler está em sua actionability: cada causa tem uma solução relativamente simples, treinável, e executável por combatentes com treinamento adequado — não apenas médicos. Isso fundamenta a filosofia central do TCCC: treinar o 'soldado-médico' para os primeiros minutos críticos.",
+        "dica_instrutor": "Use o infográfico circular mostrando os percentuais: 60%-33%-7%. Peça aos alunos para memorizarem as três causas e depois pergunte: 'O que essas três causas têm em comum?' A resposta esperada é: todas são tratáveis sem equipamento hospitalar, todas matam em minutos, e todas podem ser tratadas por combatentes treinados. Reforce que o MARCH foi construído exatamente para endereçar essas três causas em ordem de prioridade.",
+        "erros_comuns": [
+          "Inverter as porcentagens — hemorragia é 60%, não pneumotórax",
+          "Citar obstrução de via aérea como a causa principal — é a menos prevalente das três",
+          "Assumir que essas causas são fixas e imutáveis — o CoTCCC revisa periodicamente com novos dados de conflitos",
+          "Esquecer que essas são causas PREVENÍVEIS — há outras causas de morte em combate que não são evitáveis com tratamento pré-hospitalar"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Impacto em números — A revolução epidemiológica do TCCC no Iraque e Afeganistão",
+        "descricao": "A implementação massiva do TCCC nas guerras do Iraque (OIF — Operation Iraqi Freedom, 2003) e Afeganistão (OEF — Operation Enduring Freedom, 2001) gerou os dados mais robustos disponíveis sobre eficácia do protocolo. O Joint Trauma System (JTS), criado em 2004, passou a coletar dados sistemáticos sobre todos os feridos tratados nas zonas de conflito, permitindo análises longitudinais sem precedente. O dado mais citado e impactante é a redução de mortalidade por hemorragia de extremidade: antes da implementação massiva do TCCC e dos torniquetes, aproximadamente 7,8% das mortes em combate eram atribuíveis a hemorragia de extremidade controlável. Após a implementação do programa, esse número caiu para 2,6% — uma redução de 67% nessa causa específica (dados do JTTS, 2009, Kragh et al.). O estudo de Kotwal et al. (2011), analisando o 75th Ranger Regiment (que implementou TCCC de forma mais rigorosa que qualquer outra unidade), demonstrou uma taxa de sobrevivência de feridos de 98,5% — comparada a uma média histórica de 90-92% — com análise de 419 feridos em combate. Outros dados do JTS demonstram que: a taxa de mortalidade de feridos que chegam vivos ao Role 2/3 é de apenas 8,6%, comparada a 24% na Guerra do Vietnã; o tempo médio de evacuação foi reduzido para menos de 60 minutos em 90% dos casos; e a sobrevivência geral de feridos em combate nas guerras do Iraque e Afeganistão (cerca de 91-92%) é a maior registrada em qualquer conflito armado da história. Esses números validam o TCCC como intervenção baseada em evidências de alta qualidade.",
+        "dica_instrutor": "Apresente o gráfico de barras comparando mortalidade por hemorragia de extremidade antes e depois do TCCC. Conecte esses números a um cenário concreto: 'Em um batalhão de 800 soldados, essa diferença representa X vidas salvas por ano.' Torne os números pessoais e tangíveis. Se possível, mencione estudos brasileiros ou de países parceiros que replicaram resultados similares após adoção de protocolos baseados em TCCC.",
+        "erros_comuns": [
+          "Citar dados sem a fonte correspondente — no contexto de saúde tática, credibilidade epidemiológica é fundamental",
+          "Assumir que o TCCC é eficaz apenas em conflitos de alta intensidade — dados de conflitos de baixa intensidade e ambientes SWAT também validam o protocolo",
+          "Confundir taxa de sobrevivência com taxa de feridos — são métricas diferentes com denominadores diferentes",
+          "Ignorar o papel do sistema de evacuação na melhora dos desfechos — TCCC não funciona de forma isolada"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Estrutura atual do CoTCCC e derivados civis do TCCC",
+        "descricao": "O Committee on Tactical Combat Casualty Care (CoTCCC) foi fundado em 2001 como um comitê permanente vinculado ao Defense Health Agency dos Estados Unidos, com a missão explícita de revisar e atualizar as diretrizes TCCC com base em novas evidências de combate. O CoTCCC é composto por médicos militares, paramédicos táticos, cirurgiões de trauma, e representantes de forças especiais — uma abordagem multidisciplinar que garante que as diretrizes sejam simultaneamente baseadas em evidências e executáveis no campo. As diretrizes são revisadas formalmente duas vezes ao ano, com atualizações publicadas no Journal of Special Operations Medicine. A versão mais recente, denominada 'TCCC Guidelines 2023', introduziu ou consolidou mudanças significativas como: a adição do sítio axilar anterior (LAA) como ponto preferencial para descompressão torácica em pacientes com tórax espesso, a expansão do protocolo de TXA com segunda dose em infusão, e refinamentos no manejo de hemorragia juncional. Os DERIVADOS CIVIS do TCCC representam a transferência do conhecimento militar para ambientes policiais e civis. O C-TECC (Committee for Tactical Emergency Casualty Care) adapta as diretrizes TCCC para ambientes de aplicação da lei, mantendo os princípios mas ajustando para ameaças e recursos civis. O Hartford Consensus (2013), gerado após o massacre de Sandy Hook, estabeleceu o protocolo THREAT para resposta civil a eventos de atirador ativo. A campanha Stop The Bleed (2015) levou controle de hemorragia básico ao público geral. Esses derivados demonstram que os princípios desenvolvidos para guerra têm aplicabilidade universal em qualquer situação de trauma com restrição de recursos e tempo.",
+        "dica_instrutor": "Distribua o organograma do CoTCCC mostrando sua estrutura e processo de atualização. Enfatize que este não é um protocolo estático — é um sistema vivo de melhoria contínua. Pergunte: 'Por que é importante que operadores e socorristas táticos acompanhem as atualizações do CoTCCC?' A resposta esperada inclui: protocolos mudam com novas evidências, equipamentos evoluem, e o que era padrão há 5 anos pode ser obsoleto hoje. Conecte isso ao dever profissional de atualização contínua.",
+        "erros_comuns": [
+          "Acreditar que o TCCC é um protocolo fixo desde 1996 — ele é atualizado continuamente",
+          "Confundir CoTCCC (committee) com TCCC (protocol) — são entidades distintas",
+          "Assumir que C-TECC é idêntico ao TCCC — há diferenças importantes adaptadas ao contexto civil",
+          "Subestimar a relevância do Hartford Consensus para profissionais táticos que atuam em suporte a operações policiais"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "O TCCC nasceu da análise rigorosa de mortes preveníveis em Mogadíscio (1993), publicada por Butler e Hagmann em 1996",
+      "As três causas evitáveis de morte em combate são: hemorragia de extremidade (60%), pneumotórax hipertensivo (33%) e obstrução de via aérea (7%)",
+      "O TCCC reduziu mortalidade por hemorragia de extremidade em 67% nas guerras do Iraque e Afeganistão (7,8% para 2,6%)",
+      "O CoTCCC (fundado em 2001) revisa as diretrizes TCCC duas vezes ao ano com base em evidências de combate real",
+      "Derivados civis como C-TECC, Hartford Consensus e Stop The Bleed aplicam os princípios TCCC em contextos não militares",
+      "A filosofia central do TCCC é capacitar o combatente/operador a tratar causas evitáveis de morte durante os primeiros minutos críticos, sem aguardar profissional de saúde"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Aplicar protocolos de ATLS civil em ambientes táticos sem adaptação pode custar vidas. O ATLS foi desenvolvido para salas de emergência equipadas — o TCCC é obrigatório em ambiente hostil."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "As diretrizes do CoTCCC são atualizadas continuamente. Sempre verifique se está utilizando a versão mais recente (TCCC Guidelines 2023) e fique atento a atualizações semestrais publicadas no Journal of Special Operations Medicine."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O TCCC foi desenvolvido no contexto militar americano, mas seus princípios são aplicáveis a qualquer ambiente tático ou de recursos limitados, incluindo operações policiais, desastres em massa e eventos de atirador ativo."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Os dados epidemiológicos do TCCC provêm majoritariamente de conflitos americanos. Operadores brasileiros devem considerar as especificidades do contexto nacional (tipo de armamento, ferimentos comuns, recursos disponíveis) ao adaptar protocolos."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "O aluno consegue citar, sem consulta, as três causas evitáveis de morte em combate com seus respectivos percentuais aproximados",
+        "peso": "30%"
+      },
+      {
+        "criterio": "O aluno descreve corretamente a sequência histórica: Vietnã → Mogadíscio → criação do TCCC (1996) → CoTCCC (2001) → implementação OIF/OEF → dados do JTS",
+        "peso": "35%"
+      },
+      {
+        "criterio": "O aluno diferencia TCCC, C-TECC e Hartford Consensus, identificando o contexto de aplicação de cada um",
+        "peso": "20%"
+      },
+      {
+        "criterio": "O aluno justifica por que o ATLS civil é inadequado para ambientes táticos, usando argumentos históricos e conceituais corretos",
+        "peso": "15%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual foi o evento histórico que diretamente motivou a criação formal do TCCC em 1996, após análise de mortes potencialmente preveníveis?",
+        "alternativas": [
+          "A Guerra do Golfo (1991), após análise de mortalidade por armas químicas",
+          "A Batalha de Mogadíscio (1993), após análise de 18 mortes com pelo menos 3 potencialmente preveníveis",
+          "O atentado ao World Trade Center (2001), que levou à criação do CoTCCC",
+          "A Guerra do Vietnã (1975), com base no estudo de Maughon sobre mortes preveníveis"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A análise post-mortem das mortes na Batalha de Mogadíscio (1993), conduzida pelos Drs. Frank Butler Jr. e George Hagmann, revelou que pelo menos 3 das 18 mortes eram potencialmente preveníveis. Esse estudo, publicado em 1996, é o documento fundador do TCCC. O Vietnã forneceu dados epidemiológicos precoces, mas não gerou o protocolo formal. O CoTCCC foi criado em 2001, 5 anos após a publicação do TCCC."
+      },
+      {
+        "id": 2,
+        "pergunta": "Segundo a Trilogia Butler (Preventable Causes of Death on the Battlefield), qual é a causa mais prevalente de morte prevenível em combate e seu percentual aproximado?",
+        "alternativas": [
+          "Pneumotórax hipertensivo — aproximadamente 60% das mortes preveníveis",
+          "Obstrução de via aérea — aproximadamente 50% das mortes preveníveis",
+          "Hemorragia de extremidades controlável por torniquete — aproximadamente 60% das mortes preveníveis",
+          "Choque séptico por ferida infectada — aproximadamente 40% das mortes preveníveis"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A hemorragia de extremidades controlável por torniquete é a causa mais prevalente, responsável por aproximadamente 60% das mortes preveníveis. O pneumotórax hipertensivo corresponde a cerca de 33% e a obstrução de via aérea a cerca de 7%. O choque séptico não integra a Trilogia Butler, que foca em causas agudas tratáveis no local do incidente."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual dado epidemiológico melhor demonstra o impacto do TCCC na redução de mortalidade nas guerras do Iraque e Afeganistão, conforme dados do Joint Trauma System (2009)?",
+        "alternativas": [
+          "A taxa de sobrevivência geral passou de 70% para 98%, uma melhora de 28 pontos percentuais",
+          "A mortalidade por hemorragia de extremidade caiu de 7,8% para 2,6% — redução de 67% nessa causa específica",
+          "O número absoluto de mortos em combate caiu 90% após implementação do TCCC",
+          "O tempo de evacuação foi reduzido de 6 horas para 60 minutos, reduzindo mortalidade em 50%"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O dado mais citado e metodologicamente robusto é o de Kragh et al. (JTTS, 2009): a mortalidade por hemorragia de extremidade caiu de 7,8% para 2,6% após implementação massiva de torniquetes e TCCC — uma redução de 67% nessa causa específica. Os outros dados, embora verdadeiros em alguns aspectos, não correspondem com precisão aos estudos de referência citados. A taxa geral de sobrevivência de feridos nas guerras do Iraque/Afeganistão foi de ~91-92%, não 98%."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "Butler FK Jr, Hagmann J, Butler EG",
+      "titulo": "Tactical Combat Casualty Care in Special Operations — Military Medicine 161 (Suppl 1)",
+      "ano": 1996
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines 2023 — Prehospital Trauma Life Support Military, 9th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Kragh JF Jr et al.",
+      "titulo": "Practical Use of Emergency Tourniquets to Stop Bleeding in Major Limb Trauma — Journal of Trauma, 64(2 Suppl)",
+      "ano": 2008
+    },
+    {
+      "org": "Kotwal RS et al.",
+      "titulo": "Eliminating Preventable Death on the Battlefield — Archives of Surgery, 146(12)",
+      "ano": 2011
+    },
+    {
+      "org": "Maughon JS",
+      "titulo": "An inquiry into the nature of wounds resulting in killed in action in Vietnam — Military Medicine 135(1)",
+      "ano": 1970
+    },
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Guidelines for Tactical Emergency Casualty Care (TECC) — Version 3.0",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMSP — National Association of EMS Physicians",
+      "titulo": "Hartford Consensus: THREAT Protocol for Civilian Response to Active Shooter Events",
+      "ano": 2013
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, Military Edition — 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M01-A02",
+  "aula_anterior": null,
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

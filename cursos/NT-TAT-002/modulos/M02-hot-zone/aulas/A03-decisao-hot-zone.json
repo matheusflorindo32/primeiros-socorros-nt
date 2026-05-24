@@ -1,0 +1,185 @@
+{
+  "id": "NT-TAT-002-M02-A03",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M02",
+  "sequencia": 6,
+  "titulo": "Tomada de Decisão sob Estresse em Hot Zone",
+  "subtitulo": "Por que treinamos até o ponto de automatismo",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Descrever os efeitos fisiológicos e cognitivos do estresse agudo extremo sobre a tomada de decisão e motricidade",
+    "Aplicar o modelo RPD (Recognition Primed Decision) de Gary Klein à tomada de decisão tática em emergências médicas",
+    "Utilizar técnicas de controle de ativação (respiração tática, verbalização, âncora cognitiva) para manter desempenho sob estresse",
+    "Reconhecer por que treinamento repetitivo até automatismo é o único método eficaz de preparação para Hot Zone"
+  ],
+  "materiais": [
+    "Slides com curva de desempenho vs FC (Lei de Yerkes-Dodson)",
+    "Vídeos de desempenho motor em alta FC (exemplos de atletas e operadores)",
+    "Exercício de estressor físico (30 burpees) + tarefa cognitiva (aplicação de torniquete)",
+    "Metrônomo ou app de respiração tática",
+    "Diário de prática (para alunos registrarem suas repetições fora do curso)"
+  ],
+  "conteudo": {
+    "introducao": "'Você não sobe ao nível das suas expectativas, você desce ao nível do seu treinamento.' Essa frase, atribuída a diferentes fontes militares e de combate, resume a neurociência do desempenho sob estresse extremo de forma mais precisa do que qualquer livro texto. Quando a adrenalina dispara, a FC sobe e o sistema nervoso simpático assume o controle, o cérebro humano não toma decisões racionais — ele executa padrões gravados. Isso pode ser salvação ou condenação, dependendo de quais padrões foram gravados.",
+    "contexto_clinico": "Estudos de medicina de emergência e psicologia do desempenho em combate documentam consistentemente que operadores sob estresse agudo extremo cometem erros previsíveis e reproduzíveis. Esses erros não são sinais de fraqueza ou incompetência — são respostas neurológicas normais a situações anormais. O TECC não tenta eliminar o estresse — torna os procedimentos tão automatizados que executam corretamente mesmo sob estresse máximo.",
+    "mnemonica": {
+      "acronimo": "RPD",
+      "descricao": "Recognition Primed Decision — Especialistas reconhecem padrões e agem; não analisam opções sequencialmente"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Fisiologia do Estresse Agudo — O que Acontece com o Seu Cérebro e Corpo",
+        "descricao": "Quando o sistema nervoso simpático é ativado por uma ameaça percebida — tiros, explosão, grito de socorro —, a resposta fisiológica começa em milissegundos. Adrenalina e noradrenalina são liberadas nas glândulas suprarrenais e terminações nervosas simpáticas. Frequência cardíaca (FC) aumenta rapidamente — pode ir de 60 para 160-180 bpm em segundos. Pressão arterial sobe. Musculatura grande recebe mais perfusão. A zona pré-frontal do cérebro — responsável por raciocínio complexo, planejamento e tomada de decisão analítica — recebe MENOS perfusão e fica menos ativa. O sistema límbico — emoções, memória implícita, respostas automáticas — domina. O que isso significa na prática: FC 115-145 bpm = desempenho motor grosso OTIMIZADO, habilidades complexas prejudicadas. FC 145-175 bpm = motricidade fina (IO, CRIC, acesso venoso fino) PREJUDICADA. Perda de periférica visual ('visão em túnel'). Audição seletiva (pode não ouvir ordens de rádio). FC >175 bpm = colapso cognitivo. Ações instintivas e memória motora dominam completamente. Inacessibilidade de memórias recentes e procedimentos aprendidos recentemente mas não automatizados. Tremores nas mãos. Dificuldade de manipular equipamentos pequenos. Implicação direta para o TECC: procedimentos de motor fino (inserção de IO, cricotirotomia, acesso venoso periférico em veia difícil) não devem ser o plano A em situações de estresse extremo. O torniquete e o packing são de motor grosso — funcionam. O acesso IO funciona porque o procedimento é simples e direto. O CRIC funciona quando automatizado.",
+        "dica_instrutor": "Antes de explicar a teoria, faça o exercício: 30 burpees + aplicação de torniquete imediata. Meça o tempo e a qualidade. Discuta o que os alunos sentiram. Isso ancora a teoria em experiência visceral.",
+        "erros_comuns": [
+          "Acreditar que 'eu não vou entrar em pânico' — todos têm resposta simpática, a questão é o que você faz com ela",
+          "Planear procedimentos de motor fino como plano A para situações de alto estresse",
+          "Ignorar os efeitos do estresse no raciocínio porque 'nunca aconteceu em treinamento'"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Modelo RPD de Gary Klein — Como Especialistas Decidem",
+        "descricao": "Gary Klein, pesquisador de tomada de decisão em condições de alto estresse, estudou bombeiros, paramédicos e militares e descobriu algo contraintuitivo: especialistas em situações críticas NÃO analisam todas as opções e escolhem a melhor. Eles reconhecem padrões da situação e agem com a primeira opção plausível — e estão corretos na maioria das vezes. Esse é o modelo RPD (Recognition Primed Decision). O funcionamento do RPD: situação é percebida → padrão é reconhecido (baseado em experiência prévia) → ação associada ao padrão é iniciada → simulação mental rápida verifica se vai funcionar → se sim, executa; se não, procura o próximo padrão. Para operadores novatos: sem padrões reconhecíveis, o cérebro tenta análise consciente — lenta e propensa a erros sob estresse. Para operadores experientes ou treinados até automatismo: o padrão é reconhecido em milissegundos e a ação começa antes da análise consciente completar. No TECC, o RPD significa: 'hemorragia de extremidade em Hot Zone' → padrão reconhecido → ação = torniquete. Não há análise de opções. Isso é criado pelo treinamento repetitivo que grava o padrão. O papel do treinamento: cada repetição fortalece conexões neurais do padrão. Após centenas de repetições, o padrão se torna uma resposta automática — não consciente. A âncora cognitiva MARCH funciona como um conjunto de padrões organizados hierarquicamente que orienta mesmo quando o raciocínio analítico está comprometido.",
+        "dica_instrutor": "Apresente casos de bombeiros que Klein estudou: eles 'sabiam' que o soalho ia ceder segundos antes — não sabiam como sabiam, apenas sabiam. Esse é o RPD em ação. Treinamento cria esse 'saber' para o TECC.",
+        "erros_comuns": [
+          "Tentar seguir lista de verificação consciente em Hot Zone de alto estresse — muito lento",
+          "Não valorizar treinamento repetitivo por considerar 'entediante' — é a construção dos padrões RPD",
+          "Confundir RPD com 'agir sem pensar' — RPD é reconhecimento de padrão sofisticado, não impulso"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Respiração Tática — Controle de Ativação Fisiológica",
+        "descricao": "A respiração tática (tactical breathing ou box breathing) é uma técnica comprovada para reduzir a FC e restaurar algum grau de controle pré-frontal em situações de estresse agudo. O mecanismo: respiração lenta e controlada ativa o nervo vago e o sistema parassimpático, contrabalançando parcialmente a resposta simpática. Não elimina o estresse — modula a resposta para uma janela de FC mais favorável ao desempenho. Técnica box breathing (4-4-4-4): inspirar contando 4 segundos → segurar 4 segundos → expirar contando 4 segundos → aguardar 4 segundos. Um ciclo completo dura 16 segundos. Quando usar: ANTES de entrar em situação de alto risco (se houver 30 segundos disponíveis), DURANTE uma pausa tática (recarregamento, reposicionamento), APÓS uma situação de estresse máximo para recuperação. Não tente respiração tática DURANTE extração ou torniquete — foco total na tarefa. A respiração tática funciona porque o aluno a praticou antes — como qualquer habilidade, a respiração controlada sob estresse requer prática. Se você apenas leu sobre ela, não funcionará quando precisar. Outras técnicas de controle de ativação: verbalização em voz alta dos passos ('abrir alça, posicionar, tencionar, girar, travar, horário') — ativa córtex motor e verbal, ajudando a manter a sequência mesmo com cognição comprometida. Âncora cognitiva: MARCH é uma âncora — quando o cérebro 'trava', dizer M-A-R-C-H ativa cada módulo de tratamento em sequência. Contato físico com equipamento: tocar o torniquete antes de precisar dele ativa memória motora do procedimento.",
+        "dica_instrutor": "Pratique respiração tática no início e fim de cada sessão de treinamento. Após 3 dias, os alunos relatam diferença mensurável na recuperação de FC após exercícios físicos intensos.",
+        "erros_comuns": [
+          "Tentar respiração tática pela primeira vez em situação real — requer prática prévia",
+          "Usar respiração tática DURANTE procedimento em vez de antes/depois",
+          "Ignorar verbalização por considerá-la 'estranha' — é tecnicamente fundamentada e eficaz"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Treinamento até Automatismo — O Único Método Eficaz",
+        "descricao": "A conclusão de tudo que foi visto nesta aula é simples e exigente: o único método comprovado de preparação para tomada de decisão em Hot Zone é o treinamento repetitivo até automatismo, com estressores progressivos. A neurociência explica o porquê: procedimentos realizados menos de 30-50 vezes são memória explícita (declarativa) — acessível com cognição plena, inacessível sob estresse extremo. Procedimentos realizados 50-200 vezes tornam-se parcialmente implícitos — mais resistentes ao estresse. Procedimentos realizados 200+ vezes com variação de contexto tornam-se memória procedimental automática — executados mesmo quando a cognição analítica colapsa. Aplicação prática no TECC: torniquete: 200+ aplicações. Wound packing: 100+ aplicações. Descompressão de pneumotórax: 50+ aplicações (incluindo simuladores). Cada um desses números parece excessivo? Compare com o número de repetições de um cirurgião antes de sua primeira cirurgia solo, ou de um piloto antes de seu primeiro voo solo. Vidas humanas exigem o mesmo padrão. Progressão de estressores: começar sem estressor (temperatura normal, boa iluminação, sem pressão de tempo). Adicionar tempo limitado. Adicionar estressor físico (após corrida intensa). Adicionar estressor cognitivo (resolver problema enquanto aplica). Adicionar estressor ambiental (escuro, chuva, frio). Adicionar estressor social (avaliação, observação). Apenas com treinamento em todos os estressores o automatismo é verdadeiramente robusto.",
+        "dica_instrutor": "Peça que cada aluno calcule quantas repetições de torniquete fez nos últimos 6 meses. A maioria fica abaixo de 30. O contraste com os 200+ necessários para automatismo é um motivador poderoso para prática autônoma.",
+        "erros_comuns": [
+          "Considerar treinamento 'suficiente' após 5-10 repetições corretas em ambiente favorável",
+          "Não praticar com estressores progressivos — só ensaia em condições ideais",
+          "Confundir conhecimento teórico com competência motora automatizada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "FC >145 bpm prejudica motricidade fina; FC >175 bpm compromete cognição analítica — planeje procedimentos para motor grosso em alto estresse",
+      "RPD (Recognition Primed Decision): especialistas reconhecem padrões e agem, não analisam opções — treinamento cria esses padrões",
+      "MARCH é âncora cognitiva: quando a cognição trava, percorrer M-A-R-C-H reativa o protocolo",
+      "Respiração tática (4-4-4-4) modula a resposta simpática — pratique antes, use antes ou depois, não durante o procedimento",
+      "Automatismo requer 200+ repetições com estressores progressivos — não há atalho",
+      "Verbalizar os passos em voz alta durante procedimentos ajuda a manter sequência sob cognição comprometida"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Procedimentos aprendidos apenas teoricamente ou com poucas repetições SÃO INACESSÍVEIS sob estresse extremo. 'Sei fazer' e 'faço automaticamente sob estresse' são competências completamente diferentes."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O primeiro incidente real de um operador não é o momento de testar habilidades recém-aprendidas. Treinamento com estressores progressivos é o único método de preparação válido."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Operadores que passaram por incidentes reais de alto estresse frequentemente descrevem 'memória fragmentada', 'tempo dilatado' e 'ações automáticas sem decisão consciente' — esses são sinais de memória procedimental dominando. Eles conseguiram porque estavam treinados."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aplicar torniquete em membro inferior imediatamente após 30 burpees, em menos de 60 segundos, com eficácia comprovada",
+        "peso": "40%"
+      },
+      {
+        "criterio": "Demonstrar respiração tática (4-4-4-4) e reduzir FC em 15+ bpm em 60 segundos (mensurado com oxímetro)",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Verbalizar a âncora MARCH corretamente sob estressor cognitivo (resolver problema de matemática simultaneamente)",
+        "peso": "30%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "De acordo com o modelo RPD (Recognition Primed Decision) de Gary Klein, como especialistas tomam decisões em situações de alto estresse?",
+        "alternativas": [
+          "Analisam sistematicamente todas as opções disponíveis e escolhem a mais lógica",
+          "Aguardam que o estresse diminua antes de tomar qualquer decisão",
+          "Reconhecem padrões da situação baseados em experiência prévia e agem com a primeira opção plausível",
+          "Seguem rigorosamente listas de verificação memorizadas"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O modelo RPD de Klein descreve que especialistas não analisam opções — eles reconhecem padrões baseados em experiência prévia e agem com a primeira opção plausível, realizando apenas uma simulação mental rápida para verificar se vai funcionar. Isso é mais rápido e mais preciso do que análise sequencial sob estresse, e é o que o treinamento repetitivo do TECC desenvolve."
+      },
+      {
+        "id": 2,
+        "pergunta": "A partir de qual frequência cardíaca a motricidade fina começa a ser prejudicada de forma significativa, comprometendo procedimentos como acesso venoso periférico em veia difícil?",
+        "alternativas": [
+          "Acima de 90 bpm — qualquer ativação simpática prejudica motor fino",
+          "Acima de 145 bpm — na janela entre 115-145 o desempenho motor grosso está otimizado",
+          "Acima de 175 bpm — abaixo disso o desempenho motor fino é mantido",
+          "A frequência cardíaca não afeta motricidade fina — apenas a cognição"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Estudos de desempenho motor sob estresse indicam que acima de 145 bpm a motricidade fina começa a ser prejudicada significativamente. Na faixa de 115-145 bpm, o desempenho de motor grosso está otimizado (ótimo para lutar, correr, extrair). Acima de 175 bpm ocorre colapso cognitivo mais amplo. Isso tem implicação direta no planejamento de procedimentos TECC para contextos de alto estresse."
+      },
+      {
+        "id": 3,
+        "pergunta": "Por que a verbalização em voz alta dos passos de um procedimento (ex: 'abrir alça, posicionar, tencionar, girar, travar, horário') é uma técnica recomendada em procedimentos TECC sob estresse?",
+        "alternativas": [
+          "Para comunicar ao restante da equipe o que está sendo feito",
+          "Porque a lei exige documentação verbal de procedimentos pré-hospitalares",
+          "Porque ativa córtex motor e verbal simultaneamente, ajudando a manter a sequência mesmo com cognição analítica comprometida",
+          "Para reduzir a frequência cardíaca através do controle respiratório"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A verbalização em voz alta ativa o córtex motor e o córtex verbal simultaneamente, criando uma 'dupla ancoragem' do procedimento. Quando a cognição analítica está comprometida pelo estresse extremo, a verbalização ajuda a manter a sequência correta do procedimento, pois o sistema verbal é mais resistente ao estresse do que o planejamento consciente puro."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Klein G",
+      "titulo": "Sources of Power — How People Make Decisions",
+      "ano": 1998
+    },
+    {
+      "org": "Grossman D, Christensen LW",
+      "titulo": "On Combat — The Psychology and Physiology of Deadly Conflict",
+      "ano": 2008
+    },
+    {
+      "org": "Military Medicine",
+      "titulo": "Stress Inoculation Training in Military Medical Personnel — A Systematic Review",
+      "ano": 2021
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M03-A01",
+  "aula_anterior": "NT-TAT-002-M02-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

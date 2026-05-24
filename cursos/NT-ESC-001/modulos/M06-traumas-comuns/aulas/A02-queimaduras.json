@@ -1,0 +1,252 @@
+{
+  "id": "NT-ESC-001-M06-A02",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M06",
+  "sequencia": 16,
+  "titulo": "Queimaduras — Classificação e Primeiros Cuidados",
+  "subtitulo": "Resfriar, cobrir, encaminhar — nada mais",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de classificar queimaduras por profundidade (1°, 2° superficial, 2° profundo, 3° e 4° graus) reconhecendo os sinais clínicos característicos de cada grau",
+    "Ao final desta aula o aluno será capaz de estimar a área corporal queimada em adulto utilizando a Regra dos 9, aplicando os percentuais corretos para cada segmento corporal",
+    "Ao final desta aula o aluno será capaz de executar os primeiros cuidados corretos: resfriamento com água corrente fria (10-25°C) por 10-20 minutos, iniciado o mais precocemente possível",
+    "Ao final desta aula o aluno será capaz de identificar e verbalizar os erros graves e comuns no cuidado de queimaduras: pasta de dente, gelo, manteiga, álcool e estourar bolhas",
+    "Ao final desta aula o aluno será capaz de reconhecer as indicações de encaminhamento urgente ao pronto-socorro e os critérios de gravidade que definem queimadura de grande porte",
+    "Ao final desta aula o aluno será capaz de identificar os sinais de inalação de fumaça como emergência de via aérea com risco de obstrução em 30-60 minutos"
+  ],
+  "materiais": [
+    "Imagens fotográficas de queimaduras de 1°, 2° e 3° graus (para identificação visual)",
+    "Figura do corpo humano em tamanho ampliado com a Regra dos 9 para preenchimento didático",
+    "Cuba ou bacia com água em temperatura ambiente para demonstração do resfriamento",
+    "Curativo não aderente (Adaptic ou equivalente) para demonstração de cobertura",
+    "Pano limpo e umedecido para demonstração de cobertura improvisada",
+    "Cartaz com erros comuns a NUNCA fazer em queimaduras"
+  ],
+  "conteudo": {
+    "introducao": "Queimaduras são lesões dos tecidos corporais causadas por calor (chama, líquido quente, superfície aquecida), substâncias químicas (ácidos, bases), eletricidade ou radiação. No Brasil, são responsáveis por cerca de 1 milhão de acidentes por ano, dos quais aproximadamente 100.000 requerem hospitalização. O erro mais crítico no atendimento de queimaduras não é a omissão — é a ação INCORRETA: aplicar pasta de dente, manteiga, óleo, gelo ou estourar bolhas são práticas populares que agravam significativamente a lesão, aumentam o risco de infecção e dificultam o tratamento hospitalar posterior. O princípio correto é simples e eficaz: resfriar, cobrir, encaminhar. O resfriamento com água corrente fria por 10-20 minutos é a única intervenção pré-hospitalar com evidência robusta de redução da profundidade da lesão e da necessidade de enxertia. Tudo o mais que não seja resfriamento com água é ou ineficaz ou prejudicial.",
+    "contexto_clinico": "Estudos clínicos e experimentais demonstram que o resfriamento com água corrente a 10-25°C por 20 minutos, se iniciado dentro de 3 horas da queimadura, reduz significativamente a profundidade da lesão térmica (efeito demonstrado em modelos animais e estudos clínicos retrospectivos). Isso ocorre porque após a queimadura inicial, há uma zona de estase — tecido que não foi destruído imediatamente mas está em isquemia relativa e pode ser salvo ou perdido dependendo do tratamento nas primeiras horas. O resfriamento reduz a temperatura tecidual, limita a progressão da zona de estase para necrose, diminui a resposta inflamatória local e tem efeito analgésico. A Associação Americana de Queimados (ABA) e a AHA/Cruz Vermelha Americana recomendam o resfriamento com água corrente como padrão de cuidado pré-hospitalar.",
+    "mnemonica": {
+      "acronimo": "RCE — Resfriar, Cobrir, Encaminhar",
+      "descricao": "R = RESFRIAR: água corrente fria (10-25°C) por 10-20 minutos — o quanto antes, melhor. NÃO usar gelo, pasta de dente, manteiga ou álcool. C = COBRIR: com pano limpo e úmido ou curativo não aderente. NÃO estourar bolhas. Remover joias e roupas não aderidas. E = ENCAMINHAR: para pronto-socorro se queimadura for de 2° grau em área maior que 10% (adulto) ou 5% (criança), qualquer 3° grau, queimadura em face/mãos/pés/genitais, ou sinais de inalação de fumaça."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificação por grau de profundidade",
+        "descricao": "A profundidade da queimadura determina a gravidade, o tratamento necessário e o prognóstico. 1° GRAU (superficial): afeta apenas a epiderme (camada mais superficial da pele). Aparência: vermelhidão (eritema) uniforme, sem bolhas. Sensação: dor e ardor intensos, hipersensibilidade ao toque. Exemplo clássico: queimadura solar leve. Evolução: cura espontânea em 3-5 dias sem cicatriz. Conduta pré-hospitalar: resfriar, hidratante após resfriar se disponível, não precisa de pronto-socorro se for pequena área. 2° GRAU SUPERFICIAL (derme superficial): afeta a epiderme e a parte superficial da derme. Aparência: bolhas INTACTAS de parede fina, preenchidas com líquido claro, pele ao redor avermelhada e úmida. Sensação: DOR INTENSA — as terminações nervosas estão íntegras e hipersensíveis. É o grau mais doloroso. Evolução: cicatriza em 14-21 dias se bem tratado, geralmente sem cicatriz permanente. 2° GRAU PROFUNDO (derme profunda): afeta a epiderme e profundidade significativa da derme. Aparência: bolhas podem estar rompidas, base úmida e esbranquiçada ou rósea-pálida. Sensação: dor reduzida em comparação ao 2° superficial — algumas terminações nervosas foram destruídas. Evolução: cicatrização em 21-35 dias, frequentemente com cicatriz hipertrófica. Pode necessitar de enxertia. 3° GRAU (espessura total): destrói completamente a epiderme, a derme e seus apêndices (pelos, glândulas). Aparência: cor esbranquiçada, parda, marrom ou preta (escara). Textura coriácea, rígida, seca. SEM BOLHAS. Sensação: SEM DOR — os neurônios sensoriais foram destruídos. A ausência de dor em queimadura extensa é sinal de gravidade extrema. Evolução: não cicatriza espontaneamente — requer enxerto de pele. 4° GRAU: carbonização, atingindo músculo, tendão e osso. Emergência cirúrgica.",
+        "dica_instrutor": "Use um mapa de cores no quadro: vermelho (1°), rosa com bolha (2° superficial), branco com bolha rompida (2° profundo), branco/preto seco sem bolha (3°). Reforce o paradoxo clínico que confunde leigos: queimadura sem dor pode ser mais grave — não porque está melhorando, mas porque os nervos foram destruídos.",
+        "erros_comuns": [
+          "Confundir ausência de dor em 3° grau com evolução favorável — é sinal de destruição nervosa e maior gravidade",
+          "Classificar queimadura por cor sem considerar textura e presença/ausência de bolhas — a combinação de sinais é mais precisa",
+          "Tratar queimadura solar (1° grau) com água quente para 'aliviar a dor' — agrava a lesão",
+          "Ignorar a necessidade de avaliação médica em 2° grau profundo por confundi-lo com 2° superficial"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Estimativa da área queimada — Regra dos 9",
+        "descricao": "A extensão da área corporal queimada é um dos principais determinantes da gravidade e da necessidade de internação. A Regra dos 9 de Wallace é o método mais utilizado mundialmente para estimativa rápida da superfície corporal queimada (SCQ) em adultos. O corpo adulto é dividido em segmentos que correspondem a múltiplos de 9% da superfície corporal total. Cabeça e pescoço (unidos): 9%. Cada membro superior (ombro ao punho, incluindo mão): 9% (total dos dois braços: 18%). Face anterior do tronco: tórax anterior 9% + abdome anterior 9% = 18% total. Face posterior do tronco: dorso superior 9% + dorso inferior 9% = 18% total. Cada membro inferior: face anterior da coxa + perna = 9%, face posterior da coxa + perna = 9% = 18% por membro (total das duas pernas: 36%). Genitália e períneo: 1%. TOTAL: 9+18+18+18+36+1 = 100%. REGRA DA PALMA (para queimaduras irregulares ou pequenas): a palma da mão da própria vítima (incluindo os dedos fechados) corresponde a aproximadamente 1% da superfície corporal. Útil para estimar áreas irregulares. IMPORTANTE: Queimaduras de 1° grau NÃO são contadas no cálculo da SCQ — apenas 2° e 3° graus. Em crianças, a regra dos 9 não se aplica diretamente (a cabeça é proporcionalmente maior) — usa-se o diagrama de Lund e Browder específico para pediatria.",
+        "dica_instrutor": "Imprima ou desenhe no quadro um corpo humano em vista anterior e posterior. Dê caneta colorida para os alunos marcarem segmentos e calcularem a SCQ em casos simulados. Ex: 'Braço direito inteiro + tórax anterior + face = 9+9+4,5 = 22,5%'. Faça pelo menos 3 casos diferentes.",
+        "erros_comuns": [
+          "Incluir queimaduras de 1° grau no cálculo da SCQ, superestimando a gravidade",
+          "Aplicar a Regra dos 9 em crianças pequenas sem ajuste — a cabeça infantil representa até 18% do corpo e cada perna apenas 13%",
+          "Estimar superfície olhando apenas a face anterior — sempre avaliar frente e costas",
+          "Subestimar queimaduras circulares em membros (ao redor de todo o membro) — use 9% para braço completo, 18% para perna completa"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Primeiros cuidados corretos — resfriamento imediato com água corrente",
+        "descricao": "O resfriamento é a intervenção pré-hospitalar mais importante e a única com evidência robusta de benefício clínico em queimaduras. TEMPERATURA DA ÁGUA: fria, entre 10°C e 25°C — água em temperatura ambiente ou levemente fria. NÃO usar água gelada (abaixo de 10°C). DURAÇÃO: 10 a 20 minutos contínuos. INÍCIO: o quanto antes — evidências mostram benefício mesmo quando iniciado até 3 horas após a queimadura. O fluxo contínuo de água (não água parada) é importante para remover o calor continuamente. COMO RESFRIAR: colocar o membro queimado sob torneira aberta em fluxo gentil. Se não houver torneira: recipiente com água fria renovada continuamente. Em queimaduras de tronco ou face: compressa úmida fria, renovada a cada 2-3 minutos para manter temperatura baixa. NÃO usar: gelo ou água gelada — causa vasoespasmo periférico, reduz a perfusão da zona de estase e pode aprofundar a lesão. Pasta de dente — cria barreira que retém o calor, propicia infecção e dificulta a avaliação hospitalar. Manteiga, óleo vegetal, creme — retêm calor, propiciam infecção bacteriana (especialmente Pseudomonas aeruginosa), causam dificuldade na desbridagem hospitalar. Álcool — causa dor intensa por irritação das terminações nervosas e pode aprofundar a lesão. Urina — colonização bacteriana garantida. PRECAUÇÕES: Em queimaduras extensas (acima de 10% de SCQ), o resfriamento prolongado pode causar hipotermia sistêmica, especialmente em crianças e idosos. Nesse caso, mantenha o resfriamento localizado apenas na área queimada e monitore o estado geral.",
+        "dica_instrutor": "Realize uma demonstração ao vivo: prepare um 'braço queimado' simulado (manequim de borracha aquecido a 42°C com termômetro de infravermelho). Mostre a temperatura antes e após 5, 10 e 20 minutos de resfriamento com água corrente. O visual do termômetro reduzindo confirma empiricamente a eficácia.",
+        "erros_comuns": [
+          "Usar gelo ou água gelada no resfriamento — causa vasoespasmo e pode aprofundar a queimadura",
+          "Interromper o resfriamento antes de 10 minutos por pressa ou pela afirmação da vítima de que 'já melhorou'",
+          "Aplicar pasta de dente 'para aliviar' — retém calor, propicia infecção e complica o atendimento hospitalar",
+          "Não iniciar o resfriamento por achar que a queimadura 'já esfriou sozinha' — o processo inflamatório continua por horas"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Após o resfriamento — cobrir e remover joias e roupas",
+        "descricao": "Após completar os 10-20 minutos de resfriamento com água corrente, as etapas seguintes são simples mas importantes para evitar infecção e facilitar o atendimento hospitalar. REMOÇÃO DE OBJETOS E ROUPAS: remover cuidadosamente joias (anéis, pulseiras, brincos, colares) e relógio da região queimada ANTES que o edema (inchaço) se desenvolva. O edema pós-queimadura pode ser dramático e rápido — um anel que fica na mão queimada pode causar síndrome compartimental digital em 30-60 minutos à medida que o dedo incha. Retirar roupas NÃO ADERIDAS ao redor da área queimada — puxar roupa grudada na pele pode arrancar a pele junto, aprofundando a lesão. Se a roupa estiver aderida à queimadura: deixar no lugar, cortar ao redor com tesoura, e encaminhar assim para o hospital. COBERTURA DA QUEIMADURA: cobrir com pano limpo levemente umedecido (gaze úmida, lençol limpo, fralda de pano — qualquer tecido limpo) ou, se disponível, curativo não aderente (Adaptic, Mepitel, vaselina gauze). O objetivo é proteger da contaminação ambiental e reduzir a dor causada pelo contato com o ar nas terminações nervosas expostas. BOLHAS: NUNCA estourar. As bolhas são uma proteção natural: a pele intacta que forma a cobertura da bolha é uma barreira biológica perfeita contra infecção — muito superior a qualquer curativo industrial. Ao estourar a bolha, essa barreira é eliminada e a base dérmica exposta fica vulnerável à colonização bacteriana. Se a bolha estourou espontaneamente: cobrir com curativo não aderente, não remover a 'pele morta' (que ainda protege como barreira parcial).",
+        "dica_instrutor": "Leve um curativo não aderente real (Adaptic ou Mepitel) para os alunos manusearem. Demonstre também por que joias devem ser removidas usando um dedo inchado por edema (simulação com luva inflada): mostre que após a inflamação um anel não pode mais ser removido e precisa ser cortado.",
+        "erros_comuns": [
+          "Não remover joias antes do edema se instalar — em 30-60 minutos pode ser impossível retirar sem cortar",
+          "Puxar roupas aderidas à queimadura, arrancando fragmentos de pele e aprofundando a lesão",
+          "Estourar bolhas para 'drenar o líquido' — elimina a proteção natural e aumenta exponencialmente o risco de infecção",
+          "Cobrir com algodão (chumaços de algodão aderem à superfície queimada úmida e sua remoção no hospital é dolorosa e traumática)"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Indicações de encaminhamento urgente ao pronto-socorro",
+        "descricao": "Nem toda queimadura requer atendimento de emergência. Queimaduras de 1° grau em pequenas áreas (menos de 3% de SCQ) em adultos saudáveis podem ser manejadas em casa com cuidados básicos. Entretanto, diversas situações exigem avaliação médica urgente em pronto-socorro ou centro de queimados. CRITÉRIOS DE ENCAMINHAMENTO URGENTE segundo ABA (American Burn Association): (1) Queimadura de 2° grau com SCQ maior que 10% em adulto ou maior que 5% em criança — requer monitorização de fluidos, prevenção de infecção e manejo da dor. (2) Qualquer queimadura de 3° grau, independentemente da extensão — requer enxerto de pele. (3) Queimadura em áreas especiais: face (risco de inalação e comprometimento visual); mãos (risco de perda de função); pés (risco de perda de capacidade de deambulação); genitália e períneo (risco de infecção urinária e complicações funcionais); articulações maiores (risco de contratura articular e perda de mobilidade). (4) Queimadura circular em membro — o edema circunferencial pode elevar a pressão no compartimento fascial, causando síndrome compartimental que requer escarotomia cirúrgica. (5) Queimadura química ou elétrica — independentemente da aparência inicial, podem ser profundas e progressivas. Queimadura elétrica pode causar rabdomiólise, arritmias cardíacas e lesão renal. (6) Queimadura em pacientes com doenças preexistentes: diabetes, doença vascular, imunossupressão, insuficiência renal. (7) Suspeita de inalação de fumaça — ver passo seguinte.",
+        "dica_instrutor": "Apresente casos clínicos rápidos: '1° grau no antebraço de 2 cm × 2 cm — PS ou casa?' (casa). '2° grau em ambas as mãos — PS ou casa?' (PS urgente). '3° grau de 2 cm nas costas — PS ou casa?' (PS — qualquer 3° grau). Faça os alunos praticarem a tomada de decisão.",
+        "erros_comuns": [
+          "Encaminhar para casa todas as queimaduras por julgá-las 'pequenas' sem avaliar localização e grau",
+          "Não encaminhar queimaduras de mãos por parecerem 'pequenas' — a mão tem estrutura altamente especializada e qualquer queimadura de 2° ou 3° grau requer avaliação médica",
+          "Ignorar queimaduras circulares em membros por ausência de sintomas imediatos — o edema e a síndrome compartimental podem levar horas para se manifestar",
+          "Subestimar queimadura elétrica por aparência superficial do ponto de entrada — a lesão interna pode ser extensa"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Inalação de fumaça — emergência de via aérea",
+        "descricao": "A inalação de fumaça é uma das complicações mais letais das queimaduras e representa uma emergência de via aérea com risco de obstrução total em 30 a 60 minutos. A fumaça contém partículas de carbono e gases tóxicos (monóxido de carbono, ácido cianídrico, acroleína, ácido clorídrico, dióxido de nitrogênio) que causam lesão química direta na mucosa da via aérea superior e das vias aéreas inferiores. O calor da fumaça causa edema da mucosa orofaríngea, hipofaríngea e laríngea — uma via aérea edemaciada pode evoluir de discreta rouquidão para obstrução total em questão de minutos. SINAIS DE SUSPEITA DE INALAÇÃO: tosse persistente e progressiva que não melhora; rouquidão (disfonia) — sinal de comprometimento laríngeo; estridor inspiratório — som agudo durante a inspiração, indica obstrução parcial da glote ou subglote; fuligem (depósito negro) na boca, narinas, garganta ou no escarro; sobrancelhas, cílios ou pelos nasais chamuscados; edema facial ou perioral; história de permanência em ambiente fechado com fumaça (incêndio em quarto, carro, porão); dispneia progressiva; alteração de nível de consciência (monóxido de carbono). CONDUTA: (1) Acionar SAMU com prioridade máxima — informar suspeita de inalação. (2) Remover a vítima do ambiente com fumaça imediatamente (com proteção para o socorrista). (3) Posicionar sentada ou semissentada — posição que maximiza a capacidade pulmonar e facilita a respiração. (4) NÃO dar água ou alimentos — disfagia é comum e o risco de aspiração é alto. (5) Monitorar continuamente a respiração — se parar de respirar, iniciar RCP. (6) Em vítima inconsciente: posição lateral de segurança para prevenir aspiração de secreções.",
+        "dica_instrutor": "Mostre uma imagem de edema supraglótico por inalação (disponível em literaturas de queimados) — o contraste com uma via aérea normal é chocante e eficaz para transmitir a urgência. Pergunte: 'Em quanto tempo pode obstruir?' — 30-60 minutos. 'O SAMU chega em quanto tempo na sua cidade?' — e conecte a urgência do acionamento.",
+        "erros_comuns": [
+          "Não reconhecer rouquidão como sinal de alerta de inalação — é frequentemente minimizado pela vítima e pelos socorristas",
+          "Dar água à vítima com suspeita de inalação — a disfagia aumenta o risco de aspiração e broncoespasmo",
+          "Posicionar deitada (decúbito dorsal) a vítima com inalação — agrava a dispneia e favorece a obstrução por queda da língua",
+          "Aguardar surgimento de estridor para acionar SAMU — quando o estridor surge, a obstrução já está avançada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Primeiro cuidado correto: ÁGUA CORRENTE FRIA (10-25°C) por 10-20 minutos — quanto antes, melhor (benefício até 3h após queimadura)",
+      "1° grau: eritema sem bolhas. 2° grau: bolhas (muito doloroso). 3° grau: escara seca sem bolhas, SEM DOR (sinal de gravidade)",
+      "Ausência de dor em queimadura = 3° grau — nervos destruídos, não melhora",
+      "NUNCA usar: gelo, pasta de dente, manteiga, óleo, álcool, urina",
+      "NUNCA estourar bolhas — são proteção natural contra infecção",
+      "Remover joias e roupas não aderidas ANTES do edema — depois pode ser impossível",
+      "Inalação de fumaça: emergência de via aérea — obstrução total pode ocorrer em 30-60 min — SAMU imediato",
+      "Encaminhar ao PS: 2° grau >10% SCQ adulto ou >5% criança, qualquer 3° grau, face/mãos/pés/genitais, queimadura circular, elétrica ou química",
+      "Regra dos 9: cabeça 9%, cada braço 9%, tórax ant. 9%, abdome ant. 9%, dorso sup. 9%, dorso inf. 9%, cada coxa 9%, cada perna 9%, genitália 1%"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "INALAÇÃO DE FUMAÇA — OBSTRUÇÃO IMINENTE: Rouquidão, estridor, fuligem nas vias aéreas ou pelos nasais chamuscados após exposição ao fogo em ambiente fechado indicam inalação. A via aérea pode obstruir COMPLETAMENTE em 30 a 60 minutos por edema. Acione o SAMU com prioridade máxima IMEDIATAMENTE — não aguarde piora dos sintomas."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "PASTA DE DENTE, MANTEIGA E GELO AGRAVAM A QUEIMADURA: São práticas populares sem nenhum benefício comprovado e com prejuízo documentado. Pasta de dente retém calor e propicia infecção. Manteiga e óleos retêm calor e causam colonização bacteriana. Gelo causa vasoespasmo e pode aprofundar a lesão. A única intervenção correta é ÁGUA CORRENTE FRIA por 10-20 minutos."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "QUEIMADURA SEM DOR NÃO É SINAL DE MELHORA: Em queimadura de 3° grau, a ausência de dor indica destruição das terminações nervosas — é um sinal de MAIOR gravidade. Não tranquilize a vítima dizendo que 'como não dói, está bem'. Encaminhe para avaliação médica urgente."
+      },
+      {
+        "tipo": "nota",
+        "texto": "HIPOTERMIA EM QUEIMADURAS EXTENSAS: Em queimaduras com mais de 10% de SCQ, especialmente em crianças e idosos, o resfriamento prolongado pode causar hipotermia sistêmica (temperatura corporal abaixo de 36°C). Mantenha o resfriamento localizado apenas na área queimada e cubra o restante do corpo com manta ou pano para conservar o calor."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Classifica corretamente o grau de queimadura com base em foto ou caso apresentado (1°, 2° superficial, 2° profundo, 3°)",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Executa resfriamento correto: água corrente fria, duração mínima de 10 minutos, sem usar gelo ou outros agentes",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Calcula a SCQ corretamente usando a Regra dos 9 em caso simulado com pelo menos 2 segmentos envolvidos",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Remove joias e roupas não aderidas antes de cobrir, sem puxar roupas aderidas",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Verbalmente recusa usar pasta de dente, gelo ou manteiga quando perguntado sobre alternativas, justificando o motivo",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Identifica sinais de inalação de fumaça em caso simulado e aciona SAMU verbalizando urgência",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma criança de 3 anos derrubou uma panela de água quente sobre as pernas. Você observa bolhas intactas, pele avermelhada ao redor e a criança está chorando muito de dor. Qual é o grau da queimadura e o primeiro cuidado correto?",
+        "alternativas": [
+          "3° grau — aplicar pasta de dente para aliviar a dor e encaminhar ao hospital",
+          "1° grau — aplicar manteiga para hidratar a pele e aguardar melhora em casa",
+          "2° grau — resfriar com água corrente fria (10-25°C) por 10-20 minutos e encaminhar ao pronto-socorro",
+          "2° grau — estourar as bolhas para liberar o líquido e cobrir com gaze seca"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Bolhas intactas com pele avermelhada e muita dor caracterizam queimadura de 2° grau (a dor intensa ocorre porque as terminações nervosas estão íntegras). O primeiro cuidado é resfriamento com água corrente fria (10-25°C) por 10-20 minutos. Em criança, qualquer 2° grau superior a 5% de SCQ requer avaliação médica urgente. Pasta de dente (A) retém calor e propicia infecção. Manteiga (B) tem o mesmo problema. Estourar bolhas (D) elimina a proteção natural contra infecção."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um adulto teve queimaduras no incêndio de um apartamento. Ao avaliar: ambos os braços (frente e costas) e tórax anterior estão queimados. Usando a Regra dos 9, qual é a SCQ estimada?",
+        "alternativas": [
+          "18% (ambos os braços apenas)",
+          "27% (ambos os braços + tórax anterior)",
+          "36% (ambos os braços + tórax anterior + abdome anterior)",
+          "45% (ambos os braços + tórax anterior + abdome anterior + tórax posterior)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Pela Regra dos 9: cada braço completo = 9% × 2 = 18%. Tórax anterior (acima do umbigo, abaixo das clavículas) = 9%. Total: 18% + 9% = 27%. O tórax posterior e o abdome anterior não foram mencionados como queimados. SCQ de 27% em 2° e/ou 3° grau indica queimadura grave com necessidade de internação em centro de queimados para reposição volêmica (Fórmula de Parkland), prevenção de infecção e monitorização de complicações sistêmicas."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima de incêndio em quarto fechado está consciente, com rouquidão progressiva, fuligem nas narinas e tosse persistente. Qual é a principal preocupação e a conduta prioritária?",
+        "alternativas": [
+          "Laringite por irritação da fumaça — dar água para hidratar a garganta e aguardar melhora",
+          "Inalação de fumaça com risco de obstrução total da via aérea em 30-60 minutos — acionar SAMU imediatamente e posicionar sentada",
+          "Bronquite asmática — posicionar deitada e aguardar o SAMU",
+          "Intoxicação por monóxido de carbono apenas — levar para ar fresco e não é necessário o SAMU"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Rouquidão progressiva + fuligem nas narinas + tosse persistente após exposição a incêndio em ambiente fechado são sinais clássicos de inalação de fumaça com comprometimento da via aérea superior. O edema laríngeo pode obstruir completamente a via aérea em 30-60 minutos. O SAMU deve ser acionado imediatamente com informação da suspeita. Posicionar sentada melhora a mecânica respiratória. NÃO dar água (risco de aspiração por disfagia). NÃO deitar (piora a dispneia)."
+      },
+      {
+        "id": 4,
+        "pergunta": "Você observa uma queimadura em adulto que tem coloração esbranquiçada/parda, superfície seca e coriácea, sem bolhas, e a vítima refere NÃO sentir dor no local. Qual é o grau e a conduta correta?",
+        "alternativas": [
+          "1° grau leve — a ausência de dor confirma que a queimadura não foi profunda. Cuidar em casa.",
+          "2° grau superficial — estourar as bolhas para avaliar melhor a profundidade da lesão",
+          "3° grau — os neurônios foram destruídos (por isso não dói). Encaminhar urgente ao pronto-socorro/centro de queimados",
+          "3° grau — aplicar pasta de dente para proteger e aguardar avaliação médica eletiva"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Superfície seca, coriácea, esbranquiçada/parda, sem bolhas e SEM DOR são sinais clássicos de queimadura de 3° grau (espessura total). A ausência de dor não indica melhora — indica destruição completa das terminações nervosas. Toda queimadura de 3° grau requer encaminhamento urgente para avaliação cirúrgica e possível enxertia, independente da extensão. Pasta de dente (alternativa D) é contraindicada — não tem benefício e propicia infecção."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Burn Association",
+      "titulo": "ABA Burn Center Referral Criteria and Advanced Burn Life Support — 2021 Update",
+      "ano": 2021
+    },
+    {
+      "org": "American Heart Association / American Red Cross",
+      "titulo": "First Aid Science Advisory Statement — Burns: First Aid Treatment",
+      "ano": 2020
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2020 International Consensus on First Aid Science with Treatment Recommendations — Thermal Burns",
+      "ano": 2020
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021 — First Aid: Burns",
+      "ano": 2021
+    },
+    {
+      "org": "Sociedade Brasileira de Cirurgia Plástica",
+      "titulo": "Diretrizes para tratamento de queimaduras — classificação, tratamento pré-hospitalar e critérios de referenciamento",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M06-A03",
+  "aula_anterior": "NT-ESC-001-M06-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

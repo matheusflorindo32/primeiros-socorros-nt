@@ -1,0 +1,184 @@
+{
+  "id": "NT-TAT-002-M01-A03",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M01",
+  "sequencia": 3,
+  "titulo": "Zonas Hot, Warm e Cold — Tomada de Decisão por Zona",
+  "subtitulo": "Saber onde você está determina o que pode e deve fazer",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Classificar uma cena em Hot, Warm ou Cold Zone com critérios objetivos e reproduzíveis",
+    "Identificar os gatilhos que provocam transições entre zonas (Hot→Warm, Warm→Cold)",
+    "Tomar decisões médicas fundamentadas na zona atual, sabendo o que é permitido e o que não é em cada fase",
+    "Comunicar o status de zona para o ICS e para outros agentes em tempo real"
+  ],
+  "materiais": [
+    "Mapa de zonas (diagrama Hot/Warm/Cold com perímetros)",
+    "Cartão de bolso — critérios de classificação por zona",
+    "Checklist de intervenções permitidas por zona",
+    "Cenários escritos para classificação em sala",
+    "Vídeos de incidentes reais com análise de zonas (deidentificados)"
+  ],
+  "conteudo": {
+    "introducao": "A classificação de zonas não é abstrata — é a ferramenta de decisão mais importante do TECC. Saber se você está em Hot, Warm ou Cold Zone determina o que você pode fazer, quanto tempo você tem para fazer, quais recursos pode usar e qual é o seu risco pessoal naquele momento. Operadores que confundem zonas cometem dois tipos de erros igualmente perigosos: fazer pouco demais em Warm Zone (perdendo oportunidade terapêutica) ou fazer demais em Hot Zone (pondo a vida em risco). O domínio das zonas é a fundação sobre a qual todo o resto do TECC é construído.",
+    "contexto_clinico": "Em incidentes reais, as zonas não são estáticas — elas se movem, se expandem e se contraem conforme o incidente evolui. Um local pode ser Cold Zone às 14h00 e tornar-se Warm Zone às 14h05 se uma segunda ameaça emergir. Operadores devem reclassificar continuamente e comunicar mudanças de status imediatamente. A reclassificação dinâmica de zonas é uma das competências mais difíceis de desenvolver e uma das mais importantes para a sobrevivência operacional.",
+    "mnemonica": {
+      "acronimo": "HWC",
+      "descricao": "H = Hot (ameaça ativa — só extraia e aplique torniquete) | W = Warm (ameaça controlada — MARCH com atenção tática) | C = Cold (zona segura — EMS completo e transporte)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Hot Zone — Critérios, Intervenções e Comportamento",
+        "descricao": "A Hot Zone é definida pela presença de ameaça ativa e não controlada — atirador em atividade, explosivos não detonados, agente químico em dispersão, agressor com arma branca em confronto ativo. Os critérios objetivos para classificar um local como Hot Zone incluem: tiros ou explosões ativas sendo ouvidos/detectados, atirador/agressor não detido e não localizado com precisão suficiente para garantir segurança, área de potencial fogo cruzado, proximidade de fragmentos ou agentes secundários. Na Hot Zone, o protocolo é mínimo e preciso: APENAS controle de hemorragia de extremidade com torniquete (máximo 60 segundos) e extração imediata. Nenhum outro procedimento médico é realizado — não há wound packing, não há avaliação de via aérea, não há verificação de pneumotórax, não há acesso venoso. O princípio é: na Hot Zone, você não está tratando o paciente — você está movendo o paciente para onde ele pode ser tratado. Comportamento tático na Hot Zone: baixo perfil, cobertura e ocultamento, movimento rápido, comunicação por rádio em voz baixa, atenção ao setor de responsabilidade enquanto cuida da vítima. Self-aid: se você for a vítima em Hot Zone, aplique torniquete em si mesmo, comunique sua posição e aguarde extração — não se levante em linha de fogo para buscar ajuda.",
+        "dica_instrutor": "Simule Hot Zone com estressores reais: efeitos sonoros de tiros, luz estroboscópica, gritos. Meça o tempo de aplicação de torniquete sob estresse. A maioria dos alunos excede os 60 segundos na primeira tentativa — isso demonstra a necessidade de treinamento até automatismo.",
+        "erros_comuns": [
+          "Realizar avaliação completa MARCH em Hot Zone — tempo excessivo em zona de risco",
+          "Não se proteger enquanto aplica torniquete — cuidar de vítima exposta sem cobertura",
+          "Permanecer em Hot Zone após torniquete aplicado em vez de extrair imediatamente",
+          "Tentar tratar múltiplas vítimas em Hot Zone sem extração prévia"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Warm Zone — Critérios, Intervenções e Comportamento",
+        "descricao": "A Warm Zone representa um estado intermediário: a ameaça primária foi temporariamente controlada (atirador detido, área imediatamente ao redor limpa de agressores), mas ainda há possibilidade de ameaça residual — cúmplices, explosivos secundários, ameaça não identificada. Os critérios objetivos para classificar um local como Warm Zone: ameaça primária neutralizada ou detida com localização conhecida, área imediatamente segura mas perímetro maior ainda não limpo, possibilidade de ameaça residual não descartada, EMS pode entrar com escolta tática ou proteção balística. Na Warm Zone, o protocolo MARCH completo pode ser executado, com atenção constante ao ambiente: revisão de torniquetes aplicados na Hot Zone (verificar eficácia, registrar horário), wound packing com gaze hemostática para sangramentos não torniqueteáveis, avaliação e gerenciamento de via aérea (NPA, posicionamento), descompressão de pneumotórax hipertensivo (agulha 14G), acesso venoso periférico ou IO, controle de hipotermia com manta de sobrevivência. Comportamento tático na Warm Zone: atenção dividida entre cuidado da vítima e vigilância tática, posicionamento com cobertura quando possível, comunicação contínua com o módulo tático sobre o status da ameaça, predisposição para interromper o tratamento e extrair se a ameaça ressurgir. Tempo na Warm Zone: o objetivo é realizar as intervenções críticas e mover para Cold Zone o mais rapidamente possível — Warm Zone não é lugar de cuidado prolongado.",
+        "dica_instrutor": "Exercício de Warm Zone: pratique MARCH com um aluno fazendo vigilância ativa (180° de setor de atenção) enquanto outro realiza procedimentos. Simule uma 'ameaça que ressurge' a qualquer momento — o aluno deve parar e extrair.",
+        "erros_comuns": [
+          "Tratar Warm Zone como Cold Zone — relaxar completamente a vigilância tática durante procedimentos",
+          "Realizar procedimentos demorados (acesso IO, IV) sem cobertura tática adequada",
+          "Não ter predisposição para interromper tratamento se ameaça ressurgir",
+          "Demorar excessivamente em Warm Zone quando Cold Zone está acessível"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cold Zone — Critérios, Intervenções e Comportamento",
+        "descricao": "A Cold Zone é a zona segura — ameaça controlada, área limpa, acesso seguro para EMS padrão sem necessidade de escolta tática ou proteção balística. Os critérios objetivos para Cold Zone: todos os agressores detidos, neutralizados ou localizados e contidos; área verificada e declarada limpa pelo módulo tático; EMS pode operar livremente sem restrições táticas; infraestrutura de suporte (ambulâncias, hospitais de campanha, triagem) pode ser estabelecida. Na Cold Zone, o cuidado é EMS padrão completo: avaliação primária e secundária completa (MARCH + HEATT), triagem START se MCI, procedimentos avançados de via aérea (IOT, CRIC se indicado e habilitado), acesso venoso/IO com reposição volêmica conforme protocolo, medicamentos (TXA, analgesia, anticonvulsivantes conforme habilitação e protocolo), monitorização (SpO2, ETCO2, ECG), documentação APH completa, comunicação com hospital receptor, transporte para destino adequado. Comportamento na Cold Zone: total foco médico sem preocupação tática, coordenação com ICS para fluxo de vítimas, briefing para equipes que assumem novas vítimas. Importante: a Cold Zone deve estar posicionada de forma que não bloqueie o acesso tático — geralmente na direção oposta à ameaça, com rotas de saída claras para ambulâncias.",
+        "dica_instrutor": "Mostre um mapa de cena real (anonimizado) e peça que a turma posicione as zonas. Discuta o posicionamento da Cold Zone em relação às rotas de entrada/saída de viaturas e ambulâncias.",
+        "erros_comuns": [
+          "Posicionar Cold Zone bloqueando acesso tático ou rotas de evacuação",
+          "Relaxar completamente o monitoramento de vítimas em Cold Zone — a condição pode deteriorar enquanto aguardam transporte",
+          "Não comunicar ao ICS quando Cold Zone está saturada (muitas vítimas, poucos recursos)",
+          "Começar todo o tratamento do zero em Cold Zone sem aproveitar o que foi feito nas zonas anteriores"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Transições entre Zonas — Gatilhos e Comunicação",
+        "descricao": "As transições entre zonas são momentos críticos que requerem comunicação imediata e clara. Transição Hot→Warm (gatilhos): atirador/agressor detido com localização conhecida e confirmada; fogo cessado por período suficiente para avaliar; área imediata verificada como limpa pelo módulo tático; autorização expressa do comandante tático para entrada com escolta. Comunicação obrigatória: 'ZONA QUENTE agora MORNA, acesso autorizado com escolta, ameaça detida em [localização].' Transição Warm→Cold (gatilhos): todos os agressores contidos ou neutralizados; toda a área verificada e declarada limpa; EMS autorizado a operar sem restrições táticas; perímetro externo estabelecido. Comunicação obrigatória: 'ZONA MORNA agora FRIA, EMS pode operar livremente, área limpa confirmada.' Transição Cold→Warm ou Warm→Hot (reversão — mais crítica): nova ameaça identificada; explosivo secundário detectado; agressor não identificado localizado. Comunicação obrigatória e urgente: 'ATENÇÃO — REVERSÃO DE ZONA, [local] agora é ZONA [nova classificação], todos os agentes saiam de [área], EMS evacuar imediatamente.' Em caso de reversão, prioridade absoluta é a segurança dos responders — interromper tratamento, extrair vítimas se possível com segurança, ou proteger vítimas e responders em local de cobertura. Linguagem padronizada para zonas: usar sempre os termos em português ('zona quente/morna/fria' ou em inglês 'hot/warm/cold zone') de forma consistente dentro da equipe — nunca usar termos ambíguos como 'área de risco' sem especificar o nível.",
+        "dica_instrutor": "Exercício de transição: simule um cenário de 15 minutos com 3 transições de zona (incluindo uma reversão). Avalie se os alunos comunicam cada transição imediatamente e ajustam seu comportamento corretamente.",
+        "erros_comuns": [
+          "Não comunicar transições de zona para todos os agentes em cena",
+          "Assumir que a zona não mudou sem reavaliação ativa",
+          "Ignorar reversão de zona por estar focado no cuidado da vítima",
+          "Usar linguagem ambígua ('área segura', 'está ok') em vez de classificação padronizada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Hot Zone = ameaça ativa: APENAS torniquete em extremidade e extração imediata",
+      "Warm Zone = ameaça controlada: MARCH completo com vigilância tática contínua",
+      "Cold Zone = zona segura: EMS padrão completo, triagem, transporte",
+      "Transições devem ser comunicadas imediatamente com linguagem padronizada",
+      "Zonas são dinâmicas — reclassifique continuamente conforme o incidente evolui",
+      "Reversão de zona (Cold→Warm ou Warm→Hot) requer evacuação imediata de responders e vítimas"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Realizar procedimentos de Warm ou Cold Zone em Hot Zone coloca VOCÊ em risco de morte. O tempo gasto em procedimentos é tempo exposto à ameaça ativa."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em caso de reversão de zona, a segurança do responder é prioridade — um responder ferido torna-se mais uma vítima e reduz a capacidade de resposta total."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A classificação de zona é responsabilidade do comandante tático, não da equipe médica. O setor médico deve comunicar necessidades (acesso a vítimas) e o tático decide quando e como isso é possível com segurança."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Classificar corretamente 5 cenários apresentados pelo instrutor (Hot/Warm/Cold) com justificativa",
+        "peso": "40%"
+      },
+      {
+        "criterio": "Demonstrar comportamento correto em cada zona durante cenário simulado de 10 minutos com transições",
+        "peso": "40%"
+      },
+      {
+        "criterio": "Comunicar transições de zona com linguagem padronizada e dentro de 10 segundos do gatilho",
+        "peso": "20%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um operador está tratando uma vítima em Warm Zone quando o módulo tático comunica via rádio: 'Suspeito secundário identificado na área, posição desconhecida.' Qual deve ser a ação imediata do operador?",
+        "alternativas": [
+          "Continuar o tratamento — o suspeito ainda não confirmou intenção hostil",
+          "Interromper procedimentos, proteger-se e a vítima com cobertura disponível, e aguardar nova classificação tática",
+          "Completar o procedimento em andamento e então procurar cobertura",
+          "Chamar o SAMU imediatamente e solicitar reforços"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Suspeito secundário não localizado representa possível reversão para Hot Zone. A ação imediata é interromper procedimentos e obter cobertura — tanto para o responder quanto para a vítima se possível. A segurança do responder é prioritária. Continuar o procedimento mantém o operador exposto e imóvel, maximizando o risco."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a intervenção MÁXIMA permitida para um policial sem habilitação paramédica em Hot Zone?",
+        "alternativas": [
+          "MARCH completo incluindo wound packing e NPA",
+          "Apenas comunicar a posição da vítima via rádio, sem se aproximar",
+          "Torniquete em hemorragia de extremidade e extração para zona mais segura",
+          "Descompressão de pneumotórax com agulha 14G se vítima em insuficiência respiratória"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Em Hot Zone, a intervenção máxima para qualquer operador (independentemente da habilitação) é torniquete em hemorragia de extremidade (máximo 60 segundos) e extração imediata para zona mais segura. Qualquer procedimento adicional representa tempo excessivo em zona de risco ativo e está além do que é seguro realizar nessa condição."
+      },
+      {
+        "id": 3,
+        "pergunta": "Quais são os critérios para classificar uma zona como Cold Zone?",
+        "alternativas": [
+          "Atirador detido com localização confirmada e área imediatamente ao redor limpa",
+          "Todos os agressores contidos, toda a área verificada limpa e EMS autorizado a operar sem restrições táticas",
+          "Período de 15 minutos sem tiros confirmados",
+          "Presença de ambulâncias estacionadas no local"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Cold Zone requer: todos os agressores contidos, neutralizados ou localizados; toda a área verificada e declarada limpa; EMS autorizado a operar livremente sem restrições táticas ou necessidade de escolta. Período sem tiros e presença de ambulâncias não são critérios suficientes — a área pode ainda ser Hot Zone sem disparos ativos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus IV — Zone Categorization in Tactical Medicine",
+      "ano": 2023
+    },
+    {
+      "org": "FEMA",
+      "titulo": "NIMS Incident Command System — Zone Management in Tactical Incidents",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M02-A01",
+  "aula_anterior": "NT-TAT-002-M01-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

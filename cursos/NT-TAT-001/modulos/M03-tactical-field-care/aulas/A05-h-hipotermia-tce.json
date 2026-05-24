@@ -1,0 +1,281 @@
+{
+  "id": "NT-TAT-001-M03-A05",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M03",
+  "sequencia": 11,
+  "titulo": "H — Hypothermia/Head: Prevenção de Hipotermia e TCE Tático",
+  "subtitulo": "Tríade Letal e Manejo do Trauma Cranioencefálico no Campo de Batalha",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Identificar e descrever os três componentes da tríade letal (hipotermia, acidose metabólica e coagulopatia) e suas interações fisiopatológicas",
+    "Aplicar medidas sequenciais de prevenção e tratamento da hipotermia em ambiente tático, incluindo uso correto de manta de sobrevivência e Heat-Reflective Foam",
+    "Reconhecer sinais clínicos de TCE leve, moderado e grave no contexto tático e adaptar o manejo analgésico e de suporte",
+    "Monitorar nível de consciência pela escala AVDS a cada 15 minutos e identificar sinais de herniação transtentorial",
+    "Selecionar analgésico adequado para vítima com suspeita de TCE, evitando opioides e priorizando alternativas como cetamina"
+  ],
+  "materiais": [
+    "Manta de sobrevivência aluminizada (Space Blanket)",
+    "Heat-Reflective Foam (HRF) — ex: Blizzard Survival Blanket",
+    "Termômetro tático (de baixa hipotermia, range até 25°C)",
+    "Caneta-lanterna para avaliação pupilar",
+    "Cetamina 500mg/10ml ampola (para demonstração)",
+    "Cartão de referência AVDS/Glasgow simplificado",
+    "Manequim de simulação com olhos para avaliação pupilar",
+    "Kit de demonstração: roupas molhadas vs secas"
+  ],
+  "conteudo": {
+    "introducao": "O componente 'H' do MARCH representa dois desafios distintos, mas frequentemente coexistentes no campo de batalha: a prevenção da Hipotermia e o manejo do trauma de Head (cabeça), especificamente o TCE. A hipotermia no contexto tático não é apenas uma complicação ambiental — é um fator que amplifica a mortalidade por hemorragia de forma exponencial. Um combatente que já está em choque hemorrágico e que desenvolve hipotermia entra em uma espiral de deterioração fisiológica conhecida como tríade letal, onde cada elemento potencializa os demais. Da mesma forma, o TCE em ambiente tático é traiçoeiro: a vítima pode parecer estável inicialmente e deteriorar rapidamente, e decisões erradas — como administrar morfina em um TCE — podem ser fatais. Esta aula integra os dois temas e fornece ao operador de saúde tático as ferramentas para identificar, prevenir e manejar ambas as condições com os recursos disponíveis no campo.",
+    "contexto_clinico": "Hipotermia é definida como temperatura corporal central abaixo de 35°C. No campo de batalha, ela ocorre mesmo em climas temperados quando há hemorragia significativa, vítima exposta ao vento, solo frio ou roupas úmidas (suor, sangue, chuva). A hipotermia induzida pelo trauma é diferente da hipotermia ambiental pura: ela resulta da combinação de perda de calor com falência metabólica associada ao choque. O TCE, por sua vez, afeta aproximadamente 15-20% dos feridos em combate moderno e é a principal causa de morte evitável após controle de hemorragia. A interação entre TCE e hipotermia é sinérgica e devastadora: o cérebro lesionado é altamente sensível a hipoperfusão e hipóxia, e a hipotermia compromete ainda mais a coagulação, agravando qualquer hemorragia intracraniana presente.",
+    "mnemonica": {
+      "acronimo": "MARCH-H",
+      "descricao": "No MARCH completo, o H final representa Hypothermia (prevenção) e Head (TCE). Lembre-se: o H cuida do que não se vê — a temperatura que cai silenciosamente e o cérebro que sangra internamente. Se você controlou M-A-R-C e esqueceu o H, pode perder a vítima que parecia salva. A tríade letal começa quando o H é ignorado."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Identificar risco de hipotermia e avaliar temperatura",
+        "descricao": "A avaliação de hipotermia deve ser iniciada assim que a vítima é alcançada na fase de Tactical Field Care (TFC). O operador deve verificar ativamente os fatores de risco: exposição ambiental (temperatura ambiente, vento, umidade), presença de roupas molhadas por sangue ou água, tempo de exposição estimado, e status hemodinâmico (choque = risco máximo de hipotermia mesmo em temperatura ambiente). A temperatura corporal deve ser medida preferencialmente com termômetro de hipotermia profunda na axila ou via retal se disponível. Na ausência de termômetro, utilizar avaliação clínica: tremores (leve, >32°C), ausência de tremores com confusão (moderada, 28-32°C), rigidez e inconsciência (grave, <28°C). Atenção: vítimas em choque hemorrágico frequentemente NÃO apresentam tremores mesmo hipotérmicas, pois a vasoconstrição periférica e o esgotamento energético suprimem o mecanismo de tremor. Isso é a 'hipotermia silenciosa' do trauma. Registre o estado térmico no cartão de tratamento e reavalie a cada 15 minutos junto com a avaliação neurológica.",
+        "dica_instrutor": "Simule dois cenários: um com vítima tremendo (aluno sente falsa segurança) e outro com vítima quieta e hipotérmica por choque. Reforce que ausência de tremor NÃO significa normotermia em vítima de trauma. Use gelo em luva para demonstrar queda de temperatura em superfície exposta.",
+        "erros_comuns": [
+          "Assumir que temperatura ambiente >20°C impede hipotermia em vítima de trauma",
+          "Não avaliar temperatura por falta de termômetro sem utilizar avaliação clínica alternativa",
+          "Confundir ausência de tremor com normotermia",
+          "Não registrar o estado térmico no cartão de tratamento"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Remover roupas molhadas com segurança tática",
+        "descricao": "A remoção de roupas molhadas é prioritária para interromper a perda de calor por condução e evaporação, que são os mecanismos mais eficientes de resfriamento em ambiente tático. Roupas encharcadas de sangue ou suor conduzem calor 25 vezes mais rapidamente que o ar seco. O procedimento deve ser realizado com consciência tática: escolher local com cobertura mínima, trabalhar rapidamente em equipe (um operador estabiliza, outro remove), utilizar tesoura de trauma para cortar em vez de despir completamente (minimiza movimentação e tempo de exposição). Prioridade de remoção: tronco antes de membros, pois o tronco abriga os órgãos vitais com maior demanda térmica. Exceção: não remover torniquete já aplicado — recortar ao redor. Após remoção, secar rapidamente a pele com material disponível (campo de trauma, pano limpo) antes de aplicar isolamento térmico. Em ambiente com ameaça ativa iminente, adiar remoção completa e apenas adicionar manta por cima — é melhor isolamento imperfeito que exposição prolongada à ameaça. Registrar hora da intervenção.",
+        "dica_instrutor": "Cronometre o exercício: meta é remover torso em menos de 90 segundos usando tesoura de trauma. Mostre a diferença entre tentar despir pela cabeça (lento, movimenta coluna) vs cortar lateralmente (rápido, mínimo movimento). Discuta o dilema tático: às vezes a segurança da equipe prevalece sobre o conforto térmico imediato da vítima.",
+        "erros_comuns": [
+          "Tentar despir pela cabeça causando movimentação cervical desnecessária",
+          "Não secar a pele antes de aplicar isolamento térmico (a umidade residual continua conduzindo calor)",
+          "Remover torniquete aplicado ao cortar roupa",
+          "Expor vítima ao vento durante a remoção sem qualquer cobertura temporária"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Aplicar manta de sobrevivência e Heat-Reflective Foam (HRF)",
+        "descricao": "O isolamento térmico em campo segue uma hierarquia de eficácia baseada em recursos disponíveis. A manta de sobrevivência aluminizada (Space Blanket) reflete até 90% da radiação infravermelha emitida pelo corpo, sendo o recurso mínimo indispensável em qualquer kit tático. Sua aplicação correta exige que o lado aluminizado fique voltado PARA DENTRO (em contato com o calor da vítima), envolvendo todo o corpo incluindo a cabeça (até 40% da perda de calor ocorre pela cabeça). Para maior eficácia, combine com o Heat-Reflective Foam (HRF), como o Blizzard Survival Blanket, que adiciona camada de espuma isolante além da reflexão: a espuma impede a perda de calor por condução para o solo ou superfície fria. A sequência ideal é: (1) Colocar HRF ou material isolante sob a vítima (isolamento do solo), (2) Envolver com manta aluminizada de baixo para cima, (3) Fechar hermeticamente ao redor do pescoço deixando face exposta, (4) Se disponível, adicionar bolsa de aquecimento ativo (heat pack) nas axilas e virilhas (áreas de grande fluxo vascular). Em ambiente frio extremo (<0°C), empilhar duas mantas e priorizar o isolamento cervical e da nuca. Documentar hora de aplicação. Reavaliar temperatura a cada 15 minutos.",
+        "dica_instrutor": "Demonstre a diferença de temperatura gerada pelo HRF vs manta simples usando termômetro infravermelado após 5 minutos de uso em manequim. Enfatize o isolamento do SOLO como passo frequentemente esquecido — o solo drena calor rapidamente. Use a analogia: 'Você não aqueceria uma casa sem chão isolado.'",
+        "erros_comuns": [
+          "Colocar manta aluminizada com lado prateado para fora (perde eficácia de reflexão)",
+          "Não cobrir a cabeça (perda de até 40% do calor total)",
+          "Não isolar a vítima do solo (o solo é um dissipador térmico potente)",
+          "Deixar aberturas na manta que permitem corrente de ar",
+          "Não usar heat packs nas axilas/virilhas quando disponíveis"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Monitorar temperatura e nível de consciência — AVDS a cada 15 minutos",
+        "descricao": "O monitoramento contínuo é o componente frequentemente negligenciado do manejo de hipotermia e TCE. Para hipotermia: reavaliar temperatura a cada 15 minutos e documentar tendência (estável, melhorando, piorando). Sinais de deterioração: piora do nível de consciência não atribuível ao TCE, bradicardia progressiva, pressão arterial caindo apesar de fluidos, arreflexia. Para TCE: a escala AVDS (Alerta, Voz, Dor, Sem resposta) é o instrumento de triagem neurológica tático padrão do CoTCCC. Aplique a cada 15 minutos e registre resultado com horário. Qualquer rebaixamento de um nível (ex: Alerta → Voz) representa piora neurológica significativa e exige aceleração da evacuação. Avaliação pupilar obrigatória a cada avaliação: use caneta-lanterna, avalie tamanho (normal 2-5mm), simetria (diferença >1mm = anisocoria = sinal de herniação) e reatividade (pupilas que não reagem à luz = sinal grave). Sinais de herniação transtentorial — a emergência neurológica máxima em campo: anisocoria unilateral progressiva + rebaixamento de consciência + postura de decorticação (flexão dos membros superiores) ou descerebração (extensão de todos os membros). Ao identificar herniação: elevar cabeça 30° se PAS >90 mmHg, hiperventilar manualmente se possível (FR alvo 20/min), evacuação IMEDIATA com máxima urgência.",
+        "dica_instrutor": "Use o método '15-15-15': avalie a cada 15 minutos, documente 15 segundos após avaliar, acione evacuação se deteriorar mais de 15 pontos na escala composta. Pratique avaliação pupilar rápida com luz e sombra em ambiente de luz variável — em campo, frequentemente há sol forte ou escuridão que dificultam a avaliação.",
+        "erros_comuns": [
+          "Avaliar consciência apenas uma vez e não remonitorar",
+          "Não registrar horário das avaliações neurológicas",
+          "Ignorar anisocoria unilateral por considerar 'leve'",
+          "Não distinguir rebaixamento por hipotermia de rebaixamento por TCE (importante para decisão de fluidos e analgesia)"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Manejo do TCE — analgesia alternativa e posicionamento",
+        "descricao": "O princípio central do manejo de TCE em ambiente tático é NUNCA comprometer a avaliação neurológica com opioides. A morfina e outros opioides causam miose (contração pupilar), sedação e redução do drive respiratório — todos efeitos que mascaram a deterioração neurológica e pioram a oxigenação cerebral. O cérebro lesionado é extraordinariamente sensível à hipóxia e hipotensão: cada episódio de PAS <90 mmHg ou SpO2 <90% em vítima com TCE grave aumenta a mortalidade em 2-3 vezes. Para analgesia em TCE suspeito: a cetamina (ketamina) IM na dose de 1-2 mg/kg é a alternativa preferida pelo CoTCCC 2023. Ela provê analgesia potente SEM deprimir o nível de consciência nem a respiração, e em doses terapêuticas não aumenta a PIC de forma clinicamente relevante (o mito da cetamina aumentar PIC foi refutado por estudos modernos). Dose prática: para um combatente de 80kg, 80-160mg cetamina IM no vasto lateral. Se cetamina indisponível, o analgésico de segunda linha é o meloxicam oral 15mg (AINE) para dor moderada, sem efeito sobre consciência. Para posicionamento: vítima com TCE isolado sem sinais de choque → 30° de elevação da cabeça (reduz PIC e melhora retorno venoso cerebral). Vítima com TCE + choque → manter horizontal (prioridade é perfusão cerebral via PA sistêmica). Vítima com TCE + suspeita de lesão de coluna → imobilizar e elevar a prancha inteira 30° se possível. Manter via aérea permeável: posição de olfato, NPA se rebaixamento de consciência. Evitar hipóxia a qualquer custo: suplementar O2 se disponível, manter FR 12-16/min (NÃO hiperventilar profilaticamente — apenas na herniação confirmada).",
+        "dica_instrutor": "Faça o exercício do 'dilema de morfina': apresente um cenário com vítima de GSW abdominal que relata dor 10/10 e tem hematoma temporal. O aluno deve identificar que a morfina é contraindicada e selecionar cetamina. Discuta abertamente o medo do aluno de 'deixar a vítima com dor' — é uma tensão ética real que precisa ser resolvida com conhecimento.",
+        "erros_comuns": [
+          "Administrar morfina/fentanil em vítima com TCE suspeito ou confirmado",
+          "Hiperventilação profilática sem sinais de herniação (causa vasoconstrição cerebral e isquemia)",
+          "Elevar cabeça em vítima hipotensa (reduz pressão de perfusão cerebral)",
+          "Não manter via aérea em vítima com rebaixamento de consciência por TCE",
+          "Confundir agitação por dor com agitação por TCE (cetamina trata ambas; morfina pode piorar TCE)"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Documentar e comunicar — preparo para TACEVAC",
+        "descricao": "A documentação do H (hipotermia e TCE) é tão importante quanto o tratamento em si, pois os dados registrados em campo guiam as decisões na fase de evacuação e no hospital receptor. Para hipotermia: registrar no DD Form 1380 (ou equivalente) a temperatura medida com horário, intervenções de aquecimento aplicadas (manta, HRF, heat packs), resposta ao aquecimento (temperatura após 30 minutos de intervenção). Para TCE: registrar o mecanismo de lesão (explosão, GSW craniano, trauma contuso por queda/veículo), nível de consciência com escala AVDS em cada avaliação com horário (ex: 14h15: Alerta; 14h30: Voz — PIORA → Evacuar), avaliação pupilar (ex: '14h30: OD 4mm reagente, OE 6mm não reagente — ANISOCORIA'), medicamentos administrados para TCE (cetamina 120mg IM 14h20), via aérea utilizada (NPA #30 inserida 14h25), posição de transporte indicada (30° ou horizontal com justificativa). Na comunicação para TACEVAC: incluir obrigatoriamente 'TCE SUSPEITO' na transmissão MIST e solicitar ao hospital receptor a disponibilidade de tomografia craniana (TC), neurocirurgia e vaga em UTI. O médico receptor precisa dessas informações para ativar o protocolo de trauma cranioencefálico antes da chegada da vítima. Comunicar também se há sinais de herniação presentes — isso eleva a prioridade de atendimento para nível máximo.",
+        "dica_instrutor": "Simule uma transmissão de rádio completa incluindo MIST com componente de TCE e hipotermia. Avalie se o aluno inclui: (1) mecanismo neurológico, (2) nível de consciência sequencial, (3) avaliação pupilar, (4) medicamentos e vias usadas, (5) temperatura e intervenções térmicas. O aluno que esquece qualquer um desses elementos em vítima de TCE está comprometendo o cuidado na próxima fase.",
+        "erros_comuns": [
+          "Não mencionar 'TCE suspeito' no relatório MIST mesmo com mecanismo compatível",
+          "Documentar apenas o AVDS inicial e não as reavaliações",
+          "Não comunicar temperatura ao hospital receptor",
+          "Omitir medicamentos usados para TCE (cetamina), causando confusão na próxima avaliação",
+          "Não informar posição de transporte recomendada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "A tríade letal (hipotermia + acidose metabólica + coagulopatia) é um ciclo vicioso: cada elemento piora os outros e todos agravam o sangramento",
+      "Hipotermia em vítima de trauma pode ocorrer mesmo acima de 20°C ambiente quando há choque hemorrágico",
+      "Ausência de tremor NÃO exclui hipotermia em vítima de trauma — o choque suprime o mecanismo de tremor",
+      "O isolamento do solo (debaixo da vítima) é tão importante quanto a manta por cima",
+      "NUNCA usar opioides (morfina, fentanil) em vítima com suspeita de TCE — cetamina IM é a alternativa CoTCCC 2023",
+      "Manter PAS >90 mmHg em TCE é imperativo — hipotensão em TCE grave é catastrófica",
+      "AVDS deve ser avaliado e registrado com horário a cada 15 minutos",
+      "Anisocoria (pupila assimétrica) + rebaixamento de consciência = herniação = evacuação imediata",
+      "Elevação de 30° da cabeça só é segura se PAS >90 mmHg",
+      "TCE suspeito DEVE ser comunicado ao hospital receptor para ativação de protocolo de neurologia/neurocirurgia"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA administre morfina, fentanil ou qualquer opioide em vítima com suspeita de TCE. Opioides mascaram sinais neurológicos de herniação, causam miose que impede avaliação pupilar fidedigna e deprimem o drive respiratório, piorando a hipóxia cerebral. Use cetamina IM como alternativa."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA eleve a cabeça de vítima com TCE se a pressão arterial sistólica (PAS) for menor que 90 mmHg. Em hipotensão, a prioridade é a perfusão cerebral via pressão sistêmica — elevar a cabeça reduz a pressão de perfusão e pode causar isquemia cerebral irreversível."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA hiperventilar profilaticamente vítima com TCE. A hiperventilação provoca vasoconstrição cerebral que reduz o fluxo sanguíneo — reserve-a APENAS para sinais confirmados de herniação transtentorial (anisocoria + decorticação/descerebração). A FR alvo em TCE estável é 12-16/min."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A tríade letal começa cedo e progride silenciosamente. Se a vítima recebeu TXA, não se torne complacente: a cetamina e a hipotermia podem comprometer a eficácia do TXA ao prejudicar a cascata de coagulação. O aquecimento ativo é parte do tratamento da coagulopatia traumática."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Vítima com TCE que recebe fluidos excessivos por choque concomitante corre risco de edema cerebral. A ressuscitação deve ser guiada pelo objetivo de manter PAS entre 90-110 mmHg — não hiper-ressuscitar. Use o pulso radial como guia: presente = PAS mínima aceitável."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O Heat-Reflective Foam (HRF) é superior à manta aluminizada simples por combinar reflexão de calor com isolamento físico. Quando disponível, use SEMPRE o HRF como base (embaixo da vítima) e adicione a manta aluminizada por cima para maximizar a retenção térmica."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Identifica corretamente os fatores de risco de hipotermia em vítima de trauma apresentada no cenário",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Remove roupas molhadas em menos de 2 minutos usando tesoura de trauma sem remover torniquete aplicado",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Aplica manta de sobrevivência corretamente (lado aluminizado para dentro, cobre cabeça, isola do solo)",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Realiza e registra avaliação AVDS com horário em três momentos durante o cenário",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Avalia pupilas corretamente e identifica anisocoria em simulação apresentada",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Seleciona cetamina (não opioide) como analgesia para vítima com TCE suspeito e calcula dose correta",
+        "peso": "15%"
+      },
+      {
+        "criterio": "Documenta e comunica TCE suspeito no relatório MIST com todos os elementos obrigatórios",
+        "peso": "10%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente de 75kg foi vítima de explosão de IED e apresenta hematoma temporal direito, Glasgow inicial de 12, pupilas simétricas e reativas, e dor intensa em membro inferior. O analgésico MAIS ADEQUADO segundo CoTCCC 2023 é:",
+        "alternativas": [
+          "A) Morfina 5mg IV — melhor analgesia disponível, dose baixa não afeta significativamente a consciência",
+          "B) Cetamina 75-150mg IM — analgesia potente sem depressão de consciência ou respiração, preferida no TCE",
+          "C) Fentanil 50mcg intranasal — ação rápida e menor depressão respiratória que a morfina",
+          "D) Tramadol 100mg IM — opioide fraco com menor risco de depressão de consciência"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A cetamina (ketamina) IM é o analgésico de escolha pelo CoTCCC 2023 para vítimas com TCE suspeito ou confirmado. Na dose de 1-2mg/kg IM, proporciona analgesia dissociativa potente sem suprimir o nível de consciência, sem causar miose e sem deprimir o drive respiratório. Morfina, fentanil e tramadol são opioides que causam miose (impedindo avaliação pupilar fidedigna), sedação (mascarando deterioração neurológica) e depressão respiratória (piorando hipóxia cerebral). Todos são contraindicados em TCE."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual dos seguintes conjuntos de achados indica herniação transtentorial em uma vítima de TCE tático, exigindo evacuação imediata?",
+        "alternativas": [
+          "A) Cefáleia intensa, náusea e AVDS = Alerta, pupilas 3mm bilaterais e reativas",
+          "B) AVDS = Dor, anisocoria (pupila direita 6mm fixa, esquerda 3mm reativa) e extensão bilateral dos membros",
+          "C) Confusão e agitação, pupilas iguais e reativas, sem déficit motor, PAS 95mmHg",
+          "D) Sonolência leve, pupilas 4mm bilaterais com resposta lenta, Glasgow 13"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A herniação transtentorial é caracterizada pela tríade: (1) rebaixamento de consciência (AVDS = Dor ou Sem resposta), (2) anisocoria (pupila dilatada e fixa ipsilateral à lesão por compressão do III nervo craniano) e (3) postura patológica — decorticação (flexão) ou descerebração (extensão bilateral). A alternativa B apresenta exatamente essa tríade e requer evacuação imediata com elevação de cabeça 30° se PAS >90 e hiperventilação a FR 20/min como medidas de ponte."
+      },
+      {
+        "id": 3,
+        "pergunta": "Durante o atendimento TFC a um combatente em ambiente de 18°C, você nota ausência de tremores e pele fria ao toque. O combatente está em choque hemorrágico com PA estimada baixa. Qual é a interpretação CORRETA?",
+        "alternativas": [
+          "A) Ausência de tremor indica normotermia — o choque não está relacionado à temperatura",
+          "B) O combatente provavelmente está normotérmico pois 18°C não causa hipotermia significativa",
+          "C) A ausência de tremor em vítima de choque é um sinal de hipotermia silenciosa — o esgotamento energético e a vasoconstrição suprimem o mecanismo de tremor",
+          "D) Tremores são esperados apenas abaixo de 15°C; a 18°C, hipotermia ainda não é uma preocupação"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Este é o conceito de 'hipotermia silenciosa do trauma'. Em choque hemorrágico, o metabolismo está comprometido e a vasoconstrição periférica intensa esgota a capacidade de termorregulação. O mecanismo de tremor requer energia muscular e perfusão adequada — ambas comprometidas no choque. Portanto, ausência de tremor em vítima de trauma com choque deve ser interpretada como POSSÍVEL hipotermia e não como normotermia. O início do aquecimento proativo é mandatório."
+      },
+      {
+        "id": 4,
+        "pergunta": "Ao aplicar a manta de sobrevivência aluminizada em uma vítima de trauma em campo aberto, qual é o erro que MAIS reduz sua eficácia térmica?",
+        "alternativas": [
+          "A) Colocar a manta com o lado aluminizado voltado para dentro (em contato com a vítima)",
+          "B) Não isolar a vítima do solo antes de aplicar a manta, permitindo perda de calor por condução",
+          "C) Cobrir a cabeça da vítima com a manta",
+          "D) Adicionar heat packs nas axilas por baixo da manta"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O solo é um dissipador térmico altamente eficiente por condução direta. Uma vítima deitada sobre solo frio ou úmido perde calor muito mais rapidamente por baixo do que por cima, tornando a manta aluminizada por cima quase ineficaz. O correto é isolar primeiro o contato com o solo (usando HRF, mochila, vegetação, qualquer material isolante) e DEPOIS envolver com a manta aluminizada. Quanto à alternativa A: o lado aluminizado DEVE ficar voltado para dentro (reflexão do calor corporal de volta para a vítima) — portanto essa opção seria um erro técnico de aplicação, mas o isolamento do solo (opção B) representa o erro de maior impacto clínico quando omitido."
+      },
+      {
+        "id": 5,
+        "pergunta": "Uma vítima com TCE moderado (Glasgow 10) e fratura de fêmur está em choque leve com pulso radial presente. Qual é o posicionamento CORRETO para transporte segundo CoTCCC 2023?",
+        "alternativas": [
+          "A) Trendelenburg (30° com pernas elevadas) para melhorar retorno venoso e perfusão cerebral",
+          "B) Posição horizontal, pois o choque contraindica qualquer elevação de cabeça",
+          "C) 30° de elevação da cabeça, pois PAS estimada é aceitável (pulso radial presente) e a elevação reduz a PIC",
+          "D) Decúbito lateral esquerdo para prevenir aspiração em vítima com rebaixamento de consciência"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Com pulso radial presente, a PAS estimada é ≥80 mmHg — valor que permite a elevação de 30° da cabeça com segurança. A elevação de 30° é indicada em TCE pois facilita o retorno venoso cerebral, reduz a pressão intracraniana (PIC) e melhora a oxigenação cerebral sem comprometer significativamente a pressão de perfusão quando a PA sistêmica está em nível aceitável. O Trendelenburg é contraindicado em TCE pois aumenta a PIC. A posição horizontal seria adequada apenas se houvesse hipotensão significativa (ausência de pulso radial)."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC",
+      "titulo": "TCCC Guidelines — Hypothermia Prevention and Management, Head Trauma",
+      "ano": 2023
+    },
+    {
+      "org": "JSOM",
+      "titulo": "Hypothermia Prevention in the Prehospital Tactical Environment",
+      "ano": 2022
+    },
+    {
+      "org": "NAEMSP",
+      "titulo": "Traumatic Brain Injury in the Prehospital Setting",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "TCCC Guidelines — Pain Management: Ketamine as Preferred Analgesic in TBI",
+      "ano": 2023
+    },
+    {
+      "org": "PHTLS",
+      "titulo": "Prehospital Trauma Life Support, 10th Edition — Thermoregulation and TBI",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "Committee on Tactical Combat Casualty Care (CoTCCC)",
+    "diretriz": "TCCC Guidelines — Hypothermia Prevention, Management and Head Trauma",
+    "versao": "2023.1",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M04-A01",
+  "aula_anterior": "NT-TAT-001-M03-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

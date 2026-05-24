@@ -1,0 +1,228 @@
+{
+  "id": "NT-TAT-001-M03-A01",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M03",
+  "sequencia": 7,
+  "titulo": "M — Massive Hemorrhage: Torniquetes, Packing e Junctional",
+  "subtitulo": "Controle definitivo da hemorragia em todas as localizações anatômicas",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Revisar e converter torniquetes aplicados na fase CUF para posicionamento definitivo de TFC",
+    "Executar wound packing com agente hemostático QuikClot Combat Gauze utilizando técnica em Z com pressão direta de 3 minutos",
+    "Aplicar Israeli Bandage como cobertura compressiva definitiva sobre wound packing",
+    "Identificar as três localizações de hemorragia juncional e selecionar o dispositivo correto para cada uma",
+    "Aplicar torniquete juncional JETT ou SAM para controle de hemorragia inguinal"
+  ],
+  "materiais": [
+    "Torniquete CAT Gen7 e SOFTT-W",
+    "QuikClot Combat Gauze (gaze impregnada com caulim/kaolin — aprovada CoTCCC 2023)",
+    "Israeli Bandage (Emergency Bandage) tamanhos 4 e 6 polegadas",
+    "JETT (Junctional Emergency Treatment Tool)",
+    "SAM Junctional Tourniquet",
+    "Manequim de treinamento com cavidades de wound packing e simulador de hemorragia",
+    "Marcador permanente",
+    "Luvas de procedimento",
+    "Simulador de ferida cavitária (esponja em molde anatômico)"
+  ],
+  "conteudo": {
+    "introducao": "O módulo M de Hemorragia Massiva na fase Tactical Field Care (TFC) representa o nível mais avançado de controle hemorrágico pré-hospitalar atualmente disponível. Diferentemente da CUF, onde o torniquete é a única ferramenta e a velocidade é o único critério, no TFC o socorrista tem tempo e espaço para aplicar todo o arsenal hemostático disponível. Nessa fase, hemorragias que não respondem ao torniquete (juncionais: virilha, axila, pescoço) recebem intervenção específica, feridas cavitárias recebem packing com hemostático de última geração, e torniquetes de CUF são reavaliados e convertidos para posição definitiva. O QuikClot Combat Gauze, aprovado pelo CoTCCC 2023 como agente hemostático de primeira linha, utiliza kaolin (caulim) para ativar a cascata de coagulação intrinsecamente, acelerando a formação de coágulo de 3 a 5 vezes em relação à gaze simples. Combinado com pressão direta sustentada de 3 minutos, proporciona hemostasia em feridas que seriam fatais sem intervenção.",
+    "contexto_clinico": "A hemorragia juncional — ferimentos em virilha, axila e base do pescoço — representa o maior desafio hemorrágico não resolvido em combate moderno. A análise de Eastridge et al. (2012) identificou hemorragia juncional como responsável por 18,5% das mortes potencialmente evitáveis, superando mesmo a hemorragia de extremidades. O problema é anatômico: torniquetes de extremidade são ineficazes nessas regiões porque não há estrutura óssea que permita compressão vascular completa pela fita. Projéteis e fragmentos que atingem a virilha laceiam a artéria ilíaca externa ou femoral comum — vasos de altíssimo fluxo que causam morte em 2-3 minutos sem controle efetivo. A solução requer dispositivos de compressão direta juncional (JETT, SAM Junctional Tourniquet) ou wound packing profundo com hemostático em combinação com pressão manual sustentada.",
+    "mnemonica": {
+      "acronimo": "TPC-J",
+      "descricao": "T = Torniquete (revisar/converter CUF para TFC) | P = Packing (wound packing com hemostático) | C = Compressão (Israeli Bandage + pressão) | J = Juncional (dispositivos específicos para virilha/axila/pescoço)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Revisão e Conversão dos Torniquetes de CUF",
+        "descricao": "O primeiro ato ao iniciar o componente M no TFC é revisar todos os torniquetes aplicados na fase CUF. A revisão inclui: (1) VERIFICAÇÃO DE EFICÁCIA: confirmar que o sangramento está cessado e o pulso distal ausente. Se o sangramento recomeçou, significa que o torniquete afrouxou ou o laço se deslocou — reapertar ou adicionar segundo torniquete proximal. (2) REVISÃO DE POSICIONAMENTO: torniquetes de CUF são frequentemente aplicados na raiz do membro por conveniência táctica. Em TFC, com tempo disponível, avaliar se é possível converter para posição 5-7cm proximal à ferida sem perda de eficácia — isso minimiza a extensão de tecido isquemiado. A conversão só é realizada se a ferida for claramente identificável e a conversão não oferecer risco de perda de controle hemorrágico. (3) VERIFICAÇÃO DO HORÁRIO: confirmar que o horário de aplicação está registrado no dispositivo. Se não estiver, registrar a hora atual e anotar 'horário incerto' no cartão TCCC. (4) AVALIAÇÃO DE NECESSIDADE: em feridas distais de aparência venosa, com wound packing possível e recurso médico avançado próximo, pode ser considerada a conversão do torniquete para wound packing + bandagem compressiva como hemostasia alternativa. Essa decisão é criticamente avaliada — em caso de dúvida, o torniquete permanece. (5) DOCUMENTAÇÃO: registrar no cartão TCCC o status de cada torniquete (posição, horário, eficácia).",
+        "dica_instrutor": "Exercício de revisão sequencial: apresente manequim com 3 torniquetes — um correto, um frouxo (pulso presente) e um incorretamente registrado. O aluno identifica os problemas e corrige cada um. Cronometrar a revisão completa: meta <2 minutos para avaliação de 3 torniquetes.",
+        "erros_comuns": [
+          "Não revisar torniquetes de CUF no início do TFC, deixando torniquetes frouxos ineficazes",
+          "Converter torniquetes desnecessariamente quando a ferida é proximal ou arterial",
+          "Não registrar novo horário quando o torniquete é reposicionado (o horário original é preservado, mas a conversão é documentada)",
+          "Afrouxar o torniquete existente antes de confirmar que a conversão é segura"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Wound Packing com QuikClot Combat Gauze — Técnica em Z com 3 Minutos de Pressão",
+        "descricao": "O wound packing é o procedimento central para controle de hemorragia cavitária em TFC — feridas profundas que não são controladas por pressão direta simples. A indicação principal é ferida penetrante cavitária com sangramento ativo que não responde ao torniquete (ferida juncional) ou que não pode receber torniquete (tronco, pescoço). A técnica correta em 7 etapas: (1) RECONHECER A INDICAÇÃO: ferida cavitária ou profunda com sangramento ativo. Expor completamente a ferida removendo ou cortando o uniforme. (2) ABRIR O HEMOSTÁTICO: o QuikClot Combat Gauze (aprovado CoTCCC 2023) é a gaze kaolin-impregnada de primeira linha. Kaolin ativa o fator XII da cascata intrínseca de coagulação. Abrir o pacote sem contaminar. (3) COMPRESSÃO MANUAL INICIAL: com o dedo indicador ou polegar, aplicar pressão direta na ferida enquanto inicia o packing — isso temporariamente reduz o fluxo de sangramento. (4) INSERÇÃO EM Z: inserir a gaze na ferida em Z — dobrar a gaze, empurrar firmemente até o fundo da cavidade, dobrar novamente, empurrar, repetindo até a cavidade estar completamente preenchida do fundo para a abertura. O conceito do 'Z' é que cada camada dobrada maximiza o contato da gaze hemostática com o tecido vascular lesado. Nunca enrolar a gaze sem pressão. (5) PRESSÃO FIRME E CONTÍNUA por 3 MINUTOS: após o packing completo, aplicar pressão firme com a palma da mão sobre a ferida por EXATAMENTE 3 minutos contínuos, contando em voz alta ou usando cronômetro. Não reduzir a pressão em nenhum momento dos 3 minutos. (6) COBRIR COM ISRAELI BANDAGE: após 3 minutos, manter o packing in situ e cobrir com Israeli Bandage para pressão sustentada. (7) NÃO REMOVER O PACKING: o packing somente é removido pelo cirurgião em ambiente de sala de operações. Remoção em campo causa hemorragia catastrófica.",
+        "dica_instrutor": "O exercício dos 3 minutos é revelador: peça ao aluno para cronometrar enquanto aplica pressão em manequim. A maioria subestima 3 minutos e para antes. Use cronômetro visível para que o aluno aprenda a sensação real de 3 minutos de pressão sustentada. Demonstre a diferença de packing superficial (gaze apenas na entrada) versus packing profundo em Z (cavidade completamente preenchida).",
+        "erros_comuns": [
+          "Packing superficial — colocar gaze apenas na entrada da ferida sem preencher a cavidade profunda",
+          "Pressão insuficiente ou interrompida antes dos 3 minutos — aliviar pressão permite ressangramento",
+          "Tentar remover o packing para 'ver se parou' — remoção em campo causa hemorragia catastrófica",
+          "Usar QuikClot em cavidades não contidas (tórax aberto, abdome com evisceração, olhos) — causa lesão térmica e química"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Aplicação de Israeli Bandage — Cobertura Compressiva",
+        "descricao": "A Israeli Bandage (Emergency Bandage, Bandagem de Emergência Israelense) é um dispositivo de bandagem compressiva projetado especificamente para manutenção de pressão sobre wound packing e feridas abertas. É composta de almofada de absorção central, atadura de algodão e fechamento com barra de pressão e clips de fixação. Indicação primária: cobertura e manutenção de pressão após wound packing. Indicação secundária: feridas sem packing que necessitam de bandagem compressiva. Técnica de aplicação: (1) Centralizar a almofada de absorção sobre o wound packing. (2) Iniciar o enrolamento da atadura ao redor do membro ou tronco, garantindo que a almofada permaneça centralizada. (3) Passar a atadura pelo gancho ou barra de pressão integrada ao dispositivo — isso cria alavanca de pressão adicional quando a atadura é dobrada de volta sobre si mesma. (4) Continuar enrolando sobre a barra de pressão, mantendo tensão constante. (5) Fixar com o clip plástico integrado — não usar fita adesiva como substituto. Pressão adequada: a bandagem deve ser firme o suficiente para manter o packing in situ e continuar compressão, mas não tão firme que impeça circulação distal se aplicada em extremidade (diferente do torniquete — bandagem compressiva não visa interromper circulação). Para tronco e pescoço, a firmeza máxima possível é desejável.",
+        "dica_instrutor": "Demonstre a diferença entre bandagem convencional e Israeli Bandage usando a barra de pressão. O aluno deve ver visualmente como a barra cria pressão adicional quando a atadura é repassada por ela. Exercício comparativo: aplique pressão simples com bandagem convencional versus com a barra de pressão da Israeli — meça a pressão resultante com sensor de pressão se disponível.",
+        "erros_comuns": [
+          "Não usar a barra de pressão, aplicando a Israeli Bandage como bandagem convencional sem o mecanismo de pressão adicional",
+          "Aplicar muito frouxo por medo de causar dor — isso permite que o packing se desloque",
+          "Cobrir a ferida sem wound packing quando a ferida é cavitária — bandagem sem packing não controla hemorragia cavitária"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Hemorragia Juncional — Reconhecimento e Seleção do Dispositivo",
+        "descricao": "Hemorragia juncional refere-se a sangramento nas três regiões anatômicas onde extremidades se unem ao tronco e onde torniquetes convencionais são ineficazes por ausência de estrutura óssea adequada para compressão: (1) VIRILHA (região inguinal): lesão da artéria femoral comum ou ilíaca externa. Sangramento de altíssima pressão e volume. Mata em 2-3 minutos. (2) AXILA (região axilar): lesão da artéria axilar ou subclávea. Sangramento rápido, acesso difícil. (3) BASE DO PESCOÇO (região cervical juncional): lesão de vasos subclávios ou carótidas proximais. Extremamente difícil de controlar. As opções de intervenção são, em ordem de eficácia e disponibilidade: VIRILHA: (a) JETT (Junctional Emergency Treatment Tool) — dispositivo pneumático que comprime a artéria ilíaca diretamente sobre o osso ilíaco. Aplicação rápida: posicionar o disco compressor sobre a virilha, apertar o velcro, bombear até controle hemorrágico. (b) SAM Junctional Tourniquet — compressão com copa anatômica sobre a virilha, fixação por cinto ao redor do quadril. Indicado especificamente para região inguinal. (c) Wound packing profundo com QuikClot + pressão manual sustentada por 3 minutos. AXILA: wound packing profundo com QuikClot + bandagem compressiva + pressão manual. Torniquetes juncionais têm eficácia limitada na axila. PESCOÇO: wound packing com QuikClot + pressão manual. Bandagem compressiva em pescoço requer cuidado para não comprometer via aérea — pressão lateral, não circunferencial.",
+        "dica_instrutor": "Use fantoche anatômico com diferentes zonas coloridas: verde (extremidade — torniquete convencional), amarelo (juncional — dispositivo específico), vermelho (tronco — sem torniquete, packing + transporte urgente). O aluno deve identificar a zona da ferida antes de selecionar o dispositivo. Isso previne o erro de tentar torniquete convencional em ferida juncional.",
+        "erros_comuns": [
+          "Tentar aplicar torniquete convencional (CAT/SOFTT-W) em ferida de virilha ou axila — anatomicamente impossível e desperdiça tempo crítico",
+          "Não reconhecer hemorragia juncional por estar focado em hemorragias de extremidade",
+          "Aplicar wound packing superficial em ferida juncional profunda — deve preencher completamente a cavidade",
+          "Comprimir circunferencialmente o pescoço com bandagem — compromete via aérea e retorno venoso cerebral"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Aplicação do JETT e SAM Junctional Tourniquet",
+        "descricao": "O JETT (Junctional Emergency Treatment Tool) e o SAM Junctional Tourniquet são os dispositivos aprovados pelo CoTCCC 2023 para controle de hemorragia inguinal. O JETT é um dispositivo pneumático com disco rígido que comprime mecanicamente a artéria ilíaca externa contra o osso ilíaco. Técnica de aplicação do JETT: (1) Posicionar o disco compressor sobre a virilha (triângulo femoral — abaixo do ligamento inguinal, medial à espinha ilíaca anterior superior). (2) Fixar o cinto ao redor do quadril e pelve, passando sob os glúteos se possível. (3) Bombear o mecanismo pneumático ou girar o parafuso de tensão (conforme versão) até que o sangramento cesse visualmente — pressão progressiva. (4) Verificar cessação do sangramento — pulso femoral não é aferido pois o objetivo é compressão da artéria ilíaca, não femoral distal. (5) Registrar horário. O SAM Junctional Tourniquet usa copa anatômica de plástico rígido que comprime diretamente a região inguinal. Aplicação: (1) Posicionar a copa sobre a virilha com a saliência centrada sobre o triângulo femoral. (2) Passar o cinto ao redor do quadril. (3) Apertar o mecanismo de tensão da fita até firmeza máxima. (4) Verificar cessação do sangramento. (5) Registrar horário. Ambos os dispositivos permitem aplicação em 30-60 segundos por operador treinado. Na ausência de JETT ou SAM, wound packing com QuikClot + pressão manual de 3 minutos é a alternativa obrigatória.",
+        "dica_instrutor": "Treine aplicação do JETT e SAM em manequim de pelve anatômica com simulador de hemorragia femoral. O aluno deve sentir a diferença de resistência ao apertar — em manequim rígido, a compressão adequada é evidente. Em paciente real, sangramento é o guia. Exercício de tempo: meta de 30 segundos para JETT, 45 segundos para SAM.",
+        "erros_comuns": [
+          "Posicionar o disco compressor muito lateralmente (sobre o músculo em vez do triângulo femoral)",
+          "Não apertar o mecanismo pneumático o suficiente por medo de causar dor — insuficiência de compressão = falha hemostática",
+          "Não registrar horário do dispositivo juncional — mesma importância que o torniquete de extremidade"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "QuikClot Combat Gauze (kaolin-impregnado) é o hemostático de primeira linha aprovado pelo CoTCCC 2023. O kaolin ativa o fator XII da cascata intrínseca, acelerando a coagulação de 3-5x em relação à gaze simples.",
+      "Pressão de 3 minutos CONTÍNUOS é inegociável no wound packing. Qualquer interrupção antes dos 3 minutos reinicia o processo de coagulação. Contar em voz alta ou usar cronômetro.",
+      "NUNCA remova wound packing em campo. O packing somente é removido pelo cirurgião em ambiente operatório. Remoção em campo causa hemorragia catastrófica por destruição do coágulo formado.",
+      "Hemorragia juncional mata em 2-3 minutos e é INCONTROLÁVEL com torniquete convencional. JETT/SAM para virilha, packing profundo + pressão para axila e pescoço.",
+      "QuikClot é CONTRAINDICADO em: tórax aberto, abdome com evisceração, olhos, e cavidades cerebrais. O kaolin causa lesão química e térmica em tecidos muito delicados ou não contidos."
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "HEMORRAGIA JUNCIONAL É A MAIOR EMERGÊNCIA HEMORRÁGICA EM COMBATE. Mata em 2-3 minutos. Não perca tempo tentando torniquete convencional — vá diretamente para JETT/SAM ou wound packing profundo. Cada segundo de hesitação é sangue perdido irreversivelmente."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "QuikClot Combat Gauze NÃO DEVE ser usado em cavidades abertas não contidas: tórax aberto, cavidade abdominal, olhos. O kaolin causa lesão química e pode aderir a estruturas vasculares delicadas. Use APENAS em feridas musculares e subcutâneas com contorno definido."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Packing de pescoço: nunca bandagem compressiva CIRCUNFERENCIAL no pescoço — compromete via aérea e comprime as veias jugulares aumentando pressão intracraniana. Pressão LATERAL direta sobre o vaso lesado, mantida manualmente, é a técnica correta. Bandagem pode ser aplicada com cuidado para manter a pressão lateral."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O antecessor do QuikClot (pó de zeólita, geração anterior) causava lesão térmica significativa. O QuikClot Combat Gauze moderno (kaolin) NÃO gera calor clinicamente significativo — a confusão com o produto antigo ainda causa hesitação desnecessária no seu uso. Confirme sempre que está usando a versão moderna em gaze, não pó."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Executa wound packing completo com QuikClot Combat Gauze (técnica em Z + 3 minutos de pressão + Israeli Bandage) em ferida cavitária simulada em menos de 5 minutos",
+        "peso": "35%"
+      },
+      {
+        "criterio": "Identifica corretamente a localização de ferida juncional e seleciona o dispositivo de controle correto (JETT/SAM para virilha, packing para axila/pescoço)",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Aplica JETT ou SAM Junctional Tourniquet em manequim de pelve em menos de 60 segundos com verificação de cessação do sangramento",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Revisa e documenta 3 torniquetes de CUF (incluindo identificação de torniquete frouxo e torniquete sem horário registrado) em menos de 3 minutos",
+        "peso": "15%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente apresenta ferimento penetrante profundo na virilha direita com jato de sangue vermelho-arterial. Você tem CAT Gen7, QuikClot Combat Gauze, JETT e SAM Junctional Tourniquet disponíveis. Qual é a sequência correta de intervenção?",
+        "alternativas": [
+          "Aplicar CAT Gen7 na raiz da coxa direita; se ineficaz, tentar SOFTT-W",
+          "Aplicar wound packing com QuikClot e pressão direta; se ineficaz, tentar JETT",
+          "Aplicar JETT imediatamente na região inguinal direita como primeira escolha para hemorragia juncional inguinal",
+          "Pressão direta manual até chegada de evacuação médica"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Hemorragia juncional inguinal (virilha) é indicação primária para torniquete juncional (JETT ou SAM). O CAT Gen7 é ineficaz na virilha por ausência de estrutura óssea adequada para compressão vascular circunferencial. O JETT, que comprime a artéria ilíaca contra o osso ilíaco, é a primeira escolha para controle de hemorragia inguinal. Wound packing é alternativa quando JETT não está disponível."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante o wound packing com QuikClot Combat Gauze, após 90 segundos de pressão direta, um companheiro informa que há nova ameaça aproximando-se. Qual é a conduta correta?",
+        "alternativas": [
+          "Retirar imediatamente o packing, cobrir com bandagem e reposicionar para combate",
+          "Manter a pressão completa pelos 3 minutos — a hemostasia incompleta causa sangramento catastrófico quando a pressão é removida",
+          "Pedir ao ferido que mantenha a pressão sobre o packing enquanto você se reposiciona",
+          "Cobrir com Israeli Bandage imediatamente e considerar a hemostasia como completa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os 3 minutos de pressão contínua são inegociáveis. Pressão removida antes dos 3 minutos destrói o coágulo em formação, causando ressangramento imediato. A solução tática é: se possível, o ferido consciente pode manter a pressão sobre seu próprio packing enquanto o socorrista reposiciona. Se impossível, o socorrista deve calcular risco tático vs. risco médico da interrupção prematura."
+      },
+      {
+        "id": 3,
+        "pergunta": "Por que o QuikClot Combat Gauze moderno (kaolin-impregnado) é preferido em relação ao QuikClot de geração anterior (pó de zeólita)?",
+        "alternativas": [
+          "Porque o pó de zeólita é mais eficaz mas muito mais caro",
+          "Porque o kaolin não gera calor clinicamente significativo, enquanto o pó de zeólita causava lesão térmica local significativa",
+          "Porque o kaolin pode ser usado em todas as cavidades corporais sem restrição, incluindo tórax e olhos",
+          "Não há diferença clínica — a preferência é apenas por conveniência de embalagem"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O QuikClot de primeira geração (zeólita em pó) causava reação exotérmica significativa ao contato com sangue, resultando em lesão térmica local documentada. O QuikClot Combat Gauze moderno (gaze kaolin-impregnada) ativa a coagulação via fator XII sem geração de calor clinicamente relevante, eliminando o risco de lesão térmica. O kaolin ainda é contraindicado em cavidades abertas não contidas, mas por razões químicas, não térmicas."
+      },
+      {
+        "id": 4,
+        "pergunta": "Em ferida penetrante profunda na axila com hemorragia arterial maciça, qual é a abordagem de controle hemorrágico mais adequada?",
+        "alternativas": [
+          "JETT ou SAM Junctional Tourniquet na região axilar",
+          "CAT Gen7 na raiz do braço ipsilateral",
+          "Wound packing profundo com QuikClot Combat Gauze + pressão manual de 3 minutos + bandagem compressiva lateral",
+          "Pressão direta simples com gaze estéril e transporte urgente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Hemorragia axilar tem indicação de wound packing profundo com hemostático + pressão manual + bandagem compressiva. O JETT/SAM é projetado para a região inguinal e tem eficácia limitada na axila. O CAT na raiz do braço pode complementar mas não controla a artéria axilar proximal. Wound packing com QuikClot + 3 minutos de pressão é a intervenção de primeira linha para hemorragia axilar."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Eastridge BJ, Mabry RL, Seguin P et al.",
+      "titulo": "Death on the battlefield (2001-2011): Implications for the future of combat casualty care. Journal of Trauma and Acute Care Surgery",
+      "ano": 2012
+    },
+    {
+      "org": "Kheirabadi BS, Mace JE, Terrazas IB et al.",
+      "titulo": "Safety evaluation of new hemostatic agents, smectite granules, and kaolin-coated gauze in a vascular injury wound model in swine. Journal of Trauma",
+      "ano": 2010
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS: Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Joint Trauma System — Defense Center of Excellence for Trauma",
+      "titulo": "Clinical Practice Guideline: Junctional Hemorrhage Control",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC",
+    "diretriz": "TCCC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M03-A02",
+  "aula_anterior": "NT-TAT-001-M02-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

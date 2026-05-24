@@ -1,0 +1,222 @@
+{
+  "id": "NT-ESC-001-M03-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M03",
+  "sequencia": 7,
+  "titulo": "Controle de Hemorragia Externa — Pressão Direta e Torniquete",
+  "subtitulo": "Stop the Bleed: salve vidas controlando o sangramento",
+  "duracao_minutos": 60,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Classificar hemorragias em arterial, venosa e capilar com base nas características visuais",
+    "Executar pressão direta com técnica correta durante 10-15 minutos contínuos",
+    "Realizar packing de ferida (tamponamento de cavidade) com gaze",
+    "Aplicar torniquete improvisado e CAT (Combat Application Tourniquet) em extremidade com hemorragia não controlada",
+    "Reconhecer hemorragias que não respondem à pressão direta e indicar torniquete",
+    "Registrar o horário de aplicação do torniquete"
+  ],
+  "materiais": [
+    "Luvas de procedimento (2 pares mínimo)",
+    "Curativos e gazes de vários tamanhos",
+    "Atadura de crepe",
+    "Torniquete CAT (Combat Application Tourniquet) — se disponível",
+    "Gravata ou cinto (para treino de torniquete improvisado)",
+    "Caneta permanente (para anotar horário no torniquete)",
+    "Manequim com simulador de hemorragia (se disponível)"
+  ],
+  "conteudo": {
+    "introducao": "Hemorragia é a principal causa evitável de morte em trauma — responsável por 40% das mortes traumáticas que poderiam ser evitadas com intervenção precoce. O programa Stop The Bleed, desenvolvido pelo American College of Surgeons (ACS) em resposta ao tiroteio em Sandy Hook (2012), capacita leigos a controlar hemorragias externas graves em até 5 minutos — tempo crítico antes da chegada do SAMU. As três ferramentas fundamentais são: pressão direta, packing de ferida e torniquete. Esta aula foca no treinamento prático dessas três técnicas, seguindo os protocolos Stop The Bleed 2022 e CoTCCC 2023.",
+    "contexto_clinico": "Uma pessoa pode morrer por hemorragia exsanguinante em 3-5 minutos — antes que qualquer socorro profissional chegue. O Comitê de Trauma em Combate (CoTCCC) demonstrou que o uso precoce de torniquete em extremidades reduziu mortalidade em 87% nos conflitos do Iraque e Afeganistão. O programa Stop The Bleed treinou mais de 2 milhões de leigos nos EUA desde 2015, com resultados documentados de vidas salvas. No Brasil, o SAMU reforça que o controle de hemorragia pelo socorrista leigo é a medida de maior impacto na sobrevivência pré-hospitalar.",
+    "mnemonica": {
+      "acronimo": "STOP THE BLEED",
+      "descricao": "S — Stop (pare o sangramento imediatamente) | T — Tell 911 (acione o SAMU 192) | O — Own the situation (assuma o controle da situação) | P — Pressure/Packing/Tourniquet (pressão direta, packing ou torniquete) | T — Time (anote o horário — crítico para torniquete) | H — Hold pressure (mantenha a pressão sem interromper) | E — Evaluate (avalie se o sangramento parou) | B — Bleeding controlled? (sangramento controlado?) | L — Look for more bleeding (procure outros sangramentos) | E — Ensure safety (garanta segurança do local) | E — EMS (aguarde e guie o SAMU) | D — Defend life (defenda a vida até o socorro chegar)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificar o tipo de hemorragia",
+        "descricao": "Antes de agir, identifique o tipo de hemorragia para escolher a técnica correta. HEMORRAGIA ARTERIAL: sangue de cor vermelho-vivo (oxigenado), saída pulsátil sincronizada com os batimentos cardíacos, volume alto e rápido. É o tipo mais grave — pode causar morte em 3-5 minutos se uma artéria de grande calibre for atingida (femoral, braquial, carótida). Requer torniquete se em extremidade, ou pressão direta com packing se em região não torniqueteável (pescoço, virilha, axila). HEMORRAGIA VENOSA: sangue de cor vermelho-escuro (desoxigenado), saída contínua e em fluxo constante (não pulsátil), volume moderado. Responde bem à pressão direta mantida. HEMORRAGIA CAPILAR: sangramento lento, em 'choro', vermelho-escuro, cobre superfícies amplas mas em pequeno volume. Geralmente autolimitada. Responde a curativo simples e pressão leve. Na prática: em cenas escuras ou com muita sujidade, trate como arterial até ter certeza — é mais seguro. O volume de sangue externamente visível pode subestimar a perda real (o sangue se dilui em tecidos, roupas e chão). Qualquer hemorragia que encha rapidamente um pano de tamanho médio (<2 minutos) deve ser tratada como grave.",
+        "dica_instrutor": "Use imagens ou vídeos de hemorragias dos três tipos. Simule com seringa e corante vermelho no manequim: pulsante = arterial; fluxo contínuo = venoso. Ressalte que o ambiente escuro e stress podem dificultar a classificação.",
+        "erros_comuns": [
+          "Subestimar uma hemorragia venosa profusa como 'apenas venosa' e demorar a agir",
+          "Tentar classificar por muito tempo antes de iniciar o controle — classifique rápido e aja",
+          "Confundir hemorragia arterial com venosa em ambiente com pouca luz"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Pressão direta — técnica correta",
+        "descricao": "A pressão direta é a primeira linha de controle para QUALQUER hemorragia externa acessível. Siga estes passos rigorosamente: (1) PROTEJA-SE: coloque luvas de procedimento. Se não tiver luvas: use sacola plástica, seu casaco dobrado, qualquer barreira entre sua mão e o sangue da vítima. (2) EXPONHA A FERIDA: corte ou afaste a roupa para visualizar completamente o local do sangramento. (3) APLIQUE O CURATIVO: coloque uma gaze ou pano limpo DIRETAMENTE sobre a ferida, cobrindo toda a extensão do sangramento. (4) PRESSIONE COM FORÇA: use o peso de todo o seu corpo — não apenas a força das mãos — pressionando firmemente com as duas mãos espalmadas sobre o curativo. A pressão deve ser suficiente para comprimir o vaso sangrante contra o tecido ou osso subjacente. (5) MANTENHA ININTERRUPTAMENTE POR 10-15 MINUTOS: não levante nem por um segundo para verificar. O coágulo leva no mínimo 10 minutos para se formar. Levantar o curativo DESTRÓI o coágulo e reinicia o sangramento. (6) ADICIONE SE SANGRAR: se o sangue atravessar o curativo, NÃO RETIRE o primeiro curativo (o coágulo está formando). Adicione mais gazes ou pano por cima e continue pressionando. (7) VERIFICAR RESULTADO: após 10-15 minutos de pressão contínua, verifique rapidamente se o sangramento cessou. Se o sangramento continuar após 15 minutos de pressão correta: considere packing ou torniquete.",
+        "dica_instrutor": "Simule com esponja molhada no manequim: pressão fraca = esponja sangra; pressão forte com peso corporal = controle. Faça os alunos praticamente 'se apoiar' sobre o curativo. Cronometre os 10 minutos para demonstrar o quanto parece longo.",
+        "erros_comuns": [
+          "Levantar o curativo para verificar antes dos 10 minutos — destrói o coágulo",
+          "Usar apenas a força das mãos sem usar o peso do corpo — pressão insuficiente",
+          "Remover o primeiro curativo encharcado em vez de adicionar mais por cima",
+          "Interromper a pressão ao ver sangue atravessando o curativo — normal, continue"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Packing de ferida (tamponamento de cavidade)",
+        "descricao": "O packing é indicado para feridas cavitárias profundas onde a pressão externa simples é insuficiente para comprimir o vaso sangrante (feridas de bala, facada, ferimentos com objeto empalado já removido, feridas na virilha ou axila). TÉCNICA: (1) Com luvas, identifique a cavidade da ferida. (2) Pegue gaze longa (ideal: gaze Z-Fold 4 polegadas, ou improvise com pano limpo cortado em tira longa). (3) Com o dedo indicador, empurre a ponta da gaze para o interior da ferida — vá para o fundo da cavidade (fundo de saco). (4) Continue empurrando gaze para dentro da ferida, preenchendo toda a cavidade do interior para o exterior, como se estivesse enchendo um buraco. (5) Quando a cavidade estiver completamente preenchida, aplique pressão direta firme com ambas as mãos por 3 minutos no mínimo (o sangue coagula mais rápido em cavidade preenchida do que em superfície aberta). (6) Se disponível, gaze hemostática (ex: Combat Gauze com caulim) aumenta a eficácia: segue a mesma técnica mas estimula coagulação química além da mecânica. ATENÇÃO: o packing pode ser doloroso — avise a vítima consciente que é necessário e essencial para salvar sua vida. Não realize packing em feridas no tórax (pode causar pneumotórax) nem em objetos penetrantes que não foram removidos.",
+        "dica_instrutor": "Use simulador de ferida cavitária (caixa com abertura e esponja molhada de vermelho) para o packing. Faça os alunos sentir a resistência ao empurrar a gaze para dentro. Demonstre a gaze hemostática se disponível.",
+        "erros_comuns": [
+          "Não ir ao fundo da cavidade — packing superficial não controla a hemorragia profunda",
+          "Não preencher completamente — cavidades vazias não geram pressão suficiente",
+          "Tentar realizar packing em feridas torácicas — contraindicado",
+          "Não aplicar pressão após o packing — o preenchimento só é eficaz com compressão posterior"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Torniquete — indicações e aplicação",
+        "descricao": "O torniquete é indicado quando: (1) há amputação traumática de membro, (2) hemorragia arterial em extremidade (braço ou perna) que não responde após 15 minutos de pressão direta correta, (3) múltiplas vítimas e o socorrista precisa das mãos para outras tarefas, (4) ferida profunda na zona de junção (virilha, axila) inacessível à pressão. O torniquete é SALVA-VIDAS. Embora cause dor intensa e risco de lesão tecidual após 2 horas, esse dano é REVERSÍVEL e preferível à morte por exsanguinação. APLICAÇÃO DE TORNIQUETE IMPROVISADO (gravata, cinto largo, atadura dobrada): (1) Use material com largura mínima de 3-4 dedos (4-5 cm). Nunca use fio, corda ou arame — cortam a pele e não comprimem o vaso adequadamente. (2) Posicione 5-8 cm ACIMA da ferida (nunca sobre a articulação). (3) Envolva o membro duas vezes e faça um nó. (4) Coloque um bastão rígido (caneta, galho) sobre o nó e dê mais dois nós sobre o bastão. (5) Gire o bastão até o sangramento PARAR — não apenas diminuir, mas PARAR completamente. (6) Fixe o bastão em posição com outra tira de pano para não girar de volta. (7) ANOTE O HORÁRIO com caneta permanente no curativo ou na pele da vítima (ex: 'TQ 14:32'). APLICAÇÃO DO CAT (Combat Application Tourniquet): (1) Passe o CAT pelo membro e posicione a fivela 5-8 cm acima da ferida. (2) Aperte a fivela ao máximo com força. (3) Gire o bastão do CAT até o sangramento parar completamente — isso geralmente requer 5-10 giros. (4) Trave o bastão na presilha. (5) Trave a alça de segurança. (6) Anote o horário na janela marcada no CAT. O CAT é significativamente mais eficaz que o torniquete improvisado — invista em ter um se possível.",
+        "dica_instrutor": "Treine a aplicação do torniquete improvisado com gravata em membro de manequim ou braço de boneco. Se disponível, treine o CAT. Cronometre — a aplicação deve levar menos de 60 segundos. Faça cada aluno aplicar pelo menos duas vezes.",
+        "erros_comuns": [
+          "Usar material muito fino (fio, corda) que corta sem comprimir o vaso",
+          "Posicionar sobre ou muito próximo da articulação",
+          "Afrouxar o torniquete pela dor da vítima — comprometimento fatal",
+          "Não apertar até o sangramento PARAR completamente — apertar pela metade não funciona",
+          "Não anotar o horário de aplicação — informação crítica para o hospital"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Elevação do membro e monitoramento contínuo",
+        "descricao": "A elevação do membro lesado é uma medida ADJUNTA — nunca substitui pressão direta ou torniquete, mas pode complementá-las. Ao elevar um membro acima do nível do coração, reduz-se a pressão hidrostática no local da lesão, diminuindo o fluxo de sangue para a ferida e facilitando o processo de coagulação. TÉCNICA: Após aplicar pressão direta, eleve o membro ferido 20-30 cm acima do nível cardíaco se não houver suspeita de fratura (fratura contraindica manipulação do membro sem imobilização prévia). Mantenha a elevação enquanto mantém a pressão. NÃO eleve se houver suspeita de fratura — aguarde imobilização. MONITORAMENTO APÓS CONTROLE: Verifique a cada 2-3 minutos se o sangramento permanece controlado. Sinais de controle bem-sucedido: curativo seco ou com pouco sangue estático, sem aumento do volume sanguíneo visível. Em caso de torniquete: verifique se há sangramento abaixo do torniquete (indica necessidade de apertar mais ou reposicionar). Monitore a vítima em sua totalidade: nível de consciência, coloração da pele, queixas de dor, sinais de choque (palidez, sudorese, taquipneia). Informe o SAMU do horário do torniquete e condição atual da vítima a cada contato.",
+        "dica_instrutor": "Ressalte que elevação NÃO é uma técnica isolada — é sempre somada à pressão. Simule: compressão + elevação simultâneas no manequim. Treine a monitoração após aplicação do torniquete.",
+        "erros_comuns": [
+          "Usar apenas elevação sem pressão direta — insuficiente para controlar hemorragia significativa",
+          "Elevar membro com suspeita de fratura sem imobilização prévia",
+          "Parar de monitorar após o sangramento aparentemente ceder",
+          "Não informar o horário do torniquete ao SAMU"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Hemorragia arterial: vermelho-vivo, pulsátil — a mais grave, pode matar em 3-5 min",
+      "Pressão direta: 10-15 minutos CONTÍNUOS sem levantar o curativo — o coágulo leva esse tempo",
+      "Se sangre por cima do curativo: ADICIONE mais gaze, nunca remova o primeiro",
+      "Packing: preencha cavidades profundas da dentro para fora, pressione por 3 min",
+      "Torniquete: 5-8 cm acima da ferida, gire até o sangramento PARAR completamente",
+      "Largura mínima do torniquete: 3-4 dedos (4-5 cm) — nunca fio ou corda",
+      "ANOTE o horário do torniquete — informação vital para a equipe hospitalar",
+      "Torniquete causa dor mas SALVA VIDAS — não afrouxe pela dor da vítima"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA remova o primeiro curativo para verificar o sangramento — destrói o coágulo em formação e reinicia o sangramento. Adicione mais curativo por cima e mantenha a pressão."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Torniquete com material fino (fio, corda, arame) pode cortar a pele sem comprimir o vaso — é ineficaz e causa lesão adicional. Use sempre material com largura mínima de 4-5 cm."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O torniquete pode causar lesão tecidual permanente após 2 horas de aplicação. Porém, é melhor perder um membro do que perder a vida. ANOTE o horário e informe o SAMU."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "NUNCA afrouxe o torniquete após aplicado — pode liberar coágulo e reiniciar hemorragia catastrófica. Apenas profissionais de saúde podem remover o torniquete em ambiente controlado."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Proteção: use luvas, sacola plástica ou qualquer barreira. Sangue pode transmitir HIV, hepatite B e C. Se houver contato com sangue sem proteção, lave imediatamente com água e sabão por 20 minutos e informe o serviço de saúde."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente o tipo de hemorragia (arterial/venosa/capilar) nos cenários", "peso": "Essencial" },
+      { "criterio": "Aplica pressão direta com força adequada por 10 minutos sem levantar o curativo", "peso": "Obrigatório" },
+      { "criterio": "Adiciona curativo por cima (não remove o primeiro) quando sangra por cima", "peso": "Obrigatório" },
+      { "criterio": "Realiza packing de ferida com gaze de forma correta (fundo para fora)", "peso": "Essencial" },
+      { "criterio": "Aplica torniquete improvisado ou CAT com largura adequada, posicionamento correto e aperto até parar o sangramento", "peso": "Obrigatório" },
+      { "criterio": "Registra o horário de aplicação do torniquete", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você está prestando socorro a uma vítima com ferida no braço. Aplica curativo e pressão. Após 5 minutos, o sangue atravessa o curativo. O que fazer?",
+        "alternativas": [
+          "Remover o curativo encharcado, limpara ferida e colocar um novo",
+          "Adicionar mais gaze por cima do curativo e continuar pressionando por mais 10 minutos",
+          "Aplicar torniquete imediatamente, pois a pressão falhou",
+          "Elevar o membro e parar a pressão direta"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Sangue atravessando o curativo NÃO significa falha da técnica nos primeiros minutos. O coágulo ainda está em formação. Adicione mais curativo por cima e mantenha a pressão. Remover o primeiro curativo destrói o coágulo. O torniquete só é indicado após 15 minutos de pressão correta sem sucesso."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a largura MÍNIMA recomendada para um torniquete improvisado ser eficaz?",
+        "alternativas": [
+          "1-2 cm (fio resistente serve)",
+          "3-4 dedos de largura, aproximadamente 4-5 cm",
+          "Qualquer largura desde que seja apertado com força",
+          "Apenas o CAT oficial é eficaz — improvisado não funciona"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A largura mínima de 4-5 cm (3-4 dedos) é essencial para distribuir a pressão sobre uma área suficiente para comprimir o vaso sem cortar a pele. Material fino (fio, corda) corta a pele sem comprimir o vaso sanguíneo e pode causar lesão tecidual sem controlar o sangramento."
+      },
+      {
+        "id": 3,
+        "pergunta": "Onde deve ser posicionado o torniquete em relação à ferida?",
+        "alternativas": [
+          "Diretamente sobre a ferida para pressionar o local exato do sangramento",
+          "5-8 cm ACIMA da ferida, nunca sobre articulações",
+          "O mais distante possível da ferida para maior segurança",
+          "Abaixo da ferida para não comprometer a circulação do membro"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O torniquete deve ser posicionado 5-8 cm acima (proximal) da ferida, pois precisa comprimir a artéria em tecido mole, não sobre osso (articulação). Posicionado diretamente sobre a ferida ou articulação, não comprime adequadamente o vaso."
+      },
+      {
+        "id": 4,
+        "pergunta": "Após aplicar torniquete às 15h30, qual informação é ESSENCIAL registrar e comunicar ao SAMU?",
+        "alternativas": [
+          "O nome do socorrista que aplicou",
+          "O tipo de material usado no torniquete",
+          "O horário exato de aplicação (15h30)",
+          "O nível de dor relatado pela vítima"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O horário de aplicação do torniquete é a informação mais crítica. A equipe hospitalar usa esse dado para calcular o tempo de isquemia do membro e decidir sobre a remoção segura. Torniquetes mantidos por mais de 2 horas apresentam risco crescente de lesão permanente — por isso o horário preciso é vital."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons",
+      "titulo": "Stop The Bleed — Bleeding Control Basic: Instruction Manual",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel",
+      "ano": 2023
+    },
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — First Aid",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS / Stop The Bleed",
+    "diretriz": "Stop The Bleed — Bleeding Control Basic / CoTCCC Guidelines 2023",
+    "versao": "2022/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M03-A02",
+  "aula_anterior": "NT-ESC-001-M02-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

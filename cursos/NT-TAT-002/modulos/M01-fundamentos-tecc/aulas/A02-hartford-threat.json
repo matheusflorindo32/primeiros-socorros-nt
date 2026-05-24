@@ -1,0 +1,216 @@
+{
+  "id": "NT-TAT-002-M01-A02",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M01",
+  "sequencia": 2,
+  "titulo": "Hartford Consensus — Protocolo THREAT e Integração com EMS",
+  "subtitulo": "O framework que uniu forças policiais e EMS no atendimento ao trauma em massa",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Aplicar o protocolo THREAT na sequência correta em cenário de atirador ativo",
+    "Descrever as responsabilidades específicas de cada agente (policial, bombeiro, paramédico tático, SAMU) dentro do protocolo THREAT",
+    "Identificar os pontos de integração entre o protocolo THREAT e as operações do SAMU/SIATE no contexto brasileiro",
+    "Reconhecer quando e como realizar o handoff de responsabilidade entre fases do THREAT"
+  ],
+  "materiais": [
+    "Fluxograma THREAT impresso (tamanho bolso)",
+    "Crachá mnemônico THREAT",
+    "Mapa de posicionamento de agências em cena (policial/EMS/staging)",
+    "Caso estudo: Atentado Maratona de Boston 2013",
+    "Protocolo SAMU para eventos de múltiplas vítimas"
+  ],
+  "conteudo": {
+    "introducao": "O protocolo THREAT emergiu de uma constatação dolorosa: pessoas morreram de hemorragias controláveis em cenas de atirador ativo porque não havia um sistema claro para coordenar a resposta imediata. O EMS não podia entrar na zona quente. Os policiais chegavam primeiro mas não tinham protocolo para bleeding control. As vítimas sangravam até morrer enquanto a burocracia do cuidado era resolvida. O Hartford Consensus, publicado em 2013, propôs uma solução elegante: definir claramente quem faz o quê, quando e onde — transformando a resposta fragmentada em um sistema coordenado e eficiente.",
+    "contexto_clinico": "Em um incidente de atirador ativo típico, os primeiros policiais chegam em média 3 a 5 minutos após o início do ataque. O SAMU/EMS tipicamente chega 8 a 12 minutos depois da chamada, após o controle tático inicial. Esse intervalo de 10 a 20 minutos é a janela crítica — a hemorragia massiva não controlada pode ser fatal em 3 a 5 minutos. O THREAT preenche essa janela de forma sistemática, atribuindo responsabilidades claras para cada momento e cada agente presente em cena.",
+    "mnemonica": {
+      "acronimo": "THREAT",
+      "descricao": "T = Threat Suppression (controle da ameaça) | H = Hemorrhage Control (controle de hemorragia) | R = Rapid Extrication (extração rápida) | E = Assessment by EMS (avaliação pelo EMS) | A = Transport (transporte)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "T — Threat Suppression (Controle e Supressão da Ameaça)",
+        "descricao": "A primeira e inegociável etapa do protocolo THREAT é a supressão da ameaça — e essa é responsabilidade exclusiva do módulo tático policial, não do EMS. Nenhum profissional de saúde, paramédico ou bombeiro deve entrar na cena antes que a ameaça esteja controlada ou que haja cobertura tática adequada para sua entrada na Warm Zone. Threat Suppression significa: identificar, confrontar e neutralizar ou deter o atirador/agressor; estabelecer um perímetro de segurança claro ao redor da cena; comunicar ao ICS e ao setor médico o status tático atual (Hot/Warm/Cold) em tempo real; posicionar os agentes táticos de forma que permitam acesso progressivo às vítimas à medida que a ameaça é controlada. Enquanto a supressão da ameaça está em curso, o EMS não entra na cena — mas também não fica parado. O setor médico estabelece staging na Cold Zone, prepara equipamentos, coordena com hospitais receptores e aguarda autorização tática. Esse paralelismo — supressão da ameaça + preparação médica simultânea — é o que torna o THREAT tão eficiente: as duas frentes trabalham ao mesmo tempo, maximizando o tempo disponível para intervenção assim que as zonas de risco são estabelecidas. Um ponto crítico para o contexto brasileiro: em operações de BOPE, ROTA e GOE, a comunicação entre o módulo tático e o setor médico frequentemente é inadequada. O THREAT exige um canal de comunicação dedicado entre tática e saúde, com atualizações de status em tempo real.",
+        "dica_instrutor": "Encene a comunicação entre comandante tático e coordenador médico. Mostre como a ausência de comunicação clara compromete todo o protocolo THREAT. Use rádio real ou simulado.",
+        "erros_comuns": [
+          "EMS ou bombeiros entrando em Hot Zone antes da autorização tática",
+          "Policiais focando 100% em supressão da ameaça e esquecendo de comunicar o status da cena ao setor médico",
+          "Confundir 'ameaça suprimida' com 'cena segura' — pode ainda haver Warm Zone mesmo após detenção do atirador"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "H — Hemorrhage Control (Controle de Hemorragia)",
+        "descricao": "O controle de hemorragia é a intervenção de maior impacto na sobrevida em incidentes táticos — e a grande inovação do Hartford Consensus foi declarar que 'bleeding control is everyone's job'. Isso significa que qualquer responder treinado — policial, bombeiro, paramédico, e até civis com treinamento básico (Stop The Bleed®) — deve ser capaz de realizar bleeding control imediato sem esperar por profissional médico especializado. No contexto THREAT, hemorrhage control ocorre em dois níveis simultâneos: NÍVEL 1 (Hot Zone — com cobertura tática): policiais que têm acesso às vítimas realizam controle de hemorragia de extremidade com torniquete enquanto ainda há risco tático, sob cobertura de outros agentes. Apenas torniquete e extração — procedimentos que levam menos de 60 segundos. NÍVEL 2 (Warm Zone — com cobertura estabelecida): equipe tática médica ou bombeiros táticos realizam wound packing, selagem de pneumotórax e hemostasia juncional em vítimas que não puderam ser completamente tratadas na Hot Zone. O conceito-chave é que o controle de hemorragia não espera pela 'vez' de cada fase — ele começa o mais cedo possível, com os recursos disponíveis no momento, e é completado progressivamente à medida que as zonas se estabilizam. No Brasil, o movimento Stop The Bleed® ainda tem pouca penetração em forças de segurança pública, mas policiais treinados em TECC básico devem ter capacidade de realizar: aplicação de torniquete CAT/SOFTT-W em extremidades, wound packing básico com gaze hemostática, pressão direta em feridas acessíveis.",
+        "dica_instrutor": "Demonstre a diferença de tempo: torniquete leva 30-60 segundos, wound packing leva 2-3 minutos. Mostre por que na Hot Zone só fazemos torniquete e por que na Warm Zone podemos fazer mais.",
+        "erros_comuns": [
+          "Tentar realizar wound packing em Hot Zone — procedimento muito lento para o contexto",
+          "Policiais aguardando EMS para iniciar bleeding control quando têm treinamento para fazê-lo",
+          "Esquecer de registrar horário de aplicação do torniquete",
+          "Aplicar pressão direta em feridas de tórax ou abdome em vez de tratar como sangramento interno"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "R — Rapid Extrication (Extração Rápida para Zona Segura)",
+        "descricao": "Rapid Extrication é a remoção imediata da vítima da zona de risco para uma zona mais segura — e o adjetivo 'rápida' é intencional e crítico. A extrication não precisa ser perfeita nem médica — precisa ser rápida. A imobilização cervical, o alinhamento de coluna e a extração 'de livro' são preocupações que ficam para a Cold Zone, quando há recursos e tempo para isso. Na Warm ou Hot Zone, a prioridade é sair da linha de fogo ou área de risco com a vítima, mesmo que isso signifique um arraste que não seja ideal do ponto de vista médico. Técnicas de extração rápida no TECC: Drag de emergência (arraste pelo colete/farda, pelos braços, pelas pernas) para distância mínima de segurança. Fireman's carry (bombeiro/carregamento de bombeiro) para um operador com vítima incapacitada. Duas pessoas — uma nas axilas, uma nas pernas — para terreno aberto. Uso de maca improvisada (capote, tarp, porta tático) quando disponível. Princípio fundamental: uma vítima na Warm Zone que pode ser tratada é infinitamente mais valiosa do que uma vítima na Hot Zone que não pode ser acessada com segurança. Mova a vítima para onde você pode tratá-la. No contexto THREAT, Rapid Extrication pode ser realizada por policiais (sem necessidade de formação médica), bombeiros ou paramédicos táticos. A prioridade é reduzir o tempo de exposição à ameaça tanto para a vítima quanto para o responder. Pós-extrication: uma vez na Warm ou Cold Zone, a vítima recebe avaliação MARCH completa.",
+        "dica_instrutor": "Exercício prático obrigatório: praticar as 3 técnicas de arraste com manequim de 70kg em diferentes terrenos (plano, com obstáculos, escada). Meça o tempo e repita até atingir automatismo.",
+        "erros_comuns": [
+          "Tentar imobilizar coluna ou estabilizar fraturas antes de extrair da zona de risco",
+          "Um único operador tentar carregar vítima pesada sem ajuda, comprometendo a própria segurança",
+          "Extrair a vítima e esquecer de comunicar ao ICS a localização do novo ponto de atendimento",
+          "Confundir extração rápida com transporte ao hospital — são etapas diferentes"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "E — Assessment by EMS (Avaliação pelo EMS)",
+        "descricao": "Com a vítima na Cold Zone e a ameaça controlada ou gerenciada, o EMS assume o cuidado e realiza avaliação completa — esse é o momento de transição de cuidado tático para cuidado pré-hospitalar padrão. O Assessment by EMS inclui avaliação MARCH completa e sistemática: revisão e verificação de torniquetes aplicados na Hot Zone (hora documentada? eficaz? necessita de conversão?), avaliação de via aérea com dispositivos apropriados (NPA, BVM, IOT se indicado e habilitado), descompressão de pneumotórax se não realizada, acesso venoso ou intraósseo para reposição, avaliação neurológica (Glasgow, pupilas), controle de hipotermia, reavaliação de todas as feridas. Essa fase também inclui triagem START se houver múltiplas vítimas — determinando prioridades de tratamento e transporte. No Brasil, o Assessment by EMS é responsabilidade do paramédico ou médico do SAMU, enfermeiro ou técnico de enfermagem do SIATE, ou bombeiro com habilitação paramédica conforme o estado. É fundamental que o handoff da equipe tática para o EMS seja estruturado e rápido — o relatório MIST (Mecanismo, Injúrias, Sinais vitais, Tratamentos) deve ser transmitido em 60 segundos ou menos. O Assessment by EMS não começa do zero — ele parte do que já foi feito pela equipe tática e avança. Redundância de avaliação é esperada e bem-vinda: melhor reavaliar o que já foi feito do que assumir que está certo.",
+        "dica_instrutor": "Pratique o handoff MIST em pares: um como operador tático entregando a vítima, outro como paramédico recebendo. Cronometre: o briefing deve ser completado em 60 segundos.",
+        "erros_comuns": [
+          "EMS começando o assessment sem receber briefing MIST da equipe tática",
+          "Assumir que torniquetes aplicados na Hot Zone estão corretos sem verificar",
+          "Não comunicar ao hospital receptor sobre o número de vítimas e condições antes do transporte",
+          "Esquecer de reavaliar vítimas aguardando transporte — a condição pode deteriorar"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "A — Transport (Transporte para Hospital) e Integração com SAMU",
+        "descricao": "A letra 'A' do THREAT representa Transport — o transporte definitivo para o hospital receptor adequado. Esse transporte não é simplesmente 'colocar a vítima na ambulância': envolve seleção do hospital correto (centro de trauma nível 1 para politraumatizados, hospital mais próximo para estabilização se necessário), pré-notificação hospitalar com o relatório SBAR ou MIST — o hospital precisa saber ANTES da chegada quantas vítimas estão chegando, seus mecanismos e condições, para ativar equipes de trauma, reservar salas cirúrgicas e preparar hemoderivados; coordenação do fluxo de múltiplas ambulâncias para múltiplos hospitais no caso de MCI (Mass Casualty Incident); manutenção do cuidado MARCH durante o transporte — não é 'sentar e dirigir' mas continuar o tratamento até a chegada. Integração com SAMU no contexto brasileiro: o SAMU opera por regulação médica — o médico regulador determina o destino e prioridade de cada vítima. Em incidentes táticos, o SAMU frequentemente não tem informação adequada sobre o número de vítimas até o EMS estar em cena. O TECC requer que o setor médico do ICS forneça informação atualizada ao médico regulador do SAMU continuamente. Uma prática fundamental: em MCI, o hospital deve ser pré-avisado com: número estimado de vítimas, categorias de triagem (T1/T2/T3/T4), mecanismo (gunshot wounds, blast, trauma fechado), ETA (tempo estimado de chegada). Isso permite que o hospital ative seu plano de emergência hospitalar antes da chegada das primeiras ambulâncias.",
+        "dica_instrutor": "Faça a turma ligar para o hospital local (simulado ou real) e transmitir uma pré-notificação. Avalie clareza, completude e tempo. Muitas equipes nunca praticaram pré-notificação real.",
+        "erros_comuns": [
+          "Transportar todas as vítimas para o mesmo hospital, sobrecarregando um único serviço",
+          "Não realizar pré-notificação hospitalar por 'falta de tempo' — isso só aumenta o tempo total de tratamento",
+          "Interromper o cuidado MARCH durante o transporte",
+          "Confundir hospital mais próximo com hospital mais adequado para o perfil da vítima"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "THREAT é uma sequência coordenada: T→H→R→E→A — cada etapa habilita a seguinte",
+      "Hemorrhage control é responsabilidade de todos, não apenas do EMS — policiais treinados devem agir imediatamente",
+      "EMS não entra em Hot Zone sem autorização tática — staging na Cold Zone é posicionamento estratégico, não espera passiva",
+      "Handoff estruturado (MIST) em 60 segundos é obrigatório na transição tática→EMS",
+      "Pré-notificação hospitalar deve ocorrer antes do transporte, com número de vítimas e categorias",
+      "No Brasil, integrar THREAT com o sistema de regulação médica do SAMU é fundamental"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA envie EMS para Hot Zone sem autorização tática expressa do comandante. A segurança do responder é pré-requisito para qualquer intervenção."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O sucesso do THREAT depende de comunicação contínua entre módulo tático e setor médico. A ausência de comunicação é a falha mais comum em incidentes reais."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O Hartford Consensus também sustentou o movimento Stop The Bleed® que treina cidadãos comuns em bleeding control. Considere integrar STB no treinamento da comunidade ao redor de instalações de risco."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Verbalizar as 5 etapas do THREAT na ordem correta sem consulta",
+        "peso": "20%"
+      },
+      {
+        "criterio": "Executar handoff MIST completo em menos de 60 segundos em cenário simulado",
+        "peso": "30%"
+      },
+      {
+        "criterio": "Identificar erros no posicionamento de agências em cenário MCI apresentado pelo instrutor",
+        "peso": "25%"
+      },
+      {
+        "criterio": "Realizar pré-notificação hospitalar simulada com informações completas",
+        "peso": "25%"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "No protocolo THREAT, o que significa a letra 'H' e quem é responsável por essa ação?",
+        "alternativas": [
+          "Hospital notification — responsabilidade do médico regulador do SAMU",
+          "Hemorrhage Control — responsabilidade de qualquer responder treinado presente na cena",
+          "Hazmat assessment — responsabilidade da equipe especializada em materiais perigosos",
+          "Handoff to EMS — responsabilidade exclusiva do paramédico tático"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "H = Hemorrhage Control, e o princípio fundamental do Hartford Consensus é que 'bleeding control is everyone's job'. Qualquer responder treinado — policial, bombeiro ou civil com treinamento STB — deve realizar controle de hemorragia imediato sem aguardar profissional especializado."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o EMS realiza staging na Cold Zone durante a fase de Threat Suppression, em vez de aguardar em local distante da cena?",
+        "alternativas": [
+          "Para reduzir o tempo de resposta quando a cena for liberada para acesso médico",
+          "Porque é mais seguro para o EMS ficar próximo ao atirador ativo",
+          "Para realizar triagem START enquanto a ameaça ainda está ativa",
+          "Para coordenar a chegada de bombeiros ao local"
+        ],
+        "resposta_correta": 0,
+        "justificativa": "O staging do EMS na Cold Zone durante a supressão da ameaça é estratégico: permite que o EMS se posicione próximo à cena, prepare equipamentos e coordene com hospitais, minimizando o tempo de resposta assim que as zonas são estabelecidas e o acesso é autorizado."
+      },
+      {
+        "id": 3,
+        "pergunta": "O que deve conter uma pré-notificação hospitalar adequada em um MCI com múltiplas vítimas?",
+        "alternativas": [
+          "Apenas o número de vítimas e o ETA da primeira ambulância",
+          "Nome e identidade de todas as vítimas para registro hospitalar",
+          "Número estimado de vítimas, categorias de triagem, mecanismo do trauma e ETA",
+          "Apenas a confirmação de que vítimas estão sendo transportadas"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A pré-notificação hospitalar completa deve incluir: número estimado de vítimas, categorias de triagem (T1/T2/T3/T4), mecanismo do trauma (ferimento por arma de fogo, explosão, etc.) e ETA. Isso permite que o hospital ative seu plano de emergência hospitalar e prepare recursos adequados antes da chegada das vítimas."
+      },
+      {
+        "id": 4,
+        "pergunta": "No contexto do THREAT aplicado ao Brasil, qual é o papel do médico regulador do SAMU durante um incidente tático?",
+        "alternativas": [
+          "Entrar na Warm Zone para realizar avaliação direta das vítimas",
+          "Receber informações contínuas do setor médico do ICS e determinar o destino e prioridade de cada vítima",
+          "Coordenar a supressão da ameaça junto ao comandante policial",
+          "Permanecer no hospital e aguardar a chegada das vítimas sem participação ativa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No Brasil, o SAMU opera por regulação médica. O médico regulador recebe informações contínuas do setor médico do ICS e determina destino e prioridade de cada vítima. A integração entre o THREAT e o sistema de regulação médica do SAMU é fundamental para o funcionamento eficiente do protocolo no contexto brasileiro."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC",
+      "titulo": "TECC Guidelines 2023",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus — THREAT as a Mnemonic for Massive Hemorrhage Control",
+      "ano": 2013
+    },
+    {
+      "org": "Hartford Consensus IV",
+      "titulo": "Trunks, Transfers, and Targets — Converting Military TCCC Lessons to the Civilian Sector",
+      "ano": 2023
+    },
+    {
+      "org": "Ministério da Saúde Brasil",
+      "titulo": "Portaria GM/MS 1.864/2003 — Regulamentação SAMU 192",
+      "ano": 2003
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "TECC Guidelines 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M01-A03",
+  "aula_anterior": "NT-TAT-002-M01-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

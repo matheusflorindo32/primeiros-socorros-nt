@@ -1,0 +1,263 @@
+{
+  "id": "NT-ESC-001-M06-A01",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M06",
+  "sequencia": 15,
+  "titulo": "Fraturas, Entorses e Luxações",
+  "subtitulo": "Imobilizar sem agravar — a arte da contenção básica",
+  "duracao_minutos": 45,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de diferenciar fratura, entorse e luxação com base nos sinais clínicos observáveis, sem a necessidade de exame de imagem",
+    "Ao final desta aula o aluno será capaz de imobilizar fraturas de membro superior e inferior com tala improvisada (papelão, revista, madeira), abrangendo as articulações acima e abaixo do local da lesão",
+    "Ao final desta aula o aluno será capaz de aplicar o protocolo PRICE completo em entorse de tornozelo ou joelho, executando cada etapa corretamente",
+    "Ao final desta aula o aluno será capaz de verificar pulso, motricidade e sensibilidade distais (PMS) antes e após a imobilização, identificando comprometimento neurovascular que exige afrouxamento imediato",
+    "Ao final desta aula o aluno será capaz de reconhecer fratura de fêmur como emergência hemorrágica com potencial de choque hipovolêmico e acionar o SAMU com urgência"
+  ],
+  "materiais": [
+    "Ataduras de crepe (5 cm e 10 cm)",
+    "Atadura elástica (Tensoplast ou similar) para compressão em entorse",
+    "Talas improvisadas: papelão grosso, revista dobrada, régua longa, tábua fina (para demonstração)",
+    "Panos e espuma para acolchoamento",
+    "Gelo em saco plástico e pano para proteção cutânea",
+    "Manequim ou voluntário para simulação de imobilização"
+  ],
+  "conteudo": {
+    "introducao": "Lesões musculoesqueléticas estão entre as mais comuns em situações de trauma cotidiano: quedas, acidentes esportivos, colisões veiculares e acidentes domésticos geram fraturas, entorses e luxações com frequência elevada. O papel do socorrista leigo nessas situações não é diagnosticar com precisão o tipo de lesão — isso exige exame de imagem — mas sim reconhecer que há uma lesão, imobilizar adequadamente para prevenir agravar o dano e encaminhar para atendimento médico de forma segura. O princípio central é: 'imobilizar na posição encontrada, não tentar corrigir'. Tentativas de realinhar fraturas ou reduzir luxações sem treinamento e sem anestesia podem transformar uma fratura fechada em aberta, lesar vasos sanguíneos importantes, danificar nervos e piorar irreversivelmente o quadro. Esta aula estabelece o conhecimento mínimo para agir corretamente sem agravar.",
+    "contexto_clinico": "Fraturas de fêmur são responsáveis por hemorragia interna de 1 a 2 litros de sangue dentro da coxa — volume capaz de causar choque hipovolêmico grave, especialmente em idosos ou pacientes anticoagulados. Fraturas expostas têm risco de infecção de 10-50% se não tratadas adequadamente. Entorses de tornozelo são as lesões musculoesqueléticas mais frequentes em emergências esportivas, com mais de 2 milhões de casos anuais nos EUA. A imobilização incorreta (muito apertada) de qualquer fratura pode causar síndrome compartimental — aumento da pressão dentro do compartimento muscular fascial, levando à isquemia muscular irreversível em 6-8 horas.",
+    "mnemonica": {
+      "acronimo": "PRICE + PMS",
+      "descricao": "PRICE para entorses — P: Proteção (imobilização parcial, evitar carga). R: Repouso (evitar uso do membro lesado). I: Ice/Gelo (20 minutos a cada 2 horas, com pano de proteção). C: Compressão (atadura elástica do distal para o proximal). E: Elevação (membro acima do nível do coração). PMS para verificação neurovascular — P: Pulso distal (artéria radial no punho ou artéria pediosa no pé). M: Motricidade (mexer os dedos). S: Sensibilidade (sentir toque suave nos dedos). Verificar PMS ANTES e DEPOIS da imobilização — se piorar após, afrouxar imediatamente."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecimento das lesões — fratura, entorse e luxação",
+        "descricao": "Fratura é a descontinuidade total ou parcial de um osso. Os sinais clínicos que permitem suspeitar de fratura sem exame de imagem incluem: dor localizada e intensa no ponto de impacto ou ao longo do osso; deformidade visível — o membro está em posição anormal, angulado, encurtado ou rotacionado; incapacidade funcional — a vítima não consegue usar o membro normalmente; edema progressivo na região da fratura; equimose (roxo) que pode aparecer tardiamente, horas após o trauma; e crepitação — o som ou sensação de osso raspando em osso. NUNCA pesquise a crepitação ativamente, pois é extremamente dolorosa e pode agravar o deslocamento dos fragmentos. Se a pele estiver íntegra sobre a fratura: fratura fechada. Se houver ferida aberta comunicando com o foco da fratura, ou se o osso estiver exposto: fratura exposta (aberta) — maior risco de infecção, cobrir com pano limpo úmido. Entorse é o estiramento parcial ou ruptura de ligamentos articulares sem perda da congruência articular. Sinais: dor ao movimento passivo e ativo, edema, sem deformidade óssea, função parcialmente preservada. Luxação é a perda da relação normal entre as superfícies articulares — os ossos 'saem do lugar'. Sinais: deformidade articular marcante (a articulação tem aparência diferente do normal), posição anormal e rígida do membro (a vítima mantém o membro em posição específica e qualquer movimento causa dor intensa), incapacidade total de movimento ativo e passivo. Luxação de ombro é a mais comum — o contorno arredondado do ombro desaparece e a cabeça do úmero forma uma saliência na axila.",
+        "dica_instrutor": "Mostre imagens fotográficas de cada tipo de lesão (fratura fechada, fratura exposta, entorse de tornozelo com edema, luxação de ombro) para que os alunos associem os sinais clínicos à aparência real. Faça um exercício de triagem: apresente 6 casos com foto e sintomas, os alunos classificam como fratura/entorse/luxação.",
+        "erros_comuns": [
+          "Testar a crepitação ativamente pressionando os fragmentos — causa dor desnecessária e pode converter fratura fechada em exposta",
+          "Confundir equimose tardia com contusão simples — orientar que o roxo pode aparecer apenas 24-48 horas após a fratura",
+          "Descartar fratura porque a vítima ainda consegue mover o membro — movimento não exclui fratura (especialmente em fraturas incompletas)",
+          "Tentar reduzir luxação de ombro por conta própria — há 30% de risco de fratura associada e o procedimento sem anestesia é doloroso e ineficaz"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Princípio fundamental: imobilizar na posição encontrada",
+        "descricao": "O princípio mais importante da imobilização pré-hospitalar leiga é: NUNCA tente realinhar uma fratura nem reduzir uma luxação. Imobilize o membro exatamente na posição em que ele está, mesmo que a posição pareça estranha ou angulada. Existem três razões fundamentais para essa regra: (1) Segurança do paciente — ao tentar mover fragmentos ósseos sem controle, o socorrista pode lacerar artérias e veias adjacentes, danificar nervos importantes (como o nervo radial na fratura de úmero, ou o nervo ciático na luxação de quadril), ou converter uma fratura fechada em exposta ao perfurar a pele com fragmento ósseo. (2) Dor — qualquer movimentação de fratura sem analgesia adequada causa dor extrema, podendo induzir desmaio, agitação e piora do estado geral. (3) Limitação técnica — o alinhamento correto de fragmentos requer visualização por imagem, anestesia e instrumentação adequada. A única exceção aceita em literatura pré-hospitalar avançada é a presença de ausência de pulso distal após a fratura — situação que indica comprometimento vascular por angulação do fragmento sobre uma artéria. Nesse caso, profissionais treinados podem realizar leve tração longitudinal com mínima força para restaurar o pulso. Socorristas leigos NÃO devem tentar essa manobra.",
+        "dica_instrutor": "Use o roleplay: o aluno está diante de um colega de trabalho com fratura de antebraço em angulação de 30 graus. Ele pode sentir a pressão instintiva de 'endireitar'. Trabalhe essa pressão psicológica conscientemente — o instinto de ajudar pode ser mais perigoso do que não fazer nada.",
+        "erros_comuns": [
+          "Tentar 'endireitar' o membro por compaixão com o paciente ou por pressão de espectadores",
+          "Confundir o protocolo leigo com o protocolo de profissionais de saúde — socorristas treinados têm permissões e habilidades adicionais",
+          "Mover a vítima antes de imobilizar a fratura — risco de agravar o deslocamento dos fragmentos",
+          "Acreditar que imobilizar na posição angulada causará sequela permanente — a redução será feita no pronto-socorro com analgesia adequada"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Técnica de imobilização com tala improvisada",
+        "descricao": "Quando não houver tala comercial disponível, qualquer objeto rígido pode ser utilizado: papelão grosso dobrado em U ou L, revista grossa dobrada ao comprimento necessário, tábua de madeira fina, bastão, galho de árvore, guarda-chuva fechado, ou raquete. O princípio de imobilização é sempre o mesmo: a tala deve IMOBILIZAR A ARTICULAÇÃO ACIMA E ABAIXO da fratura. Por exemplo: fratura de antebraço (entre punho e cotovelo) → a tala deve ir do punho ao cotovelo, imobilizando ambas as articulações. Fratura de perna (entre tornozelo e joelho) → a tala deve ir do tornozelo ao joelho. Isso é necessário porque os músculos que controlam as articulações adjacentes se inserem nos ossos fraturados — se as articulações estiverem livres, a contração muscular moverá os fragmentos. Procedimento: (1) Escolher o material da tala e cortar/dobrar no comprimento necessário. (2) Acolchoar — colocar pano, gaze ou espuma entre a tala e a pele, especialmente sobre proeminências ósseas (tornozelo, joelho, cotovelo, punho), para evitar escaras de pressão e dor. (3) Posicionar a tala ao longo do membro na posição que este se encontra — não mover. (4) Fixar com ataduras ou panos em 3 pontos: proximal à fratura, sobre a fratura e distal à fratura. (5) Verificar que a fixação não está excessivamente apertada — 2 dedos devem passar sob a atadura sem esforço.",
+        "dica_instrutor": "Faça a prática com materiais improvisados reais: use revista, papelão, atadura de crepe. Cronometre: o objetivo é imobilizar completamente em menos de 3 minutos. Depois repita com os alunos de olhos fechados para reforçar a memória tátil das referências anatômicas.",
+        "erros_comuns": [
+          "Usar tala muito curta que não abrange as articulações adjacentes — os fragmentos continuam se movendo com a contração muscular",
+          "Não acolchoar a tala, causando compressão direta sobre proeminências ósseas e risco de escaras",
+          "Fixar as ataduras excessivamente apertadas, criando compressão circular que reduz o retorno venoso",
+          "Posicionar a tala apenas de um lado do membro em vez de ao redor (em U ou sandália), reduzindo a estabilidade"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Verificação neurovascular — PMS antes e depois da imobilização",
+        "descricao": "A verificação de pulso, motricidade e sensibilidade distais (PMS) é uma etapa obrigatória que deve ser realizada em DOIS momentos: antes de imobilizar e imediatamente após a imobilização. Essa verificação documenta o estado neurovascular baseline e detecta comprometimento iatrogênico causado pela própria imobilização. Pulso distal: em fraturas de membro superior, palpe a artéria radial (face palmar do punho, lateral, entre o tendão do flexor radial e a apófise estiloide do rádio). Em fraturas de membro inferior, palpe a artéria pediosa (dorso do pé, entre o 1° e 2° metatarsais) ou a artéria tibial posterior (atrás do maléolo medial). Pulso fraco, filiforme ou ausente indica comprometimento arterial. Motricidade: peça à vítima que mova os dedos do membro afetado (dedos da mão ou dos pés). Se não conseguir mover, há comprometimento motor (lesão nervosa ou dor excruciante que impede o movimento). Sensibilidade: toque suavemente os dedos do membro e pergunte se a vítima sente o toque. Hipoestesia ou anestesia indica compressão nervosa. INTERPRETAÇÃO: Se após a imobilização o pulso distial diminuiu, a motricidade ou sensibilidade pioraram, ou a vítima relata aumento de formigamento/dormência → AFROUXAR a imobilização imediatamente e reavaliare. A isquemia distal por imobilização muito apertada pode causar síndrome compartimental em poucas horas.",
+        "dica_instrutor": "Faça a verificação de PMS ser um hábito automático: no treinamento, sempre que um aluno terminar uma imobilização, pause e exija verbalmente a verificação do PMS. Crie um gatilho: 'imobilizou, verificou'. Mostre onde palpar a artéria radial nos próprios alunos antes de pedir que façam no manequim.",
+        "erros_comuns": [
+          "Esquecer de verificar o PMS antes da imobilização — sem o baseline, não é possível saber se a imobilização comprometeu a circulação",
+          "Verificar o pulso proximal (braquial ou femoral) em vez do pulso distal — o pulso distal reflete a perfusão do membro imobilizado",
+          "Não repetir o PMS após a imobilização, perdendo a oportunidade de detectar compressão vascular iatrogênica",
+          "Ignorar queixa de aumento de formigamento ou dormência após a imobilização — é sinal precoce de síndrome compartimental"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Fratura de fêmur — emergência hemorrágica",
+        "descricao": "A fratura de fêmur (osso da coxa) merece atenção especial por seu potencial de causar hemorragia interna grave e risco de vida. O fêmur é um osso longo envolvido por grande massa muscular (quadríceps, isquiotibiais, adutores). Quando se fratura, os vasos sanguíneos periféricos — especialmente a artéria e veia femorais profundas e seus ramos — são lesados pelos fragmentos ósseos. O sangue acumula-se dentro dos compartimentos musculares da coxa, podendo atingir 1 a 2 litros em fraturas fechadas — o equivalente a 20-40% do volume sanguíneo de um adulto. Essa perda sanguínea é invisível ao socorrista (não há sangramento externo), mas causa choque hipovolêmico progressivo. Sinais de alerta: coxa muito inchada e dolorosa, pele da coxa tensa e brilhante, membro encurtado e rotacionado externamente (sinal clássico de fratura de colo de fêmur em idosos), hipotensão, taquicardia, palidez, sudorese fria — sinais de choque. Conduta: (1) Acionar SAMU imediatamente com informação de suspeita de fratura de fêmur — isso alerta a equipe para trazer imobilizadores específicos e preparar para necessidade de hemotransfusão. (2) Imobilizar o membro com tala longa que vá do quadril (ou axila) até o tornozelo, abrangendo todo o membro inferior. (3) Não tentar levantar ou sentar a vítima. (4) Monitorar sinais de choque (pulso, nível de consciência, coloração de pele) a cada 5 minutos. (5) Manter a vítima aquecida (hipotermia piora a coagulopatia e aumenta o sangramento).",
+        "dica_instrutor": "Para concretizar a abstração da hemorragia invisível: mostre um frasco de 1 litro de líquido vermelho (água com corante). Diga: 'Esse litro de sangue está aqui, na coxa dela. Você não vê. Mas está saindo.' Isso cria impacto emocional que motiva o acionamento urgente do SAMU.",
+        "erros_comuns": [
+          "Subestimar a gravidade da fratura de fêmur por ausência de sangramento externo visível",
+          "Usar tala curta que não imobiliza o quadril — a musculatura da coxa continuará contraindo e movendo os fragmentos",
+          "Aguardar o desenvolvimento dos sinais de choque para acionar o SAMU — ligue imediatamente ao suspeitar de fratura de fêmur",
+          "Sentar ou levantar a vítima para 'confortá-la' — qualquer movimentação agrava o sangramento interno"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Entorse — Protocolo PRICE completo",
+        "descricao": "Entorse é a lesão mais frequente no atendimento de emergências esportivas e acidentes domésticos. O tornozelo é a articulação mais afetada (60% das entorses), seguido por joelho e punho. O protocolo PRICE é a abordagem baseada em evidências para primeiros cuidados em entorse: P — PROTEÇÃO: evitar que a vítima caminhe ou use o membro lesado. Isso não significa imobilização rígida (como em fratura), mas sim não carregar peso e proteger de novos traumatismos. Uma atadura elástica parcial pode ser usada como suporte leve. R — REPOUSO: repouso relativo do membro, especialmente nas primeiras 48-72 horas. Não significa repouso absoluto no leito, mas evitar atividades que causem dor. I — ICE/GELO: aplicar gelo (em saco plástico, embrulhado em pano ou toalha fina) por 20 minutos a cada 2 horas. NUNCA aplicar gelo direto sobre a pele (queimadura pelo frio, especialmente nos extremos de temperatura). O gelo causa vasoconstrição, reduz o edema e diminui a dor por analgesia local. C — COMPRESSÃO: atadura elástica aplicada do distal para o proximal (dos dedos para cima), com pressão uniforme e crescente em direção ao coração. Isso favorece o retorno venoso e linfático, reduzindo o edema. A pressão não deve ser excessiva — 2 dedos devem passar sob a atadura. Verificar a cor e temperatura dos dedos a cada 30 minutos. E — ELEVAÇÃO: manter o membro lesado elevado acima do nível do coração, especialmente nas primeiras 48 horas. Isso utiliza a gravidade para favorecer o retorno venoso e reduzir o acúmulo de líquido no interstício. Toda entorse de grau 2 (ruptura parcial de ligamento) ou grau 3 (ruptura total) deve ser avaliada por médico — não assuma que é apenas 'torção leve'.",
+        "dica_instrutor": "Demonstre o protocolo PRICE completo em um aluno voluntário com entorse simulada de tornozelo. Cronometre cada etapa. Depois peça que outro aluno repita sem orientação, apenas com o mnemônico PRICE no quadro.",
+        "erros_comuns": [
+          "Aplicar gelo diretamente sobre a pele sem proteção, causando queimadura pelo frio (frostbite)",
+          "Aplicar a atadura elástica do proximal para o distal (de cima para baixo), bloqueando o retorno venoso ao invés de facilitá-lo",
+          "Apertar demais a atadura elástica, causando compressão circular e isquemia dos dedos",
+          "Não orientar a vítima a procurar médico, assumindo que toda entorse é leve e resolverá espontaneamente"
+        ]
+      },
+      {
+        "numero": 7,
+        "titulo": "Luxação — imobilizar e encaminhar sem tentar reduzir",
+        "descricao": "Luxação é a perda completa da congruência articular — os ossos 'saem do lugar'. As mais comuns são: ombro (60-70% de todas as luxações), cotovelo, quadril, joelho e tornozelo. A regra absoluta para o socorrista leigo é: NUNCA tentar reduzir uma luxação. Tentativas de redução sem anestesia e sem imagem são extremamente dolorosas para a vítima, têm baixa taxa de sucesso, e carregam risco significativo de complicações: fratura do colo do úmero durante tentativa de redução de ombro; lesão do nervo axilar ou radial; ruptura de vasos sanguíneos; aprisionamento de fragmento ósseo dentro da articulação. A conduta correta é: (1) Identificar a luxação pelos sinais (deformidade articular, posição anormal do membro, dor intensa, incapacidade total de movimento). (2) Imobilizar o membro na posição que ele está — não forçar movimento. Para luxação de ombro: tipoia larga apoiando o antebraço e o braço na posição em que se encontram. Para luxação de joelho: tala longa que abranja toda a perna sem mover o joelho. (3) Verificar PMS distal — luxação de joelho é associada a lesão da artéria poplítea em 20% dos casos, podendo causar isquemia do membro em poucas horas. (4) Encaminhar para pronto-socorro com urgência. Aplicar gelo para reduzir dor e edema durante o transporte.",
+        "dica_instrutor": "Mostre imagens de luxação de ombro antes e depois da redução médica. Pergunte: 'Alguém aqui já viu alguém tentar reduzir uma luxação de ombro por conta própria?' — geralmente há relatos de experiências dolorosas que reforçam a regra.",
+        "erros_comuns": [
+          "Tentar 'colocar o ombro no lugar' por tração ou rotação do braço sem anestesia e sem imagem",
+          "Imobilizar o membro luxado em posição anatômica normal quando ele está em posição anormal — forçar o retorno pode causar fratura",
+          "Não verificar o PMS distal em luxação de joelho — risco de lesão da artéria poplítea e isquemia do membro",
+          "Subestimar a urgência e encaminhar para clínica ambulatorial — luxações devem ser reduzidas em até 6 horas para melhor prognóstico"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Fratura = descontinuidade óssea. Entorse = lesão ligamentar sem perda da congruência. Luxação = perda total da congruência articular",
+      "NUNCA realinhar fratura ou reduzir luxação sem treinamento específico e analgesia adequada",
+      "A tala deve imobilizar a articulação ACIMA E ABAIXO da fratura",
+      "Verificar PMS (Pulso, Motricidade, Sensibilidade) distais ANTES e DEPOIS da imobilização",
+      "Se PMS piorar após imobilizar: AFROUXAR imediatamente — risco de síndrome compartimental",
+      "Fratura de fêmur pode causar hemorragia interna de 1-2 litros — EMERGÊNCIA, acionar SAMU imediatamente",
+      "Protocolo PRICE para entorse: Proteção, Repouso, Ice/Gelo (com pano protetor), Compressão, Elevação",
+      "Gelo NUNCA direto na pele — risco de queimadura pelo frio",
+      "Atadura elástica na compressão: do distal para o proximal, com 2 dedos passando sob a atadura"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "FRATURA DE FÊMUR É EMERGÊNCIA HEMORRÁGICA: A hemorragia interna pode atingir 1-2 litros dentro da coxa, causando choque hipovolêmico com risco de vida, especialmente em idosos. Acione o SAMU IMEDIATAMENTE ao suspeitar de fratura de fêmur, mesmo sem sangramento externo visível. Mantenha a vítima aquecida e monitorada."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "NUNCA TENTE REDUZIR LUXAÇÃO: Tentativas não treinadas de reduzir luxações podem causar fratura, lesão vascular e lesão nervosa. Imobilize na posição encontrada e encaminhe para pronto-socorro com urgência."
+      },
+      {
+        "tipo": "nota",
+        "texto": "SÍNDROME COMPARTIMENTAL: Imobilização excessivamente apertada pode elevar a pressão dentro dos compartimentos musculares, causando isquemia muscular irreversível em 6-8 horas. Sempre verifique o PMS após a imobilização e afrouxe se houver piora de pulso, motricidade ou sensibilidade."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Classifica corretamente fratura, entorse e luxação com base nos sinais clínicos apresentados em cenário simulado",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Verifica PMS distal antes da imobilização e documenta verbalmente os achados",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Imobiliza fratura de antebraço com tala improvisada abrangendo punho e cotovelo, com acolchoamento adequado",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Verifica PMS distal após imobilização e demonstra o procedimento de afrouxamento em caso de comprometimento",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Executa protocolo PRICE completo em entorse de tornozelo na sequência correta",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Identifica fratura de fêmur como emergência hemorrágica e aciona SAMU verbalizando a suspeita específica",
+        "peso": "Importante"
+      },
+      {
+        "criterio": "Aplica atadura elástica na compressão do distal para o proximal com pressão adequada (2 dedos passam sob a atadura)",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você atende uma mulher de 45 anos que caiu da bicicleta. O antebraço direito está angulado, com deformidade visível, muita dor e incapacidade de mover o punho. Ao verificar o PMS, o pulso radial está presente e forte. Qual é a conduta correta imediata?",
+        "alternativas": [
+          "Tentar realinhar o antebraço gentilmente para reduzir a dor antes de imobilizar",
+          "Imobilizar o antebraço na posição encontrada com tala que abranja do punho ao cotovelo, verificar PMS antes e após",
+          "Imobilizar apenas com tipoia, sem necessidade de tala rígida pois não há deformidade grave",
+          "Aguardar o SAMU para imobilizar — qualquer imobilização pré-hospitalar pode piorar a lesão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. A conduta correta é imobilizar na posição encontrada sem tentar realinhar, usando tala que abranja a articulação acima (cotovelo) e abaixo (punho) da fratura. A verificação do PMS antes e após é obrigatória para detectar comprometimento vascular pela imobilização. Tentar realinhar (alternativa A) é contraindicado para socorristas leigos. Tipoia sozinha (alternativa C) não imobiliza fraturas de antebraço. Aguardar o SAMU (alternativa D) prolonga o sofrimento e o risco de agravar a lesão durante o transporte não imobilizado."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a correta sequência de aplicação da atadura elástica em compressão de entorse de tornozelo pelo protocolo PRICE?",
+        "alternativas": [
+          "Da coxa para os dedos do pé (proximal para distal), com pressão uniforme",
+          "Dos dedos do pé em direção à perna (distal para proximal), com pressão crescente em direção ao coração",
+          "Circular diretamente sobre o tornozelo afetado, sem cobrir os dedos ou a perna",
+          "Em figura de 8, começando pelo tornozelo e subindo para a perna, sem cobrir os dedos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. A compressão com atadura elástica deve ser aplicada do distal (dedos do pé) para o proximal (em direção ao coração), pois isso facilita o retorno venoso e linfático, reduzindo o acúmulo de líquido intersticial (edema). Aplicar do proximal para o distal (alternativa A) bloquearia o retorno venoso, agravando o edema. Aplicar apenas sobre o tornozelo (alternativa C) não controla o edema das estruturas distais. Em qualquer técnica, verificar após a aplicação que 2 dedos passam sob a atadura."
+      },
+      {
+        "id": 3,
+        "pergunta": "Um homem de 70 anos sofreu queda da própria altura e apresenta dor intensa na coxa direita, que está muito inchada, encurtada e rotacionada externamente. Não há sangramento externo. Qual é a principal preocupação e a conduta prioritária?",
+        "alternativas": [
+          "Fratura de tornozelo — aplicar PRICE e encaminhar para o pronto-socorro de forma eletiva",
+          "Fratura de colo de fêmur com risco de hemorragia interna de até 2 litros e choque hipovolêmico — acionar SAMU imediatamente",
+          "Contusão muscular grave — aplicar gelo e repouso, sem necessidade de SAMU",
+          "Luxação de quadril — tentar redução com tração longitudinal para realinhar o membro"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Os sinais descritos — coxa inchada, encurtada e rotacionada externamente em idoso após queda — são clássicos de fratura de fêmur (especialmente colo femoral). A principal preocupação é a hemorragia interna invisível, que pode atingir 1-2 litros dentro da coxa, causando choque hipovolêmico com risco de vida. O SAMU deve ser acionado imediatamente. Nunca tentar redução de luxação de quadril (alternativa D) — é procedimento especializado sob anestesia."
+      },
+      {
+        "id": 4,
+        "pergunta": "Após imobilizar uma fratura de perna com tala improvisada, a vítima relata que os dedos do pé estão formigando e ficaram roxos. O que isso indica e qual é a conduta imediata?",
+        "alternativas": [
+          "É normal — o roxo é a equimose da fratura migrando para baixo por ação da gravidade",
+          "Indica síndrome compartimental incipiente por imobilização muito apertada — afrouxar as ataduras imediatamente",
+          "É sinal de que a imobilização está correta e bem fixada",
+          "Indica fratura mais grave — apertar mais a imobilização para estabilizar melhor"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Formigamento (parestesia) e cianose (roxo) dos dedos após imobilização indicam comprometimento da circulação ou da inervação distal causado pela compressão excessiva da imobilização — sinal precoce de síndrome compartimental. A conduta imediata é afrouxar todas as ataduras e reavaliare o PMS. Ignorar (alternativa C) ou apertar mais (alternativa D) pode causar isquemia muscular irreversível em 6-8 horas, levando à necrose e necessidade de amputação."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American College of Surgeons",
+      "titulo": "ATLS — Advanced Trauma Life Support, 10th Edition — Musculoskeletal Trauma",
+      "ano": 2018
+    },
+    {
+      "org": "American Heart Association / American Red Cross",
+      "titulo": "First Aid, CPR and AED Essentials — Bone, Joint and Muscle Injuries",
+      "ano": 2021
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2020 International Consensus on First Aid Science with Treatment Recommendations — Musculoskeletal Injuries",
+      "ano": 2020
+    },
+    {
+      "org": "Wilderness Medical Society",
+      "titulo": "WMS Practice Guidelines for Spine Immobilization and Musculoskeletal Trauma",
+      "ano": 2019
+    },
+    {
+      "org": "Sociedade Brasileira de Ortopedia e Traumatologia",
+      "titulo": "Diretrizes para imobilização de fraturas no atendimento pré-hospitalar",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M06-A02",
+  "aula_anterior": "NT-ESC-001-M05-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

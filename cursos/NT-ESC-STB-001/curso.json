@@ -1,0 +1,72 @@
+{
+  "id": "NT-ESC-STB-001",
+  "titulo": "Stop The Bleed® Instructor",
+  "subtitulo": "Formação de Instrutores no Programa Nacional de Controle de Hemorragia",
+  "nivel": "certificacao",
+  "codigo": "NT-ESC-STB-001",
+  "versao": "2.1",
+  "status": "publicado",
+  "ultima_revisao": "2026-05-24",
+  "duracao_horas": 24,
+  "carga_teorica_horas": 8,
+  "carga_pratica_horas": 16,
+  "publico_alvo": "Profissionais de saúde, militares, bombeiros, paramédicos que desejam se tornar instrutores Stop The Bleed®",
+  "descricao_longa": "Curso de formação de instrutores alinhado ao programa oficial Stop The Bleed® (ACS/ACSF). Habilita o profissional a conduzir treinamentos de controle de hemorragia para leigos e profissionais. Abrange anatomia vascular, técnicas de controle (pressão, empacotamento, torniquete), e metodologia de ensino de adultos.",
+  "pre_requisitos": ["NT-ESC-001", "NT-ESC-003"],
+  "objetivos_gerais": [
+    "Ensinar as três técnicas de controle de hemorragia do STB® a qualquer público",
+    "Conduzir aula teórica e prática do programa Stop The Bleed® de 2 horas",
+    "Avaliar competências dos alunos nos critérios oficiais",
+    "Operar equipamentos de simulação hemorrágica",
+    "Documentar e certificar alunos conforme padrão ACS/ACSF"
+  ],
+  "certificado": {
+    "nome": "Stop The Bleed® Instructor Certificate — ACS/ACSF",
+    "validade_anos": 2,
+    "carga_horaria": 24,
+    "norma_referencia": "Stop The Bleed® Instructor Course — ACS 2022"
+  },
+  "diretrizes": [
+    { "org": "ACS — American College of Surgeons", "diretriz": "Stop The Bleed® Instructor Course", "versao": "2022", "modulos_afetados": ["M01","M02","M03"] },
+    { "org": "ACSF — American College of Surgeons Foundation", "diretriz": "Bleeding Control Basic — Participant Manual", "versao": "2022", "modulos_afetados": ["M01","M02"] },
+    { "org": "CoTCCC", "diretriz": "TCCC Guidelines 2023", "modulos_afetados": ["M02"] }
+  ],
+  "modulos": [
+    {
+      "id": "NT-ESC-STB-001-M01",
+      "sequencia": 1,
+      "titulo": "Fundamentos do Programa Stop The Bleed®",
+      "duracao_horas": 4,
+      "aulas": [
+        { "id": "NT-ESC-STB-001-M01-A01", "sequencia": 1, "titulo": "História e Filosofia do Stop The Bleed® — Missão e Impacto", "path": "modulos/M01-fundamentos-stb/aulas/A01-historia-stb.json" },
+        { "id": "NT-ESC-STB-001-M01-A02", "sequencia": 2, "titulo": "Anatomia Vascular Básica — O que Você Precisa Saber para Ensinar", "path": "modulos/M01-fundamentos-stb/aulas/A02-anatomia-vascular.json" },
+        { "id": "NT-ESC-STB-001-M01-A03", "sequencia": 3, "titulo": "Kit de Controle de Hemorragia — Itens e Critérios de Seleção", "path": "modulos/M01-fundamentos-stb/aulas/A03-kit-controle.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-STB-001-M02",
+      "sequencia": 2,
+      "titulo": "Técnicas de Controle de Hemorragia — Domínio Técnico do Instrutor",
+      "duracao_horas": 8,
+      "aulas": [
+        { "id": "NT-ESC-STB-001-M02-A01", "sequencia": 4, "titulo": "Técnica 1 — Pressão Direta com Curativo", "path": "modulos/M02-tecnicas-controle/aulas/A01-pressao-direta.json" },
+        { "id": "NT-ESC-STB-001-M02-A02", "sequencia": 5, "titulo": "Técnica 2 — Empacotamento de Ferida (Wound Packing) com Hemostático", "path": "modulos/M02-tecnicas-controle/aulas/A02-wound-packing.json" },
+        { "id": "NT-ESC-STB-001-M02-A03", "sequencia": 6, "titulo": "Técnica 3A — Torniquete de Extremidade: CAT, SOFTT-W e RATS", "path": "modulos/M02-tecnicas-controle/aulas/A03-torniquete.json" },
+        { "id": "NT-ESC-STB-001-M02-A04", "sequencia": 7, "titulo": "Técnica 3B — Simuladores Hemorrágicos e Critérios de Competência", "path": "modulos/M02-tecnicas-controle/aulas/A04-simuladores.json" }
+      ]
+    },
+    {
+      "id": "NT-ESC-STB-001-M03",
+      "sequencia": 3,
+      "titulo": "Metodologia de Ensino — Formação de Instrutor",
+      "duracao_horas": 12,
+      "aulas": [
+        { "id": "NT-ESC-STB-001-M03-A01", "sequencia": 8, "titulo": "Andragogia — Como Adultos Aprendem Habilidades Motoras", "path": "modulos/M03-metodologia-instructor/aulas/A01-andragogia.json" },
+        { "id": "NT-ESC-STB-001-M03-A02", "sequencia": 9, "titulo": "Estrutura da Aula Stop The Bleed® — Roteiro de 2 Horas", "path": "modulos/M03-metodologia-instructor/aulas/A02-estrutura-aula-stb.json" },
+        { "id": "NT-ESC-STB-001-M03-A03", "sequencia": 10, "titulo": "Condução da Parte Prática — Estações de Treinamento", "path": "modulos/M03-metodologia-instructor/aulas/A03-parte-pratica.json" },
+        { "id": "NT-ESC-STB-001-M03-A04", "sequencia": 11, "titulo": "Avaliação de Competência e Certificação de Alunos", "path": "modulos/M03-metodologia-instructor/aulas/A04-avaliacao-certificacao.json" },
+        { "id": "NT-ESC-STB-001-M03-A05", "sequencia": 12, "titulo": "Documentação, Relatórios e Gestão de Turmas STB®", "path": "modulos/M03-metodologia-instructor/aulas/A05-documentacao-gestao.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://nucleotático.com.br/schemas/aula.schema.json",
+  "title": "Aula - Primeiros Socorros NT",
+  "description": "Schema padrão para todas as aulas dos cursos de primeiros socorros",
+  "type": "object",
+  "required": [
+    "id", "curso_id", "modulo_id", "sequencia", "titulo", "duracao_minutos",
+    "objetivos", "conteudo", "referencias", "padrao_atual", "ultima_revisao"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^NT-[A-Z]+-[0-9]+-M[0-9]+-A[0-9]+$",
+      "description": "Identificador único da aula: NT-{CURSO}-{NUM}-M{MODULO}-A{AULA}"
+    },
+    "curso_id": { "type": "string" },
+    "modulo_id": { "type": "string" },
+    "sequencia": { "type": "integer", "minimum": 1 },
+    "titulo": { "type": "string" },
+    "subtitulo": { "type": "string" },
+    "duracao_minutos": { "type": "integer", "minimum": 5 },
+    "nivel": {
+      "type": "string",
+      "enum": ["iniciante", "intermediario", "avancado", "certificacao"]
+    },
+    "objetivos": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "Ao final desta aula, o aluno será capaz de..."
+    },
+    "materiais": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Equipamentos e materiais necessários para prática"
+    },
+    "conteudo": {
+      "type": "object",
+      "required": ["introducao", "passos", "pontos_chave"],
+      "properties": {
+        "introducao": { "type": "string" },
+        "contexto_clinico": { "type": "string" },
+        "passos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["numero", "titulo", "descricao"],
+            "properties": {
+              "numero": { "type": "integer" },
+              "titulo": { "type": "string" },
+              "descricao": { "type": "string" },
+              "dica_instrutor": { "type": "string" },
+              "erros_comuns": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "imagem_referencia": { "type": "string" }
+            }
+          }
+        },
+        "pontos_chave": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "alertas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tipo": { "enum": ["perigo", "atencao", "nota"] },
+              "texto": { "type": "string" }
+            }
+          }
+        },
+        "mnemonica": {
+          "type": "object",
+          "properties": {
+            "acronimo": { "type": "string" },
+            "descricao": { "type": "string" }
+          }
+        }
+      }
+    },
+    "avaliacao": {
+      "type": "object",
+      "properties": {
+        "pratica": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "criterio": { "type": "string" },
+              "peso": { "type": "string" }
+            }
+          }
+        },
+        "quiz": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "pergunta", "alternativas", "resposta_correta"],
+            "properties": {
+              "id": { "type": "integer" },
+              "pergunta": { "type": "string" },
+              "alternativas": {
+                "type": "array",
+                "items": { "type": "string" },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "resposta_correta": { "type": "integer", "minimum": 0, "maximum": 3 },
+              "justificativa": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "referencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["org", "titulo", "ano"],
+        "properties": {
+          "org": { "type": "string" },
+          "titulo": { "type": "string" },
+          "ano": { "type": "integer" },
+          "url": { "type": "string" },
+          "doi": { "type": "string" }
+        }
+      }
+    },
+    "padrao_atual": {
+      "type": "object",
+      "description": "Indica qual diretriz/norma esta aula segue e a versão",
+      "properties": {
+        "organizacao": { "type": "string" },
+        "diretriz": { "type": "string" },
+        "versao": { "type": "string" },
+        "ano": { "type": "integer" }
+      }
+    },
+    "proxima_aula": { "type": "string", "description": "ID da próxima aula na sequência" },
+    "aula_anterior": { "type": "string" },
+    "ultima_revisao": { "type": "string", "format": "date" },
+    "status": {
+      "type": "string",
+      "enum": ["rascunho", "revisao", "publicado", "desatualizado"]
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "sistema": "Controle de Aulas — Primeiros Socorros NT",
+  "versao": "2.0",
+  "ultima_atualizacao": "2026-05-24",
+  "total_cursos": 5,
+  "total_modulos": 24,
+  "total_aulas": 85,
+  "carga_horaria_total": 132,
+  "status_geral": "Em produção",
+  "resumo_por_curso": [
+    {
+      "curso_id": "NT-ESC-001",
+      "titulo": "Primeiros Socorros Básico",
+      "total_modulos": 6,
+      "total_aulas": 19,
+      "aulas_publicadas": 19,
+      "aulas_rascunho": 0,
+      "proxima_revisao": "2028-05-24",
+      "padrao": "AHA 2020/2023 + Stop The Bleed® 2022",
+      "modulos": [
+        {
+          "id": "NT-ESC-001-M01",
+          "titulo": "Fundamentos e Segurança de Cena",
+          "sequencia": 1,
+          "aulas": [
+            {"id": "NT-ESC-001-M01-A01", "seq": 1, "titulo": "O que são Primeiros Socorros", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M01-A02", "seq": 2, "titulo": "Avaliação da Cena (STOP)", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M01-A03", "seq": 3, "titulo": "Como Acionar o SAMU", "status": "publicado", "duracao": 30}
+          ]
+        },
+        {
+          "id": "NT-ESC-001-M02",
+          "titulo": "Avaliação da Vítima",
+          "sequencia": 2,
+          "aulas": [
+            {"id": "NT-ESC-001-M02-A01", "seq": 4, "titulo": "Avaliação Primária (xABCDE)", "status": "publicado", "duracao": 60},
+            {"id": "NT-ESC-001-M02-A02", "seq": 5, "titulo": "Avaliação Secundária (SAMPLA)", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M02-A03", "seq": 6, "titulo": "Posição de Recuperação (PLS)", "status": "publicado", "duracao": 30}
+          ]
+        },
+        {
+          "id": "NT-ESC-001-M03",
+          "titulo": "Hemorragia e Choque",
+          "sequencia": 3,
+          "aulas": [
+            {"id": "NT-ESC-001-M03-A01", "seq": 7, "titulo": "Controle de Hemorragia", "status": "publicado", "duracao": 60},
+            {"id": "NT-ESC-001-M03-A02", "seq": 8, "titulo": "Reconhecimento do Choque", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M03-A03", "seq": 9, "titulo": "Curativos e Bandagens", "status": "publicado", "duracao": 60}
+          ]
+        },
+        {
+          "id": "NT-ESC-001-M04",
+          "titulo": "OVACE",
+          "sequencia": 4,
+          "aulas": [
+            {"id": "NT-ESC-001-M04-A01", "seq": 10, "titulo": "OVACE em Adultos (Heimlich)", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M04-A02", "seq": 11, "titulo": "OVACE em Bebês", "status": "publicado", "duracao": 45}
+          ]
+        },
+        {
+          "id": "NT-ESC-001-M05",
+          "titulo": "SBV e DEA",
+          "sequencia": 5,
+          "aulas": [
+            {"id": "NT-ESC-001-M05-A01", "seq": 12, "titulo": "RCP em Adultos (C-A-B)", "status": "publicado", "duracao": 90},
+            {"id": "NT-ESC-001-M05-A02", "seq": 13, "titulo": "RCP em Crianças e Bebês", "status": "publicado", "duracao": 60},
+            {"id": "NT-ESC-001-M05-A03", "seq": 14, "titulo": "Uso do DEA", "status": "publicado", "duracao": 60}
+          ]
+        },
+        {
+          "id": "NT-ESC-001-M06",
+          "titulo": "Traumas Comuns",
+          "sequencia": 6,
+          "aulas": [
+            {"id": "NT-ESC-001-M06-A01", "seq": 15, "titulo": "Fraturas, Entorses e Luxações", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M06-A02", "seq": 16, "titulo": "Queimaduras", "status": "publicado", "duracao": 45},
+            {"id": "NT-ESC-001-M06-A03", "seq": 17, "titulo": "Afogamento", "status": "publicado", "duracao": 30},
+            {"id": "NT-ESC-001-M06-A04", "seq": 18, "titulo": "Convulsões", "status": "publicado", "duracao": 30},
+            {"id": "NT-ESC-001-M06-A05", "seq": 19, "titulo": "Desmaio, Hipoglicemia, AVC, IAM", "status": "publicado", "duracao": 30}
+          ]
+        }
+      ]
+    },
+    {
+      "curso_id": "NT-ESC-003",
+      "titulo": "SBV — Suporte Básico de Vida e DEA",
+      "total_modulos": 5,
+      "total_aulas": 18,
+      "aulas_publicadas": 18,
+      "proxima_revisao": "2028-05-24",
+      "padrao": "AHA 2020 BLS Provider + ILCOR CoSTR 2023",
+      "modulos": [
+        {"id": "NT-ESC-003-M01", "titulo": "Fundamentos SBV", "sequencia": 1, "total_aulas": 2},
+        {"id": "NT-ESC-003-M02", "titulo": "RCP Alta Qualidade", "sequencia": 2, "total_aulas": 4},
+        {"id": "NT-ESC-003-M03", "titulo": "Vias Aéreas", "sequencia": 3, "total_aulas": 3},
+        {"id": "NT-ESC-003-M04", "titulo": "DEA", "sequencia": 4, "total_aulas": 5},
+        {"id": "NT-ESC-003-M05", "titulo": "Situações Especiais", "sequencia": 5, "total_aulas": 4}
+      ]
+    },
+    {
+      "curso_id": "NT-TAT-001",
+      "titulo": "TCCC — Tactical Combat Casualty Care",
+      "total_modulos": 5,
+      "total_aulas": 19,
+      "aulas_publicadas": 19,
+      "proxima_revisao": "2029-05-24",
+      "padrao": "CoTCCC TCCC Guidelines 2023 + PHTLS 10ª Ed.",
+      "modulos": [
+        {"id": "NT-TAT-001-M01", "titulo": "Introdução ao TCCC", "sequencia": 1, "total_aulas": 3},
+        {"id": "NT-TAT-001-M02", "titulo": "Care Under Fire", "sequencia": 2, "total_aulas": 3},
+        {"id": "NT-TAT-001-M03", "titulo": "Tactical Field Care (MARCH)", "sequencia": 3, "total_aulas": 5},
+        {"id": "NT-TAT-001-M04", "titulo": "TACEVAC", "sequencia": 4, "total_aulas": 4},
+        {"id": "NT-TAT-001-M05", "titulo": "Feridas Especiais", "sequencia": 5, "total_aulas": 4}
+      ]
+    },
+    {
+      "curso_id": "NT-TAT-002",
+      "titulo": "TECC — Tactical Emergency Casualty Care",
+      "total_modulos": 5,
+      "total_aulas": 17,
+      "aulas_publicadas": 17,
+      "proxima_revisao": "2029-05-24",
+      "padrao": "C-TECC Guidelines 2023 + Hartford Consensus 2023",
+      "modulos": [
+        {"id": "NT-TAT-002-M01", "titulo": "Fundamentos TECC", "sequencia": 1, "total_aulas": 3},
+        {"id": "NT-TAT-002-M02", "titulo": "Hot Zone", "sequencia": 2, "total_aulas": 3},
+        {"id": "NT-TAT-002-M03", "titulo": "Warm Zone (MARCH)", "sequencia": 3, "total_aulas": 5},
+        {"id": "NT-TAT-002-M04", "titulo": "Cold Zone", "sequencia": 4, "total_aulas": 3},
+        {"id": "NT-TAT-002-M05", "titulo": "Cenários Integrados", "sequencia": 5, "total_aulas": 3}
+      ]
+    },
+    {
+      "curso_id": "NT-ESC-STB-001",
+      "titulo": "Stop The Bleed® Instructor",
+      "total_modulos": 3,
+      "total_aulas": 12,
+      "aulas_publicadas": 12,
+      "proxima_revisao": "2028-05-24",
+      "padrao": "ACS/ACSF Stop The Bleed® Instructor Course 2022",
+      "modulos": [
+        {"id": "NT-ESC-STB-001-M01", "titulo": "Fundamentos STB", "sequencia": 1, "total_aulas": 3},
+        {"id": "NT-ESC-STB-001-M02", "titulo": "Técnicas de Controle", "sequencia": 2, "total_aulas": 4},
+        {"id": "NT-ESC-STB-001-M03", "titulo": "Metodologia de Ensino", "sequencia": 3, "total_aulas": 5}
+      ]
+    }
+  ],
+  "politica_atualizacao": {
+    "diretrizes_criticas": {
+      "AHA_CPR_ECC": "Monitorar 2x/dia. Atualizar aulas afetadas em até 48h após nova diretriz.",
+      "CoTCCC_TCCC": "Monitorar 2x/dia. Atualizar protocolo MARCH imediatamente.",
+      "C_TECC": "Monitorar 2x/dia. Atualizar zonas e protocolos.",
+      "STB_ACS": "Monitorar semanalmente."
+    },
+    "revisao_periodica": {
+      "frequencia": "Semestral",
+      "responsavel": "Instrutor Sênior NT",
+      "checklist": [
+        "Verificar atualizações de diretrizes",
+        "Revisar referências de cada aula",
+        "Atualizar campo ultima_revisao",
+        "Comunicar alunos sobre mudanças críticas"
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "NT-ESC-001-M01-A03",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M01",
+  "sequencia": 3,
+  "titulo": "Como Acionar o SAMU — Comunicação de Emergência",
+  "subtitulo": "Uma ligação clara e eficiente acelera o socorro e salva vidas",
+  "duracao_minutos": 30,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Identificar os números de emergência: SAMU (192), Bombeiros (193), Polícia (190)",
+    "Seguir o roteiro de comunicação de emergência em menos de 60 segundos",
+    "Fornecer localização precisa em ambiente urbano e rural",
+    "Seguir instruções do operador do SAMU por telefone durante o atendimento",
+    "Conhecer o sistema de regulação médica do SAMU"
+  ],
+  "materiais": [],
+  "conteudo": {
+    "introducao": "Uma ligação bem feita para o SAMU pode reduzir o tempo resposta em até 40%. O operador precisa de informações específicas para enviar o recurso certo — ambulância básica, UTI móvel ou helicóptero. Sua comunicação é parte do atendimento.",
+    "mnemonica": {
+      "acronimo": "ONDE-O-QUE-QUANTO",
+      "descricao": "ONDE aconteceu (endereço exato) | O QUE aconteceu (tipo de emergência) | QUANTO (número de vítimas, idade, sexo, estado)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Conhecer os números e quando usar cada um",
+        "descricao": "192 — SAMU: emergências médicas (dor no peito, derrame, trauma, parada cardíaca). 193 — Corpo de Bombeiros: incêndio, resgate em altura, afogamento, vazamento de gás, acidente com vítima presa. 190 — Polícia Militar: crimes, violência, cenas com risco de segurança. 199 — Defesa Civil: desastres naturais, risco de desabamento. Em caso de dúvida: ligue 192 — o SAMU regula e encaminha para o recurso correto.",
+        "dica_instrutor": "Mostre os números em cartaz grande. Faça o aluno decorar os 3 principais.",
+        "erros_comuns": [
+          "Ligar para 190 em parada cardíaca perdendo tempo",
+          "Não saber qual número ligar e desistir"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Roteiro de comunicação com o SAMU (192)",
+        "descricao": "Ao ligar para 192, o operador atenderá: 'SAMU, qual a sua emergência?'. Forneça em ordem: (1) ONDE: 'Estou na Rua X, número Y, bairro Z, cidade W, ponto de referência: ao lado do mercado A'. (2) O QUE: 'Tenho [número] vítima(s) de [tipo de acidente/doença]'. (3) QUANTO: 'A vítima é [adulto/criança], [consciente/inconsciente], [respirando/não respirando]'. (4) SEU NOME E TELEFONE. (5) PERMANEÇA NA LINHA — o operador irá guiá-lo.",
+        "dica_instrutor": "Simule a ligação: um aluno é o operador, outro é o socorrista. Grave e critique. Repita até fluir.",
+        "erros_comuns": [
+          "Dar o endereço vago ('estou perto de um posto de gasolina')",
+          "Desligar antes de receber instruções",
+          "Falar rápido demais com nervosismo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Dar localização precisa em diferentes cenários",
+        "descricao": "URBANO: Rua, número, bairro, cidade + referência visual próxima. RODOVIA: Nome da rodovia (BR/SP etc) + sentido + km + referência. RURAL: Cidade + estrada vicinal + propriedade/fazenda + ponto de referência notável. SEM ENDEREÇO PRECISO: Use o GPS do celular — a maioria dos telefones mostra coordenadas. Envie o link de localização via WhatsApp para o número do SAMU local se disponível.",
+        "dica_instrutor": "Mostre como ativar compartilhamento de localização em celular. Prática real.",
+        "erros_comuns": [
+          "Não saber o endereço e não usar o GPS do celular",
+          "Não mencionar ponto de referência visual"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Seguir instruções do operador por telefone",
+        "descricao": "O operador do SAMU é um profissional de saúde treinado para guiar o socorrista leigo. Enquanto a ambulância não chega, ele pode instruí-lo a: iniciar RCP, controlar hemorragia, posicionar a vítima. SIGA AS INSTRUÇÕES. Não desligue. Informe mudanças no estado da vítima. Se for necessário afastar-se do telefone, avise o operador.",
+        "dica_instrutor": "Simule o operador dando instruções de RCP por telefone enquanto o aluno pratica no manequim.",
+        "erros_comuns": [
+          "Desligar o telefone para 'ter as mãos livres'",
+          "Não informar mudanças no estado da vítima ao operador"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "192 = SAMU (emergências médicas) — número prioritário em primeiros socorros",
+      "Roteiro: ONDE aconteceu | O QUE aconteceu | QUANTO (vítimas e estado)",
+      "PERMANEÇA NA LINHA — o operador guia o atendimento em tempo real",
+      "Use GPS do celular se não souber o endereço",
+      "193 = Bombeiros | 190 = Polícia | 199 = Defesa Civil"
+    ],
+    "alertas": [
+      {
+        "tipo": "atencao",
+        "texto": "Em parada cardíaca: ligue 192 ENQUANTO inicia RCP. Coloque no viva-voz. Não perca tempo precioso."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O SAMU tem regulação médica 24h. O médico regulador decide qual recurso enviar baseado nas informações que você fornecer. Seja preciso."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Realiza ligação simulada ao SAMU seguindo o roteiro completo em menos de 90 segundos", "peso": "Obrigatório" },
+      { "criterio": "Fornece endereço completo com ponto de referência", "peso": "Essencial" },
+      { "criterio": "Descreve corretamente o estado da vítima ao operador", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual número deve ser acionado em caso de parada cardiorrespiratória?",
+        "alternativas": ["190", "193", "192", "199"],
+        "resposta_correta": 2,
+        "justificativa": "SAMU (192) é o número para emergências médicas. O médico regulador enviará o recurso adequado."
+      },
+      {
+        "id": 2,
+        "pergunta": "Você está em uma rodovia sem saber o km exato. O que fazer para informar sua localização?",
+        "alternativas": [
+          "Desligar e esperar a ambulância passar",
+          "Dizer apenas o nome da rodovia",
+          "Usar o GPS do celular e informar as coordenadas ou compartilhar localização",
+          "Perguntar para outras pessoas paradas"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O GPS do celular fornece coordenadas precisas que o SAMU consegue converter em endereço."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "Ministério da Saúde — Brasil",
+      "titulo": "Manual de Regulação Médica do SAMU 192",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "Ministério da Saúde",
+    "diretriz": "Política Nacional de Atenção às Urgências (PNAU)",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-001-M02-A01",
+  "aula_anterior": "NT-ESC-001-M01-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

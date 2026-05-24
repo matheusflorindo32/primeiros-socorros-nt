@@ -1,0 +1,338 @@
+{
+  "sistema": "Primeiros Socorros NT",
+  "versao": "2.0.0",
+  "atualizado_em": "2026-05-24",
+  "descricao": "Índice mestre de todos os cursos, módulos e aulas — padrão elite baseado nas diretrizes mais atuais (AHA 2020/2023, CoTCCC 2023, C-TECC 2023, Stop The Bleed 2022)",
+  "schema_padrao": "_schema/aula.schema.json",
+  "diretrizes_monitoradas": [
+    {
+      "org": "AHA — American Heart Association",
+      "diretriz": "CPR & ECC Guidelines",
+      "ano": 2020,
+      "atualizacao_focal": "2023",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+      "frequencia_revisao": "2x/dia",
+      "cursos_afetados": ["NT-ESC-001", "NT-ESC-003", "NT-TAT-002"]
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "diretriz": "TCCC Guidelines",
+      "ano": 2023,
+      "url": "https://deployedmedicine.com/market/23",
+      "frequencia_revisao": "2x/dia",
+      "cursos_afetados": ["NT-TAT-001"]
+    },
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "diretriz": "TECC Guidelines",
+      "ano": 2023,
+      "url": "https://c-tecc.org",
+      "frequencia_revisao": "2x/dia",
+      "cursos_afetados": ["NT-TAT-002"]
+    },
+    {
+      "org": "Stop The Bleed / ACS — American College of Surgeons",
+      "diretriz": "STOP THE BLEED® Program",
+      "ano": 2022,
+      "url": "https://www.stopthebleed.org",
+      "frequencia_revisao": "semanal",
+      "cursos_afetados": ["NT-ESC-STB-001", "NT-ESC-001", "NT-TAT-001", "NT-TAT-002"]
+    },
+    {
+      "org": "PHTLS — NAEMT",
+      "diretriz": "Prehospital Trauma Life Support",
+      "ano": 2023,
+      "edicao": "10ª edição",
+      "frequencia_revisao": "mensal",
+      "cursos_afetados": ["NT-TAT-001", "NT-TAT-002"]
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "diretriz": "Consensus on Science and Treatment Recommendations (CoSTR)",
+      "ano": 2023,
+      "url": "https://www.ilcor.org",
+      "frequencia_revisao": "mensal",
+      "cursos_afetados": ["NT-ESC-001", "NT-ESC-003"]
+    }
+  ],
+  "cursos": [
+    {
+      "id": "NT-ESC-001",
+      "titulo": "Primeiros Socorros Básico",
+      "nivel": "iniciante",
+      "duracao_horas": 16,
+      "carga_teorica_horas": 8,
+      "carga_pratica_horas": 8,
+      "total_modulos": 6,
+      "total_aulas": 19,
+      "publico_alvo": "Público geral sem conhecimento prévio em primeiros socorros",
+      "pre_requisitos": [],
+      "certificado": "Certificado de Conclusão - Primeiros Socorros Básico NT",
+      "validade_anos": 2,
+      "path": "cursos/NT-ESC-001/curso.json",
+      "status": "publicado",
+      "modulos": [
+        {
+          "id": "NT-ESC-001-M01",
+          "titulo": "Fundamentos e Segurança de Cena",
+          "sequencia": 1,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-001/modulos/M01-fundamentos/"
+        },
+        {
+          "id": "NT-ESC-001-M02",
+          "titulo": "Avaliação da Vítima",
+          "sequencia": 2,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-001/modulos/M02-avaliacao-vitima/"
+        },
+        {
+          "id": "NT-ESC-001-M03",
+          "titulo": "Hemorragia e Choque",
+          "sequencia": 3,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-001/modulos/M03-hemorragia-choque/"
+        },
+        {
+          "id": "NT-ESC-001-M04",
+          "titulo": "Obstrução de Vias Aéreas (OVACE)",
+          "sequencia": 4,
+          "total_aulas": 2,
+          "path": "cursos/NT-ESC-001/modulos/M04-vias-aereas/"
+        },
+        {
+          "id": "NT-ESC-001-M05",
+          "titulo": "Suporte Básico de Vida e DEA",
+          "sequencia": 5,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-001/modulos/M05-rcp-dea/"
+        },
+        {
+          "id": "NT-ESC-001-M06",
+          "titulo": "Traumas e Emergências Comuns",
+          "sequencia": 6,
+          "total_aulas": 5,
+          "path": "cursos/NT-ESC-001/modulos/M06-traumas-comuns/"
+        }
+      ]
+    },
+    {
+      "id": "NT-ESC-003",
+      "titulo": "SBV — Suporte Básico de Vida e Uso do DEA",
+      "nivel": "intermediario",
+      "duracao_horas": 20,
+      "carga_teorica_horas": 8,
+      "carga_pratica_horas": 12,
+      "total_modulos": 5,
+      "total_aulas": 18,
+      "publico_alvo": "Profissionais de saúde, bombeiros, policiais, brigadistas",
+      "pre_requisitos": ["NT-ESC-001 ou equivalente"],
+      "certificado": "Certificado BLS/SBV — Primeiros Socorros NT",
+      "validade_anos": 2,
+      "path": "cursos/NT-ESC-003/curso.json",
+      "status": "publicado",
+      "modulos": [
+        {
+          "id": "NT-ESC-003-M01",
+          "titulo": "Fundamentos do SBV e Cadeia de Sobrevivência",
+          "sequencia": 1,
+          "total_aulas": 2,
+          "path": "cursos/NT-ESC-003/modulos/M01-fundamentos-sbv/"
+        },
+        {
+          "id": "NT-ESC-003-M02",
+          "titulo": "RCP de Alta Qualidade",
+          "sequencia": 2,
+          "total_aulas": 4,
+          "path": "cursos/NT-ESC-003/modulos/M02-rcp-alta-qualidade/"
+        },
+        {
+          "id": "NT-ESC-003-M03",
+          "titulo": "Manejo de Vias Aéreas",
+          "sequencia": 3,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-003/modulos/M03-vias-aereas/"
+        },
+        {
+          "id": "NT-ESC-003-M04",
+          "titulo": "Desfibrilador Externo Automático (DEA)",
+          "sequencia": 4,
+          "total_aulas": 5,
+          "path": "cursos/NT-ESC-003/modulos/M04-dea/"
+        },
+        {
+          "id": "NT-ESC-003-M05",
+          "titulo": "Situações Especiais de RCP",
+          "sequencia": 5,
+          "total_aulas": 4,
+          "path": "cursos/NT-ESC-003/modulos/M05-situacoes-especiais/"
+        }
+      ]
+    },
+    {
+      "id": "NT-TAT-001",
+      "titulo": "TCCC — Tactical Combat Casualty Care",
+      "nivel": "avancado",
+      "duracao_horas": 40,
+      "carga_teorica_horas": 16,
+      "carga_pratica_horas": 24,
+      "total_modulos": 5,
+      "total_aulas": 19,
+      "publico_alvo": "Militares, operadores de forças especiais, médicos de combate",
+      "pre_requisitos": ["NT-ESC-001", "NT-ESC-003"],
+      "certificado": "TCCC — Combat Lifesaver Certificate (CoTCCC aligned)",
+      "validade_anos": 3,
+      "path": "cursos/NT-TAT-001/curso.json",
+      "status": "publicado",
+      "modulos": [
+        {
+          "id": "NT-TAT-001-M01",
+          "titulo": "Introdução ao TCCC e Filosofia de Emprego",
+          "sequencia": 1,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-001/modulos/M01-introducao-tccc/"
+        },
+        {
+          "id": "NT-TAT-001-M02",
+          "titulo": "Care Under Fire (CUF)",
+          "sequencia": 2,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-001/modulos/M02-care-under-fire/"
+        },
+        {
+          "id": "NT-TAT-001-M03",
+          "titulo": "Tactical Field Care — Protocolo MARCH",
+          "sequencia": 3,
+          "total_aulas": 5,
+          "path": "cursos/NT-TAT-001/modulos/M03-tactical-field-care/"
+        },
+        {
+          "id": "NT-TAT-001-M04",
+          "titulo": "TACEVAC — Evacuação Tática e Documentação",
+          "sequencia": 4,
+          "total_aulas": 4,
+          "path": "cursos/NT-TAT-001/modulos/M04-tacevac/"
+        },
+        {
+          "id": "NT-TAT-001-M05",
+          "titulo": "Feridas Especiais e Cenários Táticos",
+          "sequencia": 5,
+          "total_aulas": 4,
+          "path": "cursos/NT-TAT-001/modulos/M05-feridas-especiais/"
+        }
+      ]
+    },
+    {
+      "id": "NT-TAT-002",
+      "titulo": "TECC — Tactical Emergency Casualty Care",
+      "nivel": "avancado",
+      "duracao_horas": 32,
+      "carga_teorica_horas": 12,
+      "carga_pratica_horas": 20,
+      "total_modulos": 5,
+      "total_aulas": 17,
+      "publico_alvo": "Policiais, bombeiros, paramédicos táticos, equipes SWAT/BOPE/ROTA",
+      "pre_requisitos": ["NT-ESC-001", "NT-ESC-003"],
+      "certificado": "TECC Certificate — Aligned C-TECC / Hartford Consensus",
+      "validade_anos": 3,
+      "path": "cursos/NT-TAT-002/curso.json",
+      "status": "publicado",
+      "modulos": [
+        {
+          "id": "NT-TAT-002-M01",
+          "titulo": "Fundamentos do TECC e Hartford Consensus",
+          "sequencia": 1,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-002/modulos/M01-fundamentos-tecc/"
+        },
+        {
+          "id": "NT-TAT-002-M02",
+          "titulo": "Hot Zone — Zona Quente",
+          "sequencia": 2,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-002/modulos/M02-hot-zone/"
+        },
+        {
+          "id": "NT-TAT-002-M03",
+          "titulo": "Warm Zone — MARCH Tático",
+          "sequencia": 3,
+          "total_aulas": 5,
+          "path": "cursos/NT-TAT-002/modulos/M03-warm-zone/"
+        },
+        {
+          "id": "NT-TAT-002-M04",
+          "titulo": "Cold Zone — Transição e Handoff",
+          "sequencia": 4,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-002/modulos/M04-cold-zone/"
+        },
+        {
+          "id": "NT-TAT-002-M05",
+          "titulo": "Cenários Integrados",
+          "sequencia": 5,
+          "total_aulas": 3,
+          "path": "cursos/NT-TAT-002/modulos/M05-cenarios/"
+        }
+      ]
+    },
+    {
+      "id": "NT-ESC-STB-001",
+      "titulo": "Stop The Bleed® Instructor",
+      "nivel": "certificacao",
+      "duracao_horas": 24,
+      "carga_teorica_horas": 8,
+      "carga_pratica_horas": 16,
+      "total_modulos": 3,
+      "total_aulas": 12,
+      "publico_alvo": "Instrutores certificados STB, profissionais de saúde, militares",
+      "pre_requisitos": ["NT-ESC-001", "NT-ESC-003", "NT-ESC-STB-Participante"],
+      "certificado": "Stop The Bleed® Instructor Certificate — ACS/ACSF aligned",
+      "validade_anos": 2,
+      "path": "cursos/NT-ESC-STB-001/curso.json",
+      "status": "publicado",
+      "modulos": [
+        {
+          "id": "NT-ESC-STB-001-M01",
+          "titulo": "Fundamentos do Programa Stop The Bleed®",
+          "sequencia": 1,
+          "total_aulas": 3,
+          "path": "cursos/NT-ESC-STB-001/modulos/M01-fundamentos-stb/"
+        },
+        {
+          "id": "NT-ESC-STB-001-M02",
+          "titulo": "Técnicas de Controle de Hemorragia",
+          "sequencia": 2,
+          "total_aulas": 4,
+          "path": "cursos/NT-ESC-STB-001/modulos/M02-tecnicas-controle/"
+        },
+        {
+          "id": "NT-ESC-STB-001-M03",
+          "titulo": "Metodologia de Ensino — Formação de Instrutor",
+          "sequencia": 3,
+          "total_aulas": 5,
+          "path": "cursos/NT-ESC-STB-001/modulos/M03-metodologia-instructor/"
+        }
+      ]
+    }
+  ],
+  "trilhas_recomendadas": [
+    {
+      "id": "TRILHA-CIVIL",
+      "titulo": "Trilha Cidadão Preparado",
+      "cursos": ["NT-ESC-001", "NT-ESC-003", "NT-ESC-STB-001"],
+      "duracao_total_horas": 60
+    },
+    {
+      "id": "TRILHA-TATICA",
+      "titulo": "Trilha Operador Tático",
+      "cursos": ["NT-ESC-001", "NT-ESC-003", "NT-TAT-001", "NT-TAT-002"],
+      "duracao_total_horas": 108
+    },
+    {
+      "id": "TRILHA-INSTRUCTOR",
+      "titulo": "Trilha Instrutor Completo",
+      "cursos": ["NT-ESC-001", "NT-ESC-003", "NT-ESC-STB-001", "NT-TAT-001", "NT-TAT-002"],
+      "duracao_total_horas": 132
+    }
+  ]
+}

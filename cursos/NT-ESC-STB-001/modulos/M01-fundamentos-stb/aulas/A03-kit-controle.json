@@ -1,0 +1,190 @@
+{
+  "id": "NT-ESC-STB-001-M01-A03",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M01",
+  "sequencia": 3,
+  "titulo": "Kit de Controle de Hemorragia — Itens e Critérios de Seleção",
+  "subtitulo": "Do CAT Gen7 ao kit improvisado: o que comprar, o que usar e como orientar seus alunos",
+  "duracao_minutos": 45,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de identificar os componentes mínimos obrigatórios de um kit STB completo",
+    "Ao final desta aula o aluno será capaz de comparar os torniquetes disponíveis no mercado (CAT Gen7, SOFTT-W, RATS) quanto a indicações, vantagens e limitações",
+    "Ao final desta aula o aluno será capaz de comparar os principais agentes hemostáticos (QuikClot, Celox, HemCon) e suas indicações no contexto STB",
+    "Ao final desta aula o aluno será capaz de orientar alunos na montagem progressiva de um kit pessoal dentro da realidade orçamentária brasileira"
+  ],
+  "materiais": [
+    "CAT Gen7 (pelo menos 1 unidade para demonstração)",
+    "SOFTT-W ou similar (pelo menos 1 unidade)",
+    "RATS (Rapid Application Tourniquet System)",
+    "QuikClot Combat Gauze (ou embalagem vazia para demonstração)",
+    "Celox Gauze (ou embalagem vazia)",
+    "Israeli Bandage (Emergency Bandage) tamanho 4 polegadas",
+    "Luvas nitrílicas (caixa com tamanhos variados)",
+    "Tesoura trauma",
+    "Kit de montagem completo para demonstração",
+    "Tabela comparativa de preços impressa (realidade brasileira 2026)"
+  ],
+  "conteudo": {
+    "introducao": "Um kit de controle de hemorragia não precisa custar uma fortuna para salvar uma vida. O que ele precisa é existir e estar acessível no momento certo. Esta aula trata de uma pergunta prática que todo aluno STB fará ao fim do treinamento: 'O que eu devo comprar e quanto vou gastar?' A resposta honesta é que o componente mais crítico — um bom torniquete — pode custar entre R$50 e R$200 dependendo do modelo e da origem, e que esse investimento, repetido por todos os membros de uma família, equipe ou organização, cria uma rede de segurança que pode ser acionada em questão de segundos. O instrutor de STB tem o papel de orientar sem criar paralisia por excesso de opções ou por custo percebido como proibitivo. O princípio norteador é a progressividade: monte o kit por prioridades, comece pelo mais crítico, complete ao longo do tempo. Esta aula equipa o instrutor para dar essa orientação com segurança técnica e contextualização da realidade brasileira.",
+    "contexto_clinico": "O padrão CoTCCC (Committee on Tactical Combat Casualty Care) define como equipamentos Categoria I para controle de hemorragia de extremidade: torniquete CAT Gen7 ou SOFTT-W, curativo hemostático com agente kaolin ou chitosan, e bandagem de pressão. O ACS Stop The Bleed® adaptou esses padrões militares para o ambiente civil, mantendo os critérios de eficácia e simplificando as exigências de aplicação. No Brasil, a Resolução CFM 2.227/2018 reconhece que leigos podem e devem aplicar medidas de suporte básico de vida em emergências, incluindo controle de hemorragia, não configurando exercício ilegal da medicina.",
+    "mnemonica": {
+      "acronimo": "T-H-L-C-T — Torniquete, Hemostático, Luvas, Curativo compressivo, Tesoura",
+      "descricao": "Os cinco componentes mínimos de um kit STB completo: Torniquete aprovado (CAT Gen7 ou SOFTT-W), Hemostático em gaze (QuikClot, Celox ou HemCon), Luvas nitrílicas (2 pares), Curativo compressivo (Israeli Bandage), Tesoura trauma. Memorizar a sigla THLCT facilita a conferência rápida do kit antes de qualquer atividade de risco."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Componentes mínimos do kit STB — o que não pode faltar",
+        "descricao": "Um kit de controle de hemorragia completo e funcional para leigos treinados em STB deve conter cinco categorias de itens. Primeiro, o torniquete aprovado: o padrão recomendado é CAT Gen7 (Combat Application Tourniquet, 7ª geração) ou SOFTT-W (Special Operations Forces Tactical Tourniquet Wide). Ambos são aprovados pelo CoTCCC e testados extensivamente em conflitos modernos. Segundo, o curativo hemostático: gaze impregnada com agente hemostático (kaolin ou chitosan) — QuikClot Combat Gauze, Celox Gauze ou HemCon. Esse item é essencial para wound packing em feridas cavitárias ou juncionais onde o torniquete não pode ser aplicado. Terceiro, luvas nitrílicas: mínimo de 2 pares por kit. Proteção do socorrista contra exposição a fluidos biológicos. Latex causa reação alérgica em aproximadamente 6% da população — nitrila é o padrão seguro. Quarto, curativo compressivo (bandagem de pressão): o Israeli Bandage (Emergency Bandage) é o padrão recomendado — permite aplicação com uma mão e tem gancho integrado para manter pressão após colocação. Quinto, tesoura trauma (ou tesoura de ponta romba): para cortar roupas e acessar a ferida sem agravar o ferimento. Tesoura trauma tem ponta romba na extremidade inferior para não lesar a pele durante o corte. Esses cinco itens, juntos, permitem aplicar as três técnicas do STB em qualquer combinação de cenário de hemorragia de extremidade.",
+        "dica_instrutor": "Monte um kit completo diante da turma, item por item, verbalizando cada componente e sua função. Depois, feche a embalagem e peça a um aluno para abrir e identificar cada item sem orientação. Essa verificação ativa revela quem assimilou o conteúdo.",
+        "erros_comuns": [
+          "Recomendar kit com apenas torniquete e luvas — sem hemostático, não há manejo adequado de feridas juncionais e cavitárias",
+          "Aceitar luvas de latex sem mencionar o risco de alergia — nitrila é obrigatório",
+          "Não incluir tesoura trauma — tentar cortar roupa com faca ou objeto improvisado em emergência causa acidentes adicionais"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Comparação de torniquetes — CAT Gen7, SOFTT-W e RATS",
+        "descricao": "O mercado oferece diversas opções de torniquetes, e o instrutor STB precisa conhecer as características de cada um para orientar os alunos com precisão. O CAT Gen7 (Combat Application Tourniquet, 7ª geração) é o padrão do CoTCCC e o mais amplamente estudado. Usa um sistema windlass (bastão giratório) para aumentar a tensão circunferencial. Largura de 1,5 polegada (38mm). Pode ser aplicado com uma mão pelo próprio paciente em autoaplicação, o que o torna ideal para contexto tático. Ponto de atenção: o mecanismo windlass requer treinamento para domínio — aplicação incorreta do clip de trava é o erro mais comum. O SOFTT-W (Special Operations Forces Tactical Tourniquet Wide) tem largura maior (1,5 polegada) e design diferente: usa fivela de trava por clique e roda de tensão. É considerado mais confortável e mais eficaz em membros volumosos (coxa musculosa ou membro obeso). Mais difícil de autoaplicar com uma mão. Preço no Brasil 2026: R$180-300. O RATS (Rapid Application Tourniquet System) é completamente diferente: é um elástico longo que é enrolado ao redor do membro e travado por um clipe. Aplicação muito mais simples — 'enrola e trava'. Custo menor (R$80-150). Não aprovado pelo CoTCCC para uso em combate mas amplamente usado em treinamento civil. Para STB leigo, o RATS é excelente pela facilidade de aplicação — a curva de aprendizado é menor. Torniquetes improvisados (cinto, gravata, atadura, qualquer tira de tecido com bastão): SOMENTE em situação de ausência absoluta de equipamento. Torniquetes improvisados têm taxa de falha muito maior e podem causar lesão por compressão irregular. Nunca ensinar o improvisado como opção equivalente ao comercial — ele é o último recurso quando não há nada melhor.",
+        "dica_instrutor": "Faça uma demonstração lado a lado dos três torniquetes no manequim. Cronometre cada aplicação e mostre a diferença de tempo. Para turmas corporativas não táticas, o RATS geralmente tem melhor aceitação por ser mais intuitivo. Para turmas com perfil militar ou policial, enfatizar o CAT Gen7.",
+        "erros_comuns": [
+          "Apresentar apenas o CAT Gen7 sem mencionar alternativas — alunos podem não conseguir adquirir o CAT e precisam conhecer opções",
+          "Validar torniquetes improvisados como equivalentes aos comerciais — a diferença de eficácia é substancial",
+          "Não demonstrar o clip de trava do windlass do CAT — é o ponto de falha mais comum na aplicação"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Comparação de hemostáticos — QuikClot, Celox e HemCon",
+        "descricao": "Os agentes hemostáticos disponíveis no mercado brasileiro podem ser divididos em duas categorias baseadas em mecanismo de ação. Os agentes à base de kaolin incluem o QuikClot Combat Gauze — o padrão CoTCCC. O kaolin é um mineral que ativa a cascata de coagulação por contato, acelerando a formação de coágulo. O QuikClot Combat Gauze original tinha problemas de reação exotérmica intensa (queimava o tecido) — a formulação atual (z-fold) foi reformulada para minimizar esse efeito. Requer pressão firme contínua por 3 minutos para eficácia máxima. Os agentes à base de chitosan incluem Celox e HemCon. O chitosan é um polissacarídeo derivado de quitina (exoesqueleto de crustáceos) que forma gel ao contato com sangue, criando um tampão mecânico. Não depende da cascata de coagulação normal do paciente — o que o torna eficaz mesmo em pacientes com coagulopatia ou hipotérmicos (condição comum em politraumatizados graves). O Celox Gauze combina gaze com grânulos de chitosan e é considerado o mais simples de usar. O HemCon é apresentado em formato de curativo em folha — mais indicado para feridas superficiais largas do que para wound packing profundo. Para o contexto STB: qualquer um dos três é adequado para o ensino básico. A preferência clínica do CoTCCC é o QuikClot Combat Gauze, mas em situação real, o hemostático disponível é o melhor hemostático. Para fins de kit pessoal de custo acessível, o Celox Gauze em embalagem de unidade única é uma boa opção. Todos os hemostáticos em gaze têm validade de 3 a 5 anos e devem ser inspecionados semestralmente para integridade da embalagem.",
+        "dica_instrutor": "Se possível, traga amostras de embalagem de cada hemostático (mesmo que vazias) para que os alunos reconheçam visualmente. Reforce: o hemostático é usado APENAS para wound packing em regiões sem torniquete — NUNCA em cavidades corporais abertas.",
+        "erros_comuns": [
+          "Usar hemostático em feridas de tórax, abdome, olhos ou crânio — reação exotérmica causa queimadura grave em cavidades fechadas",
+          "Não verificar validade e integridade da embalagem antes do uso — hemostático com embalagem comprometida pode estar contaminado",
+          "Afirmar que hemostáticos eliminam a necessidade de pressão contínua — QuikClot ainda requer 3 minutos de pressão firme para ativação plena"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Kit pessoal mínimo — montagem progressiva na realidade brasileira",
+        "descricao": "A pergunta que todo aluno faz ao final de um curso STB é: 'Quanto custa montar um kit?' Em 2026, a realidade orçamentária brasileira para kits de controle de hemorragia é a seguinte. Um CAT Gen7 importado original custa entre R$150 e R$300 dependendo do revendedor. Versões nacionais similares e com qualidade testada custam entre R$60 e R$100. O RATS custa em torno de R$80 a R$150. Um pacote de QuikClot Combat Gauze (z-fold) custa R$80 a R$150 importado. Celox Gauze unidade: R$60 a R$100. Israeli Bandage (4 polegadas): R$30 a R$60. Luvas nitrílicas (caixa com 100): R$25 a R$40. Tesoura trauma: R$20 a R$40. Um kit completo de qualidade custa, portanto, entre R$300 e R$600 com produtos importados, ou R$180 a R$350 com produtos nacionais de qualidade verificada. A estratégia de montagem progressiva recomendada para orientar os alunos é: Prioridade 1 (compra imediata): torniquete (R$60-150) — é o item mais crítico e mais frequentemente necessário. Prioridade 2: luvas nitrílicas (R$25-40 para caixa) — proteção básica em qualquer emergência. Prioridade 3: hemostático em gaze (R$60-150) — para feridas cavitárias e juncionais. Prioridade 4: Israeli Bandage + tesoura trauma — para completar o kit. O instrutor deve normalizar a montagem gradual em vez de apresentar o kit completo como pré-requisito para estar preparado. Um torniquete na bolsa vale mais do que um kit perfeito em casa.",
+        "dica_instrutor": "Apresente a comparação de custo com analogia de seguro: 'Um extintor de incêndio residencial custa R$60 e a maioria das pessoas acha que vale o investimento. Um torniquete custa R$80 e salva uma vida em 3 minutos. Qual dos dois você vai usar com mais probabilidade?' O enquadramento econômico ajuda na adesão.",
+        "erros_comuns": [
+          "Apresentar apenas o kit completo importado como padrão, criando barreira financeira para adesão",
+          "Não mencionar produtos nacionais de qualidade como alternativa viável",
+          "Recomendar kits de primeiros socorros tradicionais (band-aids, esparadrapo) como substitutos — não têm capacidade de controle de hemorragia grave"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Kits institucionais — empresas, escolas e espaços públicos",
+        "descricao": "Além do kit pessoal individual, o instrutor STB deve orientar organizações sobre a implementação de kits institucionais. O modelo de referência é o kit de controle de hemorragia instalado em caixas de parede — análogo ao desfibrilador externo automático (DEA) — em locais de alto tráfego e alto risco. Em empresas com atividade de risco (construção civil, indústria, transporte), a NR-7 e NR-18 já exigem kits de primeiros socorros — expandir para incluir controle de hemorragia é uma extensão natural. O kit institucional mínimo deve conter: 2 torniquetes CAT ou SOFTT-W, 2 pacotes de hemostático em gaze, 4 pares de luvas nitrílicas, 2 Israeli Bandages, 1 tesoura trauma, instruções plastificadas com fotos dos passos. Para escolas: recomendar que professores e funcionários (não alunos menores de 14 anos) recebam treinamento STB. O kit escolar pode ter torniquete somente se houver adulto treinado para usar. Para alunos menores, o foco é acionar emergência e aplicar pressão direta. A gestão do kit institucional requer protocolo de inspeção semestral: verificar validade dos hemostáticos, integridade de embalagens, funcionamento do windlass dos torniquetes. Criar lista de verificação impressa fixada no interior da caixa. Todo item usado em emergência deve ser reposto imediatamente. O custo de um kit institucional completo com 2 torniquetes CAT e hemostáticos fica entre R$400 e R$800 em 2026 — comparável a um extintor de incêndio comercial.",
+        "dica_instrutor": "Para turmas corporativas, apresente o ROI de segurança: um kit de R$600 pode evitar uma morte que custaria à empresa processos trabalhistas, danos à imagem e custos assistenciais. Para turmas escolares, use o argumento da proteção de toda a comunidade escolar — professores, funcionários e pais.",
+        "erros_comuns": [
+          "Não mencionar a necessidade de protocolo de inspeção e reposição — kit vencido ou com embalagem comprometida é ineficaz",
+          "Recomendar kits em locais de difícil acesso — o kit deve estar visível, sinalizado e de fácil acesso (análogo ao DEA)",
+          "Não adaptar a composição do kit ao perfil de risco da instituição — kit de escritório tem necessidades diferentes de kit de obra de construção civil"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Os 5 componentes mínimos do kit STB são: Torniquete aprovado, Hemostático em gaze, Luvas nitrílicas (2 pares), Curativo compressivo (Israeli Bandage) e Tesoura trauma",
+      "CAT Gen7 é o padrão CoTCCC para torniquete; SOFTT-W é preferível em membros volumosos; RATS é mais intuitivo para leigos",
+      "QuikClot (kaolin) é o padrão CoTCCC para hemostático; Celox (chitosan) é eficaz mesmo em coagulopatia e hipotermia",
+      "A montagem progressiva do kit pessoal começa pelo torniquete (Prioridade 1) — um torniquete na bolsa vale mais do que um kit perfeito em casa",
+      "Kits institucionais devem seguir protocolo de inspeção semestral e ser repostos após qualquer uso"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Hemostáticos em gaze NUNCA devem ser usados em cavidades corporais abertas: tórax, abdome, olhos, ouvido ou crânio. A reação exotérmica do kaolin e a expansão do gel de chitosan podem causar lesão tecidual grave nessas regiões. Uso restrito a extremidades, pescoço e regiões juncionais."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Torniquetes improvisados (cinto, gravata, faixa de tecido) têm taxa de falha muito maior que os comerciais aprovados e podem causar lesão por compressão irregular. Devem ser usados APENAS quando nenhum torniquete comercial estiver disponível."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Verifique a procedência de torniquetes nacionais antes de recomendar. Alguns modelos não têm testes de eficácia publicados. Preferir marcas com certificação ou validação por órgão de defesa nacional ou entidade de trauma reconhecida."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Aluno identifica corretamente todos os 5 componentes mínimos do kit STB sem consulta",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Aluno distingue corretamente CAT Gen7, SOFTT-W e RATS e indica a principal diferença de aplicação entre eles",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Aluno explica em qual situação o Celox seria preferível ao QuikClot e por quê",
+        "peso": "Importante"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em qual situação o Celox (chitosan) seria clinicamente preferível ao QuikClot Combat Gauze (kaolin)?",
+        "alternativas": [
+          "A. Em feridas superficiais de extremidade com sangramento leve",
+          "B. Em pacientes hipotérmicos ou com coagulopatia, pois o chitosan não depende da cascata de coagulação normal",
+          "C. Em feridas abdominais penetrantes onde há sangramento interno",
+          "D. O QuikClot sempre é preferível ao Celox em qualquer situação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O chitosan (Celox/HemCon) forma um gel mecânico ao contato com sangue independentemente da função coagulativa do paciente. Isso o torna especialmente vantajoso em pacientes hipotérmicos (coagulação comprometida pelo frio) ou com coagulopatia traumática (disfunção da cascata de coagulação por choque hemorrágico). O QuikClot (kaolin) ativa a cascata de coagulação e é mais dependente da função coagulativa normal."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual deve ser a primeira prioridade na montagem progressiva de um kit pessoal de controle de hemorragia?",
+        "alternativas": [
+          "A. Israeli Bandage (curativo compressivo)",
+          "B. Hemostático em gaze (QuikClot ou Celox)",
+          "C. Torniquete aprovado (CAT Gen7 ou SOFTT-W)",
+          "D. Tesoura trauma"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O torniquete é a Prioridade 1 na montagem progressiva do kit STB porque é o item mais crítico para o cenário de hemorragia arterial de extremidade — o tipo mais letal de hemorragia controlável por leigo. Sem torniquete, não é possível controlar uma hemorragia arterial femoral ou braquial de forma eficaz e sustentada. Um torniquete na bolsa vale mais do que um kit completo guardado em casa."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a frequência mínima recomendada de inspeção de kits institucionais de controle de hemorragia?",
+        "alternativas": [
+          "A. Anual",
+          "B. Semestral",
+          "C. Mensal",
+          "D. Somente após uso"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A inspeção semestral é a frequência mínima recomendada para kits institucionais. Em cada inspeção, verificar: validade dos hemostáticos e curativos, integridade de todas as embalagens (selagens intactas), funcionamento do mecanismo windlass do torniquete, e presença de todos os componentes. Kits usados em emergência devem ser repostos imediatamente. Inspetores anuais criam janelas de 6 meses com kit potencialmente comprometido."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS",
+      "titulo": "Stop The Bleed® Instructor Course 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC",
+      "titulo": "Tactical Combat Casualty Care Guidelines 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS/ACSF",
+    "diretriz": "Stop The Bleed® Program",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M02-A01",
+  "aula_anterior": "NT-ESC-STB-001-M01-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

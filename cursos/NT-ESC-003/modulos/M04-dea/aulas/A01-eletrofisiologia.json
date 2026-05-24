@@ -1,0 +1,239 @@
+{
+  "id": "NT-ESC-003-M04-A01",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M04",
+  "sequencia": 10,
+  "titulo": "Eletrofisiologia Básica — Por que o Coração Para?",
+  "subtitulo": "Entenda o sistema elétrico cardíaco e os ritmos que matam — e como revertê-los",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Identificar as câmaras cardíacas, valvas e coronárias principais e suas funções na circulação",
+    "Descrever o sistema de condução elétrica do coração (nó SA → nó AV → feixe de His → fibras de Purkinje) e o papel de cada componente",
+    "Diferenciar ritmos cardíacos desfibriláveis (FV e TV sem pulso) de ritmos não desfibriláveis (assistolia e AESP)",
+    "Explicar por que a fibrilação ventricular é tratável com desfibrilação e o mecanismo pelo qual o choque elétrico restaura o ritmo sinusal",
+    "Aplicar o conceito de janela terapêutica da desfibrilação e calcular a redução de sobrevida por minuto de atraso",
+    "Reconhecer o papel da RCP como ponte para desfibrilação, mantendo perfusão cerebral até o DEA estar disponível"
+  ],
+  "materiais": [
+    "Diagrama anatômico do coração (câmaras, valvas, coronárias)",
+    "Diagrama do sistema de condução elétrica cardíaca",
+    "Tiras de ritmo impressas: sinusal normal, FV, TV, assistolia e AESP",
+    "Monitor cardíaco ou aplicativo de simulação de ritmos (se disponível)",
+    "Gráfico de sobrevida × tempo para desfibrilação",
+    "Quadro branco ou flipchart para diagrama ao vivo"
+  ],
+  "conteudo": {
+    "introducao": "Antes de usar o DEA com segurança e confiança, o socorrista precisa compreender POR QUE o coração para e QUAIS ritmos respondem ao choque elétrico. Essa compreensão transforma o operador de DEA de um 'seguidor mecânico de instruções' em um profissional que entende cada passo do que está fazendo — e por que cada segundo importa. O coração não é apenas uma bomba muscular: é um órgão com um sofisticado sistema elétrico próprio, capaz de gerar e conduzir impulsos com precisão de milissegundos. Quando esse sistema falha, as consequências podem ser fatais em minutos. Esta aula apresenta a eletrofisiologia cardíaca básica nos termos práticos necessários ao Suporte Básico de Vida, conforme as diretrizes AHA 2020 e ILCOR CoSTR 2023.",
+    "contexto_clinico": "A parada cardiorrespiratória (PCR) acomete aproximadamente 350.000 pessoas/ano nos EUA e estimativas indicam 200.000 a 300.000 casos/ano no Brasil. Em até 85% dos casos de PCR presenciada em adultos, o ritmo inicial é a fibrilação ventricular (FV) — um ritmo DESFIBRILÁVEL. A sobrevida na FV sem desfibrilação cai 7-10% a cada minuto. Com desfibrilação precoce nos primeiros 3-5 minutos e RCP de alta qualidade, a sobrevida pode chegar a 50-70%. Compreender quais ritmos respondem ao choque elétrico é a base racional para o uso correto do DEA e para a motivação do socorrista em agir sem hesitação.",
+    "mnemonica": {
+      "acronimo": "CONDUZA",
+      "descricao": "C — Coração tem câmaras (AD, AE, VD, VE) | O — Origem elétrica: nó sinusal (SA) dispara o impulso | N — Nó AV: portão que regula a condução AV | D — Despolarização: contração sincronizada das fibras | U — Um ritmo caótico (FV/TV sp) = choque! | Z — Zero organização elétrica = desfibrilar imediatamente | A — A RCP é a ponte: mantenha perfusão até o DEA chegar"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Anatomia básica do coração",
+        "descricao": "O coração é um órgão muscular oco localizado no mediastino, ligeiramente desviado à esquerda, com peso médio de 250-350 g no adulto. CÂMARAS: O coração possui quatro câmaras. Os ÁTRIOS (direito e esquerdo) são câmaras de baixa pressão que recebem sangue e o encaminham para os ventrículos. O VENTRÍCULO DIREITO (VD) bombeia sangue desoxigenado para os pulmões (circulação pulmonar — baixa resistência). O VENTRÍCULO ESQUERDO (VE) é a câmara mais muscular — bombeia sangue oxigenado para todo o organismo (circulação sistêmica — alta resistência). É a contração do VE que gera o pulso palpável nas artérias. VALVAS: As quatro valvas garantem fluxo unidirecional. Valva tricúspide (AD→VD), valva pulmonar (VD→pulmões), valva mitral/bicúspide (AE→VE), valva aórtica (VE→aorta). CORONÁRIAS: As artérias coronárias — direita (ACD) e esquerda (ACE, com seus ramos DAE e Cx) — saem da raiz da aorta e nutrem o próprio músculo cardíaco. A oclusão de uma coronária causa infarto do miocárdio (IAM), que pode precipitar FV e PCR. FUNÇÃO PRÁTICA: Em uma PCR, o VE parou de contrair efetivamente — sem pulso, sem perfusão cerebral. A RCP de alta qualidade substitui parcialmente a função do VE, mantendo fluxo mínimo para o cérebro até que o ritmo normal seja restaurado.",
+        "dica_instrutor": "Use diagrama com cores: átrios em azul claro (sangue desoxigenado) e vermelho claro (sangue oxigenado), ventrículos em tons mais escuros. Aponte fisicamente para o próprio tórax: 'o VE está aqui, é o que gera seu pulso radial'. Se disponível, use modelo anatômico 3D do coração.",
+        "erros_comuns": [
+          "Confundir átrios com ventrículos — ressalte que ventrículos são as câmaras de bombeamento (os que geram pulso)",
+          "Acharvque a RCP 'reinicia' o coração — ela apenas mantém perfusão mínima; quem reinicia é o DEA",
+          "Não entender que o IAM pode causar FV — relacione sempre a dor no peito à PCR potencial"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Sistema de condução elétrica cardíaca",
+        "descricao": "O coração possui um sistema de condução elétrica intrínseco — ele gera e conduz seus próprios impulsos elétricos independentemente do sistema nervoso central. NÓ SINOATRIAL (nó SA): localizado na junção da veia cava superior com o átrio direito, é o marca-passo natural do coração. Em repouso, dispara impulsos a 60-100 vezes por minuto, iniciando cada batimento cardíaco. É o 'maestro' do coração. NÓ ATRIOVENTRICULAR (nó AV): localizado na junção entre átrios e ventrículos (septo interatrial inferior). Recebe o impulso do nó SA e o retarda por 120-200 milissegundos — essa pausa permite que os átrios contraiam completamente e encham os ventrículos antes que estes contraiam. É o 'portão' elétrico entre átrios e ventrículos. FEIXE DE HIS: único fio condutor elétrico que atravessa o esqueleto fibroso que separa átrios de ventrículos. Divide-se em ramo direito (para o VD) e ramo esquerdo (para o VE). FIBRAS DE PURKINJE: rede difusa de fibras condutoras de alta velocidade que distribui o impulso pelo miocárdio ventricular de forma simultânea, produzindo a contração coordenada e eficiente dos ventrículos. ELETROCARDIOGRAMA (ECG): cada etapa dessa sequência gera uma deflexão no ECG. Onda P = contração atrial (nó SA). Complexo QRS = contração ventricular (His-Purkinje). Onda T = repolarização ventricular (preparação para o próximo batimento). AUTOMACIDADE E HIERARQUIA: se o nó SA falhar, o nó AV pode assumir (40-60 bpm). Se o AV falhar, o feixe de His/Purkinje assume (20-40 bpm — ritmo idioventricular). Cada nível de backup é mais lento e menos confiável.",
+        "dica_instrutor": "Desenhe ao vivo no quadro o coração esquemático, adicionando os componentes do sistema de condução um por um, com setas mostrando o caminho do impulso. Em seguida, conecte cada componente a uma onda do ECG. Use tira de ritmo sinusal normal para mostrar P-QRS-T.",
+        "erros_comuns": [
+          "Confundir o nó AV com um bloqueio patológico — ele é fisiológico e necessário",
+          "Não entender que o QRS representa a contração ventricular — que é o que gera o pulso",
+          "Achar que ECG plano = assistolia sempre — na AESP, o ECG pode ser quase normal com zero perfusão"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Ritmo sinusal normal e reconhecimento visual",
+        "descricao": "O RITMO SINUSAL NORMAL é o padrão de referência — qualquer desvio deve ser comparado a ele. CARACTERÍSTICAS DO RITMO SINUSAL: Frequência 60-100 bpm; ritmo regular (espaçamento R-R constante); onda P antes de cada QRS; QRS estreito (<120 ms, <3 pequenos quadrados no ECG padrão); onda T positiva após cada QRS. COMO RECONHECER NA PRÁTICA: no monitor do DEA ou num ritmo impresso, o ritmo sinusal normal parece 'organizado' — picos regulares, uniformes, igualmente espaçados. É o ritmo que queremos restaurar após uma PCR. IMPORTÂNCIA PRÁTICA: o socorrista leigo NÃO precisa ler ECG — o DEA faz a análise automaticamente. Porém, compreender o que é 'normal' ajuda a entender por que determinados ritmos são tratados com choque (são caóticos e ineficazes) e outros não (são organizados, mesmo que lentos ou ineficazes por outras razões). TAQUICARDIA SINUSAL (100-150 bpm): pode ser resposta fisiológica ao estresse, dor, febre ou desidratação — não indica PCR por si só. BRADICARDIA SINUSAL (<60 bpm): pode ser normal em atletas; torna-se emergência se causar sintomas (síncope, hipotensão, alteração de consciência).",
+        "dica_instrutor": "Distribua tiras de ritmo sinusal normal. Peça aos alunos identificarem os componentes: P, QRS, T, e calcularem a frequência (método dos 300 quadrados grandes ou contar em 6 segundos × 10). Enfatize: 'vocês não precisam fazer isso com o DEA — mas entender ajuda a tomar decisões melhores'.",
+        "erros_comuns": [
+          "Achar que qualquer ritmo regular com QRS é 'normal' — AESP pode ter ritmo organizado no ECG sem pulso",
+          "Confundir taquicardia sinusal com FV — FV é totalmente irregular e de alta amplitude",
+          "Não verificar pulso — o ECG nunca dispensa a avaliação clínica"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Ritmos desfibriláveis: FV e TV sem pulso",
+        "descricao": "FIBRILAÇÃO VENTRICULAR (FV): É a principal causa de PCR súbita no adulto. Neste ritmo, os ventrículos não se contraem de forma coordenada — ao invés disso, milhares de circuitos elétricos caóticos percorrem simultaneamente o miocárdio ventricular, fazendo com que as fibras musculares se contraiam individualmente de forma descoordenada, como 'um saco de vermes'. O resultado: ZERO débito cardíaco — nenhum sangue é bombeado. SEM PULSO. No ECG/monitor, a FV aparece como ondulações irregulares, de amplitude variável, SEM complexos QRS identificáveis. A FV pode ser grosseira (alta amplitude, responde melhor ao choque) ou fina (baixa amplitude — sinal de miocárdio hipóxico há mais tempo). Causa: atividade elétrica desorganizada que pode ser desencadeada por IAM, distúrbios eletrolíticos (hipocalemia, hipercalemia), hipotermia, choques elétricos, QT longo, entre outros. TRATAMENTO: desfibrilação + RCP. TAQUICARDIA VENTRICULAR SEM PULSO (TV sp): Ritmo com complexos QRS largos (>120 ms), regulares, a frequências geralmente acima de 150-200 bpm, originado nos ventrículos (abaixo do feixe de His). A TV pode ser rápida demais para que os ventrículos encham e ejetem sangue eficientemente — resulta em zero ou baixíssimo débito cardíaco, portanto SEM PULSO palpável. No monitor, aparece como uma série de QRS largos, regulares, de morfologia bizarra. Pode degenerar em FV a qualquer momento. TRATAMENTO: desfibrilação + RCP (mesma conduta da FV). PONTO-CHAVE: tanto FV quanto TV sp são ritmos com atividade elétrica ventricular caótica ou ineficaz — ambos RESPONDEM ao choque elétrico do DEA, que 'reseta' o sistema elétrico para permitir que o nó SA reassuma o controle.",
+        "dica_instrutor": "Coloque lado a lado no quadro: tira de FV (ondas caóticas irregulares) e TV sp (QRS largos regulares rápidos). Peça aos alunos descreverem o que veem — 'organizado ou caótico?' Os dois são caóticos em termos de função cardíaca. Use a metáfora do 'saco de vermes' para FV.",
+        "erros_comuns": [
+          "Confundir TV com pulso (TV com pulso NÃO é indicação de DEA leigo — apenas TV sem pulso)",
+          "Achar que FV fina não vale tentar desfibrilar — vale, apesar de pior prognóstico",
+          "Não entender que FV e TV sp têm o mesmo tratamento imediato com DEA"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Ritmos não desfibriláveis: assistolia e AESP",
+        "descricao": "ASSISTOLIA: É a ausência completa de atividade elétrica cardíaca. No monitor, aparece como uma linha reta (isoelétrica). O coração não gera nenhum impulso — não há contração. É o ritmo de pior prognóstico em PCR, geralmente indicando miocárdio gravemente hipóxico ou necrosado. O DEA NÃO indica choque na assistolia — não há atividade elétrica a 'resincronizar'. O tratamento é RCP contínua e ataque às causas reversíveis (hipóxia, hipovolemia — os 'Hs e Ts' do ACLS). ATENÇÃO: antes de concluir assistolia, verificar se os eletrodos estão bem posicionados e se o ganho do monitor está adequado — assistolia pode ser artefato. ATIVIDADE ELÉTRICA SEM PULSO (AESP): É um ritmo organizado no monitor (pode parecer quase normal — sinusal, ritmo juncional ou idioventricular) mas SEM PULSO palpável. Ou seja: o coração tem atividade elétrica, mas o músculo cardíaco não consegue gerar contração mecânica eficaz. O DEA NÃO indica choque na AESP — o problema não é elétrico, é mecânico. CAUSAS REVERSÍVEIS DE AESP (os Hs e Ts): Hipovolemia (sangramento maciço), Hipóxia, Hidrogênio (acidose), Hipo/Hipercalemia, Hipotermia; Tensão no tórax (pneumotórax hipertensivo), Tamponamento cardíaco, Toxinas (intoxicação), Trombose pulmonar (TEP), Trombose coronariana (IAM). A identificação e correção da causa da AESP é o único tratamento efetivo. PRÁTICA: O DEA reconhece automaticamente FV e TV sp como 'choque indicado' e assistolia/AESP como 'sem indicação de choque — retome a RCP'. O socorrista não precisa diagnosticar o ritmo — apenas seguir as instruções do DEA.",
+        "dica_instrutor": "Mostre tira de AESP com ECG quasi-normal e pergunte: 'esse paciente tem pulso?' — resposta: não, por isso é AESP. Reforce que o DEA nunca indicará choque para assistolia ou AESP — mas a RCP é IGUALMENTE essencial nesses ritmos. Discuta brevemente os Hs e Ts como mnemônica.",
+        "erros_comuns": [
+          "Achar que se há atividade no monitor há pulso — AESP tem ECG organizado SEM pulso",
+          "Esperar para iniciar RCP em assistolia porque 'não tem o que fazer' — RCP é o tratamento",
+          "Tentar 'checar ritmo' sem verificar pulso clinicamente — o exame físico é insubstituível"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Janela de desfibrilação e RCP como ponte",
+        "descricao": "JANELA DE DESFIBRILAÇÃO: A sobrevida na FV cai 7-10% a cada MINUTO sem desfibrilação. Isso significa: se alguém colapsa com FV e leva 10 minutos para receber o choque sem nenhuma RCP, a chance de sobrevivência é próxima de ZERO. Com desfibrilação nos primeiros 3-5 minutos (DEA comunitário), a sobrevida pode atingir 50-70% — semelhante à sobrevida após cirurgia cardíaca eletiva. A 'janela' fecha progressivamente à medida que o miocárdio torna-se hipóxico, a FV degenera de grosseira para fina e o coração perde a capacidade de responder ao choque. GRÁFICO DE SOBREVIDA: [t=0: PCR — sobrevida ~100% se choque imediato] → [t=3 min: ~70%] → [t=5 min: ~50%] → [t=10 min: ~10-15%] → [t=12 min: ~5%]. POR QUE A RCP É A PONTE: A RCP de alta qualidade não restaura o ritmo cardíaco — mas mantém perfusão cerebral mínima (30-40% do normal) e miocárdica, preservando a janela de desfibrilação. Sem RCP, cada minuto de FV deteriora o miocárdio. Com RCP, o miocárdio permanece mais tempo responsivo ao choque elétrico. Estudos mostram que 2 minutos de RCP antes do choque (em PCR não presenciada com mais de 4-5 minutos de colapso) pode melhorar o prognóstico. MECANISMO DA DESFIBRILAÇÃO: o choque elétrico do DEA despolariza simultaneamente a MAIORIA das células miocárdicas, interrompendo os múltiplos circuitos caóticos da FV. Após essa 'reinicialização', o nó SA — se ainda viável — pode retomar sua função de marca-passo natural. A RCP imediatamente após o choque é essencial pois o coração pode levar 1-2 minutos para recuperar função mecânica eficaz, mesmo após conversão elétrica bem-sucedida.",
+        "dica_instrutor": "Desenhe o gráfico de sobrevida × tempo ao vivo no quadro enquanto explica. Pergunte: 'se o DEA está a 5 minutos de caminhada, qual é a sobrevida?' — use isso para motivar a localização prévia de DEAs no ambiente de trabalho. Conecte o gráfico ao treinamento de RCP que os alunos já fizeram.",
+        "erros_comuns": [
+          "Achar que a RCP sozinha pode reverter FV — nunca: apenas mantém a janela terapêutica",
+          "Demorar para ligar o DEA para 'fazer mais RCP primeiro' — em PCR presenciada, DEA IMEDIATAMENTE",
+          "Não retomar RCP IMEDIATAMENTE após o choque — o coração ainda precisa de suporte nos 2 min pós-choque"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "O nó SA é o marca-passo natural: dispara 60-100 impulsos/min iniciando cada batimento cardíaco",
+      "FV: caos elétrico ventricular total — zero débito cardíaco — RITMO DESFIBRILÁVEL",
+      "TV sem pulso: taquicardia ventricular rápida demais para gerar débito cardíaco eficaz — RITMO DESFIBRILÁVEL",
+      "Assistolia (linha reta) e AESP (ritmo organizado sem pulso) — NÃO desfibriláveis — RCP é o tratamento",
+      "Sobrevida na FV cai 7-10% a cada minuto sem desfibrilação — cada segundo importa",
+      "RCP é a ponte: mantém perfusão cerebral e prolonga a janela de desfibrilação — não reverte FV",
+      "O DEA detecta automaticamente FV/TV sp e indica choque — o socorrista não precisa ler o ECG",
+      "Após o choque: retome RCP IMEDIATAMENTE — o coração leva até 2 min para recuperar função mecânica"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "AESP É UMA ARMADILHA: o monitor pode mostrar um ritmo quase normal, mas a vítima NÃO TEM PULSO. Sempre confirme ausência de pulso clinicamente antes de iniciar RCP — nunca confie apenas no monitor."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Cada minuto sem desfibrilação em FV reduz a sobrevida em 7-10%. Em uma PCR presenciada com DEA disponível, o choque deve ser aplicado em menos de 3 minutos. Não hesite."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A RCP NÃO reverte FV — ela apenas prolonga a janela de desfibrilação. A desfibrilação é o único tratamento definitivo para FV. A RCP sem DEA é melhor que nada, mas o DEA precisa ser obtido o mais rápido possível."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "FV fina (baixa amplitude) indica miocárdio mais hipóxico — responde menos ao choque mas AINDA DEVE SER DESFIBRILADA. A RCP de qualidade por 2 minutos antes do choque pode converter FV fina em FV grosseira, melhorando a resposta."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O socorrista leigo NÃO precisa diagnosticar ritmos cardíacos — o DEA faz isso automaticamente. Esta aula de eletrofisiologia serve para fundamentar o ENTENDIMENTO das ações, não para capacitar leitura de ECG."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente FV e TV sp como ritmos desfibriláveis em tiras de ritmo apresentadas", "peso": "Essencial" },
+      { "criterio": "Explica com suas próprias palavras por que o choque elétrico trata a FV (mecanismo de despolarização em massa)", "peso": "Importante" },
+      { "criterio": "Calcula a sobrevida aproximada após 5 e 10 minutos de FV sem desfibrilação", "peso": "Essencial" },
+      { "criterio": "Diferencia assistolia de AESP e explica por que nenhuma é tratada com choque", "peso": "Obrigatório" },
+      { "criterio": "Explica o papel da RCP como ponte para desfibrilação, não como substituta do choque", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima colapsou há 2 minutos. O monitor do DEA mostra ondulações irregulares sem QRS identificáveis. Qual é o ritmo e o tratamento imediato?",
+        "alternativas": [
+          "Assistolia — iniciar RCP e não indicar choque",
+          "Ritmo sinusal normal — verificar pulso e monitorar",
+          "Fibrilação ventricular — choque imediato seguido de RCP por 2 minutos",
+          "AESP — iniciar RCP e identificar causas reversíveis"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Ondulações irregulares sem QRS identificáveis caracterizam fibrilação ventricular (FV) — ritmo desfibrilável. O tratamento é choque imediato (DEA) seguido de RCP imediata por 2 minutos antes de nova análise. A FV tem alta chance de reversão com desfibrilação precoce: 50-70% se chocada em até 3-5 minutos."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que a sobrevida na fibrilação ventricular cai progressivamente com o tempo sem tratamento?",
+        "alternativas": [
+          "Porque o coração esquenta e as proteínas se desnaturalizam após 5 minutos",
+          "Porque o miocárdio torna-se progressivamente hipóxico, a FV degenera de grosseira para fina e perde capacidade de resposta ao choque",
+          "Porque o nó sinusal morre após 3 minutos de FV e não pode mais retomar o ritmo",
+          "Porque a RCP comprime o coração em FV e converte o ritmo para assistolia"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Sem circulação, o miocárdio torna-se progressivamente hipóxico. A FV degrada de grosseira (alta amplitude, melhor prognóstico) para fina (baixa amplitude, pior resposta ao choque). Com o tempo, o miocárdio perde a capacidade de responder ao estímulo elétrico do desfibrilador. Por isso cada minuto de atraso reduz a sobrevida em 7-10%."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual a função da RCP durante uma PCR por FV enquanto o DEA ainda não chegou?",
+        "alternativas": [
+          "Reverter a FV de volta ao ritmo sinusal normal por compressão mecânica do coração",
+          "Substituir completamente a função cardíaca, mantendo débito cardíaco normal",
+          "Manter perfusão cerebral mínima e prolongar a janela terapêutica de desfibrilação",
+          "Converter FV fina em FV grosseira para que o choque seja desnecessário"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A RCP mantém aproximadamente 30-40% da perfusão cerebral normal e preserva alguma circulação coronariana, prolongando a janela terapêutica — ou seja, o tempo em que o miocárdio ainda responde ao choque elétrico. A RCP não reverte FV e não substitui a desfibrilação; ela é a ponte indispensável até o DEA estar disponível e funcionante."
+      },
+      {
+        "id": 4,
+        "pergunta": "Qual das seguintes afirmações sobre assistolia e AESP está CORRETA?",
+        "alternativas": [
+          "Assistolia pode ser tratada com choque se os eletrodos estiverem bem posicionados",
+          "AESP não é uma emergência real pois o monitor mostra atividade elétrica organizada",
+          "Ambas são tratadas com RCP contínua; a AESP também requer identificação e correção de causas reversíveis",
+          "Assistolia e AESP são o mesmo ritmo — apenas nomes diferentes para linha reta no monitor"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Assistolia (linha reta — zero atividade elétrica) e AESP (ritmo organizado sem pulso — problema mecânico, não elétrico) são ritmos NÃO desfibriláveis. Ambos requerem RCP contínua. Na AESP, a identificação e correção das causas reversíveis (Hs e Ts) é o único tratamento efetivo. O DEA corretamente não indicará choque em nenhum desses ritmos."
+      },
+      {
+        "id": 5,
+        "pergunta": "Uma vítima colapsa com FV. Qual é o impacto na sobrevida se o primeiro choque for aplicado aos 10 minutos (sem RCP prévia) versus aos 3 minutos?",
+        "alternativas": [
+          "Não há diferença significativa — o choque funciona igualmente bem em qualquer momento",
+          "Aos 3 minutos, sobrevida ~70%; aos 10 minutos sem RCP, sobrevida ~5-15% — diferença potencial de 55-65 pontos percentuais",
+          "Aos 3 minutos, sobrevida ~30%; aos 10 minutos, sobrevida ~25% — diferença pequena",
+          "Após 5 minutos de FV, o coração nunca mais responde ao choque, independentemente de RCP"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A sobrevida na FV não tratada cai 7-10% a cada minuto. Com choque aos 3 minutos, a sobrevida pode atingir 50-70%. Aos 10 minutos sem RCP e sem choque, a sobrevida é de 5-15%. Isso representa uma diferença de até 65 pontos percentuais — a maior diferença de sobrevida de qualquer intervenção médica única. Esta é a razão pela qual os programas de DEA comunitário têm impacto tão dramático."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (CoSTR)",
+      "ano": 2023
+    },
+    {
+      "org": "Zipes DP, Jalife J",
+      "titulo": "Cardiac Electrophysiology: From Cell to Bedside, 7th Edition",
+      "ano": 2018
+    },
+    {
+      "org": "Weisfeldt ML, Becker LB",
+      "titulo": "Resuscitation after cardiac arrest: a 3-phase time-sensitive model — JAMA",
+      "ano": 2002,
+      "doi": "10.1001/jama.288.23.3035"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M04-A02",
+  "aula_anterior": "NT-ESC-003-M03-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

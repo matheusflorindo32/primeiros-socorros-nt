@@ -1,0 +1,282 @@
+{
+  "id": "NT-ESC-001-M05-A03",
+  "curso_id": "NT-ESC-001",
+  "modulo_id": "NT-ESC-001-M05",
+  "sequencia": 14,
+  "titulo": "Uso do DEA — Desfibrilador Externo Automático",
+  "subtitulo": "Cada minuto sem desfibrilação reduz 10% a sobrevida",
+  "duracao_minutos": 60,
+  "nivel": "iniciante",
+  "objetivos": [
+    "Ao final desta aula o aluno será capaz de ligar e operar o DEA de forma autônoma, seguindo os comandos de voz do dispositivo sem hesitação",
+    "Ao final desta aula o aluno será capaz de posicionar os eletrodos corretamente no tórax, identificando os pontos anatômicos de referência para eletrodo direito e eletrodo esquerdo",
+    "Ao final desta aula o aluno será capaz de garantir a segurança de todos durante a análise e aplicação do choque, verbalizando o comando de afastamento e confirmando visualmente que ninguém toca na vítima",
+    "Ao final desta aula o aluno será capaz de coordenar o uso do DEA com a RCP com interrupção máxima de 10 segundos, retomando as compressões imediatamente após o choque",
+    "Ao final desta aula o aluno será capaz de manejar situações especiais corretamente: marcapasso implantado, tórax molhado, adesivo de medicamento transdérmico, excesso de pelos e vítima pediátrica"
+  ],
+  "materiais": [
+    "DEA de treinamento (AED trainer) com eletrodos de treinamento e comandos de voz",
+    "Manequim adulto com tórax exposto",
+    "Eletrodos pediátricos de treinamento (para demonstração)",
+    "Lâmina de barbear (embalagem de DEA real, para demonstração do uso)",
+    "Pano ou toalha (para demonstração de secagem do tórax)",
+    "Folha impressa com diagrama de posicionamento dos eletrodos",
+    "Cronômetro para medir tempo de interrupção das compressões"
+  ],
+  "conteudo": {
+    "introducao": "O Desfibrilador Externo Automático (DEA) é o único tratamento definitivo para dois ritmos cardíacos letais: a Fibrilação Ventricular (FV) e a Taquicardia Ventricular sem pulso (TV sp). Nesses ritmos, o coração não bombeia sangue — ele tremula de forma caótica (FV) ou contrai em frequência tão alta que o débito cardíaco é zero (TV sp). O choque elétrico do DEA 'zera' essas atividades elétricas desorganizadas, permitindo que o nó sinoatrial (marcapasso natural do coração) retome o comando do ritmo. A relação entre tempo e sobrevida é brutal: para cada minuto sem desfibrilação, a probabilidade de sobrevida cai entre 7% e 10%. Uma vítima de FV que não é desfibrilada em 10 minutos tem chance de sobrevida próxima de zero. Com um DEA disponível e operado corretamente nos primeiros 3-5 minutos, a sobrevida pode ultrapassar 70%. O DEA foi projetado para ser operado por qualquer pessoa sem treinamento médico — seus comandos de voz guiam o socorrista em cada etapa. Mas o treinamento melhora a velocidade, a confiança e a qualidade do procedimento.",
+    "contexto_clinico": "A fibrilação ventricular é o ritmo de parada mais comum em adultos que colapsam subitamente de causa cardíaca, correspondendo a 60-80% das PCRs extra-hospitalares testemunhadas. Estudos do programa de desfibrilação em locais públicos (PAD — Public Access Defibrillation) demonstram que quando DEAs são disponibilizados em aeroportos, cassinos, estádios e shoppings — e equipes treinadas os utilizam — a sobrevida de vítimas de FV pode ultrapassar 50%, comparada a menos de 10% sem acesso ao DEA. No Brasil, a Lei 13.722/2018 (Lei Lucas) tornou obrigatória a instalação de DEAs em locais com grande circulação de pessoas. Qualquer cidadão está legalmente autorizado a operar um DEA em emergências, sem necessidade de licença ou habilitação específica.",
+    "mnemonica": {
+      "acronimo": "LACE-A",
+      "descricao": "L = Ligar o DEA (abrir e ligar). A = Afastar roupa e preparar o tórax (secar, raspar pelo, remover adesivos). C = Colocar eletrodos nos pontos corretos e conectar cabos. E = Esperar a análise (afastar todos, não tocar). A = Aplicar o choque se indicado e iniciar RCP IMEDIATAMENTE após. Esse acrônimo resume o fluxo do DEA em 5 ações sequenciais memorizáveis."
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "O que é o DEA e quais ritmos ele trata",
+        "descricao": "O DEA é um dispositivo eletrônico computadorizado que analisa automaticamente o ritmo elétrico do coração através de eletrodos adesivos colocados no tórax da vítima. A análise utiliza algoritmos sofisticados que identificam com alta especificidade os dois únicos ritmos passíveis de choque: Fibrilação Ventricular (FV), na qual as fibras musculares cardíacas se contraem de forma caótica, sem coordenação, gerando um sinal elétrico irregular e de alta frequência — nenhum sangue é bombeado; e Taquicardia Ventricular sem pulso (TV sp), na qual os ventrículos batem em frequência tão elevada (geralmente acima de 180-200 bpm) que não há tempo para enchimento ventricular e o débito cardíaco é essencialmente zero. O choque do DEA aplica uma corrente elétrica calibrada que despolariza simultaneamente todas as células miocárdicas, 'zerando' a atividade elétrica caótica. Se o nó sinusal estiver viável, ele reassume o comando do ritmo. O DEA NÃO funciona e NÃO aplica choque em ritmos não chocáveis: assistolia (linha reta — coração completamente parado eletricamente) e Atividade Elétrica Sem Pulso (AESP — atividade elétrica organizada mas sem contração mecânica eficaz). Nesses ritmos, apenas a RCP de alta qualidade e o tratamento da causa reversível podem restabelecer a circulação. Compreender essa distinção é fundamental: o DEA é uma ferramenta específica para ritmos específicos — não é uma solução universal para toda PCR.",
+        "dica_instrutor": "Exiba no quadro os traçados de ECG simplificados de FV (ondas caóticas de alta frequência), TV (ondas regulares largas de alta frequência) e assistolia (linha reta). Explique de forma visual por que o choque funciona em um e não no outro. Pergunte aos alunos: 'Se o coração está em assistolia e você aplica um choque, o que acontece?' — resposta: nada, ou piora.",
+        "erros_comuns": [
+          "Acreditar que o DEA 'reinicia' o coração como um computador — o DEA zera ritmos caóticos, não reinicia corações parados",
+          "Pensar que o DEA pode ser usado para qualquer PCR — ele só é eficaz em FV e TV sp",
+          "Confundir assistolia com FV — no DEA o próprio dispositivo faz essa distinção, mas o socorrista deve entender o porquê para não criar expectativas irreais",
+          "Acreditar que o DEA substitui a RCP — eles são complementares: RCP mantém perfusão cerebral e coronariana, DEA trata o ritmo"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Ligar o DEA e obedecer os comandos de voz",
+        "descricao": "A grande maioria dos modelos de DEA disponíveis no Brasil e no mundo liga automaticamente ao abrir a tampa ou ao retirar o dispositivo da bolsa. Alguns modelos possuem botão de ligar (ON/POWER) que deve ser pressionado. Assim que o DEA liga, ele começa a emitir instruções de voz claras e sequenciais. Essas instruções foram desenvolvidas para ser compreendidas por qualquer pessoa, mesmo sem treinamento. O socorrista deve seguir os comandos estritamente e sem interrupções. Enquanto espera o DEA ligar e emitir os primeiros comandos, a RCP deve continuar sendo realizada pelo segundo socorrista. Se estiver sozinho, ligue o DEA, coloque-o ao lado da vítima e siga os comandos enquanto também prepara o tórax. O DEA repetirá as instruções automaticamente se nenhuma ação for detectada. Importante: diferentes fabricantes têm fluxos ligeiramente diferentes, mas todos seguem a mesma lógica: ligar → colocar eletrodos → analisar → chocar se indicado → retomar RCP. Familiarize-se com o modelo disponível no seu ambiente de trabalho ou residência.",
+        "dica_instrutor": "No treinamento, simule um DEA com bateria fraca ou sem resposta para que os alunos saibam o que fazer (tentar outro DEA, manter RCP). Demonstre 3 modelos diferentes se possível (Phillips HeartStart, ZOLL AED Plus, Defibtech) para que os alunos vejam que a interface varia mas o fluxo é o mesmo.",
+        "erros_comuns": [
+          "Interromper a RCP para ligar o DEA quando há 2 socorristas — um deve continuar a RCP enquanto o outro opera o DEA",
+          "Não seguir os comandos de voz por tentar 'adivinhar' os próximos passos — os comandos são o guia, seguir estritamente",
+          "Demora excessiva para abrir a embalagem do DEA — pratique abrir rapidamente em treinamentos",
+          "Ignorar o DEA disponível no local por não conhecer o dispositivo específico — todos seguem o mesmo princípio"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Preparar o tórax e colocar os eletrodos corretamente",
+        "descricao": "Antes de colocar os eletrodos, o tórax deve estar exposto, seco e adequadamente preparado. Remova toda a roupa do tórax, incluindo sutiã. Os eletrodos não conduzem bem através do tecido. Se o tórax estiver molhado (suor excessivo, afogamento, chuva): seque rapidamente com uma toalha ou pano antes de colar os eletrodos — água conduz eletricidade e pode criar um arco elétrico na superfície, reduzindo a energia que chega ao coração. Se houver excesso de pelos no tórax: a maioria dos kits de DEA inclui uma lâmina de barbear descartável. Raspe rapidamente a área onde serão colocados os eletrodos — os pelos impedem a aderência e a condução. Se não houver lâmina: cole o eletrodo com pressão firme, retire-o rapidamente (como uma fita removedora de pelos) e use o segundo eletrodo para a posição definitiva. Posicionamento dos eletrodos: Eletrodo DIREITO (marcado com R ou com figura de coração à direita): posicione logo abaixo da clavícula direita, na região infraclavicular direita (metade superior do hemitórax direito, paraesternal). Eletrodo ESQUERDO (marcado com L ou com figura de coração à esquerda): posicione na linha axilar média esquerda, na altura do mamilo esquerdo (em homens) ou logo abaixo do seio esquerdo (em mulheres). Os eletrodos têm figuras ilustrativas de posicionamento impressas neles — siga as figuras se tiver dúvida. Pressione os eletrodos com firmeza por alguns segundos para garantir boa aderência. Conecte os cabos dos eletrodos ao DEA (alguns modelos já vêm pré-conectados).",
+        "dica_instrutor": "Leve um kit de eletrodo real (vencido ou de treinamento) e mostre a figura impressa no eletrodo. Faça os alunos praticarem a colocação em manequim de olhos fechados para memorizar a posição pelo toque e referência anatômica. Cronometre — o objetivo é colocar ambos os eletrodos em menos de 30 segundos a partir de abrir a embalagem.",
+        "erros_comuns": [
+          "Colocar ambos os eletrodos no mesmo hemitórax, inviabilizando a condução adequada do choque pelo miocárdio",
+          "Posicionar o eletrodo esquerdo muito alto (sobre o mamilo), em vez de na linha axilar média",
+          "Não secar o tórax de vítima de afogamento antes de colar os eletrodos — arco elétrico superficial reduz eficácia do choque",
+          "Colocar o eletrodo sobre um adesivo transdérmico (nitroglicerina, nicotina, hormônios) — remova o adesivo e limpe a pele antes",
+          "Não pressionar o eletrodo firmemente, resultando em má condução e análise incorreta do ritmo"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Análise do ritmo — afastar todos e aguardar",
+        "descricao": "Após a conexão dos eletrodos, o DEA emite o comando: 'Analisando ritmo. Não toque na vítima. Afaste-se.' Nesse momento, é absolutamente imperativo que ninguém toque na vítima — nem mesmo para verificar o pulso. O toque de qualquer pessoa durante a análise pode introduzir artefatos de movimento no sinal elétrico, fazendo com que o DEA classifique incorretamente o ritmo (falso positivo ou falso negativo). O socorrista responsável pelo DEA deve erguer a voz e anunciar claramente: 'ATENÇÃO — AFASTE-SE! ANÁLISE EM CURSO — NINGUÉM TOQUE!' e verificar visualmente que todos — incluindo ele próprio — estão sem contato com a vítima. A análise dura entre 5 e 15 segundos dependendo do modelo. O DEA então informará um de dois resultados: 'Choque indicado' (FV ou TV sp detectada) ou 'Choque não indicado — continue a RCP' (assistolia, AESP ou ritmo organizado). Se o choque não for indicado, retome a RCP IMEDIATAMENTE sem demora.",
+        "dica_instrutor": "Simule no treinamento: peça a um aluno voluntário para 'acidentalmente' tocar na vítima durante a análise enquanto o DEA está funcionando. Demonstre como o DEA pode abortar a análise ou errar. Isso cria memória emocional para o 'não toque'.",
+        "erros_comuns": [
+          "Continuar fazendo compressões durante a análise — isso invalida o resultado e pode gerar falsa indicação de choque",
+          "Verificar o pulso da vítima durante a análise — qualquer toque deve ser evitado",
+          "Não comunicar verbalmente o afastamento — outros socorristas e transeuntes precisam ouvir claramente",
+          "Desconectar os eletrodos enquanto espera o resultado — aguarde o DEA completar a análise"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Choque indicado — protocolo de segurança e aplicação",
+        "descricao": "Quando o DEA anuncia 'Choque indicado. Carregando. Afaste-se.', o dispositivo carrega automaticamente para a energia programada (normalmente entre 150-200 joules bifásicos em adultos). Durante o carregamento (que pode levar 5-15 segundos), o socorrista deve: (1) Confirmar visualmente 360° ao redor da vítima que absolutamente ninguém toca nela — checar pés, cabeça, lados. (2) Anunciar com voz firme e alta: 'VOU APLICAR O CHOQUE — AFASTA! TODOS AFASTADOS!' — alguns socorristas usam o mnemônico 'EU AFASTO, VOCÊS AFASTAM, TODOS AFASTAM' enquanto apontam para si mesmo, para os outros e ao redor. (3) Em DEA semi-automático: pressionar o botão piscante quando o DEA solicitar. Em DEA totalmente automático: o DEA aplica o choque sozinho — apenas garantir o afastamento. O choque causará uma contração muscular visível na vítima — o corpo pode 'pular'. Isso é normal e esperado. Após o choque: NÃO espere para ver se houve recuperação do ritmo, NÃO tente palpar o pulso. INICIE IMEDIATAMENTE as compressões torácicas. O miocárdio precisa de perfusão para recuperar função mecânica mesmo que o ritmo tenha sido restaurado.",
+        "dica_instrutor": "Demonstre com o DEA de treinamento todo o protocolo vocal de segurança. Faça os alunos praticarem o anúncio em voz alta — muitos ficam envergonhados de gritar 'AFASTA'. Ensine que o volume da voz é parte do protocolo de segurança, não um exagero.",
+        "erros_comuns": [
+          "Tocar na vítima (mesmo que levemente) no momento do choque — o operador pode receber uma descarga elétrica que cause PCR",
+          "Demorar para iniciar as compressões após o choque — cada segundo perdido reduz a chance de sobrevida",
+          "Apertar o botão de choque sem confirmar visualmente que todos estão afastados",
+          "Aguardar o DEA fazer a próxima análise antes de iniciar compressões — inicie IMEDIATAMENTE após o choque, antes da análise",
+          "Verbalizar o aviso de forma tímida ou inaudível em ambiente ruidoso"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "RCP imediata pós-choque e ciclos subsequentes",
+        "descricao": "A conduta imediatamente após o choque é uma das mais importantes e contraintuitivas do protocolo: inicie as compressões torácicas imediatamente, sem esperar nenhum sinal de recuperação. Não palpe o pulso, não verifique a respiração, não espere o DEA reiniciar — vá direto para as compressões. O raciocínio fisiopatológico é claro: mesmo que o choque tenha convertido o ritmo de FV para sinusal, o miocárdio está em estado de atordoamento (stunning miocárdico) e pode não ter capacidade mecânica imediata de gerar débito cardíaco suficiente. As compressões mantêm a perfusão cerebral e coronariana durante esse período de recuperação funcional. Realize 2 minutos de RCP (5 ciclos de 30:2) continuamente. Após 2 minutos, o DEA iniciará uma nova análise automaticamente — siga os mesmos protocolos: afastar todos, aguardar resultado. Se o choque não for mais indicado, o ritmo pode ter sido restaurado — o DEA orientará a verificação de pulso. Se o choque for indicado novamente, repita o ciclo. Continue o processo DEA + RCP até chegada do SAMU, retorno de circulação espontânea (RCE — vítima começa a respirar, mover, tossir, com pulso palpável) ou incapacidade de continuar.",
+        "dica_instrutor": "Simule 3 ciclos completos no treinamento: RCP → DEA analisa → choque → RCP → DEA analisa → sem choque → verificar pulso. Os alunos precisam internalizar o fluxo como um loop automático, não como uma sequência de decisões conscientes.",
+        "erros_comuns": [
+          "Pausar por 5-10 segundos após o choque para 'ver o que acontece' — isso é tempo de perfusão cerebral perdido",
+          "Verificar o pulso imediatamente após o choque antes de 2 minutos de RCP — não há como sentir confiável e há atraso desnecessário",
+          "Parar a RCP quando o DEA está carregando — só interrompa quando o DEA pede para analisar",
+          "Desligar o DEA após o primeiro choque — mantenha o DEA ligado e conectado durante toda a ressuscitação"
+        ]
+      },
+      {
+        "numero": 7,
+        "titulo": "Situações especiais no uso do DEA",
+        "descricao": "Diversas situações clínicas exigem adaptação do procedimento padrão: (a) MARCAPASSO OU CDI IMPLANTADO: o dispositivo se apresenta como uma pequena elevação subcutânea, geralmente na região infraclavicular esquerda ou direita, com forma oval ou retangular. Posicione o eletrodo do DEA a pelo menos 8 cm do dispositivo implantado. Se necessário, use a posição anterior-posterior. O choque sobre o marcapasso pode danificá-lo permanentemente ou criar arritmias secundárias. (b) ADESIVO TRANSDÉRMICO (nitroglicerina, nicotina, estrogênio, fentanil): remova o adesivo com luva ou com o canto do eletrodo e limpe a pele com pano seco antes de colar o eletrodo. O adesivo pode criar uma barreira física ou causar queimadura localizada. (c) EXCESSO DE PELOS: use a lâmina de barbear do kit para raspar rapidamente a área do eletrodo. Pelos criam espaço de ar entre eletrodo e pele, aumentando a impedância e reduzindo a energia efetivamente entregue. (d) TÓRAX MOLHADO: seque antes de colar os eletrodos. Em afogamento, secar é obrigatório. (e) VÍTIMA GRÁVIDA: use o DEA normalmente. Não há contraindicação. A FV na grávida não é tratável de nenhuma outra forma. O choque não atravessa a placenta em intensidade suficiente para afetar o feto. A morte materna garante a morte fetal. (f) CRIANÇA: use eletrodos pediátricos ou modo pediátrico se disponível. Se não houver, use adulto em posição anterior-posterior conforme aula A02.",
+        "dica_instrutor": "Traga objetos físicos para a aula: um adesivo de nicotina, uma foto de raio-X mostrando marcapasso implantado, um pote com pelo (brincadeira didática). O contato físico com os materiais cria memória tátil que reforça o aprendizado.",
+        "erros_comuns": [
+          "Posicionar o eletrodo diretamente sobre o marcapasso implantado, danificando o dispositivo e criando arritmias",
+          "Não remover o adesivo transdérmico antes de colar o eletrodo, causando queimadura localizada",
+          "Desistir de usar o DEA porque o tórax está molhado — seque e use, não desista",
+          "Recusar usar o DEA em grávida por medo de prejudicar o bebê — o bebê morrerá se a mãe morrer"
+        ]
+      },
+      {
+        "numero": 8,
+        "titulo": "Aspectos legais e acesso público ao DEA no Brasil",
+        "descricao": "A Lei Federal 13.722/2018, conhecida como Lei Lucas — em homenagem a Lucas Begalli, criança de 11 anos que faleceu de PCR durante um jogo de futebol sem DEA disponível no local — estabelece a obrigatoriedade de instalação de DEAs em locais com grande circulação de pessoas: aeroportos, terminais rodoviários e ferroviários, estádios e ginásios esportivos, shopping centers, clubes desportivos, escolas, e outros estabelecimentos definidos pelos estados e municípios. A lei também determina que os estabelecimentos devem garantir que os DEAs estejam sinalizados, acessíveis e em condições de funcionamento, com manutenção periódica. Qualquer cidadão está legalmente autorizado a operar um DEA em situação de emergência, independentemente de treinamento formal ou habilitação profissional. Não há responsabilidade civil ou criminal pelo uso de boa-fé do DEA em emergência, desde que não haja negligência grave. O treinamento é recomendado para aumentar a eficácia e a confiança, mas não é legalmente obrigatório para o uso. Ao usar o DEA, anote o horário do início da PCR, o número de choques aplicados e a resposta da vítima para passar ao SAMU.",
+        "dica_instrutor": "Peça aos alunos que pesquisem onde estão localizados os DEAs nos locais onde trabalham ou frequentam. Faça um exercício: 'Se acontecesse uma PCR aqui agora, onde você iria buscar o DEA?'. Crie consciência de que conhecer a localização prévia do DEA no ambiente economiza 1-3 minutos críticos.",
+        "erros_comuns": [
+          "Hesitar em usar o DEA por medo de responsabilidade legal — a lei protege o socorrista de boa-fé",
+          "Não anunciar verbalmente onde está o DEA ao pedir ajuda — diga 'Você! Busque o DEA que fica na recepção!'",
+          "Não verificar periodicamente se o DEA do seu ambiente está carregado e funcional — verifique o indicador de status mensal"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "DEA trata APENAS Fibrilação Ventricular (FV) e Taquicardia Ventricular sem pulso (TV sp) — não funciona em assistolia ou AESP",
+      "Cada minuto sem desfibrilação em FV reduz a sobrevida em 7-10%",
+      "Secar o tórax, raspar pelos excessivos e remover adesivos transdérmicos antes de colar os eletrodos",
+      "Eletrodo DIREITO: abaixo da clavícula direita; Eletrodo ESQUERDO: linha axilar média esquerda na altura do mamilo",
+      "NINGUÉM toca na vítima durante a análise — qualquer toque invalida o resultado",
+      "Anunciar verbalmente o choque em voz alta: 'VOU APLICAR O CHOQUE — AFASTA!'",
+      "Iniciar compressões IMEDIATAMENTE após o choque — sem esperar verificação de pulso ou análise",
+      "Marcapasso implantado: eletrodo a pelo menos 8 cm do dispositivo",
+      "Vítima grávida: usar DEA normalmente — não há contraindicação",
+      "Lei 13.722/2018: qualquer cidadão pode e deve usar o DEA em emergência — sem risco legal"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "SEGURANÇA ANTES DO CHOQUE É INEGOCIÁVEL: Nunca toque na vítima durante a análise do ritmo ou no momento da aplicação do choque. A corrente elétrica pode traversar pelo contato físico e causar parada cardíaca no socorrista. Confirme visualmente 360° antes de pressionar o botão ou antes do choque automático."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "MINIMIZE AS INTERRUPÇÕES: O tempo de interrupção das compressões para colocar os eletrodos e para a análise deve ser inferior a 10 segundos sempre que possível. A fração de compressão torácica (FCT) é diretamente proporcional à sobrevida. Treine a colocação dos eletrodos para que seja rápida e precisa."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O DEA NÃO MATA UM CORAÇÃO PARADO: O choque elétrico do DEA zera ritmos elétricos caóticos (FV e TV sp) — não 'reinicia' um coração em assistolia (linha reta). Se o DEA anunciar 'choque não indicado', significa que o ritmo não é chocável. Continue a RCP — não abandone a vítima."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "DEA EM AMBIENTES AQUÁTICOS: Se a vítima estiver na água, retire-a primeiro. Seque o tórax antes de colocar os eletrodos. O DEA pode ser usado em superfície úmida ou grama molhada, mas o tórax da vítima deve estar seco para condução adequada."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      {
+        "criterio": "Liga o DEA em menos de 10 segundos após pegar o dispositivo",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Posiciona os eletrodos nos pontos anatômicos corretos (infraclavicular direito e axilar médio esquerdo) sem consultar o diagrama",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Verifica e anuncia verbalmente o afastamento de todos antes da análise e antes do choque",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Inicia compressões torácicas em menos de 5 segundos após a aplicação do choque",
+        "peso": "Obrigatório"
+      },
+      {
+        "criterio": "Demonstra posicionamento alternativo do eletrodo em relação a marcapasso implantado (pelo menos 8 cm de distância)",
+        "peso": "Essencial"
+      },
+      {
+        "criterio": "Remove adesivo transdérmico e seca o tórax antes de aplicar eletrodo em situação simulada",
+        "peso": "Importante"
+      },
+      {
+        "criterio": "Coordena o uso do DEA com a RCP sem pausas superiores a 10 segundos (exceto durante análise)",
+        "peso": "Obrigatório"
+      }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um homem de 55 anos colapsa em um shopping center. Você inicia RCP e um DEA é trazido. Após colocar os eletrodos, o DEA anuncia 'Analisando ritmo — não toque na vítima'. Nesse momento, o que você deve fazer?",
+        "alternativas": [
+          "Continuar as compressões torácicas para não perder a fração de compressão durante a análise",
+          "Verificar o pulso carotídeo enquanto o DEA analisa, para economizar tempo",
+          "Afastar-se da vítima, anunciar verbalmente que todos devem se afastar e verificar visualmente que ninguém toca na vítima",
+          "Preparar para o choque segurando já o botão de descarga antes da análise terminar"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A alternativa C está correta. Durante a análise do ritmo, QUALQUER contato com a vítima — incluindo compressões, verificação de pulso ou segurar o botão — pode introduzir artefatos de movimento que corrompem a análise, levando a resultados falso-positivos ou falso-negativos. O socorrista deve afastar-se completamente, anunciar verbalmente o afastamento e confirmar visualmente que ninguém toca. Tocar a vítima durante a análise é um erro crítico de segurança e eficácia."
+      },
+      {
+        "id": 2,
+        "pergunta": "Você está usando um DEA em uma mulher que colapsou. Ao expor o tórax, nota um adesivo quadrado de nitrato (nitroglicerina transdérmica) na parede torácica anterior esquerda, exatamente onde deveria ir o eletrodo esquerdo. O que você deve fazer?",
+        "alternativas": [
+          "Colocar o eletrodo sobre o adesivo — a medicação não interfere na condução elétrica",
+          "Remover o adesivo e limpar a pele com pano seco antes de colocar o eletrodo",
+          "Colocar o eletrodo logo acima do adesivo, mesmo que não seja a posição ideal",
+          "Usar apenas o eletrodo direito e pular o esquerdo para não atrasar o choque"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A alternativa B está correta. Adesivos de medicamento transdérmico (nitroglicerina, nicotina, hormônios, analgésicos) devem ser removidos antes de colocar o eletrodo do DEA. O adesivo cria uma barreira física que prejudica a aderência e a condução elétrica, e pode explodir ou causar queimadura localizada no momento do choque. Remova com luva ou com a borda do eletrodo e limpe a pele com pano seco. Esse procedimento leva apenas 5-10 segundos e não justifica o comprometimento da eficácia do choque."
+      },
+      {
+        "id": 3,
+        "pergunta": "O DEA aplica o choque em uma vítima de PCR. Qual é a conduta imediatamente após o choque?",
+        "alternativas": [
+          "Verificar o pulso carotídeo por até 10 segundos para confirmar se houve retorno da circulação",
+          "Aguardar a próxima análise automática do DEA (que ocorre em 2 minutos) antes de retomar a RCP",
+          "Observar a vítima por 30 segundos para verificar se ela se mexe ou respira espontaneamente",
+          "Iniciar imediatamente as compressões torácicas sem verificar o pulso, e continuar por 2 minutos"
+        ],
+        "resposta_correta": 3,
+        "justificativa": "A alternativa D está correta. Imediatamente após o choque, inicie as compressões torácicas SEM esperar qualquer verificação. O miocárdio pós-choque pode estar em estado de atordoamento (stunning) e incapaz de gerar débito cardíaco adequado mesmo com ritmo restaurado. As compressões mantêm perfusão cerebral e coronariana durante esse período. A verificação de pulso consome tempo precioso e não altera a conduta. Após 2 minutos de RCP, o DEA realizará nova análise automaticamente."
+      },
+      {
+        "id": 4,
+        "pergunta": "Você vai usar o DEA em uma vítima de PCR e nota uma pequena saliência oval sob a pele na região infraclavicular esquerda — provavelmente um marcapasso ou cardioversor implantável (CDI). Como você deve posicionar os eletrodos?",
+        "alternativas": [
+          "Não usar o DEA — o choque danificará o marcapasso e pode matar a vítima",
+          "Posicionar o eletrodo esquerdo diretamente sobre o dispositivo implantado para melhor condução",
+          "Posicionar os eletrodos normalmente — a distância do marcapasso não importa",
+          "Posicionar o eletrodo esquerdo a pelo menos 8 cm do dispositivo implantado, ou usar posição anterior-posterior"
+        ],
+        "resposta_correta": 3,
+        "justificativa": "A alternativa D está correta. Dispositivos implantados (marcapassos e CDIs) devem estar a pelo menos 8 cm de distância dos eletrodos do DEA. O choque direto sobre o dispositivo pode danificá-lo permanentemente, criar picos de energia que irritam o miocárdio ou causar arritmias secundárias. Se o posicionamento padrão for impossível, use a posição anterior-posterior (um eletrodo no centro do tórax, outro nas costas entre as escápulas). Nunca deixe de usar o DEA por causa do marcapasso — a FV não tratada é fatal e o DEA ainda pode funcionar mesmo com o dispositivo implantado."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Basic Life Support and AED",
+      "ano": 2020
+    },
+    {
+      "org": "American Heart Association",
+      "titulo": "2023 Focused Update on Adult Basic and Advanced Life Support",
+      "ano": 2023
+    },
+    {
+      "org": "ILCOR",
+      "titulo": "2023 International Consensus on CPR and ECC Science with Treatment Recommendations — Defibrillation",
+      "ano": 2023
+    },
+    {
+      "org": "European Resuscitation Council",
+      "titulo": "ERC Guidelines 2021 — Basic Life Support and Automated External Defibrillation",
+      "ano": 2021
+    },
+    {
+      "org": "Brasil — Presidência da República",
+      "titulo": "Lei Federal 13.722/2018 — Obrigatoriedade de instalação de desfibriladores em locais com grande circulação de pessoas",
+      "ano": 2018
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA",
+    "diretriz": "CPR & ECC Guidelines 2020 + Focused Update 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-001-M06-A01",
+  "aula_anterior": "NT-ESC-001-M05-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

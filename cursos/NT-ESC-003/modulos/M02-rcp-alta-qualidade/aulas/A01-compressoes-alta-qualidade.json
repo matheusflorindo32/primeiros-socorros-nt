@@ -1,0 +1,245 @@
+{
+  "id": "NT-ESC-003-M02-A01",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M02",
+  "sequencia": 3,
+  "titulo": "Compressões Torácicas de Alta Qualidade — Técnica e Métricas",
+  "subtitulo": "Push hard, push fast: cada compressão conta para a sobrevivência",
+  "duracao_minutos": 90,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Posicionar corretamente as mãos no terço inferior do esterno para compressões torácicas eficazes",
+    "Executar compressões na profundidade recomendada de 5-6 cm (adultos) conforme AHA 2020",
+    "Manter a frequência de 100-120 compressões por minuto com auxílio de metrônomo ou feedback device",
+    "Garantir a retração completa do tórax entre as compressões sem retirar as mãos do esterno",
+    "Minimizar interrupções nas compressões para menos de 10 segundos em qualquer pausa",
+    "Aplicar a relação 30:2 (compressões:ventilações) sem via aérea avançada",
+    "Reconhecer sinais de fadiga e realizar troca de socorrista a cada 2 minutos sem interrupção significativa",
+    "Descrever como dispositivos de feedback de RCP melhoram a qualidade das compressões"
+  ],
+  "materiais": [
+    "Manequim adulto com indicador de profundidade de compressão (feedback visual)",
+    "Metrônomo (app de metrônomo no smartphone configurado para 110 bpm)",
+    "Dispositivo de feedback de RCP (ex: Zoll Real CPR Help, Laerdal QCPR) — se disponível",
+    "Cronômetro para controle de 2 minutos por ciclo",
+    "Almofada ou joelheira para o socorrista (conforto durante o treino)",
+    "Projetor para exibição de métricas de qualidade em tempo real"
+  ],
+  "conteudo": {
+    "introducao": "A compressão torácica de alta qualidade é o alicerce da Ressuscitação Cardiopulmonar (RCP) eficaz. As Diretrizes AHA 2020 reforçam que a fração de compressão torácica (FCT) — o percentual do tempo total de RCP em que o socorrista está comprimindo o tórax — deve ser superior a 60%, idealmente acima de 80%. Cada interrupção nas compressões reduz a pressão de perfusão coronariana (PPC) a zero, e são necessárias 15-20 segundos de compressões apenas para reestabelecê-la ao valor anterior. Portanto, a qualidade de cada compressão e a minimização das pausas são os fatores mais diretamente relacionados à sobrevivência da Parada Cardiorrespiratória (PCR).",
+    "contexto_clinico": "Durante a PCR, o coração para de bombear sangue oxigenado para o cérebro e órgãos vitais. As compressões torácicas externas geram fluxo sanguíneo mecânico através de dois mecanismos: a bomba cardíaca (compressão direta do coração entre esterno e coluna vertebral) e a bomba torácica (variações de pressão intratorácica que movem o sangue). Estudos com desfibriladores com capacidade de gravação mostram que apenas 23% das RCP realizadas por leigos atingem a profundidade recomendada, e a frequência frequentemente excede 120/min (compressões superficiais rápidas). O uso de dispositivos de feedback de RCP em tempo real melhora a qualidade das compressões e está associado a aumento de 22% no retorno da circulação espontânea (RCE) em estudos clínicos.",
+    "mnemonica": {
+      "acronimo": "FORTE-RÁPIDO-FUNDO",
+      "descricao": "F — Forte (pressione com força suficiente: 5-6 cm de profundidade) | O — Organizado (posição correta do socorrista e das mãos) | R — Rápido (100-120/min — use metrônomo) | T — Total retração (deixe o tórax subir completamente antes da próxima compressão) | E — Evite interrupções (<10s em qualquer pausa) | R — Reveze a cada 2 min (fadiga começa em 90s mesmo sem sentir) | Á — Ao ritmo certo (relação 30:2 sem via aérea avançada) | P — Posição correta (terço inferior do esterno, mão dominante sobre a outra) | I — Interrupções mínimas (FCT >60%) | D — Dispositivo de feedback (use se disponível) | O — Oxigênio ao coração (cada boa compressão perfunde o coração)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Posicionamento do socorrista e das mãos",
+        "descricao": "POSIÇÃO DO SOCORRISTA: Ajoelhe-se ao lado da vítima (ou fique em pé se ela estiver em maca/leito), com os joelhos na altura dos ombros da vítima. Os braços devem estar completamente estendidos (cotovelos travados, não flexionados) e perpendiculares ao esterno da vítima. Essa posição permite usar o peso do tronco — e não apenas a força dos braços — para gerar pressão, o que é mais eficiente e retarda a fadiga. LOCALIZAÇÃO DO PONTO DE COMPRESSÃO: O ponto correto é o TERÇO INFERIOR DO ESTERNO — aproximadamente o centro do tórax quando visto de cima. Técnica rápida de localização: deslize os dedos pela margem inferior do gradil costal até encontrar o apêndice xifoide (ponta inferior do esterno); posicione a base da palma da mão 2 dedos acima desse ponto; esse é o local de compressão. POSICIONAMENTO DAS MÃOS: Coloque a base da palma de uma mão (mão dominante) no ponto marcado; sobreponha a outra mão por cima, entrelaçando os dedos; levante os dedos de forma que apenas a base da palma da mão de baixo toque o esterno. Os dedos NÃO devem pousar sobre as costelas — isso causa fraturas desnecessárias e desvia a força das compressões. O calcanhar da palma deve estar alinhado com o eixo longo do esterno. POSIÇÃO DOS BRAÇOS: Cotovelos completamente estendidos e travados. Ombros diretamente sobre as mãos. Corpo inclinado à frente de forma que o peso do tronco seja transferido verticalmente para as mãos. Comprimir com os braços flexionados é a causa mais comum de compressões insuficientes e fadiga precoce.",
+        "dica_instrutor": "Demonstre a diferença entre comprimir com cotovelos flexionados (cansativo, raso) versus estendidos (eficiente, profundo). Use o manequim com indicador de profundidade para mostrar visualmente. Corrija a posição de cada aluno individualmente antes de prosseguir para a técnica de compressão.",
+        "erros_comuns": [
+          "Posicionar as mãos no centro do tórax em vez do terço inferior do esterno — pode lesar o apêndice xifoide",
+          "Comprimir com os dedos pousados sobre as costelas — fratura costal e força desviada",
+          "Fletir os cotovelos durante a compressão — reduz profundidade e aumenta fadiga",
+          "Socorrista posicionado com os ombros fora do eixo vertical das mãos — compressão diagonal ineficaz",
+          "Não retirar o relógio ou pulseiras que possam lacerar a pele da vítima"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica de compressão: profundidade, frequência e retração",
+        "descricao": "PROFUNDIDADE (5-6 cm em adultos): Comprima o esterno para baixo até atingir 5-6 cm de profundidade — equivalente a aproximadamente a largura de 3 dedos sobrepostos. Compressões com menos de 5 cm são o erro mais comum e geram fluxo de sangue insuficiente para o coração e cérebro. Compressões com mais de 6 cm aumentam o risco de fraturas de costelas e lesão de órgãos intratorácicos sem benefício adicional. COMO AVALIAR A PROFUNDIDADE: Sem dispositivo de feedback, perceba visualmente se o esterno desce visivelmente (cerca de 1/3 do diâmetro anteroposterior do tórax). Com dispositivo de feedback em tempo real, fique atento ao indicador de profundidade — ajuste a força imediatamente ao ver que está abaixo de 5 cm. FREQUÊNCIA (100-120 compressões/minuto): A frequência ideal fica entre 100 e 120/min — equivalente a compressões a cada 0,5-0,6 segundos. Frequência abaixo de 100/min reduz o fluxo coronariano. Frequência acima de 120/min não permite tempo suficiente para enchimento cardíaco entre as compressões, além de favorecer compressões mais rasas pela fadiga muscular rápida. USE METRÔNOMO: Configure um app de metrônomo para 110 bpm (ponto médio do intervalo ideal) e comprime a cada batida. A música 'Stayin' Alive' dos Bee Gees tem exatamente 103 bpm e pode ser usada como referência mental. RETRAÇÃO COMPLETA DO TÓRAX: Após cada compressão, libere completamente a pressão e deixe o tórax retornar à posição neutra antes de iniciar a próxima compressão. A retração completa permite que as câmaras cardíacas se encham de sangue venoso — sem ela, o coração começa a próxima compressão semipreenchido, gerando menor débito. ATENÇÃO: Não retire as mãos do esterno entre as compressões — apenas libere a pressão. Retirar e reposicionar as mãos gera pausas e desalinhamento. Incline-se levemente para frente para iniciar cada compressão e retorne à posição neutral ao liberar — isso facilita a retração completa sem mover as mãos.",
+        "dica_instrutor": "Use o dispositivo de feedback de RCP conectado ao projetor para que toda a turma veja as métricas em tempo real enquanto um aluno comprime. Destaque os momentos em que a profundidade cai abaixo de 5 cm — geralmente após 60-90 segundos, bem antes de o aluno perceber a fadiga. Mostre que a frequência tende a aumentar junto com a fadiga (compressões rápidas e rasas — o pior cenário).",
+        "erros_comuns": [
+          "Compressões rasas (<5 cm) — o erro mais comum; o socorrista subestima a força necessária",
+          "Frequência >120/min por ansiedade ou tentativa de 'compensar' compressões rasas com velocidade",
+          "Apoio (leaning) — não liberar completamente a pressão entre as compressões, impedindo a retração",
+          "Retirar as mãos do esterno entre as compressões causando pausas e reposicionamento",
+          "Balançar o corpo para os lados em vez de comprimir verticalmente — compressão diagonal ineficaz"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Minimizar interrupções e aplicar a relação 30:2",
+        "descricao": "MINIMIZAÇÃO DE INTERRUPÇÕES: Toda interrupção nas compressões torácicas causa queda imediata da pressão de perfusão coronariana (PPC) a zero. São necessárias 15-20 compressões após o reinício para reestabelecer a PPC ao nível anterior. Por isso, a AHA 2020 determina que NENHUMA interrupção deve exceder 10 segundos, com exceção da desfibrilação. As únicas situações que justificam pausa: (1) Ventilações (2 ventilações, máximo 10 segundos); (2) Análise do ritmo pelo DEA (mínimo de manuseio do equipamento); (3) Desfibrilação (carregar enquanto comprime, chocar imediatamente, retomar em 5-10 segundos); (4) Avaliação de pulso (máximo 10 segundos). RELAÇÃO 30:2: Sem via aérea avançada (tubo orotraqueal ou dispositivo supraglótico), a relação padrão é 30 compressões para 2 ventilações. Após as 30 compressões, realize 2 ventilações de resgate (1 segundo cada, com expansão torácica visível) e retorne IMEDIATAMENTE às compressões. O tempo entre a 30ª compressão e a 1ª ventilação deve ser minimizado — posicione a máscara de bolso ou incline a cabeça da vítima enquanto ainda está comprimindo os últimos ciclos. Com via aérea avançada: compressões contínuas a 100-120/min + 1 ventilação a cada 5-6 segundos (10/min) — as ventilações NÃO interrompem as compressões. FRAÇÃO DE COMPRESSÃO TORÁCICA (FCT): A AHA 2020 recomenda FCT >60%. Calcule: FCT = (tempo em compressão) / (tempo total de RCP) × 100. Em uma RCP de 2 minutos com relação 30:2, o tempo de compressão é aproximadamente 90 segundos de 120 segundos totais — FCT de 75%, que é adequada. Cenas com frequentes avaliações de pulso, trocas demoradas de socorristas ou aplicação lenta do DEA reduzem drasticamente a FCT.",
+        "dica_instrutor": "Simule uma RCP de 2 minutos com o cronômetro visível. Peça a um aluno para cronometrar cada pausa. Ao final, calcule a FCT com a turma. Depois, simule os erros mais comuns (troca lenta de socorrista, avaliação de pulso prolongada) e recalcule a FCT para mostrar o impacto. Use o DEA de treinamento para simular a integração DEA-RCP.",
+        "erros_comuns": [
+          "Pausas >10 segundos para avaliação de pulso — perda catastrófica de PPC",
+          "Permanecer paralisado aguardando que o DEA analise o ritmo em vez de continuar comprimindo até o aviso 'afaste-se'",
+          "Pausa prolongada para aplicação de máscara e posicionamento antes de ventilar",
+          "Realizar 3 ou mais ventilações por ciclo em vez de exatas 2 — aumenta tempo sem compressão",
+          "Demora na troca de socorristas — troca deve levar <5 segundos"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Fadiga do socorrista e troca a cada 2 minutos",
+        "descricao": "FADIGA: Estudos com eletromiografia e dispositivos de feedback mostram que a qualidade das compressões (profundidade e frequência) começa a cair significativamente após 90 segundos de compressão contínua, mesmo em socorristas que não percebem subjetivamente a fadiga. Após 2 minutos, a maioria dos socorristas está comprimindo 1-2 cm abaixo do ideal sem saber. Por isso, a AHA 2020 recomenda trocar o socorrista que realiza compressões a cada 2 minutos — sincronizado com a análise de ritmo do DEA ou com o cronômetro. PROTOCOLO DE TROCA: (1) O socorrista que está comprimindo conta em voz alta: '28, 29, 30' — chegando a 30, declara 'TROCA!'; (2) O segundo socorrista se posiciona IMEDIATAMENTE ao lado oposto do manequim/vítima durante as ventilações (a troca ocorre durante as 2 ventilações); (3) Ao final da 2ª ventilação, o novo socorrista inicia imediatamente a primeira compressão; (4) O socorrista que saiu assume a função de ventilador. A troca deve levar menos de 5 segundos e NÃO deve adicionar pausa extra além das 2 ventilações já previstas. CONTAGEM EM VOZ ALTA: O socorrista que comprime deve contar em voz alta ('um, dois, três... vinte e oito, vinte e nove, trinta') por dois motivos: (1) mantém o ritmo de compressão cadenciado; (2) permite que o parceiro se prepare para as ventilações e a possível troca. Em equipes maiores, designar um líder para controlar o cronômetro de 2 minutos e anunciar a troca antecipadamente ('PRÓXIMA ANÁLISE EM 30 SEGUNDOS — PREPARA A TROCA') otimiza o processo.",
+        "dica_instrutor": "Faça todos os alunos comprimirem por 3 minutos contínuos sem troca (propositalmente incorreto) enquanto monitoram o feedback device. Mostre o gráfico de queda de profundidade ao longo do tempo. Depois, faça o mesmo com troca a cada 2 minutos — compare os gráficos. O impacto visual convence melhor do que qualquer explicação teórica.",
+        "erros_comuns": [
+          "Não trocar por considerar que 'ainda tem energia' — a fadiga muscular começa antes da percepção subjetiva",
+          "Troca demorada (>15 segundos) por reposicionamento lento do segundo socorrista",
+          "Trocar o socorrista de ventilação em vez do de compressão — quem comprime fatiga mais rápido",
+          "Não contar em voz alta — o parceiro não se prepara para a ventilação no tempo certo",
+          "Realizar a troca no meio do ciclo de 30 compressões em vez de aguardar as 30 e fazer durante a ventilação"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Dispositivos de feedback de RCP e métricas de qualidade",
+        "descricao": "DISPOSITIVOS DE FEEDBACK (RCP FEEDBACK DEVICES): São equipamentos que medem em tempo real a profundidade, frequência e retração das compressões, fornecendo orientação audiovisual ao socorrista. Exemplos: Zoll Real CPR Help (integrado ao DEA Zoll AED Plus), Laerdal QCPR (sensor standalone), Philips Q-CPR, HeartStart FRx com QCPR. Funcionamento: o sensor (geralmente um disco colocado sob as mãos do socorrista) mede aceleração e deslocamento. O dispositivo emite sinais sonoros para guiar a frequência (metronômico) e avisos visuais/sonoros quando a profundidade está abaixo de 5 cm ('comprima mais fundo') ou acima de 6 cm ('comprima mais suave'). Alguns modelos também detectam o leaning (apoio residual) e emitem alerta específico. MÉTRICAS DE QUALIDADE MONITORADAS: (1) Profundidade média de compressão (alvo: 5-6 cm); (2) Frequência (alvo: 100-120/min); (3) Percentual de compressões na profundidade adequada (alvo: >60%); (4) Fração de compressão torácica — FCT (alvo: >60%); (5) Taxa de retração completa (alvo: >90% das compressões). IMPORTÂNCIA DO RITMO METRONÔMICO: A compressão em ritmo constante e cadenciado (metrônomo) é superior à compressão em ritmo variável mesmo que a frequência média seja idêntica. O ritmo constante permite que o coração encha de forma previsível entre compressões e coordena melhor a equipe. Use o metrônomo do dispositivo de feedback, um app de smartphone ou a música 'Stayin' Alive' (103 bpm) como referência.",
+        "dica_instrutor": "Se o curso dispuser de dispositivos de feedback de RCP, conecte ao projetor e mostre as métricas em tempo real enquanto um aluno comprime. Sem o dispositivo, use o app Laerdal QCPR (disponível gratuitamente) com o manequim compatível. Apresente capturas de tela de relatórios pós-RCP de casos reais (anonimizados) mostrando métricas de qualidade e correlacionando com RCE.",
+        "erros_comuns": [
+          "Confiar apenas na percepção subjetiva de profundidade sem feedback objetivo",
+          "Ignorar os alertas sonoros do dispositivo de feedback por considerá-los 'irritantes' durante o estresse",
+          "Não registrar os dados do dispositivo de feedback para revisão pós-evento e melhoria de equipe",
+          "Frequência inconsistente (rápida no início, lenta no fim) por não usar metrônomo",
+          "Acreditar que comprimir mais rápido que 120/min é 'mais eficaz' — na verdade reduz o enchimento diastólico"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Posição: terço inferior do esterno, base da palma, cotovelos estendidos, ombros sobre as mãos",
+      "Profundidade: 5-6 cm em adultos — comprima firmemente, sem hesitar",
+      "Frequência: 100-120/min — use metrônomo; 'Stayin' Alive' tem 103 bpm",
+      "Retração completa: libere toda a pressão entre compressões sem tirar as mãos do esterno",
+      "Interrupções: NUNCA exceder 10 segundos; FCT alvo >60%",
+      "Relação 30:2 sem via aérea avançada; compressões contínuas com VA avançada (1 vent a cada 6s)",
+      "Troca a cada 2 minutos: fadiga começa em 90s mesmo sem perceber — troca deve levar <5s",
+      "Dispositivos de feedback: aumentam qualidade e estão associados a maior RCE",
+      "Contagem em voz alta coordena a equipe e mantém o ritmo cadenciado"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Compressões rasas (<5 cm) são o erro mais letal na RCP. Um socorrista comprimindo a 4 cm gera apenas 40% do fluxo coronariano gerado por compressões a 5-6 cm. Se em dúvida, comprima mais fundo."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA interrompa as compressões por mais de 10 segundos. Cada segundo sem compressão reduz a pressão de perfusão coronariana e diminui a chance de RCE. Priorize comprimir sobre qualquer outra ação."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Leaning (apoio residual): manter qualquer pressão residual sobre o esterno entre compressões impede a retração cardíaca e reduz o enchimento diastólico. Libere COMPLETAMENTE a pressão após cada compressão, mesmo que as mãos permaneçam no esterno."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Frequência >120/min não é mais eficaz — pelo contrário, compressões muito rápidas são invariavelmente mais rasas (fadiga muscular aumentada) e reduzem o tempo de enchimento cardíaco. Mantenha o ritmo entre 100-120/min."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Fraturas de costelas durante a RCP: são uma complicação frequente (30-80% das RCP eficazes) e NÃO devem ser motivo para reduzir a força das compressões. Uma costela fraturada cura; uma PCR sem compressão adequada é fatal. Continue comprimindo com a técnica correta."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Posiciona as mãos corretamente no terço inferior do esterno com a base da palma", "peso": "Obrigatório" },
+      { "criterio": "Mantém cotovelos estendidos e ombros alinhados verticalmente sobre as mãos", "peso": "Obrigatório" },
+      { "criterio": "Atinge profundidade de 5-6 cm em pelo menos 80% das compressões (verificado por feedback device ou instrutor)", "peso": "Essencial" },
+      { "criterio": "Mantém frequência de 100-120/min por pelo menos 2 minutos contínuos", "peso": "Obrigatório" },
+      { "criterio": "Demonstra retração completa do tórax sem leaning em pelo menos 90% das compressões", "peso": "Essencial" },
+      { "criterio": "Realiza troca de socorrista em menos de 5 segundos sem interromper o ciclo além das ventilações", "peso": "Obrigatório" },
+      { "criterio": "Mantém relação 30:2 corretamente, com pausas <10s para ventilação", "peso": "Obrigatório" },
+      { "criterio": "Conta em voz alta durante as compressões e anuncia a troca adequadamente", "peso": "Recomendado" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a profundidade correta das compressões torácicas em adultos segundo a AHA 2020?",
+        "alternativas": [
+          "3-4 cm — metade do diâmetro anteroposterior do tórax",
+          "5-6 cm — aproximadamente 1/3 do diâmetro anteroposterior do tórax",
+          "7-8 cm — quanto mais fundo, melhor o fluxo coronariano",
+          "A profundidade não importa; o que importa é a frequência (>120/min)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A AHA 2020 determina profundidade de 5-6 cm para adultos. Abaixo de 5 cm gera fluxo coronariano insuficiente; acima de 6 cm aumenta risco de lesão sem benefício adicional. A frequência deve ser 100-120/min — não 'quanto mais rápido, melhor'."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o socorrista que realiza compressões deve ser trocado a cada 2 minutos, mesmo que não sinta fadiga?",
+        "alternativas": [
+          "É apenas uma convenção sem base científica — pode comprimir por mais tempo se tiver energia",
+          "Para dar descanso ao socorrista e não por questão de qualidade técnica",
+          "Porque a qualidade das compressões (profundidade e frequência) começa a cair após 90 segundos mesmo sem percepção subjetiva de fadiga",
+          "Porque a AHA proíbe que um único socorrista comprima por mais de 2 minutos por questões legais"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Estudos com dispositivos de feedback mostram queda objetiva na profundidade das compressões após 90 segundos, mesmo sem percepção subjetiva de fadiga. A troca a cada 2 minutos (sincronizada com a análise do DEA) mantém a qualidade das compressões ao longo de toda a RCP."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a frequência de compressões correta e por que frequências acima de 120/min são prejudiciais?",
+        "alternativas": [
+          "100-120/min; acima de 120/min as compressões ficam invariavelmente mais rasas e reduzem o tempo de enchimento cardíaco",
+          "Quanto mais rápido melhor; 150/min gera mais fluxo coronariano por unidade de tempo",
+          "60-80/min para permitir que o coração encha completamente entre as compressões",
+          "A frequência não importa; apenas a profundidade de 5-6 cm é relevante"
+        ],
+        "resposta_correta": 0,
+        "justificativa": "A frequência ideal é 100-120/min. Acima de 120/min, a fadiga muscular aumenta rapidamente, tornando as compressões superficiais, e o tempo de enchimento cardíaco entre compressões é reduzido, diminuindo o débito cardíaco gerado por cada compressão."
+      },
+      {
+        "id": 4,
+        "pergunta": "O que significa 'leaning' durante as compressões torácicas e por que é prejudicial?",
+        "alternativas": [
+          "É o ato de se inclinar para frente durante as compressões — técnica correta para usar o peso corporal",
+          "É manter pressão residual sobre o esterno entre as compressões, impedindo a retração completa do tórax e o enchimento cardíaco",
+          "É a fadiga muscular dos braços que causa compressões mais rasas com o tempo",
+          "É a desvio lateral das mãos durante a compressão, causando fratura de costelas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Leaning é a manutenção de pressão residual (apoio) sobre o esterno entre as compressões. Isso impede que o tórax retorne completamente à posição neutra, reduzindo o retorno venoso e o enchimento das câmaras cardíacas. A pressão deve ser completamente liberada entre as compressões, com as mãos permanecendo no esterno mas sem apoiar peso."
+      },
+      {
+        "id": 5,
+        "pergunta": "Qual é a relação compressões:ventilações recomendada para adultos SEM via aérea avançada?",
+        "alternativas": [
+          "15:2 — igual ao protocolo pediátrico com 2 socorristas",
+          "30:1 — minimizar ventilações para maximizar a fração de compressão torácica",
+          "30:2 — 30 compressões seguidas de 2 ventilações de resgate",
+          "50:1 — quando o socorrista está sozinho e precisa priorizar compressões"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A relação padrão para adultos sem via aérea avançada é 30:2, conforme AHA 2020. Com via aérea avançada (tubo orotraqueal ou dispositivo supraglótico), as compressões são contínuas (100-120/min) e as ventilações são assíncronas (1 a cada 5-6 segundos, 10/min)."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (CoSTR)",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001173"
+    },
+    {
+      "org": "Meaney PA et al.",
+      "titulo": "Cardiopulmonary Resuscitation Quality: Improving Cardiac Resuscitation Outcomes Both Inside and Outside the Hospital — A Consensus Statement From the AHA",
+      "ano": 2013,
+      "doi": "10.1161/CIR.0b013e31829d8654"
+    },
+    {
+      "org": "SBC — Sociedade Brasileira de Cardiologia",
+      "titulo": "Atualização das Diretrizes de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência da Sociedade Brasileira de Cardiologia",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider Guidelines / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M02-A02",
+  "aula_anterior": "NT-ESC-003-M01-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}
