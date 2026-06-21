@@ -1,0 +1,209 @@
+{
+  "id": "NT-TAT-001-M04-A01",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M04",
+  "sequencia": 12,
+  "titulo": "Relatório MIST — Comunicação Estruturada para Evacuação",
+  "subtitulo": "Handoff eficaz salva vidas: o que você diz importa tanto quanto o que você faz",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Compreender a importância crítica do handoff estruturado na continuidade do cuidado tático",
+    "Construir um relatório MIST completo e preciso a partir de dados coletados durante o cuidado",
+    "Comunicar o relatório MIST por rádio e pessoalmente com brevidade e clareza",
+    "Identificar e evitar omissões críticas no relatório MIST que comprometem o cuidado subsequente",
+    "Preencher o formulário DD 1380 como base documental para o handoff"
+  ],
+  "materiais": [
+    "Formulário DD 1380 (TCCC Casualty Card) — impresso ou digital",
+    "Caneta permanente resistente à água",
+    "Rádio simulado (ou smartphone no modo avião para simular transmissão)",
+    "Cartão de referência MIST plastificado (bolso)",
+    "Cenários de vítimas com dados para treino de MIST",
+    "Cronômetro"
+  ],
+  "conteudo": {
+    "introducao": "Em medicina tática, o handoff — a transferência de cuidado de um nível para outro — é um momento crítico onde informações vitais podem ser perdidas, causando atrasos em tratamentos essenciais ou administração de medicamentos incorretos. O protocolo MIST (Mecanismo, Injuries, Sinais Vitais, Treatment) é o padrão NATO e CoTCCC para comunicação estruturada na evacuação tática, garantindo que o próximo nível de cuidado receba exatamente o que precisa saber em 30-60 segundos. Um relatório MIST incompleto pode matar: TXA dado duas vezes (sobredose), torniquete desconhecido (síndrome de reperfusão), alergias omitidas (reação medicamentosa). Esta aula treina a construção e comunicação do MIST em cenários reais.",
+    "contexto_clinico": "Estudos de análise de handoff em trauma militar demonstraram que mais de 40% das transferências de cuidado omitem pelo menos uma informação crítica — com frequência o horário do torniquete e os medicamentos administrados sendo os mais omitidos. A US Army Institute of Surgical Research identificou que a implementação do formulário DD 1380 e treinamento estruturado em MIST reduziram erros de handoff em 67% em simulações controladas. No contexto civil brasileiro, o SAMU e as equipes de resgate reconhecem protocolos equivalentes (SBAR, MIST) como padrão de qualidade em transferência de pacientes críticos.",
+    "mnemonica": {
+      "acronimo": "MIST",
+      "descricao": "M — Mecanismo do trauma: tipo de evento, arma, energia envolvida, explosão? | I — Injuries (ferimentos): localização anatômica, tipo, gravidade estimada — do mais grave ao menos grave | S — Sinais Vitais: últimos registrados — FC, PA (ou pulso radial), FR, GCS, SpO2 | T — Treatment (tratamentos realizados): TQ + horário, packing, IO, TXA + horário, analgesia, descompressão torácica — em ordem cronológica"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "M — Mecanismo do trauma",
+        "descricao": "O mecanismo informa o próximo cuidador sobre a energia envolvida no trauma e orienta a suspeição de lesões não óbvias. Inclua: TIPO DE EVENTO: ferimento por projétil de arma de fogo (PAF), trauma por explosão (blast), trauma contuso (veicular, queda), arma branca. DETALHES ESPECÍFICOS: calibre estimado se PAF (arma longa vs pistola = energia diferente), distância aproximada; tipo de explosão (IED, granada, mina) e posição em relação à explosão (dentro de viatura, a pé). TEMPO DO EVENTO: horário estimado do trauma — crítico para calcular janela do TXA e tempo de isquemia do torniquete. EXEMPLO DE COMUNICAÇÃO: 'Mecanismo: PAF por arma longa, ferida de entrada no abdome superior direito, provável ferida de saída no dorso — às 14h32.' Ou: 'Mecanismo: explosão por IED, vítima estava dentro da viatura, trauma por blast + projeção, às 09h15.' A brevidade é essencial — o mecanismo deve ser comunicado em 10-15 segundos.",
+        "dica_instrutor": "Simule 3 cenários de mecanismo diferentes (PAF, blast, contuso) e peça ao aluno construir somente o M do MIST. Corrija omissões de horário — o mais frequentemente esquecido.",
+        "erros_comuns": [
+          "Omitir o horário do trauma — crítico para calcular janela do TXA",
+          "Ser vago demais: 'foi baleado' sem localização — não orienta suspeição de lesões",
+          "Omitir se houve blast mesmo com PAF associado — blast pode causar lesões ocultas (pulmão, ouvido, TCE)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "I — Injuries (ferimentos identificados)",
+        "descricao": "Liste os ferimentos identificados em ordem de gravidade — do mais grave ao menos grave. Inclua localização anatômica precisa, tipo de ferimento e gravidade estimada. ESTRUTURA: 'Ferimento [localização] — [tipo] — [gravidade].' LOCALIZAÇÃO: use termos anatômicos simples — 'quadrante superior direito do abdome', 'hemitórax esquerdo', 'coxa direita proximal', 'face medial do antebraço esquerdo'. Evite só 'perna' ou 'barriga'. TIPO: PAF entrada/saída, laceração, amputação, queimadura (% SCQ e grau), fratura (aberta/fechada), trauma contuso. GRAVIDADE: potencialmente fatal (hemorragia ativa, pneumotórax, TCE grave), grave (instável mas controlado), moderado, leve. LESÕES SUSPEITAS: informe também lesões SUSPEITAS não confirmadas — 'suspeita de trauma abdominal por mecanismo, abdome rígido à palpação'. NÃO ESPECULAÇÃO EXCESSIVA: não diagnostique — descreva. 'Suspeita de fratura de fêmur' é correto. 'Fêmur fraturado com hemorragia interna de 1 litro' é especulação. EXEMPLO: 'Injuries: PAF coxa direita proximal com hemorragia arterial — torniquete aplicado. PAF hemitórax esquerdo — selante de tórax aplicado. Laceração fronte — compressão direta.'",
+        "dica_instrutor": "Distribua fichas com cenários de ferimentos (fotos ou descrições). Peça ao aluno fazer o I do MIST em voz alta em 20 segundos. Corrija falta de localização anatômica precisa.",
+        "erros_comuns": [
+          "Dizer 'baleado no tórax' sem especificar hemitórax, localização aproximada ou ferimento de saída",
+          "Não mencionar ferimentos menos óbvios (laceração de face, fratura de antebraço)",
+          "Especular com diagnósticos não confirmados como fatos"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "S — Sinais Vitais",
+        "descricao": "Comunique os ÚLTIMOS sinais vitais registrados — não os de admissão, mas os mais recentes. Se monitorou continuamente, informe a tendência (melhorando, estável, piorando). PARÂMETROS PADRÃO MIST: (1) FC (frequência cardíaca) — valor e tendência: 'FC 118, taquicárdico, estável'; (2) PA — se disponível: 'PA 88/60'; se não tiver esfigmomanômetro: 'pulso radial presente = PAS estimada ≥80 mmHg'; (3) FR (frequência respiratória) — valor e esforço: 'FR 22, sem esforço respiratório adicional'; (4) GCS (Escala de Coma de Glasgow) — 3 componentes: 'GCS 13 — Olhos 4, Verbal 3, Motor 6' OU simplificado: 'alerta, obedece comandos, fala'; (5) SpO2 — se disponível: 'SpO2 94% em ar ambiente'; (6) Temperatura — se medida: 'temperatura 35,8°C, hipotermia leve'. SE NÃO TIVER EQUIPAMENTO: comunique o que conseguiu avaliar: 'sem monitor disponível — pulso radial presente, vítima alerta, respiração sem esforço'. A AUSÊNCIA de informação deve ser comunicada — não omitida silenciosamente. 'Sinais vitais não verificados' é mais honesto e útil que silêncio.",
+        "dica_instrutor": "Dê ao aluno uma ficha com sinais vitais de uma 'vítima' e peça construir o S do MIST em 15 segundos. Simule MIST sem equipamentos disponíveis — treinar a comunicação de informações clínicas sem monitor.",
+        "erros_comuns": [
+          "Comunicar sinais vitais iniciais em vez dos mais recentes",
+          "Omitir GCS completamente — frequente em ambientes não médicos",
+          "Não informar quando os sinais vitais não foram verificados — o receptor assume que foram"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "T — Treatment (tratamentos realizados)",
+        "descricao": "Este é o componente mais crítico do MIST — o que foi feito altera completamente o manejo subsequente. Siga a ordem MARCH: (1) TORNIQUETE: localização (membro, posição aproximada), horário exato de aplicação. 'TQ coxa direita às 14h32.' O horário é VITAL — informa o tempo de isquemia e a urgência de remoção cirúrgica. (2) PACKING: localização, tipo de gaze (hemostática ou comum), compressão mantida. (3) DESCOMPRESSÃO TORÁCICA: sítio (2°EIC-LHC ou 4°-5°EIC-LAA), lado, confirmação de rush de ar. (4) SELANTE DE TÓRAX: lado, confirmação de vedação. (5) ACESSO: IV ou IO — localização, calibre, patência. (6) FLUIDOS: tipo, volume infundido, horário. (7) TXA: dose, via, HORÁRIO — imprescindível para segunda dose. '1g TXA IV às 14h40 — segunda dose pendente.' (8) ANALGESIA: medicamento, dose, via, horário. Morfina, cetamina, meloxicam — tudo deve ser comunicado. (9) VIA AÉREA: intervenções — NPA, cricotireoidotomia, posição de recuperação. ALERGIA: se conhecida, informe ANTES de tudo — 'paciente alérgico a penicilina.' PRIORIDADE: se o tempo for limitado, o mínimo essencial é TQ + horário + TXA + horário + acesso + PA atual.",
+        "dica_instrutor": "Crie um cenário completo com 5-6 intervenções realizadas. Peça ao aluno fazer o T do MIST completo. Depois reduza para 'MIST de emergência em 20 segundos' — quais são as 3 informações imprescindíveis?",
+        "erros_comuns": [
+          "Omitir o horário do torniquete — o erro mais perigoso",
+          "Não mencionar TXA dado — risco de segunda dose inadvertida (sobredose) ou segunda dose omitida",
+          "Não informar medicamentos analgésicos — risco de superdosagem de opioide"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Comunicação por rádio e handoff presencial",
+        "descricao": "O MIST pode ser comunicado por rádio (antes da evacuação, para preparar o nível receptor) ou presencialmente (no handoff direto). RÁDIO: use procedimento fonético padrão. Identifique sua unidade, o nível receptor e o paciente. 'Alfa-1 para Sierra-6, transmitindo MIST para uma vítima.' Fale devagar e claramente — o receptor está anotando. Confirme recebimento de cada componente. Repita informações críticas (horário TQ, TXA). PRESENCIAL (a bordo do helicóptero, base de evacuação): entregue o DD 1380 junto com o relatório oral. Seja breve — 45-60 segundos no máximo. Entregue físicamente o cartão. Confirme verbalmente os 2 itens mais críticos: horário TQ e TXA. HANDOFF A BORDO: em rotação de helicóptero (rotor girando), barulho impossibilita comunicação verbal — use gestos padronizados e cartão DD 1380 preenchido. O cartão É o MIST em papel. ERROS CRÍTICOS: omitir horário do TQ (mais comum), omitir TXA dado, não entregar o cartão junto com o paciente, comunicar informações de outra vítima para o receptor errado.",
+        "dica_instrutor": "Simule handoff com ruído de fundo (música alta, gravação de helicóptero). Faça o aluno comunicar MIST completo em 45 segundos com barulho. Crie erros propositais no MIST de um colega e peça ao outro identificar o que está faltando.",
+        "erros_comuns": [
+          "Falar muito rápido por ansiedade — receptor não consegue anotar",
+          "Não confirmar se o receptor entendeu todas as informações críticas",
+          "Esquecer de entregar o DD 1380 junto com o paciente no handoff"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "MIST = Mecanismo, Injuries (ferimentos), Sinais Vitais, Treatment (tratamentos) — nessa ordem",
+      "O horário do torniquete é a informação mais crítica do MIST — nunca omita",
+      "TXA dado no campo DEVE ser comunicado — risco de sobredose ou segunda dose perdida",
+      "MIST completo em 45-60 segundos — brevidade é parte do protocolo",
+      "O DD Form 1380 preenchido É o MIST documentado — entregue com o paciente",
+      "Se não verificou algum dado: comunique 'não verificado' — não silencie",
+      "Em ambiente ruidoso (helicóptero): o cartão DD 1380 é o meio principal de comunicação",
+      "Medicamentos administrados: dose + via + horário — sempre os 3 elementos"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Omitir o horário do torniquete no MIST pode resultar em síndrome de reperfusão grave se o TQ for removido sem considerar o tempo de isquemia. Torniquetes com mais de 2 horas exigem remoção controlada em ambiente cirúrgico — sem essa informação, o próximo nível de cuidado não pode tomar a decisão correta."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Omitir TXA já administrado no MIST pode resultar em: (1) SEGUNDA DOSE DUPLICADA — se o próximo nível administrar novamente sem saber, aumentando risco de trombose; (2) SEGUNDA DOSE PERDIDA — se o próximo nível não sabe que a primeira foi dada e aguarda nova avaliação, perdendo a janela terapêutica."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Medicamentos analgésicos (morfina, cetamina) DEVEM ser informados no handoff com dose e horário. Sedação ou analgesia em doses inadequadas em vítima que já recebeu opioide no campo pode causar depressão respiratória grave."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O formulário DD 1380 deve ser preenchido com caneta PERMANENTE resistente à água — chuva, suor e sangue podem apagar marcas de caneta comum. Se não tiver o formulário: use qualquer superfície disponível (braço da vítima, gaze com marcador permanente) e transfira para o formulário na primeira oportunidade."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Constrói o MIST completo com os 4 componentes a partir de um cenário clínico em menos de 2 minutos", "peso": "Obrigatório" },
+      { "criterio": "Comunica o MIST por rádio simulado em menos de 60 segundos com clareza e ordem correta", "peso": "Essencial" },
+      { "criterio": "Inclui horário do torniquete e horário do TXA no componente T do MIST", "peso": "Obrigatório" },
+      { "criterio": "Identifica erros críticos de omissão no MIST de um colega (horário TQ, TXA, alergias)", "peso": "Essencial" },
+      { "criterio": "Preenche o formulário DD 1380 com caneta permanente antes do handoff simulado", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual componente do MIST contém a informação sobre o horário de aplicação do torniquete?",
+        "alternativas": [
+          "M — Mecanismo, pois o torniquete é uma resposta ao mecanismo de lesão",
+          "I — Injuries, pois o torniquete trata uma ferida em extremidade",
+          "T — Treatment, pois é um tratamento realizado com horário documentado",
+          "S — Sinais Vitais, pois o torniquete afeta a pressão arterial"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O torniquete é um tratamento realizado e pertence ao componente T do MIST. O horário de aplicação deve ser incluído explicitamente — '1° TQ coxa direita às 14h32'. Esta informação é crítica para o próximo nível de cuidado calcular o tempo de isquemia e planejar a remoção cirúrgica controlada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um paramédico que vai receber a vítima pergunta pelo rádio sobre os sinais vitais, mas você não tinha equipamento de monitoramento disponível. O que comunicar no S do MIST?",
+        "alternativas": [
+          "Não comunicar nada sobre sinais vitais e pular esse componente",
+          "Inventar valores razoáveis para não parecer despreparado",
+          "Informar 'sinais vitais não verificados por falta de equipamento — pulso radial presente, vítima alerta, respiração sem esforço'",
+          "Comunicar os sinais vitais de outra vítima semelhante como estimativa"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A honestidade sobre dados não verificados é essencial. 'Sinais vitais não verificados' informa o receptor que precisa monitorar imediatamente ao receber a vítima. Dados clínicos observacionais (pulso radial, nível de consciência, padrão respiratório) são informações válidas e devem ser comunicados mesmo sem equipamentos. Inventar dados ou omiti-los é perigoso."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está transferindo a vítima para dentro do helicóptero com o rotor em rotação. O barulho impossibilita comunicação verbal. O que fazer para garantir o handoff?",
+        "alternativas": [
+          "Entrar no helicóptero junto para comunicar o MIST no interior, mais silencioso",
+          "Gritar mais alto o MIST completo — o receptor vai ouvir parcialmente",
+          "Entregar o formulário DD 1380 preenchido ao paramédico de voo e confirmar com gestos os 2 itens críticos (TQ + TXA)",
+          "Aguardar o helicóptero pousar novamente para comunicar o MIST"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Em ambiente com barulho de rotor, a comunicação verbal é impossível. O formulário DD 1380 preenchido é o meio primário de handoff nessa situação — é o MIST documentado em papel. Gestos padronizados (polegar para cima/baixo, indicar torniquete, indicar hora no relógio) complementam. O receptor confirma recebimento do cartão e os gestos."
+      },
+      {
+        "id": 4,
+        "pergunta": "No componente I do MIST, como deve ser descrito corretamente um ferimento por projétil no tórax?",
+        "alternativas": [
+          "'Ferido no peito' — simples e direto",
+          "'PAF hemitórax esquerdo, orifício de entrada na linha hemiclavicular, orifício de saída no dorso — selante de tórax aplicado bilateralmente'",
+          "'Perfuração pulmonar esquerda com hemopneumotórax bilateral e risco de tamponamento'",
+          "'Ferido por arma de fogo, provavelmente com pneumotórax'"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A descrição correta inclui: tipo (PAF), localização precisa (hemitórax esquerdo, linha hemiclavicular), orifício de entrada E saída (ambos precisam de VCS) e tratamento associado (selante bilateral). 'Ferido no peito' é vago demais. Diagnósticos como 'hemopneumotórax' extrapolam o que pode ser confirmado no campo — descreva os achados, não os diagnósticos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Casualty Handoff and MIST Report",
+      "ano": 2023
+    },
+    {
+      "org": "US Army Institute of Surgical Research",
+      "titulo": "DD Form 1380 TCCC Casualty Card — Field Implementation Guide",
+      "ano": 2022
+    },
+    {
+      "org": "NATO",
+      "titulo": "STANAG 2348 — Medical Information Required for Handoff of Casualties",
+      "ano": 2021
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC / NATO STANAG 2348",
+    "diretriz": "TCCC Guidelines 2023 — Casualty Communication and Handoff",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M04-A02",
+  "aula_anterior": "NT-TAT-001-M03-A05",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

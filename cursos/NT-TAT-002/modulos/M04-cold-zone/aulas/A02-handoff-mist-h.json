@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-002-M04-A02",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M04",
+  "sequencia": 13,
+  "titulo": "Handoff e Comunicação MIST-H — Transferência Segura da Vítima",
+  "subtitulo": "O que você sabe, eles precisam saber — a transferência começa antes da chegada",
+  "duracao_minutos": 35,
+  "nivel": "avancado",
+  "objetivos": [
+    "Estruturar o relatório de transferência usando o mnemônico MIST-H",
+    "Comunicar as informações críticas de forma concisa e padronizada durante o handoff",
+    "Executar o handoff físico da vítima com segurança (técnica de lona/maca)",
+    "Antecipar as necessidades da equipe receptora com base no estado clínico da vítima",
+    "Documentar o handoff no cartão TCCC com identificação do receptor"
+  ],
+  "materiais": [
+    "Cartão de tratamento TCCC (DD Form 1380) preenchido de cenário anterior",
+    "Manequim para prática de handoff físico",
+    "Script de handoff MIST-H para roleplay",
+    "Tabela de comunicação de emergência (formato MIST-H impresso)"
+  ],
+  "conteudo": {
+    "introducao": "O handoff (transferência) da vítima entre equipes é um dos momentos de maior risco de perda de informação crítica em toda a cadeia de cuidado. Estudos em medicina de aviação e medicina de emergência mostram que 50-80% dos eventos adversos são atribuíveis a falhas de comunicação durante transferências. No ambiente tático, onde o socorrista que conhece a história da vítima pode ser separado dela durante a evacuação, a comunicação estruturada com o mnemônico MIST-H garante que as informações mais críticas sejam sempre transmitidas.",
+    "contexto_clinico": "O mnemônico MIST (Mechanism, Injuries, Signs, Treatment) é o padrão NATO para handoff médico em operações militares. A versão MIST-H adiciona 'H' para Histórico/Alergias, crítico para prevenção de eventos adversos medicamentosos. O handoff não é apenas verbal — é acompanhado da entrega física do cartão DD Form 1380 e de uma transferência física segura da vítima. A eficácia do handoff determina a qualidade das decisões da próxima equipe.",
+    "mnemonica": {
+      "acronimo": "MIST-H",
+      "descricao": "M — Mecanismo do trauma (bala, explosão, queda, acidente) | I — Injuries (lesões identificadas) | S — Signs (sinais vitais — PA, FC, FR, GCS, SpO2) | T — Treatment (tratamentos realizados: TQ, hora, packing, meds, acesso) | H — Histórico + Alergias (medicamentos em uso, condições preexistentes, alergias)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Estrutura do MIST-H e comunicação verbal",
+        "descricao": "MIST-H é um relatório verbal estruturado de 60-90 segundos que deve ser memorizado e praticado: M — MECANISMO: 'PAF (projétil de arma de fogo) de alta velocidade no tórax direito às 14h30. Explosão secundária.' Inclua o horário do trauma. I — INJURIES (LESÕES): 'Ferida penetrante tórax direito com ferida de entrada e saída. Suspeita de pneumotórax. Hemorragia controlada com packing. Sem outras lesões identificadas.' S — SIGNS (SINAIS VITAIS): 'Último registro 14h45: PA 85/60, FC 120, FR 22, GCS 14 (O4V4M6), SpO2 91% em ar ambiente. Tendência de melhora após intervenções.' T — TREATMENT (TRATAMENTOS): 'Chest seal ventilado (HyFin) aplicado 14h35. Packing hemostático com Combat Gauze ferida tórax 14h32. Acesso IV 16G membro superior esquerdo. TXA 1g IV às 14h40. Fentanila 50 mcg IN às 14h42. Nenhum torniquete aplicado.' H — HISTÓRICO/ALERGIAS: 'Combatente, 28 anos, sem condições preexistentes conhecidas. Alérgico a penicilina. Em uso de nenhuma medicação regular.' REGRAS DE COMUNICAÇÃO: fale alto e claro, use termos precisos, não use abreviações não padronizadas, confirme o recebimento das informações críticas ('o médico confirmou o horário do TQ?'), entregue o cartão FISICAMENTE durante o MIST.",
+        "dica_instrutor": "Pratique o MIST-H em roleplay com dois alunos (socorrista + médico receptor). Cronometre — 60-90 segundos é a meta. Simule interrupções e corrija a comunicação. Use o cartão preenchido como base.",
+        "erros_comuns": [
+          "Dar o relatório verbal sem entregar o cartão TCCC — informações podem divergir",
+          "Usar abreviações locais que o receptor não conhece — confusão de interpretação",
+          "Omitir o horário do torniquete no verbal — campo mais crítico"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Handoff físico — transferência segura da vítima",
+        "descricao": "A transferência física da vítima para a maca ou helicóptero de evacuação é uma manobra que requer coordenação de equipe para evitar agravamento de lesões. TÉCNICAS DE TRANSFERÊNCIA: (1) ROLAMENTO EM TRONCO (log roll): com 3-4 pessoas. Uma estabiliza a cabeça e comanda a manobra. As demais posicionam-se ao longo do tronco e dos membros. Ao comando, rolam a vítima em bloco para o lado, posicionam a maca e rolam de volta. Indica-se quando há suspeita de lesão de coluna. (2) LEVANTAMENTO EM BLOCO (scoop): levantar a vítima em bloco com coordenação. Menos ideal em suspeita de coluna. (3) TÉCNICA DO COBERTOR/PONCHO: enrolar a vítima no cobertor ou poncho e arrastar/transportar — útil em extração táctica com um socorrista. PRÉ-TRANSFERÊNCIA: (A) Confirme que TODAS as intervenções estão seguras antes de mover: TQ não deslocará? Chest seal fixo? Acesso IV protegido? Oxigênio (se em uso) continuará durante o transporte? (B) Avise a equipe receptora sobre intervenções que precisam de monitoramento contínuo. (C) Se ventilação assistida com BVM: quem vai continuar a BVM durante o transporte? DURANTE A TRANSFERÊNCIA: (D) Mova suavemente — evite movimentos bruscos especialmente em TCE e coluna. (E) Mantenha via aérea monitorada durante toda a transferência. PÓS-TRANSFERÊNCIA: (F) Confirme com a equipe receptora que receberam a vítima e o cartão. (G) Registre no seu cartão cópia/log: horário do handoff, equipe receptora (nome/identificação), local.",
+        "dica_instrutor": "Pratique o rolamento em tronco com manequim pesado. Simule a transferência para maca e para helicóptero (agachado, sob 'rotores'). Pratique manter BVM durante a transferência.",
+        "erros_comuns": [
+          "Deslocar o TQ durante a transferência — reconfirme antes e após a movimentação",
+          "Não comunicar intervenções em curso (BVM, O2) para a equipe receptora",
+          "Mover a vítima sem coordenação de equipe em suspeita de coluna"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Comunicação com a cadeia de comando e preparação para evacuação",
+        "descricao": "O handoff médico não existe em isolamento — está inserido numa cadeia de comando tática que precisa de informações clínicas para tomar decisões de evacuação. COMUNICAÇÃO COM A CADEIA DE COMANDO: (1) PRIORIDADE DE EVACUAÇÃO: T1 (Urgente — risco à vida em <2 horas), T2 (Prioritário — necessita cirurgia em <4-6 horas), T3 (Rotina — ferimento leve/estável), T4 (Expectante — sobrevivência improvável). (2) NÚMERO DE VÍTIMAS: informe claramente: 'Duas vítimas: um T1 (trauma torácico penetrante, instável) e um T3 (fratura de membro inferior, estável).' (3) RECURSOS NECESSÁRIOS: sangue O negativo? UTI aeromédica? Neurocirurgia no destino? Informe as necessidades antecipadas. (4) TEMPO DE CHEGADA DO MEDEVAC: informe a equipe médica do ponto de apoio sobre o ETA para preparação do receptor. PREPARE A ZONA DE POUSO (LZ — Landing Zone) ANTECIPADAMENTE: (5) Área limpa de >30m diâmetro sem obstáculos aéreos. (6) Marcação da LZ (painel VS-17, fumaça colorida com código acordado). (7) Controle de pessoal — mantenha todos afastados da LZ até estabilização do aeronave. (8) Informe condição da LZ (seca/molhada, inclinação, direção do vento) ao piloto.",
+        "dica_instrutor": "Simule a comunicação rádio com a cadeia de comando: prioridade de evacuação + número de vítimas. Pratique a marcação de LZ simulada. Discuta os recursos necessários em cada categoria de prioridade.",
+        "erros_comuns": [
+          "Não informar a prioridade de evacuação claramente — equipe receptora não se prepara adequadamente",
+          "Preparar LZ inadequada (obstáculos, tamanho insuficiente) — atraso ou cancelamento do MEDEVAC",
+          "Não antecipar necessidades especiais (sangue O-, UTI) — atraso no cuidado definitivo"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "MIST-H: Mecanismo + Injuries + Signs + Treatment + Histórico/Alergias — 60-90 segundos",
+      "Entregue o cartão TCCC FISICAMENTE durante o verbal — não deixe com a vítima sem entregar",
+      "Confirme a informação mais crítica verbalmente: horário do torniquete",
+      "Transferência física: rolamento em tronco com coordenação — confirme intervenções antes de mover",
+      "Prioridades de evacuação: T1 (urgente) → T2 (prioritário) → T3 (rotina) → T4 (expectante)",
+      "Preparação da LZ: área limpa >30m, marcação visível, informar condições ao piloto",
+      "Registre o handoff no seu log: horário, receptor, local"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "O horário de aplicação do torniquete é a informação mais crítica do handoff verbal. Sem ele, o médico receptor não consegue calcular o tempo de isquemia. Mesmo que o cartão esteja preenchido, confirme verbalmente: 'O torniquete foi aplicado às 14h32' — e espere a confirmação do receptor."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Durante o handoff físico em TCE ou trauma de coluna: qualquer movimento sem coordenação de equipe pode causar lesão medular secundária. Use técnica de rolamento em tronco com mínimo 3 pessoas — a pessoa que comanda a manobra mantém a cabeça neutra e dá o sinal para movimento simultâneo."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O handoff ideal é face a face — verbal + entrega do cartão. Quando isso não é possível (vítima evacuada antes da chegada do socorrista), o cartão preenchido completo é o único meio de transferência. Preencha-o como se você não pudesse fazer a comunicação verbal."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa o MIST-H verbal completo em 60-90 segundos com todos os elementos", "peso": "Obrigatório" },
+      { "criterio": "Entrega o cartão TCCC fisicamente durante o handoff verbal", "peso": "Essencial" },
+      { "criterio": "Executa o rolamento em tronco com coordenação durante a transferência física", "peso": "Essencial" },
+      { "criterio": "Comunica a prioridade de evacuação e número de vítimas para a cadeia de comando", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante o MIST-H verbal, qual informação é mais crítica para o médico receptor e deve ser confirmada explicitamente?",
+        "alternativas": [
+          "A idade e o posto do combatente ferido",
+          "O horário exato de aplicação do torniquete",
+          "O nome do socorrista que realizou o atendimento",
+          "A localização geográfica do trauma"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O horário do torniquete é a informação mais crítica porque determina o tempo de isquemia do membro. Após 2 horas, o risco de lesão permanente aumenta significativamente; após 6 horas, a viabilidade do membro pode ser irrecuperável. O médico usa essa informação para decidir se pode remover o torniquete com segurança ou se precisa de intervenção vascular urgente. Sem esse dado, a decisão é feita às cegas."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um combatente com PAF abdominal está estável hemodinamicamente mas com dor abdominal significativa. Qual a classificação de evacuação correta?",
+        "alternativas": [
+          "T3 (Rotina) — está estável e pode esperar",
+          "T4 (Expectante) — ferimento abdominal tem alta mortalidade",
+          "T2 (Prioritário) — necessita cirurgia em 4-6 horas, mas não em risco imediato",
+          "T1 (Urgente) — qualquer PAF é automaticamente T1"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "PAF abdominal com estabilidade hemodinâmica atual é classificado como T2 (Prioritário) — o paciente necessita de cirurgia dentro de 4-6 horas, mas não está em risco de vida imediato. A mortalidade por trauma abdominal penetrante aumenta exponencialmente sem cirurgia em 6 horas. T1 é reservado para instabilidade hemodinâmica ativa ou obstrução de via aérea. T3 seria inapropriado pois o ferimento abdominal não pode ser definitivamente tratado no campo."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "NATO / STANAG", "titulo": "STANAG 2879 — Medical Handoff Procedures in NATO Operations", "ano": 2020 },
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — TACEVAC", "ano": 2023 },
+    { "org": "Joint Trauma System", "titulo": "Clinical Practice Guideline — Patient Handoff", "ano": 2022 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / NATO STANAG", "diretriz": "TCCC Guidelines 2023 — TACEVAC / Handoff", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-002-M04-A03",
+  "aula_anterior": "NT-TAT-002-M04-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "NT-ESC-003-M04-A04",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M04",
+  "sequencia": 13,
+  "titulo": "DEA em Crianças, Lactentes e Situações Especiais",
+  "subtitulo": "Adaptações do DEA para populações especiais — crianças, lactentes, marca-passo, gravidez e mais",
+  "duracao_minutos": 60,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Aplicar corretamente o DEA em crianças de 1 a 8 anos, priorizando eletrodos pediátricos ou atenuador de dose",
+    "Descrever a posição antero-posterior dos eletrodos em crianças e comparar com a posição anterolateral em adultos",
+    "Tomar a decisão correta quando apenas eletrodos adultos estão disponíveis para uma criança",
+    "Descrever a abordagem de DEA em lactentes (<1 ano) e por que o desfibrilador manual é preferido",
+    "Adaptar o protocolo de DEA nas situações especiais: tórax molhado, marca-passo/CDI, patch transdérmico, tórax cabeludo e gravidez",
+    "Justificar cada adaptação com base na fisiologia e na segurança do operador e da vítima"
+  ],
+  "materiais": [
+    "DEA de treinamento com eletrodos pediátricos e adultos",
+    "Manequim pediátrico (criança) e manequim adulto",
+    "Eletrodos pediátricos e adultos — comparação lado a lado",
+    "Simulador de marca-passo subcutâneo (almofada ou protótipo de espuma)",
+    "Toalha e recipiente com água (para simular tórax molhado)",
+    "Imagens de patch transdérmico (nitroglicerina, hormônio, nicotina)",
+    "Barbeador descartável (item do kit DEA)",
+    "Boneco fetal simulado para demonstração da gravidez"
+  ],
+  "conteudo": {
+    "introducao": "O DEA foi originalmente desenvolvido para adultos — mas paradas cardíacas ocorrem também em crianças e em situações que exigem adaptações do protocolo padrão. Conhecer essas adaptações é essencial para não hesitar em uma emergência e para aplicar o DEA da forma mais segura e eficaz possível. A AHA 2020 e o ILCOR CoSTR 2023 estabelecem orientações claras para o uso de DEA em populações especiais — orientações que frequentemente contradizem o instinto do socorrista ('não tenho o eletrodo certo, não vou usar'). Esta aula resolve essas dúvidas com respostas clínicas precisas.",
+    "contexto_clinico": "PCR em crianças tem etiologia diferente dos adultos: a causa mais comum é RESPIRATÓRIA (hipóxia), não cardíaca primária. Portanto, as ventilações são relativamente mais importantes em crianças do que em adultos. Quando a FV ocorre em crianças (especialmente em cardiopatias congênitas, miocardites, síncopes cardíacas em atletas jovens, afogamento com FV), a desfibrilação precoce com dose de energia apropriada é igualmente essencial. A dose pediátrica recomendada é 2-4 J/kg (primeira dose 2 J/kg; doses subsequentes 4 J/kg), enquanto os DEAs adultos entregam 150-200 J — potencialmente excessivo para crianças pequenas, porém ainda melhor que nenhum choque.",
+    "mnemonica": {
+      "acronimo": "PEDE-DEA",
+      "descricao": "P — Pediátrico: use eletrodos ou atenuador pediátrico se disponível | E — Em crianças: posição antero-posterior (frente e costas) | D — Dose: pediátrico reduz energia automaticamente | E — Especiais: adapte para marca-passo, patch, pelo, molhado | D — Disponível apenas adulto? USE! Melhor que não desfibrilar | E — Eletrodo adulto em crianças: afaste 8 cm entre os eletrodos | A — Ação imediata — não adie por falta do eletrodo 'perfeito'"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "DEA em crianças (1-8 anos) — eletrodos pediátricos e posição antero-posterior",
+        "descricao": "DEFINIÇÃO DE CRIANÇA PARA DEA: 1 a 8 anos de idade (ou menos de 25 kg — critério de peso quando a idade é incerta). Acima de 8 anos: protocolo adulto. Abaixo de 1 ano (lactente): ver passo 2. ELETRODOS PEDIÁTRICOS (preferência): eletrodos menores com atenuador de dose integrado que reduz a energia entregue para níveis apropriados para crianças (tipicamente 50-75 J, versus 150-200 J do adulto). Se disponíveis, SEMPRE use os pediátricos em crianças de 1-8 anos. CHAVE ATENUADORA (sistema alternativo): alguns DEAs têm uma chave ou cabo separado que ativa o modo pediátrico e reduz a energia — usar conforme instrução do fabricante. POSIÇÃO ANTERO-POSTERIOR dos eletrodos em crianças: diferente da posição anterolateral do adulto, em crianças o tórax pequeno não permite posicionar os dois eletrodos na frente sem sobreposição. TÉCNICA: Eletrodo 1 (ANTERIOR): centro do tórax anterior, entre os mamilos (posição esternal). Eletrodo 2 (POSTERIOR): centro das costas, entre as escápulas. Posicione o primeiro eletrodo na frente e o segundo nas costas — o vetor elétrico atravessa o coração de forma eficaz com essa disposição. COMO POSICIONAR: (1) Exponha o tórax anterior. (2) Posicione o eletrodo anterior no centro do tórax. (3) Vire gentilmente a criança para o lado ou decúbito lateral, posicione o eletrodo posterior no centro das costas, entre as escápulas. (4) Coloque a criança em decúbito dorsal novamente sobre o eletrodo posterior. (5) Os dois eletrodos não devem se tocar entre si — o tórax da criança deve mantê-los separados.",
+        "dica_instrutor": "Use o manequim pediátrico para demonstrar a posição antero-posterior. Mostre visualmente a diferença entre os eletrodos adulto (grandes) e pediátrico (menores). Faça cada aluno praticar o posicionamento antero-posterior pelo menos uma vez. Enfatize: 'frente e costas, não dois na frente'.",
+        "erros_comuns": [
+          "Usar posição anterolateral em crianças pequenas — os eletrodos podem se sobrepor sobre o coração pequeno, criando curto-circuito",
+          "Não usar os eletrodos pediátricos disponíveis e usar adulto por hábito — sempre priorize o pediátrico se disponível",
+          "Confundir a posição do eletrodo anterior — deve ser no CENTRO do tórax, não à direita do esterno como no adulto"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Apenas eletrodos adultos disponíveis para uma criança — o que fazer",
+        "descricao": "SITUAÇÃO: você está diante de uma criança de 1-8 anos em PCR e o DEA disponível tem apenas eletrodos adultos — sem atenuador pediátrico. O QUE FAZER: USE OS ELETRODOS ADULTOS. A AHA 2020 e ILCOR CoSTR 2023 são explícitos: é preferível desfibrilar com eletrodos adultos em uma criança do que NÃO desfibrilar. A ausência do eletrodo 'correto' NUNCA é justificativa para não usar o DEA em uma criança com FV. TÉCNICA COM ELETRODOS ADULTOS EM CRIANÇA: Use a posição ANTERO-POSTERIOR da mesma forma (eletrodo anterior no centro do tórax, eletrodo posterior nas costas). Se os eletrodos adultos forem muito grandes e houver risco de sobreposição mesmo na posição antero-posterior (criança muito pequena): mantenha pelo menos 1-2 cm de distância entre as bordas dos eletrodos — nunca os sobreponha. Se necessário, use posição ANTEROLATERAL separando ao máximo os eletrodos — melhor que antero-posterior com sobreposição. ENERGIA EXCESSIVA EM CRIANÇAS: estudos retrospectivos mostram que crianças desfibriladas com energia de adulto (150-200 J) sem atenuador têm boa sobrevivência, sem evidência de lesão miocárdica permanente significativa. O risco de não desfibrilar é muito maior que o risco de energia excessiva. COMUNICAÇÃO: informe ao SAMU que foi usado DEA com eletrodos adultos em criança — a equipe de ACLS pediátrico realizará avaliação posterior.",
+        "dica_instrutor": "Apresente o cenário como dilema: 'A criança está em PCR. Você tem DEA adulto. O que você faz?' — deixe os alunos discutir. Em seguida, resolva com a diretriz AHA 2020 clara. Treine a posição antero-posterior com eletrodos adultos no manequim pediátrico para que os alunos vejam que é viável.",
+        "erros_comuns": [
+          "Não usar o DEA em uma criança por falta do eletrodo pediátrico — esse é o erro mais grave possível nessa situação",
+          "Usar eletrodos adultos em posição anterolateral padrão sem verificar sobreposição — risco de curto-circuito",
+          "Esperar um DEA pediátrico ser trazido enquanto a criança permanece em FV sem tratamento — não espere"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "DEA em lactentes (<1 ano)",
+        "descricao": "DEFINIÇÃO: lactentes são crianças com menos de 1 ano de idade. PCR em lactentes é principalmente por causas respiratórias (obstrução de vias aéreas, apneia, bronquiolite grave, síndrome da morte súbita do lactente — SMSL). FV é menos comum mas ocorre em cardiopatias congênitas, hipercalemia e outras condições. PREFERÊNCIA: o desfibrilador MANUAL com dose ajustável de energia (2 J/kg) é o tratamento ideal para lactentes em FV, pois a energia pode ser titulada com precisão. O DEA automático não ajusta a energia por peso abaixo de 10 kg. QUANDO USAR DEA EM LACTENTE: se o desfibrilador manual NÃO estiver disponível e houver suspeita de FV (colapso súbito em cardiopatia congênita conhecida, ou DEA indicar choque), use o DEA. A AHA 2020 aceita o DEA como alternativa aceitável em lactentes quando não há desfibrilador manual disponível. TIPO DE DEA PARA LACTENTE: preferência por DEA com eletrodos pediátricos e atenuador de dose. Se apenas eletrodos adultos: use conforme descrito no passo 2. POSICIONAMENTO: mesma posição antero-posterior, com atenção extra à sobreposição em tórax muito pequeno. Em lactentes muito pequenos (<4 kg), pode ser necessário um eletrodo anterior e um posterior com afastamento máximo possível. PRIORIDADE ABSOLUTA EM LACTENTES: ventilação e oxigenação são MAIS IMPORTANTES que desfibrilação em lactentes (causa respiratória predominante). As 5 ventilações iniciais (protocolo de vítima afogada é aplicado aqui) e a sequência A-B-C têm maior peso relativo.",
+        "dica_instrutor": "Use um boneco pequeno para simular o tamanho de um lactente. Demonstre como os eletrodos adultos ficam grandes em relação ao tórax de um lactente. Ressalte: 'o SAMU deve chegar o mais rápido possível — em lactentes a progressão é muito rápida'.",
+        "erros_comuns": [
+          "Não usar o DEA em um lactente em FV por falta de equipamento ideal — use o que tiver disponível",
+          "Negligenciar as ventilações em lactentes focando apenas nas compressões como num adulto",
+          "Posicionar os eletrodos antero-posteriores sem verificar sobreposição em lactente muito pequeno"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Situações especiais — tórax molhado, marca-passo/CDI, patch transdérmico, tórax cabeludo",
+        "descricao": "TÓRAX MOLHADO (afogamento, chuva, suor excessivo): Água na superfície da pele conduz eletricidade — pode fazer o choque se dispersar pela superfície em vez de atravessar o coração, reduzindo a eficácia. Pode também causar choque elétrico no socorrista. AÇÃO: seque rapidamente o tórax com toalha ou gaze antes de posicionar os eletrodos. Se o resgate foi aquático, seque o tórax ao mover a vítima para superfície sólida e seca. Não precisa secar perfeitamente — razoavelmente seco já é suficiente. MARCA-PASSO OU CDI (Cardioversor-Desfibrilador Implantável): esses dispositivos são visíveis como protuberância subcutânea (geralmente abaixo da clavícula esquerda ou direita). Posicionado diretamente sobre um CDI, o eletrodo do DEA pode interferir com o dispositivo e comprometer o choque. AÇÃO: posicione o eletrodo do DEA a pelo menos 8 cm (3 dedos) de distância do dispositivo implantado. Use a posição anterolateral alternativa ou antero-posterior se necessário para evitar sobreposição. O DEA pode ainda assim indicar choque e o choque pode ser aplicado com segurança — o CDI não explode. Após o choque, o CDI pode precisar de reprogramação por especialista. PATCH TRANSDÉRMICO (medicamentos transdérmicos — nitroglicerina, hormônio, antieméticos, analgésicos, nicotina): o patch pode criar barreira de impedância não condutora entre o eletrodo e a pele. AÇÃO: remova o patch com luvas (pode ser absorvido percutaneamente pelo socorrista), limpe e seque a área antes de posicionar o eletrodo. Se não conseguir remover rapidamente (patch muito aderido): posicione o eletrodo em área diferente, longe do patch. TÓRAX MUITO CABELUDO: pelos excessivos impedem boa aderência do eletrodo, criam bolsas de ar que prejudicam o contato elétrico e podem causar queimaduras de pele pelo arco elétrico. AÇÃO: use o barbeador do kit DEA para rapar rapidamente a área de posicionamento dos eletrodos. Se não houver barbeador: aplique os eletrodos com pressão firme e mantenha-os pressionados. Em último caso, aplique o eletrodo, retire-o rapidamente (criará remoção de pelos pela adesividade do gel), e reposicione — o segundo posicionamento terá melhor contato.",
+        "dica_instrutor": "Prepare um 'estação de situações especiais' com marcadores de marca-passo desenhados no manequim, toalha molhada no tórax, patch adesivo simulado e pelos simulados (velcro ou pelo de tecido). Rotacione os alunos pelas situações. Cronometre a solução de cada situação — meta: <30 segundos adicionais para resolver cada situação especial.",
+        "erros_comuns": [
+          "Posicionar eletrodo SOBRE o marca-passo/CDI — pode comprometer o funcionamento do dispositivo e a eficácia do choque",
+          "Não remover o patch transdérmico — cria barreira para o choque e pode queimar a pele sob o eletrodo",
+          "Não secar o tórax molhado antes de posicionar os eletrodos — risco para o socorrista e eficácia reduzida",
+          "Não usar o barbeador do kit por considerar secundário — pelos excessivos comprometem significativamente o contato elétrico"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "DEA na gravidez",
+        "descricao": "O USO DO DEA É SEGURO NA GRAVIDEZ. Esta afirmação deve ser enfatizada porque o medo de prejudicar o feto é uma das principais causas de hesitação no uso do DEA em gestantes — e essa hesitação pode matar tanto a mãe quanto o bebê. FISIOLOGIA: o choque elétrico do DEA é aplicado entre os eletrodos posicionados no tórax materno — a corrente percorre o coração materno e NÃO atinge diretamente o útero ou o feto. A energia é absorvida pelos tecidos corporais entre os eletrodos antes de atingir o abdome. Estudos de casos documentam uso de DEA em gestantes sem evidência de dano fetal. A MELHOR CHANCE DO FETO É QUE A MÃE SEJA RESSUSCITADA: em PCR materna, o feto entra em sofrimento fetal agudo em minutos pela hipóxia. A RCP e a desfibrilação da mãe são o ÚNICO tratamento para o feto nesse momento. ADAPTAÇÕES DO PROTOCOLO EM GESTANTE: eletrodos na posição padrão adulta (anterolateral), pois os eletrodos ficam no tórax, não no abdome. Deslocamento uterino manual para a esquerda durante as compressões (inclinar a vítima 15-30° para a esquerda) para reduzir compressão da veia cava inferior pelo útero gravídico — essa é uma adaptação para a RCP, não para o DEA especificamente. O DEA é usado da mesma forma que em qualquer adulto, sem nenhuma modificação técnica. GRAVIDEZ AVANÇADA E ELETRODOS: em gestação avançada (terceiro trimestre), o útero gravídico empurra o coração para cima e para a esquerda. O posicionamento padrão dos eletrodos ainda é adequado — não é necessário alterar a posição dos eletrodos pela gravidez.",
+        "dica_instrutor": "Use o boneco fetal para demonstrar a distância entre os eletrodos torácicos e o útero. Reforce com convicção: 'DEA é seguro na gravidez — NUNCA hesite'. Treine o deslocamento uterino manual esquerdo combinado com o uso do DEA.",
+        "erros_comuns": [
+          "Hesitar em usar o DEA em gestante com FV por medo de prejudicar o feto — esse erro é letal para ambos",
+          "Posicionar os eletrodos no abdome ou abaixo do útero pensando em 'proteger o bebê' — posição errada e ineficaz",
+          "Não realizar o deslocamento uterino manual esquerdo durante as compressões em gestante — compromete o retorno venoso"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Crianças 1-8 anos: use eletrodos pediátricos com atenuador. Posição antero-posterior (frente e costas)",
+      "Sem eletrodos pediátricos para criança em FV: USE os adultos — melhor que NÃO desfibrilar",
+      "Lactentes (<1 ano): prefira desfibrilador manual (2 J/kg). Use DEA apenas se manual indisponível",
+      "Tórax molhado: SEQUE antes de posicionar eletrodos — risco para o socorrista e eficácia reduzida",
+      "Marca-passo/CDI: posicione o eletrodo a >8 cm do dispositivo implantado — altere posição se necessário",
+      "Patch transdérmico: REMOVA com luvas e limpe a área antes de posicionar o eletrodo",
+      "Tórax cabeludo: RASPE com o barbeador do kit; pressão extra nos eletrodos se não houver barbeador",
+      "Gravidez: DEA é SEGURO — use normalmente sem qualquer modificação técnica nos eletrodos"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA deixe de usar o DEA em uma criança de 1-8 anos em PCR por falta de eletrodos pediátricos. A AHA 2020 é explícita: é preferível desfibrilar com eletrodos adultos do que não desfibrilar. A FV não tratada é fatal."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "GRAVIDEZ NÃO É CONTRAINDICAÇÃO AO DEA. Hesitar em usar o DEA em uma gestante com FV é um erro grave que resulta em morte materna e fetal. O choque elétrico não atinge o feto através dos eletrodos torácicos."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Eletrodo sobre ou muito próximo de CDI (Cardioversor-Desfibrilador Implantável): o choque pode não ser eficaz e pode danificar o dispositivo. Posicione a >8 cm do dispositivo. Após o atendimento, o CDI deve ser verificado por cardiologista."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Patch transdérmico de nitroglicerina: manipule com luvas — pode causar hipotensão no socorrista por absorção percutânea. Remova antes de posicionar o eletrodo e descarte em superfície segura."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em crianças, a principal causa de PCR é RESPIRATÓRIA — a qualidade das ventilações é relativamente mais importante que em adultos. Nunca negligencie as ventilações em PCR pediátrica, mesmo com DEA disponível."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Posiciona corretamente os eletrodos em posição antero-posterior em manequim pediátrico", "peso": "Obrigatório" },
+      { "criterio": "Toma decisão correta de usar eletrodos adultos quando pediátricos não estão disponíveis para criança em PCR", "peso": "Obrigatório" },
+      { "criterio": "Resolve corretamente as 4 situações especiais: tórax molhado, marca-passo, patch e pelos", "peso": "Essencial" },
+      { "criterio": "Afirma com convicção que DEA é seguro na gravidez e não hesita no cenário simulado", "peso": "Essencial" },
+      { "criterio": "Explica por que desfibrilador manual é preferido em lactentes mas DEA é aceitável", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma criança de 5 anos está em PCR por FV documentada. O único DEA disponível tem eletrodos adultos. Qual é a conduta correta?",
+        "alternativas": [
+          "Não usar o DEA — eletrodos adultos podem causar lesão cardíaca permanente em crianças",
+          "Aguardar um DEA pediátrico ser trazido de outro local antes de desfibrilar",
+          "Usar os eletrodos adultos em posição antero-posterior, priorizando que os eletrodos não se sobreponham",
+          "Usar os eletrodos adultos na posição anterolateral padrão do adulto, pois a criança já tem 5 anos"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A AHA 2020 é explícita: é preferível desfibrilar com eletrodos adultos do que não desfibrilar. A conduta correta é usar os eletrodos adultos em posição antero-posterior (eletrodo anterior no centro do tórax, eletrodo posterior nas costas), garantindo que não haja sobreposição entre eles. Aguardar eletrodos pediátricos enquanto a criança permanece em FV é um erro que reduz dramaticamente as chances de sobrevivência."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao examinar uma vítima adulta para usar o DEA, você nota uma protuberância subcutânea abaixo da clavícula direita — provavelmente um CDI. Como posicionar os eletrodos?",
+        "alternativas": [
+          "Posicionar o eletrodo direito diretamente sobre o dispositivo para garantir melhor contato com o coração",
+          "Não usar o DEA — o choque pode fazer o CDI explodir e causar lesão ao socorrista",
+          "Posicionar o eletrodo direito a pelo menos 8 cm do dispositivo, adaptando a posição para evitar sobreposição",
+          "Remover cirurgicamente o CDI antes de aplicar o choque — encaminhar ao hospital"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Com CDI ou marca-passo implantado, o eletrodo do DEA deve ser posicionado a pelo menos 8 cm (aproximadamente 3 dedos) do dispositivo. O CDI não explode com o choque do DEA. A posição pode ser adaptada (anterolateral com eletrodo direito mais baixo, ou antero-posterior) para garantir a distância mínima. Após o atendimento, o CDI deve ser verificado por cardiologista para possível reprogramação."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma gestante de 28 semanas colapsou em um shopping. O DEA indica FV. Qual afirmação sobre o uso do DEA está CORRETA?",
+        "alternativas": [
+          "Não usar o DEA — o choque elétrico atravessa o útero e pode parar o coração do feto",
+          "Usar o DEA normalmente com eletrodos na posição padrão adulta — DEA é seguro na gravidez",
+          "Usar apenas metade da energia do DEA para proteger o feto — pressionar o botão por menos de 1 segundo",
+          "Realizar o parto emergencial primeiro para remover o feto antes de desfibrilar a mãe"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O DEA é completamente seguro na gravidez. O choque elétrico é aplicado entre eletrodos torácicos e não atinge diretamente o útero ou o feto. A corrente é absorvida pelos tecidos do tórax materno. A melhor intervenção para o feto é ressuscitar a mãe — a PCR materna causa sofrimento fetal hipóxico em minutos. Use o DEA normalmente, sem qualquer modificação técnica nos eletrodos."
+      },
+      {
+        "id": 4,
+        "pergunta": "Ao preparar o tórax de uma vítima para o DEA, você encontra um patch transdérmico de nitroglicerina na área onde seria posicionado o eletrodo esquerdo. O que fazer?",
+        "alternativas": [
+          "Posicionar o eletrodo diretamente sobre o patch — ele é pequeno e não interfere significativamente",
+          "Cortar o patch ao meio para reduzir a interferência e posicionar o eletrodo sobre a metade restante",
+          "Com luvas, remover o patch e limpar a área antes de posicionar o eletrodo; se impossível de remover, reposicionar o eletrodo em área diferente",
+          "Usar apenas o eletrodo direito e dispensar o esquerdo — um eletrodo é suficiente para análise do ritmo"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O patch transdérmico cria barreira de impedância que impede o contato adequado do eletrodo e pode causar queimadura de pele. Deve ser removido com luvas (nitroglicerina pode causar hipotensão no socorrista por absorção cutânea), e a área deve ser limpa antes de posicionar o eletrodo. Se a remoção for impossível, reposicione o eletrodo em área próxima sem o patch. Dois eletrodos adequadamente posicionados são sempre necessários."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Pediatric Basic Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 CoSTR — Pediatric Life Support",
+      "ano": 2023
+    },
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "Cardiac Arrest in Pregnancy — A Scientific Statement from the AHA",
+      "ano": 2015,
+      "doi": "10.1161/CIR.0000000000000300"
+    },
+    {
+      "org": "PALS — Pediatric Advanced Life Support",
+      "titulo": "AHA PALS Provider Manual, 2020 Edition",
+      "ano": 2020
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider + PALS / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M04-A05",
+  "aula_anterior": "NT-ESC-003-M04-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

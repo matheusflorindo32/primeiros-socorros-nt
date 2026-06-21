@@ -1,0 +1,231 @@
+{
+  "id": "NT-ESC-STB-001-M02-A04",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M02",
+  "sequencia": 7,
+  "titulo": "Técnica 3B — Simuladores Hemorrágicos e Critérios de Competência do Instrutor",
+  "subtitulo": "Como configurar simuladores, avaliar alunos com critérios oficiais e emitir certificação STB®",
+  "duracao_minutos": 90,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Identificar os tipos de simuladores hemorrágicos utilizados no programa Stop The Bleed® e as características técnicas de cada um",
+    "Configurar e operar simuladores de membro e torso para as três estações de prática do curso STB",
+    "Aplicar os critérios oficiais de competência ACS para avaliação de pressão direta (5 critérios), wound packing (6 critérios) e torniquete (7 critérios)",
+    "Distinguir erros críticos de erros não críticos na avaliação de alunos, aplicando a política de remediação imediata corretamente",
+    "Conduzir o processo de certificação de alunos aprovados, incluindo preenchimento do formulário e emissão do certificado STB",
+    "Orientar alunos sobre compra e manutenção de equipamentos para kit de treinamento STB próprio"
+  ],
+  "materiais": [
+    "Simulador de membro com hemorragia por pressão (ex: Simulaids Bleeding Wound Moulage ou similar) — 1 por estação",
+    "Simulador de torso com ferida cavitária (ex: M.A.S.T. Torso Trainer ou similar) — 1 por estação de packing",
+    "Sangue sintético (composição water-based, não manchante, lavável) — 500 mL por turma de 10 alunos",
+    "Gazes de 10×10 cm — mínimo 20 unidades por estação",
+    "Gaze hemostática (Combat Gauze ou QuikClot) — 1 unidade para demonstração",
+    "Luvas de procedimento nitrílicas — 2 pares por aluno",
+    "Formulário de avaliação de competência STB (um por aluno, três estações)",
+    "Certificado STB oficial em papel sulfite 75g (ou modelo digital) — um por aluno aprovado",
+    "Caneta permanente para assinatura do instrutor e do aluno no certificado",
+    "Sacolas de descarte de sangue sintético e materiais contaminados",
+    "Detergente enzimático e esponjas para limpeza de simuladores após o uso"
+  ],
+  "conteudo": {
+    "introducao": "A fidelidade do treinamento é diretamente proporcional ao realismo do simulador — e o realismo não exige equipamentos caros. Um bom simulador hemorrágico para o programa STB deve reproduzir a aparência visual do sangramento (cor, volume, fluxo), a sensação tátil do tecido e da cavidade da ferida, e o feedback de sucesso (sangramento cessa quando a técnica é aplicada corretamente). Como instrutor STB, você é responsável por configurar os simuladores, operar o 'sangramento' durante a avaliação, aplicar os critérios de competência com objetividade e emitir ou negar a certificação com base em evidência registrada. Esta aula cobre desde a escolha e operação dos simuladores até o processo formal de certificação de cada aluno.",
+    "contexto_clinico": "A validade do treinamento de habilidades motoras depende da transferência de aprendizado para situações reais. Estudos de simulação em medicina de emergência mostram que treinamento com simuladores de alta fidelidade (inclusive os de baixo custo, como esponjas molhadas com corante) produz retenção de habilidades significativamente superior ao treinamento apenas teórico ou em vídeo. O programa STB adota a filosofia de 'competência comprovada em simulador' antes de certificar — um aluno que não demonstra a técnica correta no simulador não recebe o certificado, independentemente do desempenho teórico. O instrutor é o guardião da qualidade do programa: uma certificação indevida pode criar falsa confiança e comprometer a segurança da vítima real.",
+    "mnemonica": {
+      "acronimo": "SIMULA",
+      "descricao": "S — Sangue sintético preparado antes da aula | I — Instrutor opera o simulador e controla o 'sangramento' | M — Meta clara: todos os critérios atingidos = competente | U — Uma chance de remediação antes de reprovar | L — Lista de checklist preenchida por aluno e por estação | A — Aprovado = certificado emitido com assinatura e data"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Tipos de simuladores hemorrágicos para o programa STB",
+        "descricao": "SIMULADOR DE MEMBRO COM HEMORRAGIA POR PRESSÃO: representa um braço ou perna com ferida superficial ou amputação parcial com sangramento ativo. O sangue sintético é bombeado manualmente (seringa ou pêra de borracha conectada ao interior do simulador) pelo instrutor para simular fluxo ativo durante a avaliação. Após aplicação correta de pressão ou torniquete, o instrutor para de bombear — simulando o controle do sangramento. MODELOS COMERCIAIS: Simulaids Bleeding Wound Moulage (US$ 80-150), NAR Moulage Kit, Blue Phantom Tourniquet Trainer. ALTERNATIVA LOW-COST VALIDADA: espuma de alta densidade coberta com látex sintético ou tecido de neoprene, com reservatório interno de seringa de 60 mL preenchida com sangue sintético. Custo total: aproximadamente R$ 80-120 para construção caseira. SIMULADOR DE TORSO COM FERIDA CAVITÁRIA: representa o tronco com ferida penetrante profunda para treino de wound packing. Deve ter cavidade de pelo menos 8-10 cm de profundidade e 3-4 cm de diâmetro para simular realisticamente o packing. MODELOS COMERCIAIS: M.A.S.T. Torso Trainer (US$ 200-350), TraumaFX Wound Packing Trainer. ALTERNATIVA LOW-COST: tubo de PVC de 4 polegadas embutido em bloco de espuma de isopor revestido com látex colorido — cavidade interna acessível para packing. MOULAGE DE FERIDA COM SANGUE SINTÉTICO: aplicação cosmética de cera de moulage (moulage wax) ou látex de moulage sobre a pele do ator/manequim para criar a aparência realista de ferida lacerada. Sangue sintético aplicado por cima completa o efeito visual. Útil em simulações de alta fidelidade com atores de vítima (moulage actors).",
+        "dica_instrutor": "Prepare os simuladores 20 minutos antes do início da aula. Encha os reservatórios e verifique que o fluxo de sangue sintético funciona antes dos alunos chegarem. Um simulador que falha durante a avaliação quebra a imersão e compromete a avaliação. Se possível, tenha um simulador reserva disponível.",
+        "erros_comuns": [
+          "Não verificar o funcionamento do reservatório antes do início da aula — falha técnica durante a avaliação",
+          "Usar sangue sintético muito diluído (rosa em vez de vermelho) — realismo insuficiente reduz impacto do treinamento",
+          "Não operar o simulador durante a avaliação (deixar o sangue estático) — o aluno não recebe feedback do resultado de sua técnica"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Sangue sintético — composição, preparo, descarte e limpeza",
+        "descricao": "COMPOSIÇÃO DO SANGUE SINTÉTICO CASEIRO (fórmula validada pelo STB): 1 litro de água, 2 colheres de sopa de farinha de milho (amido de milho) para viscosidade, 1 colher de chá de corante alimentar vermelho, algumas gotas de corante alimentar azul (para escurecer e aproximar da cor real), 1 colher de sopa de sabão de coco líquido (facilita a limpeza posterior). Misture a frio até dissolver e aqueça brevemente se necessário. O sangue sintético deve ter viscosidade levemente maior que água — escorre mas não flui como água pura. SANGUE SINTÉTICO COMERCIAL: Fake Blood Professional (Mehron, US$ 8-12 por 480 mL), Kryolan Artificial Blood (dermato-testado, indicado para pele sensível). PREPARO ANTES DA AULA: prepare no máximo 24 horas antes e armazene em geladeira para evitar fermentação do amido. Agite antes de usar. DESCARTE CORRETO: o sangue sintético NÃO é resíduo biológico — não requer descarte especial como sangue real. Pode ser descartado no ralo convencional após diluição com água. Materiais como gazes e panos embebidos com sangue sintético são lixo comum (não infectante). LIMPEZA DOS SIMULADORES APÓS O USO: (1) Enxágue imediatamente com água fria — água quente fixa o amido e cora permanentemente; (2) Aplique detergente neutro ou enzimático; (3) Use esponja não abrasiva para não danificar o látex ou neoprene; (4) Enxágue completamente; (5) Seque ao ar ou com pano limpo; (6) Armazene em local seco — umidade residual promove desenvolvimento de mofo no simulador. LIMPEZA DE SUPERFÍCIES: o corante alimentar pode manchar superfícies porosas (madeira sem verniz, tecidos) — use lona protetora ou plástico na área de treinamento.",
+        "dica_instrutor": "Prepare o sangue sintético no início do curso de instrutor e peça aos alunos-instrutores que preparem também — é uma habilidade prática que precisarão dominar. Demonstre a limpeza ao vivo no final da aula para que todos saibam como fazer. Tenha sempre papel toalha e uma bacia com água em cada estação.",
+        "erros_comuns": [
+          "Usar corante alimentar puro sem amido — flui como água e não simula a viscosidade real do sangue",
+          "Usar água quente para limpeza — fixa o amido e torna a limpeza muito mais difícil",
+          "Descartar como resíduo biológico desnecessariamente — gera custo e confusão sem necessidade"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Critérios oficiais de competência STB por técnica",
+        "descricao": "O programa STB define critérios binários (competente / necessita de prática) para cada técnica. PRESSÃO DIRETA — 5 critérios: (PD1) Identifica hemorragia grave e verbaliza ou demonstra a decisão de agir imediatamente; (PD2) Coloca proteção de barreira (luvas ou equivalente) antes do contato com o sangue; (PD3) Posiciona o curativo diretamente sobre a ferida cobrindo toda a extensão do sangramento; (PD4) Aplica pressão com toda a força do corpo (peso corporal, não apenas força de mãos) por pelo menos 3 minutos contínuos no cenário de simulação (equivalente didático aos 10-15 min reais); (PD5) Não remove o primeiro curativo quando sangue atravessa — adiciona mais curativo por cima. WOUND PACKING — 6 critérios: (WP1) Identifica ferida cavitária profunda como indicação de packing em vez de pressão superficial; (WP2) Coloca proteção de barreira antes do contato; (WP3) Vai ao fundo da cavidade com o dedo antes de inserir a gaze — verifica a profundidade; (WP4) Insere a gaze até o fundo da cavidade (fundo de saco) e preenche do interior para o exterior; (WP5) Preenche toda a cavidade completamente antes de iniciar a compressão; (WP6) Aplica pressão direta firme sobre a gaze por pelo menos 3 minutos após o packing completo. TORNIQUETE — 7 critérios: ver Aula A03 desta unidade — os 7 critérios LAPAT são avaliados por checklist individual. ERRO CRÍTICO: erro que compromete diretamente a eficácia da técnica e coloca a vida da vítima em risco em situação real. Exemplos: não pressionar com força suficiente, não ir ao fundo da cavidade no packing, não girar o torniquete até parar o sangramento, não travar o bastão. ERRO NÃO CRÍTICO: erro de protocolo que não compromete a eficácia imediata. Exemplos: não verbalizar a decisão mas executar corretamente, esquecer de nomear o número da etapa. Erros críticos devem ser remediados antes da aprovação. Erros não críticos devem ser orientados mas não impedem a aprovação.",
+        "dica_instrutor": "Imprima o checklist de competência em formato de tabela com as três técnicas em colunas e os alunos em linhas — permite visão rápida do status de toda a turma. Marque com ✓ (competente) ou ✗ (necessita prática) em cada critério. Isso permite identificar padrões de dificuldade da turma e ajustar a ênfase pedagógica.",
+        "erros_comuns": [
+          "Avaliar globalmente ('passou' ou 'não passou') sem registrar critério por critério — perde a rastreabilidade da avaliação",
+          "Reprovar por erro não crítico sem oferecer remediação — viola a política STB de remediação imediata",
+          "Aprovar aluno que não atingiu todos os critérios obrigatórios por simpatia ou pressão de tempo"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Como dar feedback efetivo e conduzir a remediação",
+        "descricao": "O feedback na avaliação de habilidades motoras deve seguir três princípios: IMEDIATO (durante ou logo após o erro, não ao final de toda a sequência), ESPECÍFICO (descrever exatamente o que estava errado, não apenas 'não foi certo') e ACIONÁVEL (dizer o que o aluno deve fazer diferente — não apenas o que fez de errado). MODELO DE FEEDBACK SANDWICH (adaptar com cuidado): comece com o que foi correto → corrija o erro específico → termine com encorajamento. Exemplo: 'Você posicionou o torniquete no lugar certo [correto]. O bastão não está travado na presilha — encaixe aqui [específico e acionável, apontando para o componente]. Agora faça de novo — você consegue [encorajamento].' FEEDFORWARD vs FEEDBACK: feedforward é a instrução ANTES da execução ('antes de começar, lembre-se de ir ao fundo da cavidade com o dedo'). Feedforward reduz erros mais efetivamente que feedback pós-erro — use ambos. REMEDIAÇÃO IMEDIATA (Remediate on the spot): quando o aluno comete erro crítico, o instrutor deve interromper a avaliação, corrigir o ponto específico e dar uma nova oportunidade imediatamente (não na próxima turma). Exemplo: 'Pare. Veja: você parou de girar mas o sangramento continua ativo no simulador. Gire mais 3 vezes. Tente novamente.' LIDAR COM BLOQUEIO EMOCIONAL: alguns alunos entram em estado de congelamento (freeze) na simulação, especialmente ao ver o 'sangramento'. Estratégia: (1) Pause a simulação; (2) Pergunte em voz baixa o que está acontecendo; (3) Simplifique: 'Qual é o primeiro passo? Apenas o primeiro.' Um passo de cada vez retira o bloqueio.",
+        "dica_instrutor": "Nunca dê feedback vago como 'quase certo' ou 'foi bem mas pode melhorar' — o aluno não sabe o que mudar. Prefira: 'O curativo estava no local correto. A pressão foi insuficiente — use o peso do corpo, apoie os dois punhos sobre o curativo como se fosse fazer uma compressão torácica.' Demonstre novamente enquanto descreve.",
+        "erros_comuns": [
+          "Dar feedback ao final de toda a sequência quando erros poderiam ter sido corrigidos durante a execução",
+          "Usar linguagem técnica que o leigo não compreende ('você não fez compressão adequada') em vez de linguagem descritiva ('pressione mais forte, apoie todo o peso do seu corpo')",
+          "Não dar nova oportunidade de prática após a correção — o ciclo de aprendizagem não se completa sem prática após o feedback"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Registro de competência, certificação e quando reprovar vs remediar",
+        "descricao": "FORMULÁRIO DE AVALIAÇÃO STB: cada aluno deve ter um formulário individual com: nome completo, CPF ou identificação, data da aula, nome e credencial do instrutor, resultado por estação (competente / necessita de prática), assinatura do aluno e do instrutor. O formulário é o documento legal que suporta a emissão do certificado. POLÍTICA REPROVAR vs REMEDIAR: (a) Erro crítico na PRIMEIRA tentativa → remediação imediata + nova oportunidade na mesma sessão; (b) Erro crítico persiste após remediação imediata → documentar como 'necessita de prática', oferecer sessão adicional de treinamento agendada; (c) Aluno que recusa participar da prática → não pode ser avaliado — documento como 'não avaliado por recusa'; (d) NUNCA reprove sem oferecer pelo menos uma remediação com nova oportunidade. CERTIFICADO STB: o certificado oficial STB contém: nome do aluno, nome do instrutor certificado, número de credencial do instrutor (se programa afiliado ACS), data de conclusão, local do curso, validade de 2 anos, assinatura do instrutor. Se o programa é afiliado ao ACS BleedingControl.org, o certificado pode ter QR code de verificação online. VALIDADE E RENOVAÇÃO: a certificação STB tem validade de 2 anos. A renovação é feita por re-treinamento completo (não apenas prova teórica) — o ACS recomenda que habilidades motoras necessitam de prática regular para retenção. REGISTRO NO SISTEMA ACS: instrutores afiliados ao programa ACS BleedingControl.org devem registrar cada turma no portal online, informando número de alunos, local, data e número de certificados emitidos. PRIVACIDADE DE DADOS: dados dos alunos (CPF, email, telefone) são coletados com consentimento explícito e armazenados conforme LGPD (Lei Geral de Proteção de Dados — Lei 13.709/2018) — mínimo 3 anos para fins de verificação de certificado.",
+        "dica_instrutor": "Tenha os certificados impressos ou o template digital pronto antes da aula — emitir o certificado ao vivo ao final da sessão tem alto impacto emocional positivo para o aluno. Um aluno que sai com o certificado em mãos no mesmo dia reforça o valor do treinamento e é mais propenso a indicar para outros.",
+        "erros_comuns": [
+          "Emitir certificado sem preencher o formulário de avaliação — sem registro, o certificado não tem suporte documental",
+          "Aprovar aluno que não praticou (apenas assistiu) — viola o princípio de competência demonstrada do STB",
+          "Não informar o aluno sobre a validade de 2 anos e necessidade de renovação"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Equipamentos recomendados para montar um kit de treinamento STB",
+        "descricao": "O instrutor STB que pretende ministrar cursos regularmente deve investir em um kit de treinamento básico. LISTA DE EQUIPAMENTOS POR CATEGORIA: KIT MÍNIMO (R$ 400-800): 2 torniquetes CAT Generation 7 (para treino — separar dos de uso real), 1 SOFTT-W para demonstração comparativa, 1 RATS para demonstração em crianças, 10 gazes de 10x10 cm reutilizáveis (tecido de malha), 1 simulador de membro low-cost (construção caseira com esponja + seringa), corantes alimentares + amido de milho para sangue sintético, 10 pares de luvas de nitrilo, 1 caneta marcadora permanente, 10 formulários de avaliação impressos. KIT INTERMEDIÁRIO (+R$ 800-1.500): Adicionar: 1 simulador de torso comercial para wound packing, 1 pacote de gaze hemostática de treinamento (não hemostática real, apenas para demonstração da técnica), tabela de referência plastificada com critérios de competência, 1 kit de moulage básico (cera + látex + corantes), bolsa organizadora de instructor para todo o kit. KIT AVANÇADO (+R$ 2.000-4.000): Adicionar: 2 simuladores de membro comerciais com bomba de sangue sintético embutida, conjunto completo de moulage profissional (Mehron ou similar), impressora portátil para certificados instantâneos, projetor portátil para apresentação em campo, tablet com checklist digital (app de avaliação). MANUTENÇÃO DO KIT: limpe os simuladores após cada uso (protocolo da Aula A04-Passo 2), troque gazes de tecido quando deterioradas, verifique a integridade dos torniquetes a cada 3 meses (elasticidade do velcro, integridade do bastão), reponha sangue sintético antes de cada curso.",
+        "dica_instrutor": "Monte um 'kit de demonstração' que você pode levar para qualquer lugar — mochila ou bolsa compacta com 1 CAT, 1 gaze, 1 par de luvas, 1 seringa de sangue sintético e 1 pedaço de esponja envolto em tecido. Com esse kit mínimo você pode fazer uma demonstração impromptu em qualquer ambiente — escola, empresa, evento comunitário. Oportunidades de divulgação do STB surgem em momentos inesperados.",
+        "erros_comuns": [
+          "Usar os torniquetes de treinamento em situações reais — os torniquetes de treino são verificados com mais frequência e podem ter integridade comprometida",
+          "Não limpar os simuladores após o uso — fungos e deterioração do material comprometem o realismo e a vida útil",
+          "Comprar equipamentos genéricos de marcas desconhecidas para economizar — CATs falsificados e simuladores de baixa qualidade comprometem o treinamento"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Simuladores devem reproduzir aparência visual, sensação tátil e feedback de resultado (sangramento cessa com técnica correta)",
+      "Sangue sintético: amido de milho + corante vermelho + azul + sabão — limpe sempre com água FRIA",
+      "Pressão direta: 5 critérios | Wound Packing: 6 critérios | Torniquete: 7 critérios (LAPAT)",
+      "Erro crítico = compromete a vida → remediar imediatamente + nova oportunidade na mesma sessão",
+      "Erro não crítico = protocolo errado mas técnica eficaz → orientar, não reprovar",
+      "NUNCA emita certificado sem avaliação prática registrada no formulário individual",
+      "Certificado STB: validade 2 anos, renovação por re-treinamento completo",
+      "Kit mínimo: 2 CATs de treino, simulador low-cost, gazes, luvas, formulários — começo acessível para qualquer instrutor"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA use os torniquetes ou equipamentos do kit de TREINAMENTO em situações reais de emergência. Os equipamentos de treino passam por uso intensivo que pode comprometer sua integridade estrutural. Mantenha sempre equipamentos de uso real (emergência) separados e identificados dos de treinamento."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A emissão do certificado STB sem avaliação prática completa documentada é uma violação ética e dos padrões do programa ACS. Um aluno certificado sem competência real pode causar dano ao tentar aplicar a técnica em uma vítima real com confiança não justificada."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O sangue sintético com corante alimentar pode manchar roupas e superfícies de forma permanente. Informe os alunos para usarem roupas que possam ser manchadas ou forneça aventais descartáveis. Cubra o chão e as mesas com plástico ou lona nas estações de prática."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A LGPD (Lei 13.709/2018) exige que você obtenha consentimento explícito dos alunos para coleta de dados pessoais (nome, CPF, email) e que informe a finalidade (registro do certificado). Inclua o campo de consentimento na ficha de inscrição e guarde as fichas por no mínimo 3 anos."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A afiliação ao programa ACS BleedingControl.org não é obrigatória para ministrar aulas STB no Brasil, mas permite emitir certificados com validação internacional e registrar turmas no sistema global. O custo de afiliação e os requisitos atualizados estão em bleedingcontrol.org/about/instructor-resources."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Configura o simulador de membro com sangue sintético e verifica o funcionamento antes da aula", "peso": "Obrigatório" },
+      { "criterio": "Opera o simulador durante a avaliação (controla o fluxo de 'sangramento' e para quando a técnica é correta)", "peso": "Obrigatório" },
+      { "criterio": "Aplica os critérios de competência STB com checklist individual para cada aluno em cada estação", "peso": "Obrigatório" },
+      { "criterio": "Distingue erros críticos de não críticos e aplica remediação imediata para erros críticos", "peso": "Obrigatório" },
+      { "criterio": "Preenche o formulário de avaliação individual com resultado por critério e por estação", "peso": "Obrigatório" },
+      { "criterio": "Emite o certificado STB apenas para alunos que atingiram todos os critérios obrigatórios de todas as estações", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um aluno realizou wound packing mas não foi ao fundo da cavidade — preencheu apenas a parte superficial da ferida. O sangramento no simulador continua ativo. Segundo os critérios STB, o que o instrutor deve fazer?",
+        "alternativas": [
+          "Aprovar com observação, pois preencheu parte da cavidade e demonstrou o conceito",
+          "Reprovar imediatamente e encaminhar para sessão de retraining na próxima turma",
+          "Interromper, corrigir especificamente ('não foi ao fundo — use o dedo para alcançar o fundo da cavidade primeiro') e oferecer nova oportunidade imediatamente",
+          "Aguardar o final de toda a avaliação das três estações para dar feedback consolidado"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Não ir ao fundo da cavidade é um ERRO CRÍTICO do wound packing (WP3 e WP4) — compromete diretamente a eficácia da técnica. A política de remediação imediata (remediate on the spot) do STB determina: interromper, corrigir especificamente, oferecer nova oportunidade na mesma sessão. A reprovação direta para sessão futura viola a política — deve-se tentar a remediação primeiro."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a validade do certificado Stop The Bleed® e como é feita a renovação?",
+        "alternativas": [
+          "5 anos de validade, renovação apenas por prova teórica online no portal ACS",
+          "1 ano de validade, renovação automática se o aluno assistir a uma videoaula de atualização",
+          "2 anos de validade, renovação por re-treinamento completo presencial (teoria + prática avaliada)",
+          "A certificação STB não tem prazo de validade — uma vez certificado, sempre certificado"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O certificado STB tem validade de 2 anos. A renovação é feita por re-treinamento completo — o ACS determina que habilidades motoras de emergência requerem prática regular para manutenção da memória motora. Apenas prova teórica não é suficiente para renovação, pois não verifica a retenção da habilidade prática."
+      },
+      {
+        "id": 3,
+        "pergunta": "Durante a avaliação de pressão direta, o aluno esquece de verbalizar que está colocando barreira de proteção, mas demonstra na prática que coloca as luvas antes de tocar o simulador. Qual a conduta correta do instrutor?",
+        "alternativas": [
+          "Reprovar no critério PD2 — a verbalização é obrigatória nos critérios STB",
+          "Aprovar no critério PD2 — a execução correta é o que importa; verbalização é critério não crítico",
+          "Reprovar em toda a estação de pressão direta por incompletude do protocolo",
+          "Repetir toda a avaliação da estação a partir do início por falta de verbalização"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A verbalização (narrar o que está fazendo) é um critério não crítico — auxilia o instrutor a entender o raciocínio do aluno, mas não compromete a eficácia da técnica se a ação for executada corretamente. O aluno demonstrou na prática que coloca luvas antes do contato (PD2 executado). A política STB diferencia erro crítico (compromete eficácia) de não crítico (protocolo verbal, verbalização). Aprova-se a estação e orienta-se a verbalização."
+      },
+      {
+        "id": 4,
+        "pergunta": "Uma instrutora STB recebeu uma turma corporativa de 15 pessoas em 2 horas. Ao final, 2 alunos não atingiram o critério de 'girar até o sangramento parar' no torniquete mesmo após remediação. O que ela deve fazer?",
+        "alternativas": [
+          "Emitir certificado para todos — o esforço e a participação são suficientes para certificação corporativa",
+          "Documentar os 2 alunos como 'necessita de prática', oferecer sessão adicional agendada, não emitir certificado para eles até aprovação",
+          "Emitir certificado com ressalva escrita de que o critério de torniquete não foi atingido",
+          "Pedir para os 2 alunos assistirem a um vídeo do CAT em casa e auto-declarar competência"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Nenhuma forma de certificação parcial, certificado com ressalva ou auto-declaração é aceita nos padrões STB. Os 2 alunos que não atingiram o critério crítico mesmo após remediação devem ser documentados como 'necessita de prática', informados de que precisarão de uma sessão adicional, e não receber o certificado até demonstrarem competência. Emitir certificado sem competência comprovada viola os padrões éticos do programa."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons / Stop The Bleed",
+      "titulo": "Stop The Bleed — Bleeding Control Instructor Course: Instructor Manual 2022",
+      "ano": 2022
+    },
+    {
+      "org": "ACS / BleedingControl.org",
+      "titulo": "Instructor Resources and Competency Checklists — Bleeding Control Basic",
+      "ano": 2022
+    },
+    {
+      "org": "Ericsson KA, Krampe RT, Tesch-Römer C",
+      "titulo": "The Role of Deliberate Practice in the Acquisition of Expert Performance — Psychological Review",
+      "ano": 1993
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS — American College of Surgeons / Stop The Bleed",
+    "diretriz": "Stop The Bleed® Instructor Course 2022 — Competency Standards",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M03-A01",
+  "aula_anterior": "NT-ESC-STB-001-M02-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

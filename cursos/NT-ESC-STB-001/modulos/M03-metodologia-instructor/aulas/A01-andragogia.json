@@ -1,0 +1,201 @@
+{
+  "id": "NT-ESC-STB-001-M03-A01",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M03",
+  "sequencia": 8,
+  "titulo": "Andragogia — Como Adultos Aprendem Habilidades Motoras de Primeiros Socorros",
+  "subtitulo": "Fundamentos científicos do aprendizado adulto aplicados ao treinamento STB®",
+  "duracao_minutos": 60,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Distinguir os princípios da andragogia (ensino de adultos) da pedagogia (ensino de crianças), aplicando os 6 pressupostos de Malcolm Knowles ao design de aulas STB",
+    "Descrever as três fases da curva de aprendizagem de habilidades motoras (Fitts & Posner) e adaptar as estratégias de ensino a cada fase",
+    "Aplicar os princípios da prática deliberada (Ericsson) no planejamento das estações de treinamento STB, incluindo espaçamento, interleaving e feedback específico",
+    "Selecionar a forma de feedback mais eficaz (concorrente vs terminal; descritivo vs prescritivo) para cada situação de treinamento em habilidades de emergência",
+    "Identificar e manejar bloqueios emocionais (medo de sangue, trauma vicário) que interferem no aprendizado de habilidades hemostáticas"
+  ],
+  "materiais": [
+    "Slides de apresentação com modelos de aprendizagem adulta (Knowles, Fitts & Posner, Ericsson)",
+    "Quadro branco ou flipchart para atividade de brainstorming sobre experiências prévias dos alunos-instrutores",
+    "Fichas de reflexão individuais (tamanho cartão postal) para atividade de andragogia",
+    "Cronômetro para demonstração de prática espaçada vs massed practice",
+    "Material de escrita para cada participante"
+  ],
+  "conteudo": {
+    "introducao": "Por que dois alunos com o mesmo nível de inteligência e motivação aprendem a aplicar um torniquete em velocidades tão diferentes? A resposta está na ciência do aprendizado adulto — andragogia. Diferente das crianças, que aprendem pela absorção passiva de conteúdo em sala de aula, adultos aprendem pela resolução de problemas reais, pela conexão com experiências prévias e pela percepção imediata de utilidade do que estão aprendendo. Como instrutor STB, compreender como os adultos aprendem habilidades motoras de emergência não é apenas teoria acadêmica — é a diferença entre um aluno que executa o torniquete com segurança em uma emergência real e outro que esquece a técnica 48 horas após o treinamento.",
+    "contexto_clinico": "Estudos de retenção de habilidades de primeiros socorros em leigos mostram que, sem prática de reforço, 60-70% das habilidades motoras adquiridas em treinamento pontual são perdidas após 3-6 meses (Chamberlain et al., 2011). O mesmo estudo mostra que alunos que receberam feedback específico e tiveram oportunidades de prática espaçada retiveram as habilidades por 12-18 meses. Para o instrutor STB, o objetivo não é apenas ensinar a técnica no dia do curso — é estruturar o treinamento de forma que a habilidade seja retida e executável sob estresse em um momento de emergência real, potencialmente anos após o treinamento.",
+    "mnemonica": {
+      "acronimo": "ANDRAG",
+      "descricao": "A — Autonomia: adultos precisam sentir controle sobre o próprio aprendizado | N — Necessidade: aprendem o que percebem como necessário para suas vidas | D — Deliberada: a prática deve ser deliberada, não apenas repetitiva | R — Relevância: conteúdo conectado a experiências e problemas reais | A — Ativação: acione o conhecimento prévio antes de apresentar o novo | G — Gradual: a progressão de habilidades motoras segue fases previsíveis"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Os 6 pressupostos andragógicos de Knowles aplicados ao STB",
+        "descricao": "Malcolm Knowles (1913-1997) definiu 6 pressupostos sobre como adultos aprendem, que diferenciam o ensino de adultos do ensino de crianças. PRESSUPOSTO 1 — AUTOCONCEITO: adultos têm autoconceito independente e precisam sentir que são agentes do próprio aprendizado — não receptores passivos. Aplicação STB: evite aulas expositivas longas sem participação. Use perguntas abertas ('Quem já viu alguém sangrar muito? Como se sentiu?') para ativar o protagonismo. PRESSUPOSTO 2 — EXPERIÊNCIA PRÉVIA: adultos chegam ao treinamento com acúmulo de experiências (boas e ruins) que funcionam como filtro e âncora para o novo aprendizado. Aplicação STB: pergunte se alguém já viu ou viveu uma situação de hemorragia grave. Use as respostas como casos de estudo reais. PRESSUPOSTO 3 — PRONTIDÃO PARA APRENDER: adultos estão prontos para aprender quando o conteúdo é relevante para uma tarefa de vida real. Aplicação STB: abra o curso com dados de mortalidade evitável por hemorragia no Brasil — isso cria urgência e prontidão. PRESSUPOSTO 4 — ORIENTAÇÃO AO APRENDIZADO: adultos são orientados à resolução de problemas, não à absorção de conteúdo. Aplicação STB: estruture cenários ('você encontra alguém sangrando na rua') em vez de aulas teóricas lineares. PRESSUPOSTO 5 — MOTIVAÇÃO INTERNA: a motivação mais duradoura em adultos é interna (quero saber para poder ajudar) — não externa (vou aprender para tirar uma nota boa). Aplicação STB: reforce a identidade do aluno como potencial herói de uma emergência real — não como aluno cumprindo obrigação. PRESSUPOSTO 6 — NECESSIDADE DE SABER: adultos precisam saber por que estão aprendendo algo antes de se engajarem. Aplicação STB: antes de qualquer técnica, explique: 'Vou ensinar o torniquete porque sem ele uma pessoa com artéria femoral seccionada morre em 3 minutos — antes que o SAMU chegue.'",
+        "dica_instrutor": "No início de cada aula STB, reserve 5 minutos para a atividade 'Minha experiência': cada aluno escreve em uma ficha uma situação onde se sentiu impotente diante de um sangramento. Colete as fichas anonimamente e leia algumas em voz alta. Isso ativa imediatamente os pressupostos 2 e 3 de Knowles e cria motivação interna genuína para o treinamento.",
+        "erros_comuns": [
+          "Ministrar aula STB como palestra expositiva de 45 minutos antes da prática — viola os pressupostos andragógicos e reduz o engajamento",
+          "Não contextualizar por que cada técnica é aprendida antes de ensiná-la — adultos resistem ao aprendizado sem propósito claro",
+          "Ignorar as experiências prévias dos alunos como irrelevantes — desperdiça o maior ativo pedagógico disponível na sala"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Curva de aprendizagem de habilidades motoras — Fitts & Posner",
+        "descricao": "Paul Fitts e Michael Posner (1967) descreveram três fases no desenvolvimento de habilidades motoras que são diretamente aplicáveis ao ensino de técnicas de primeiros socorros. FASE 1 — COGNITIVA: o aluno está aprendendo QUAIS movimentos fazer e em qual ordem. Há alta demanda cognitiva, movimentos lentos e fragmentados, necessidade de instrução verbal constante, muitos erros. Na aplicação do torniquete: o aluno pensa 'velcro... agora a fivela... agora o bastão... qual lado giro?' Duração típica: as primeiras 2-3 tentativas. ESTRATÉGIA DO INSTRUTOR nesta fase: demonstração lenta + instrução passo a passo + tolerância máxima a erros + feedback descritivo ('você está colocando o velcro ao contrário — a parte cinza envolve o membro e prende no velcro marrom'). FASE 2 — ASSOCIATIVA: o aluno está refinando COMO executar os movimentos. Erros diminuem, os movimentos ficam mais fluidos, a atenção cognitiva se libera parcialmente. Duração típica: após 5-15 repetições. ESTRATÉGIA DO INSTRUTOR nesta fase: reduzir a instrução verbal, deixar o aluno tentar antes de intervir, focar o feedback nos pontos de refinamento ('você está travando o bastão — agora aplique a alça de segurança antes de anotar o horário'). FASE 3 — AUTÔNOMA: a habilidade é executada automaticamente, sem atenção cognitiva consciente — como dirigir um carro depois de anos de prática. Duração típica: após dezenas de repetições ao longo de semanas/meses. O treinamento STB de 2 horas NÃO leva à fase autônoma — leva ao início da fase associativa. O objetivo realista é que o aluno execute a técnica corretamente com baixa carga de estresse simulado, compreendendo que a automação virá com a prática regular além do curso.",
+        "dica_instrutor": "Explique as três fases para os alunos-instrutores usando uma analogia familiar: 'Lembram quando aprenderam a dirigir? No começo, era 'embreagem, câmbio, volante...' difícil e fragmentado. Depois ficou fluido. E hoje fazem isso sem pensar. Com o torniquete é igual — e a prática regular é o que move da Fase 1 para a Fase 3.'",
+        "erros_comuns": [
+          "Esperar que os alunos atinjam a fase autônoma em 2 horas de treinamento — expectativa irrealista que gera frustração",
+          "Manter o nível de instrução verbal intenso (fase 1) quando o aluno já entrou na fase associativa — torna o processo infantilizante",
+          "Não ajustar o feedback conforme a fase — feedback prescritivo na fase 3 interfere na automatização"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Prática deliberada, espaçamento e interleaving",
+        "descricao": "Anders Ericsson (1993) demonstrou que a expertise não é produto de talento inato, mas de PRÁTICA DELIBERADA — um tipo específico de prática com características que a diferenciam da prática casual. PRÁTICA DELIBERADA: foco em pontos específicos de fraqueza (não repetir o que já sabe fazer bem), feedback específico imediato, saída da zona de conforto (nível de dificuldade levemente acima do atual), intenção consciente de melhorar. Para o instrutor STB: quando um aluno acerta o torniquete em 45 segundos mas sempre esquece de anotar o horário, a prática deliberada foca especificamente nesse ponto fraco — não em repetir a sequência completa. MASSED PRACTICE vs ESPAÇAMENTO: Massed practice (praticar o mesmo bloco por muito tempo seguido) produz aprendizado aparente rápido mas esquecimento rápido. Espaçamento (spacing effect): distribuir as repetições ao longo do tempo (ex: 3 tentativas por hora ao longo de 4 horas) produz aprendizado mais lento mas muito mais duradouro. Para o instrutor STB: no curso de 2 horas, organize as estações em rodízio com espaçamento entre retornos à mesma técnica — não 40 minutos seguidos de torniquete, depois 40 de packing. INTERLEAVING (Intercalação): misturar técnicas diferentes na mesma sessão de prática (ex: pressão direta → torniquete → packing → pressão direta) produz aprendizado mais lento e inicial mais difícil, mas resulta em maior retenção e melhor discriminação (o aluno aprende QUANDO usar cada técnica, não apenas COMO). Para o instrutor STB: após as estações separadas, finalize com cenários mistos onde o aluno precisa decidir qual técnica usar — isso é interleaving aplicado ao STB.",
+        "dica_instrutor": "Termine o bloco prático com pelo menos 10-15 minutos de 'cenário misto': apresente situações variadas e peça ao aluno para decidir E executar a técnica correta. 'Uma pessoa com amputação da mão — o que você faz?' Deixe o aluno decidir antes de confirmar. Esse é o interleaving em ação — e é o que vai estar presente na emergência real.",
+        "erros_comuns": [
+          "Organizar as estações em blocos sequenciais longos sem intercalação — reduz a retenção e não prepara para a discriminação em cena real",
+          "Considerar que repetição automática sem feedback é 'prática deliberada' — repetição sem foco no ponto fraco não é prática deliberada",
+          "Não incluir cenários mistos ao final do treinamento — perde a oportunidade mais valiosa de interleaving do curso"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Feedback eficaz em habilidades de emergência",
+        "descricao": "O feedback é o combustível da prática deliberada — sem ele, a prática é cega. FEEDBACK CONCORRENTE vs TERMINAL: Concorrente é dado DURANTE a execução da tarefa ('continue girando — mais dois giros'). Terminal é dado APÓS a conclusão ('você girou 5 vezes mas o sangramento ainda estava ativo quando travou o bastão'). Em habilidades de emergência, o feedback concorrente é mais eficaz na fase cognitiva — guia o aluno em tempo real. Na fase associativa, o feedback terminal (após completar) preserva a integridade do ciclo motor e é mais eficaz para refinamento. FEEDBACK DESCRITIVO vs PRESCRITIVO: Descritivo descreve o que foi observado ('o bastão não está na presilha de segurança'). Prescritivo diz o que fazer ('encaixe o bastão nesta presilha aqui e pressione até travar'). O prescritivo é mais eficaz para iniciantes (fase cognitiva) — diz exatamente o que fazer. O descritivo é mais eficaz para intermediários (fase associativa) — estimula o aluno a descobrir a correção. FEEDBACK SOBRE RESULTADO vs SOBRE PROCESSO: Feedback de resultado ('você errou') não ensina como melhorar. Feedback de processo ('você pressionou com os dedos em vez de usar o peso do corpo — tente apoiar os dois punhos como se fosse iniciar uma RCP') orienta a correção específica. FREQUÊNCIA DO FEEDBACK: mais não é sempre melhor. Feedback excessivo cria dependência — o aluno para de processar internamente e espera sempre pelo input externo. Depois de estabelecer a técnica básica, reduza a frequência e incentive o aluno a auto-avaliar: 'Você acha que o sangramento parou completamente?'",
+        "dica_instrutor": "Pratique o 'feedback em 3 passos' com os alunos-instrutores: (1) O que estava correto; (2) O que precisa corrigir (específico, descritivo, não julgamental); (3) Como corrigir (prescritivo, acionável). Exemplifique: 'Posição correta [1]. O velcro não está no máximo — vejo espaço na fivela [2]. Puxe a ponta da alça com toda a força antes de apertar o velcro [3].' Peça que cada aluno-instrutor pratique essa estrutura com um colega.",
+        "erros_comuns": [
+          "Dar feedback vago ('foi quase isso', 'muito bem mas pode melhorar') que não orienta correção",
+          "Interromper a execução a cada micro-erro durante o processo de aprendizado — torna o feedback perturbador em vez de orientador",
+          "Dar apenas feedback de resultado ('errado') sem feedback de processo que ensina a correção"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Bloqueio emocional e estratégias para manejo em aulas STB",
+        "descricao": "O treinamento de primeiros socorros com simulação hemorrágica ativa respostas emocionais que podem comprometer o aprendizado se não forem manejadas adequadamente pelo instrutor. MEDO DE SANGUE (hemofobia): aproximadamente 3-4% da população apresenta fobia de sangue com resposta vasovagal (desmaio ou quase desmaio). Apresentação: palidez, sudorese fria, enjoo, vertigem. Conduta: sente o aluno imediatamente, eleve as pernas, ofereça água, não faça o aluno se sentir envergonhado ('isso é muito mais comum do que parece — seu sistema nervoso está respondendo de forma protetora'). Após recuperação, ofereça participação em partes da aula que não envolvam o simulador hemorrágico. Não force a exposição. REAÇÃO EMOCIONAL POR EXPERIÊNCIA PRÉVIA: alguns alunos vivenciaram traumas pessoais (acidentes com familiares, violência) que são ativados pelo conteúdo do STB. Sinais: choro, retirada, agitação, silêncio inesperado. Conduta: aborde discretamente, ofereça saída sem constrangimento, tenha papel de referência de atendimento psicológico. CONGELAMENTO DURANTE A SIMULAÇÃO (freeze): resposta normal ao estresse simulado — o aluno paralisa e 'esquece' tudo que sabe. Estratégia: simplifique para o próximo passo mínimo ('Qual é a primeira coisa? Só a primeira.'). O freeze é de curta duração — um micro-direcionamento desbloq. MOTIVAÇÃO SITUACIONAL vs EMERGÊNCIA REAL: no treinamento, a ausência de perigo real pode fazer o aluno não tratar a simulação com seriedade. Estratégia: narrativas de casos reais ('isso aconteceu com uma família em São Paulo há 3 meses — a filha de 14 anos aplicou o torniquete e o pai sobreviveu'), dados epidemiológicos contextualizados e a história pessoal do instrutor criam motivação situacional mesmo sem emergência real.",
+        "dica_instrutor": "Sempre inicie o módulo prático com esta declaração: 'Algumas pessoas reagem ao sangue com tontura ou desconforto — isso é normal e não é fraqueza. Se isso acontecer com você, sente-se imediatamente e me avise. Não há nenhum problema em não participar da parte com sangue sintético — você pode observar e ainda assim aprender muito.' Isso cria um ambiente psicologicamente seguro e previne acidentes por desmaio.",
+        "erros_comuns": [
+          "Ignorar sinais de hemofobia ou constrangimento — pode levar a desmaio e lesão do aluno",
+          "Forçar aluno com resposta emocional intensa a continuar a prática — gera associação negativa com o programa STB",
+          "Não ter plano para caso de aluno que desmaie durante o treinamento — situação previsível que exige protocolo claro"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Adultos aprendem pelo que é relevante, útil e conectado a suas experiências — não pela absorção passiva de conteúdo",
+      "Os 6 pressupostos de Knowles: autoconceito, experiência prévia, prontidão, orientação a problemas, motivação interna, necessidade de saber",
+      "Fases de Fitts & Posner: cognitiva (fragmentada) → associativa (refinamento) → autônoma (automática) — STB leva ao início da fase associativa",
+      "Prática deliberada: foco no ponto fraco + feedback específico + nível acima do conforto — não é sinônimo de repetição simples",
+      "Espaçamento e interleaving produzem retenção superior à prática em bloco — aplique rodízio e cenários mistos",
+      "Feedback eficaz: imediato nas fases iniciais, específico (não vago), descritivo do erro + prescritivo da correção",
+      "Hemofobia (3-4% dos adultos) requer protocolo claro — ambientação psicológica segura antes de expor ao simulador",
+      "Cenários mistos ao final do treinamento são a estratégia de interleaving mais importante do curso STB"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Aluno que apresenta sinais de hemofobia (palidez, sudorese fria, vertigem) durante o treinamento deve ser IMEDIATAMENTE sentado com as pernas elevadas para prevenir síncope vasovagal. Não force a continuidade da exposição — risco real de queda e lesão."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Adultos que percebem que o conteúdo não tem relevância para suas vidas desengajam rapidamente e não retêm as habilidades. Sempre contextualize cada técnica com dados epidemiológicos e casos reais ANTES de ensiná-la — a motivação precede o aprendizado."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A pesquisa de prática deliberada de Ericsson foi parcialmente contestada em estudos posteriores (Hambrick et al., 2014) — o talento e aptidão inata também importam. Para o contexto STB, o ponto relevante permanece válido: qualidade e estrutura da prática importam mais que quantidade bruta de repetições."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O efeito de espaçamento (spacing effect) foi documentado por Hermann Ebbinghaus em 1885 e é um dos achados mais replicados da psicologia do aprendizado. Distribuir a prática ao longo do tempo é significativamente mais eficaz que praticar o mesmo período em bloco único — mesmo que o tempo total seja idêntico."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica ao menos 4 dos 6 pressupostos andragógicos de Knowles e apresenta uma aplicação prática de cada um ao curso STB", "peso": "Essencial" },
+      { "criterio": "Descreve as três fases de aprendizagem motora de Fitts & Posner e ajusta verbalmente a estratégia de ensino a cada fase durante a demonstração didática", "peso": "Obrigatório" },
+      { "criterio": "Planeja uma sequência de prática com espaçamento e interleaving para uma sessão de 90 minutos de treinamento STB", "peso": "Essencial" },
+      { "criterio": "Demonstra a estrutura de feedback em 3 passos (correto + erro específico + correção prescritiva) em uma situação simulada de avaliação de aluno", "peso": "Obrigatório" },
+      { "criterio": "Apresenta o protocolo de manejo de hemofobia durante o treinamento STB de forma precisa e sem constrangimento ao aluno", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Segundo os pressupostos andragógicos de Malcolm Knowles, por que um instrutor STB deve começar a aula apresentando casos reais de hemorragia e dados de mortalidade evitável ANTES de ensinar as técnicas?",
+        "alternativas": [
+          "Para impressionar os alunos com o conhecimento técnico do instrutor e estabelecer autoridade",
+          "Para criar prontidão para aprender — adultos se engajam quando percebem que o conteúdo é relevante e necessário para resolver um problema real de suas vidas",
+          "Para cumprir o roteiro oficial STB que obriga 20 minutos de teoria antes da prática",
+          "Para ocupar o tempo enquanto os simuladores são montados e aquecidos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os pressupostos 3 (prontidão para aprender) e 6 (necessidade de saber) de Knowles afirmam que adultos se tornam prontos para aprender quando percebem a relevância do conteúdo para uma situação real de suas vidas. Apresentar dados de mortalidade evitável e casos reais cria essa prontidão — o adulto entende 'preciso saber isso para poder agir'. Sem essa ativação, o engajamento é superficial e a retenção é baixa."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um aluno está na segunda aula STB e ainda executa a aplicação do torniquete de forma fragmentada e lenta, nomeando verbalmente cada passo enquanto faz ('agora o velcro... agora a fivela...'). Em qual fase de aprendizagem motora de Fitts & Posner ele está e qual a estratégia ideal do instrutor?",
+        "alternativas": [
+          "Fase autônoma — o aluno deve parar de verbalizar e confiar na memória motora automática",
+          "Fase associativa — o instrutor deve reduzir o feedback e deixar o aluno refinar sem intervenção constante",
+          "Fase cognitiva — o instrutor deve manter instrução verbal passo a passo, tolerar a lentidão e dar feedback descritivo dos erros específicos",
+          "Fase de plateau — o aluno atingiu seu limite de aprendizagem e não vai melhorar mais com treino"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A verbalização de cada passo durante a execução é característica da fase cognitiva — o aluno usa o discurso interno (e externo) para guiar os movimentos enquanto ainda os processa conscientemente. A estratégia correta é manter instrução verbal guiada, tolerância a erros e feedback descritivo específico. A transição para a fase associativa vem com repetições — não é algo que o instrutor pode forçar, mas pode facilitar com prática adequada."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual a diferença entre massed practice e prática espaçada (spacing effect) e como isso impacta o design do curso STB de 2 horas?",
+        "alternativas": [
+          "Massed practice é praticar em grupo; espaçada é praticar individualmente — no STB, o grupo é obrigatório por questões de segurança",
+          "Massed practice concentra todas as repetições de uma técnica em sequência; o espaçamento distribui repetições ao longo do tempo com intervalos — no STB, o rodízio de estações aplica o espaçamento entre retornos à mesma técnica",
+          "Massed practice é mais eficaz para habilidades motoras simples como o torniquete; o espaçamento é reservado para habilidades complexas como o packing",
+          "Não há diferença clinicamente relevante entre os dois para treinamentos curtos como o STB de 2 horas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Massed practice (bloco longo na mesma técnica) produz aprendizado aparentemente rápido mas esquecimento igualmente rápido. O spacing effect (espaçamento) — repetições distribuídas com intervalos — produz aprendizado inicial mais lento mas retenção significativamente superior. No STB de 2 horas, o rodízio entre as 3 estações (pressão direta → packing → torniquete → retorno) é uma aplicação do espaçamento: o aluno retorna à mesma técnica após um intervalo, o que potencializa a retenção."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "Knowles MS, Holton EF, Swanson RA",
+      "titulo": "The Adult Learner: The Definitive Classic in Adult Education and Human Resource Development, 8th Ed.",
+      "ano": 2015
+    },
+    {
+      "org": "Fitts PM, Posner MI",
+      "titulo": "Human Performance — Behavioral Foundations of Motor Learning",
+      "ano": 1967
+    },
+    {
+      "org": "Ericsson KA, Krampe RT, Tesch-Römer C",
+      "titulo": "The Role of Deliberate Practice in the Acquisition of Expert Performance — Psychological Review, 100(3), 363-406",
+      "ano": 1993
+    },
+    {
+      "org": "Chamberlain DA et al.",
+      "titulo": "Retention of CPR and AED skills by lay people — Resuscitation",
+      "ano": 2011
+    },
+    {
+      "org": "ACS — American College of Surgeons / Stop The Bleed",
+      "titulo": "Stop The Bleed — Bleeding Control Instructor Course: Instructor Manual 2022",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS — American College of Surgeons / Stop The Bleed",
+    "diretriz": "Stop The Bleed® Instructor Course 2022 — Instructor Training Standards",
+    "versao": "2022",
+    "ano": 2022
+  },
+  "proxima_aula": "NT-ESC-STB-001-M03-A02",
+  "aula_anterior": "NT-ESC-STB-001-M02-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

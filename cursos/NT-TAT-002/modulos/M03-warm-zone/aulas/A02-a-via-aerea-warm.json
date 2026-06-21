@@ -1,0 +1,226 @@
+{
+  "id": "NT-TAT-002-M03-A02",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M03",
+  "sequencia": 8,
+  "titulo": "A — Via Aérea na Warm Zone — NPA e Posicionamento Tático",
+  "subtitulo": "Avaliação avançada de via aérea, cânula nasofaríngea e cricotireoidotomia de emergência",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Realizar avaliação completa de via aérea na Warm Zone utilizando o sistema AVPU e inspeção oral",
+    "Selecionar e inserir corretamente a cânula nasofaríngea (NPA) com tamanho adequado pela técnica narina direita com bisel para o septo",
+    "Diferenciar as indicações táticas da NPA versus cânula orofaríngea (Guedel) em ambiente tático",
+    "Posicionar vítima inconsciente em posição de recuperação lateral para proteção da via aérea",
+    "Executar cricotireoidotomia cirúrgica de emergência pela hook technique quando indicada (não intubável, não ventilável)",
+    "Identificar contraindicações absolutas da NPA e critérios para escalada do manejo de via aérea"
+  ],
+  "materiais": [
+    "Cânula nasofaríngea (NPA) em tamanhos variados (24-34 Fr / 6.0-9.0 mm)",
+    "Lubrificante hidrossolúvel (gel KY ou equivalente)",
+    "Cânula orofaríngea Guedel em tamanhos variados",
+    "Kit de cricotireoidotomia cirúrgica (bisturi #11, gancho traqueal, cânula de via aérea 6.0 mm com cuff)",
+    "Kit Melker de cricotireoidotomia percutânea (alternativa comercial)",
+    "Bolsa-valva-máscara (BVM) com reservatório",
+    "Lanterna tática ou de cabeça",
+    "Coxim cervical (para posicionamento)",
+    "Manequim de via aérea com possibilidade de cricotireoidotomia",
+    "Fita adesiva ou tira de velcro para fixação de cânula"
+  ],
+  "conteudo": {
+    "introducao": "Na Hot Zone, o manejo de via aérea se resume a posicionamento básico e NPA quando possível — não há tempo para avaliações detalhadas. Na Warm Zone, com mais tempo e segurança relativa, o provedor TECC pode realizar avaliação completa, inserir NPA de forma correta, decidir sobre posicionamento avançado e, quando indicado, realizar procedimentos definitivos como a cricotireoidotomia de emergência. Esta aula abrange o espectro completo do manejo de via aérea tático — da avaliação à cricotireoidotomia — seguindo as diretrizes C-TECC 2023.",
+    "contexto_clinico": "A obstrução de via aérea é a segunda causa de morte evitável em trauma tático, responsável por 6-8% das mortes no campo que poderiam ser prevenidas. Vítimas inconscientes com pontuação GCS <8 perdem o reflexo de proteção de via aérea e estão em risco de aspiração. A NPA é preferida no ambiente tático por poder ser inserida em vítimas com trismo (mandíbula travada) e ser tolerada por vítimas semiconscientes. A cricotireoidotomia é uma habilidade crítica: em ambiente tático, intubação orotraqueal raramente é praticável, tornando a cric a única alternativa a uma via aérea definitiva quando o posicionamento e a NPA falham.",
+    "mnemonica": {
+      "acronimo": "LEMON-T",
+      "descricao": "L — Look externally (avaliação externa da via aérea) | E — Evaluate 3-3-2 (abertura bucal 3 dedos, distância mento-hioide 3 dedos, distância hioide-tireóide 2 dedos) | M — Mallampati (classificação orofaringe — difícil em campo) | O — Obstruction (obstrução visível, corpos estranhos) | N — Neck mobility (mobilidade cervical — limitada em trauma) | T — Tactical (condições táticas que afetam o manejo)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Avaliação completa de via aérea na Warm Zone — AVPU e inspeção",
+        "descricao": "A avaliação de via aérea na Warm Zone deve ser sistemática e abrangente. PASSO 1 — AVPU: Avalie o nível de consciência: A (Alerta — responde espontaneamente), V (Voz — responde a estímulos verbais), P (Dor — responde apenas a estímulos dolorosos), U (Inconsciente — sem resposta). Vítimas com AVPU = P ou U têm risco alto de obstrução de via aérea e aspiração. PASSO 2 — AVALIAÇÃO DA VIA AÉREA: (a) Observe a elevação torácica bilateral; (b) Ausculte sons de via aérea anormais (estridor = obstrução parcial; gorgorejo = sangue/secreção; ausência de som = obstrução completa); (c) Inspecione a cavidade oral com lanterna — remova corpos estranhos visíveis com os dedos ou pinça. PASSO 3 — MANOBRA DE ABERTURA: em vítima sem suspeita de trauma cervical, incline a cabeça para trás e eleve o mento (head-tilt chin-lift). Com suspeita de trauma cervical (mecanismo de violência, inconsciência pós-trauma) use subluxação da mandíbula (jaw-thrust) mantendo a coluna cervical alinhada. PASSO 4 — DECISÃO: (a) Via aérea pérvia + vítima consciente = NPA profilática se AVPU ≤ V; (b) Via aérea obstruída + inconsciente = NPA + posição de recuperação; (c) Não intubável, não ventilável após manobras = cricotireoidotomia.",
+        "dica_instrutor": "Treine a avaliação de via aérea com os olhos parcialmente vendados (simulando ambiente de baixa luminosidade). Exija que os alunos verbalizem cada passo da avaliação em voz alta. Apresente cenários com diferentes graus de obstrução.",
+        "erros_comuns": [
+          "Pular a avaliação AVPU e ir diretamente para a intervenção — sem avaliação, a intervenção pode ser inadequada ou desnecessária",
+          "Realizar head-tilt chin-lift em vítima com trauma cervical — pode agravar lesão medular",
+          "Não inspecionar a cavidade oral com lanterna — corpos estranhos e sangue são causas comuns de obstrução tratável",
+          "Negligenciar avaliação de via aérea porque a vítima estava consciente na Hot Zone — deterioração é comum"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Cânula nasofaríngea (NPA) — seleção de tamanho e técnica de inserção",
+        "descricao": "A NPA (Nasopharyngeal Airway) é o dispositivo de eleição para manejo de via aérea tático na Warm Zone. INDICAÇÕES: vítima inconsciente ou semiconsciente (AVPU = V, P ou U), trismo presente (impossibilidade de abertura da boca), qualquer situação onde a Guedel não seria tolerada (vítima com reflexo de vômito presente). SELEÇÃO DE TAMANHO: método clínico preferido — meça a distância da ponta do nariz (narina) ao tragus (projeção anterior da orelha). Esse comprimento corresponde ao tamanho aproximado da NPA necessária. Em adultos, geralmente 7.0-8.0 mm de diâmetro interno. Tamanhos menores causam obstrução; tamanhos excessivos podem causar lesão e estimular o reflexo vagal. TÉCNICA DE INSERÇÃO: (1) Lubrifique abundantemente toda a extensão da cânula com gel hidrossolúvel — reduz trauma de mucosa e facilita passagem. (2) Posicione a vítima em decúbito dorsal ou lateral. (3) Prefira a NARINA DIREITA: a anatomia do septo nasal faz a inserção pela direita ser mais linear. (4) Insira com o bisel (abertura da cânula) voltado para o SEPTO (medialmente), não para a mucosa lateral. (5) Avance com movimentos rotacionais suaves — nunca force. Se resistência: tente a narina esquerda. (6) Confirme posicionamento: toque de ar expirado na extremidade proximal, melhora dos sons respiratórios. (7) Fixe com fita adesiva para evitar deslocamento durante transporte. CONTRAINDICAÇÃO ABSOLUTA: suspeita clínica de fratura de base do crânio (sinal de Battle, equimose periorbital bilateral, hemotímpano, rinorreia de LCR). Nesta situação, use Guedel se tolerada, ou proceda para via aérea definitiva.",
+        "dica_instrutor": "Treine a medição narina-tragus em parceiros — faça cada aluno sentir a diferença entre NPA pequena demais (não alcança a faringe) e correta (duto eficaz). Use manequim de via aérea para praticar a inserção com bisel para o septo. Ressalte: 'bisel para o septo, não para a parede lateral'.",
+        "erros_comuns": [
+          "Não lubrificar a cânula — inserção a seco causa epistaxe significativa e trauma de mucosa",
+          "Inserir com bisel voltado para a parede lateral nasal — aumenta trauma e pode causar sangramento",
+          "Inserir pela narina esquerda sem primeiro tentar a direita — a direita tem passagem mais linear pela anatomia do septo",
+          "Usar NPA em vítima com sinais de fratura de base do crânio — risco de inserção intracraniana",
+          "Não fixar a NPA após inserção — deslocamento durante transporte é comum sem fixação"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "NPA vs Guedel — diferenças táticas e indicações",
+        "descricao": "Compreender quando usar NPA versus Guedel é fundamental no ambiente tático. CÂNULA OROFARÍNGEA (GUEDEL): Vantagens — mais eficaz na manutenção de via aérea em vítimas profundamente inconscientes, não tem risco de inserção intracraniana, não causa epistaxe. Desvantagens — requer vítima profundamente inconsciente (GCS ≤ 8, sem reflexo de vômito); causa estimulação do reflexo de vômito e laringoespasmo se inserida em vítima semiconsciente; impossível de inserir em trismo. Indicação: vítima profundamente inconsciente sem reflexo de vômito. SELEÇÃO DE TAMANHO GUEDEL: medir da rima labial ao lóbulo da orelha. Inserção: pelo método de rotação — insira com curva voltada para cima (ao contrário), avance até a orofaringe e rotacione 180° para a posição final. NPA — VANTAGENS TÁTICAS: (a) tolerada por vítimas semiconscientes; (b) pode ser inserida com trismo; (c) mais fácil de manter durante transporte e movimentação; (d) não estimula reflexo de vômito se tamanho correto. DECISÃO CLÍNICA: AVPU = A ou V + trismo: NPA. AVPU = P ou U + sem trismo + ausência de reflexo de vômito: Guedel é mais eficaz. AVPU = P ou U + dúvida sobre reflexo: NPA primeiro, evolua para Guedel se necessário.",
+        "dica_instrutor": "Demonstre o reflexo de vômito inserindo uma Guedel em manequim com reflexo ativo (simulação) vs inativo. Faça os alunos praticarem ambos os dispositivos e decidirem qual usar baseados em cenários clínicos apresentados.",
+        "erros_comuns": [
+          "Inserir Guedel em vítima semiconsciente — provoca vômito e potencial aspiração",
+          "Usar NPA quando a Guedel seria mais eficaz em vítima profundamente inconsciente",
+          "Não confirmar o tamanho correto antes da inserção de qualquer cânula",
+          "Esquecer de verificar reflexo de vômito antes de inserir Guedel"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Posição de recuperação lateral e manejo de via aérea não cirúrgica",
+        "descricao": "Para vítimas inconscientes que não requerem intervenção cirúrgica imediata, o posicionamento correto é crítico para manter a via aérea pérvia. POSIÇÃO DE RECUPERAÇÃO LATERAL: (1) Ajoelhe-se ao lado da vítima, posicionando o braço mais próximo a você em ângulo reto com o corpo (palma para cima). (2) Traga o braço mais distante sobre o tórax da vítima, com o dorso da mão contra a bochecha mais próxima. (3) Com sua outra mão, puxe o joelho mais distante para cima, com o pé plano no chão. (4) Role a vítima em sua direção, mantendo a mão dela sob a bochecha. (5) Ajuste a perna de cima (joelho 90°) para manter a posição estável. (6) Verifique que a boca está levemente aberta e voltada para baixo — posição de drenagem. VANTAGENS TÁTICAS: posição de drenagem previne aspiração de sangue e vômito, mantém a língua fora da faringe por gravidade. LIMITAÇÕES: se houver suspeita de lesão espinhal, o log roll com alinhamento cervical é necessário (2 operadores mínimo). Se necessário, mantenha a posição de recuperação mesmo com suspeita de espinhal — o risco de aspiração supera o risco de manipulação em ambiente de emergência tática.",
+        "dica_instrutor": "Pratique a posição de recuperação em duplas — um aluno faz o papel de vítima. Cronometrar: deve ser executada em menos de 30 segundos. Demonstre como a posição lateral facilita a drenagem de sangue e vômito da orofaringe.",
+        "erros_comuns": [
+          "Deixar vítima inconsciente em decúbito dorsal sem monitoramento — risco de aspiração",
+          "Não verificar se a boca está posicionada para baixo (drenagem) após a rolagem",
+          "Realizar o log roll sem manter o alinhamento cervical em vítimas com mecanismo de trauma vertebral"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Cricotireoidotomia cirúrgica de emergência — hook technique",
+        "descricao": "A cricotireoidotomia é indicada quando: a vítima não está ventilando adequadamente APÓS todas as manobras não cirúrgicas (NPA, Guedel, posicionamento, jaw-thrust). Em TECC, a intubação orotraqueal raramente é disponível — a 'cric' é a via aérea definitiva de campo. ANATOMIA: palpe a cartilagem tireóide (pomo de adão) e deslize o dedo para baixo até a depressão entre a cartilagem tireóide e a cricoide — esta é a membrana cricotireóidea, o local de acesso. HOOK TECHNIQUE (técnica cirúrgica): (1) Palpe e marque a membrana cricotireóidea (linha média, depressão entre as cartilagens). (2) Faça uma incisão vertical de 2-3 cm na pele sobre a membrana (facilita exposição e evita dano vascular lateral). (3) Palpe a membrana cricotireóidea com o dedo e faça incisão horizontal de 1,5 cm na membrana. (4) Insira o gancho traqueal (hook) pela incisão e traccione a cartilagem cricoide ANTERIORMENTE e INFERIORMENTE — abre e estabiliza o orifício. (5) Com o gancho mantendo abertura, insira a cânula de via aérea (6.0 mm com cuff). (6) Insuffle o cuff com 5-10 mL de ar. (7) Confirme posicionamento: ventile com BVM e observe elevação torácica bilateral; ausculte epigástrio (sem borbulhamento = não está no esôfago). (8) Fixe a cânula com fita adesiva ou tira. KIT MELKER (alternativa percutânea): usa técnica de Seldinger com agulha + fio guia + dilatador + cânula — mais seguro para operadores com menor treinamento cirúrgico.",
+        "dica_instrutor": "A cricotireoidotomia deve ser treinada em manequim ou simulador cirúrgico repetidamente até ser automatizada. Cronometre: deve ser executada em menos de 60 segundos. Ressalte que o único erro pior que uma cric desnecessária é não fazer a cric quando ela é necessária.",
+        "erros_comuns": [
+          "Não palpar a anatomia antes da incisão — localização incorreta da membrana cricotireóidea leva ao fracasso",
+          "Fazer incisão horizontal na pele (em vez de vertical) — aumenta risco de lesão vascular lateral",
+          "Não insufllar o cuff após inserção da cânula — cânula sem cuff desposiciona durante ventilação",
+          "Não confirmar posicionamento com ausculta — intubação esofágica é fatal se não detectada",
+          "Hesitar excessivamente — cada segundo sem via aérea é hipóxia cerebral progressiva"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "AVPU = P ou U: vítima sem proteção de via aérea — intervenção obrigatória (NPA ou posição lateral)",
+      "NPA: tamanho pela distância narina-tragus; inserção pela narina direita com bisel para o septo; lubrificação abundante",
+      "Contraindicação absoluta da NPA: suspeita de fratura de base do crânio (sinal de Battle, equimose bilateral periorbital, hemotímpano)",
+      "Guedel: mais eficaz que NPA em vítimas profundamente inconscientes, mas requer ausência de reflexo de vômito",
+      "Posição de recuperação lateral: via aérea de drenagem para inconscientes sem manejo invasivo",
+      "Cricotireoidotomia: indicada quando não intubável e não ventilável após todas as manobras; hook technique é o padrão TECC",
+      "Membrana cricotireóidea: depressão entre cartilagem tireóide e cricoide na linha média anterior do pescoço",
+      "Toda intervenção de via aérea exige confirmação: toque de ar, ausculta bilateral, elevação torácica"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA insira NPA em vítima com suspeita de fratura de base do crânio. Casos documentados de inserção intracraniana inadvertida da NPA foram relatados quando há descontinuidade da base do crânio. Sinais: sinal de Battle (equimose retroauricular), equimose periorbital bilateral (olhos de guaxinim), hemotímpano, rinorreia de LCR."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Inserção de Guedel em vítima com reflexo de vômito intacto pode causar laringoespasmo e vômito com aspiração — potencialmente fatal em vítima de trauma. Teste o reflexo antes de inserir: toque suavemente a orofaringe com um abaixador de língua ou o próprio dispositivo."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A cricotireoidotomia é o procedimento de última instância, mas quando indicada, cada segundo de hesitação causa hipóxia cerebral progressiva. Se a vítima não está ventilando adequadamente após NPA + posicionamento + jaw-thrust: proceda para a cric imediatamente."
+      },
+      {
+        "tipo": "nota",
+        "texto": "NPA inserida corretamente não causa desconforto significativo em vítimas semiconscientes. Se a vítima reage vigorosamente à NPA ou tenta removê-la, avalie se o nível de consciência é compatível com ventilação espontânea e via aérea sem dispositivo."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Realiza avaliação AVPU corretamente e descreve verbalmente o risco de via aérea associado a cada nível", "peso": "Obrigatório" },
+      { "criterio": "Seleciona tamanho correto da NPA pela técnica narina-tragus e insere corretamente com bisel para o septo", "peso": "Obrigatório" },
+      { "criterio": "Identifica corretamente quando NPA é contraindicada (sinais de fratura de base do crânio)", "peso": "Essencial" },
+      { "criterio": "Posiciona vítima inconsciente em posição de recuperação lateral em menos de 30 segundos", "peso": "Importante" },
+      { "criterio": "Executa cricotireoidotomia pela hook technique no manequim em menos de 60 segundos com todos os passos corretos", "peso": "Essencial" },
+      { "criterio": "Confirma posicionamento de qualquer dispositivo de via aérea (NPA, Guedel ou cric) com ausculta e observação de expansão torácica", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você vai inserir uma NPA em uma vítima masculina adulta. Qual método você usa para selecionar o tamanho correto?",
+        "alternativas": [
+          "Estimar pelo peso do paciente — adultos <80 kg usam 7.0 mm, >80 kg usam 8.0 mm",
+          "Medir a distância da ponta do nariz (narina) ao tragus da orelha",
+          "Medir a distância do lóbulo da orelha ao ângulo da mandíbula",
+          "Usar sempre o tamanho 7.5 mm para todos os adultos — é o padrão universal"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A medida clínica padrão para seleção da NPA é a distância da narina ao tragus da orelha. Esse comprimento corresponde à profundidade necessária para posicionar a ponta da cânula na nasofaringe posterior, acima da glote. Usar tamanho único para todos os adultos é incorreto — a variação anatômica requer medição individualizada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima de acidente de moto apresenta equimose bilateral periorbital, sangramento pelo ouvido esquerdo e está inconsciente. Você deseja manter a via aérea. Qual dispositivo é contraindicado?",
+        "alternativas": [
+          "Guedel (cânula orofaríngea)",
+          "Cânula nasofaríngea (NPA)",
+          "Posição de recuperação lateral",
+          "Bolsa-valva-máscara (BVM)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Equimose bilateral periorbital (olhos de guaxinim) e sangramento auricular são sinais clássicos de fratura de base do crânio. A NPA é contraindicada nesta situação porque pode ser inserida inadvertidamente através da descontinuidade óssea para o espaço intracraniano. Use Guedel se tolerada (vítima profundamente inconsciente), posição de recuperação lateral e BVM se necessário."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está na Warm Zone com uma vítima inconsciente (AVPU = U). Você inseriu NPA e colocou em posição lateral. A vítima ainda apresenta respiração inadequada com SpO2 de 78% após 2 minutos. Qual é o próximo passo?",
+        "alternativas": [
+          "Aguardar mais 5 minutos para ver se a SpO2 melhora espontaneamente",
+          "Retirar a NPA e tentar Guedel + BVM; se não funcionar, realizar cricotireoidotomia",
+          "Aplicar oxigênio suplementar por máscara simples e aguardar evacuação",
+          "Realizar intubação orotraqueal com laringoscópio direto"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "SpO2 de 78% em vítima inconsciente com NPA posicionada indica hipóxia grave com via aérea inadequada. O próximo passo é Guedel (se tolerada) + ventilação com BVM. Se o problema persistir (não intubável, não ventilável), proceda à cricotireoidotomia. Aguardar é contraindicado — hipóxia com SpO2 <90% causa dano cerebral irreversível em minutos. Intubação orotraqueal com laringoscópio raramente está disponível em ambiente TECC."
+      },
+      {
+        "id": 4,
+        "pergunta": "Durante a cricotireoidotomia pela hook technique, onde deve ser feita a primeira incisão (na pele)?",
+        "alternativas": [
+          "Incisão horizontal diretamente sobre a membrana cricotireóidea",
+          "Incisão vertical de 2-3 cm sobre a membrana cricotireóidea na linha média",
+          "Incisão oblíqua de 45° para evitar vasos laterais",
+          "Duas incisões paralelas verticais com 1 cm de distância entre elas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A incisão na pele deve ser VERTICAL (superior-inferior) de 2-3 cm sobre a membrana cricotireóidea. A incisão vertical afasta os tecidos e permite boa visualização sem risco de cortar as veias jugulares anteriores que correm lateralmente. Somente a incisão NA MEMBRANA cricotireóidea é horizontal — a incisão de pele é sempre vertical na hook technique."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Civilian TECC Guidelines — Airway Management",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Airway and Ventilation",
+      "ano": 2023
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Airway Management in Tactical Settings",
+      "ano": 2023
+    },
+    {
+      "org": "American Journal of Emergency Medicine",
+      "titulo": "Nasopharyngeal Airway in Prehospital Trauma: Indications, Technique and Outcomes",
+      "ano": 2022
+    },
+    {
+      "org": "Journal of Special Operations Medicine",
+      "titulo": "Cricothyrotomy in Tactical Settings: Hook Technique vs Melker Kit",
+      "ano": 2021
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "Civilian Tactical Emergency Casualty Care Guidelines — Airway Management",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M03-A03",
+  "aula_anterior": "NT-TAT-002-M03-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

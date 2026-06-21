@@ -1,0 +1,132 @@
+{
+  "id": "NT-ESC-003-M05-A02",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M05",
+  "sequencia": 16,
+  "titulo": "RCP em Afogamento — Protocolo de Resgate Aquático",
+  "subtitulo": "A hipóxia é o inimigo — ventilações primeiro",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Reconhecer a fisiopatologia do afogamento (hipóxia como mecanismo central)",
+    "Aplicar a sequência A-B-C no afogamento (ventilações antes das compressões)",
+    "Usar a classificação de Szpilman para determinar gravidade e conduta",
+    "Garantir a segurança do socorrista no resgate aquático (não entrar na água sem equipamento)",
+    "Reconhecer a importância do aquecimento pós-resgate (hipotermia associada)"
+  ],
+  "materiais": [
+    "Manequim adulto para prática de RCP sequência A-B-C",
+    "Cobertor térmico (demonstração de aquecimento pós-resgate)",
+    "Tabela de classificação de Szpilman",
+    "Material de proteção para o resgate (bóia, corda — demonstração)"
+  ],
+  "conteudo": {
+    "introducao": "O afogamento é a terceira causa de morte acidental no mundo, com mais de 320.000 óbitos anuais. No Brasil, é a principal causa de morte acidental em crianças de 1-9 anos. Ao contrário da PCR por fibrilação ventricular, onde as compressões têm prioridade, no afogamento a hipóxia é o mecanismo central — a prioridade absoluta é restabelecer a oxigenação com ventilações antes das compressões. Esta inversão da sequência padrão C-A-B é uma das modificações mais importantes no manejo do afogamento.",
+    "contexto_clinico": "A sequência de eventos no afogamento começa com apneia voluntária, seguida de deglutição de água, laringoespasmo (afogamento 'seco' — 10-15%), hipóxia progressiva, perda de consciência e PCR hipóxica. A FV primária é rara no afogamento — a maioria das PCRs é por assistolia ou AESP. Isso explica por que a desfibrilação precoce não tem o mesmo impacto no afogamento que na PCR cardíaca, e por que as ventilações têm prioridade absoluta.",
+    "mnemonica": {
+      "acronimo": "AQUA-ABC",
+      "descricao": "A — Acione ajuda e segurança (não entre na água sem equipamento) | Q — Quite the water (retire do ambiente aquático com segurança) | U — Urgência: ventile primeiro (5 ventilações iniciais) | A — Avalie ritmo e compressões | B — Breathe + Compress (30:2 ou contínuo com VA avançada) | C — Calor: previna hipotermia"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Segurança do resgate e retirada da água",
+        "descricao": "REGRA FUNDAMENTAL: O SOCORRISTA NUNCA ENTRA NA ÁGUA SEM EQUIPAMENTO DE FLUTUAÇÃO. Um afogado em pânico pode puxar o socorrista para o fundo causando a morte de ambos. RESGATE SEGURO PREFERENCIAL: (1) Chame o Corpo de Bombeiros (193) ou Salva-vidas imediatamente. (2) Alcance: use cabo, corda, vara, roupas amarradas para alcançar a vítima da beira da água. (3) Atire: jogue bóia, bola, galão plástico vazio, qualquer flutuador que a vítima possa agarrar. (4) Wade: se a água for rasa e segura, vadeie (entre devagar sem nadar) com auxílio de suporte. (5) Row: use barco se disponível. (6) Go with equipment only: entre na água APENAS com flutuador (bóia de resgate, colete salva-vidas) E com treinamento específico. RETIRADA DA ÁGUA: na retirada, posicione a vítima horizontalmente para minimizar hipotensão ortostática ao sair da água. Não perca tempo tentando drenar água dos pulmões — é ineficaz e atrasa a ventilação. TRAUMA DE COLUNA: imobilize a coluna cervical SOMENTE se houver mecanismo de trauma (mergulho em águas rasas, trauma de embarcação) — não é rotina em afogamento sem trauma.",
+        "dica_instrutor": "Demonstre equipamentos de resgate. Simule o dilema 'entro ou não entro?' para consolidar a regra. Mostre a manobra de retirada horizontal da água.",
+        "erros_comuns": [
+          "Entrar na água sem flutuador por impulso de salvar a vítima — socorrista pode morrer",
+          "Tentar drenar água pressionando o abdome — ineficaz e atrasa a ventilação",
+          "Imobilizar coluna rotineiramente sem mecanismo de trauma — atrasa o cuidado"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Sequência A-B-C no afogamento — ventilações primeiro",
+        "descricao": "O afogamento é a única situação onde a sequência PADRÃO de RCP é INVERTIDA: VENTILAÇÕES ANTES DAS COMPRESSÕES. SEQUÊNCIA COMPLETA: (1) Verifique responsividade (chame e toque). (2) Chame ajuda / acione SAMU 192. (3) ABRA A VIA AÉREA: inclinação da cabeça e elevação do queixo. (4) VENTILAÇÕES INICIAIS: forneça 5 ventilações de resgate (boca-a-boca ou máscara de bolso) — cada uma com duração de 1 segundo. Estas ventilações iniciais são críticas pois a via aérea pode estar obstruída com água e as primeiras ventilações podem precisar vencer maior resistência. Se o tórax não subir, reposicione a cabeça e tente novamente. (5) VERIFIQUE PULSO: após as 5 ventilações, verifique o pulso central por 10 segundos. (6) SE PULSO AUSENTE: inicie RCP com sequência 30:2 (30 compressões + 2 ventilações). Não pule para compressões sem tentar as ventilações iniciais. (7) USE DEA quando disponível: a FV é menos comum no afogamento mas pode ocorrer — NUNCA use o DEA em ambiente molhado. Seque o tórax antes de colocar os eletrodos. (8) CONTINUE até ROSC, chegada do SAMU ou esgotamento do socorrista.",
+        "dica_instrutor": "Pratique a sequência A-B-C completa no manequim. Faça comparação direta com a sequência C-A-B padrão. Reforce o porquê da inversão: hipóxia vs FV.",
+        "erros_comuns": [
+          "Seguir a sequência C-A-B padrão no afogamento — perde-se tempo crítico sem ventilar",
+          "Não fornecer as 5 ventilações iniciais antes de avaliar o pulso",
+          "Usar DEA em tórax molhado — risco de arc flash e falha no choque"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Classificação de Szpilman e cuidados pós-resgate",
+        "descricao": "A classificação de Szpilman (2012) estratifica a gravidade do afogamento e orienta a conduta: GRAU 1: tosse com pulmões limpos — orientar, monitorar 6 horas, liberar se assintomático. GRAU 2: pequena quantidade de espuma no pulmão, estertores finos — O2 suplementar, reavaliação hospitalar. GRAU 3: edema pulmonar agudo moderado, hipotensão — O2, acesso vascular, SAMU. GRAU 4: edema pulmonar grave, hipotensão arterial, cianose — RCP pode ser necessária, SAMU urgente. GRAU 5: apneia com pulso preservado — iniciar ventilação de resgate imediatamente. GRAU 6: PCR (apneia + ausência de pulso) — RCP sequência A-B-C completa. CUIDADOS PÓS-RESGATE: (1) HIPOTERMIA: afogamento em águas frias é frequentemente associado a hipotermia. Remova roupas molhadas, envolva em cobertor térmico, proteja do vento. NUNCA descarte hipotermia sem medir temperatura central. (2) SÍNDROME DO AFOGAMENTO SECUNDÁRIO: sintomas respiratórios podem aparecer até 24 horas após o afogamento em vítimas aparentemente bem — vítimas de Grau 1-2 devem ser monitorizadas. (3) HIPOGLICEMIA: afogados podem estar hipoglicêmicos — verifique glicemia.",
+        "dica_instrutor": "Use a tabela de Szpilman impressa. Faça exercícios de classificação com cenários. Discuta o síndrome do afogamento secundário — por que 'parece bem' não significa que está bem.",
+        "erros_comuns": [
+          "Dispensar vítima de Grau 1-2 sem orientação sobre síndrome de afogamento secundário",
+          "Não verificar temperatura e hipoglicemia no pós-resgate",
+          "Confundir hipotermia com rebaixamento de consciência por hipóxia"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Afogamento = hipóxia central → sequência A-B-C (ventilações PRIMEIRO, depois compressões)",
+      "5 ventilações iniciais antes de avaliar o pulso — nunca pule esta etapa",
+      "Segurança do resgate: NUNCA entre na água sem flutuador (alcance, atire, bóia, barco)",
+      "DEA é seguro em afogamento — seque o tórax antes dos eletrodos",
+      "Imobilização cervical: somente se houver mecanismo de trauma (mergulho, colisão)",
+      "Não drene água dos pulmões — ineficaz e atrasa a ventilação",
+      "Szpilman Grau 6 = PCR = RCP imediata; Grau 1-2 = monitorar 24h (afogamento secundário)"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Um socorrista que entra na água sem equipamento de flutuação para salvar um afogado em pânico corre risco real de afogamento. Vidas de socorristas são perdidas todos os anos por esta razão. Resgate aquático seguro requer equipamento e treinamento específico."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA use o DEA com o tórax da vítima molhado — água conduz eletricidade e pode causar falha no choque, arc flash e lesões no socorrista. Seque o tórax rapidamente antes de colocar os eletrodos."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Síndrome de afogamento secundário (edema pulmonar tardio): vítimas de afogamento leve podem desenvolver sintomas respiratórios graves 4-24 horas após o evento. Oriente TODOS os afogados a buscar avaliação hospitalar e retornar se desenvolverem falta de ar, tosse ou febre."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Garante segurança do resgate (não entra na água sem equipamento)", "peso": "Obrigatório" },
+      { "criterio": "Executa sequência A-B-C com 5 ventilações iniciais antes das compressões", "peso": "Essencial" },
+      { "criterio": "Classifica corretamente o grau de Szpilman e define conduta", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Por que no afogamento as ventilações têm prioridade sobre as compressões (sequência A-B-C vs C-A-B)?",
+        "alternativas": [
+          "Porque o coração do afogado ainda está funcionando na maioria dos casos",
+          "Porque a causa principal é hipóxia — restabelecer oxigenação é a intervenção mais importante",
+          "Porque as compressões podem piorar o edema pulmonar",
+          "Porque a desfibrilação é contraindicada em afogamento"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No afogamento, a PCR é resultante de hipóxia progressiva — ao contrário da PCR cardíaca súbita onde FV/TV é frequente e compressões têm prioridade. Como a causa primária é a falta de O2, restabelecer a ventilação é a intervenção mais crítica. As 5 ventilações iniciais antes das compressões refletem esta fisiopatologia."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima de afogamento é resgatada, está consciente mas com tosse persistente e ausculta limpa. Qual a classificação de Szpilman e conduta?",
+        "alternativas": [
+          "Grau 6 — iniciar RCP imediatamente",
+          "Grau 1 — orientar sobre síndrome de afogamento secundário e monitorar por 6-24 horas",
+          "Grau 3 — O2 suplementar e transporte hospitalar urgente",
+          "Grau 4 — acesso vascular e SAMU imediato"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Vítima consciente com tosse e pulmões limpos corresponde ao Grau 1 de Szpilman. A conduta é orientar sobre a síndrome de afogamento secundário (edema pulmonar tardio pode ocorrer até 24h depois) e monitorar. O Grau 6 é PCR; Grau 3-4 envolvem edema pulmonar e hipotensão."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines — Special Circumstances: Drowning", "ano": 2020 },
+    { "org": "ILCOR", "titulo": "2021 ILCOR Systematic Review — Drowning Resuscitation", "ano": 2021 },
+    { "org": "Szpilman D et al.", "titulo": "Drowning — New England Journal of Medicine", "ano": 2012, "doi": "10.1056/NEJMra1013317" }
+  ],
+  "padrao_atual": { "organizacao": "AHA / ILCOR", "diretriz": "AHA 2020 — Cardiac Arrest in Special Circumstances: Drowning", "versao": "2020", "ano": 2020 },
+  "proxima_aula": "NT-ESC-003-M05-A03",
+  "aula_anterior": "NT-ESC-003-M05-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

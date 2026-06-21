@@ -1,0 +1,144 @@
+{
+  "id": "NT-ESC-003-M05-A01",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M05",
+  "sequencia": 15,
+  "titulo": "RCP em Grávidas — Adaptações e Emergências Obstétricas",
+  "subtitulo": "Duas vítimas, uma RCP — a mãe é a prioridade",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Aplicar as modificações específicas da RCP em gestantes (posicionamento, compressões)",
+    "Executar o deslocamento uterino manual para a esquerda durante a RCP",
+    "Reconhecer as causas reversíveis de PCR em grávidas (4H e 4T obstétricas)",
+    "Compreender o conceito de cesárea perimortem e quando considerar",
+    "Utilizar o DEA de forma segura em gestantes"
+  ],
+  "materiais": [
+    "Manequim adulto com almofada simulando abdome gravídico (ou travesseiro)",
+    "DEA de treinamento",
+    "Inclinador de quadril (ou folhas dobradas para inclinação lateral)",
+    "Flip chart com modificações específicas da RCP em grávidas"
+  ],
+  "conteudo": {
+    "introducao": "PCR em gestantes é uma emergência rara mas devastadora — afeta duas vítimas simultaneamente. A melhor intervenção para o feto é uma RCP materna de alta qualidade. Modificações específicas são necessárias porque o útero gravídico comprime a veia cava inferior em decúbito dorsal, reduzindo o retorno venoso e comprometendo a eficácia das compressões. A partir da 20ª semana de gestação (útero palpável acima do umbigo), essas modificações são obrigatórias.",
+    "contexto_clinico": "A incidência de PCR em gestantes é de 1:12.000 partos. As principais causas incluem hemorragia obstétrica, embolia pulmonar, eclâmpsia, sepse e cardiopatias. A sobrevida materna após PCR em gestação é inferior à da população geral, principalmente pela menor reserva fisiológica e compressão da VCI. A cesárea perimortem dentro de 5 minutos do colapso pode aumentar a sobrevida tanto da mãe quanto do feto em gestações >24 semanas.",
+    "mnemonica": {
+      "acronimo": "GRAVE (modificações RCP gravídica)",
+      "descricao": "G — Grávida >20 sem: use inclinação lateral | R — Retorno venoso: deslocamento uterino para esquerda | A — Ajuste a posição das mãos (ligeiramente superior) | V — Ventilação: maior cuidado (diafragma elevado) | E — Emergência fetal: considerar cesárea perimortem se >5 min"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Modificações das compressões torácicas em gestantes",
+        "descricao": "A partir da 20ª semana de gestação, o útero comprime a aorta abdominal e a veia cava inferior quando a gestante está em decúbito dorsal, reduzindo o débito cardíaco em até 25% e comprometendo gravemente a eficácia da RCP. MODIFICAÇÃO ESSENCIAL: (1) DESLOCAMENTO UTERINO MANUAL PARA A ESQUERDA: posicione-se ao lado direito da vítima; coloque ambas as mãos sob o abdome gravídico e desloque o útero firmemente para a esquerda, aliviando a compressão da veia cava inferior. Esta manobra deve ser mantida continuamente durante toda a RCP por um socorrista dedicado exclusivamente a esta função. (2) INCLINAÇÃO LATERAL ESQUERDA (alternativa): se não houver socorristas suficientes para deslocamento manual, incline o quadril/tronco 15-30° para a esquerda usando uma cunha firme sob o quadril direito (inclinador, cobertores enrolados). A inclinação total não é recomendada pois compromete a eficácia das compressões. (3) POSIÇÃO DAS MÃOS: ligeiramente mais alta que a posição padrão (2-3 cm acima), pois o útero gravídico eleva o diafragma e o coração. (4) Qualidade das compressões: manter mesma profundidade (5-6 cm), frequência (100-120/min) e retração completa. Não aumente a força para compensar — compressões mais profundas não melhoram o débito em gestantes.",
+        "dica_instrutor": "Simule com almofada no abdome do manequim. Faça os alunos experimentar a RCP sem e com o deslocamento uterino para sentir a diferença. Demonstre a cunha para inclinação.",
+        "erros_comuns": [
+          "Não realizar deslocamento uterino — compressão da VCI anula a RCP",
+          "Inclinar a gestante completamente de lado — impossibilita as compressões",
+          "Não ter socorrista dedicado ao deslocamento uterino em equipe"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Ventilação e acesso vascular em gestantes",
+        "descricao": "VENTILAÇÃO: gestantes têm capacidade residual funcional reduzida (útero eleva o diafragma) e maior consumo de O2. A hipóxia ocorre mais rapidamente que em não-gestantes. Forneça O2 de alto fluxo (15 L/min máscara de O2 ou BVM com reservatório). Volumes maiores podem ser necessários mas cuidado com distensão gástrica (risco aumentado pela relaxamento do esfincter esofágico inferior na gestação). Considere via aérea avançada precocemente. ACESSO VASCULAR: prefira acesso acima do diafragma (veia antecubital, subclávia, jugular interna) — acesso femoral pode ser ineficaz pela compressão da VCI. USO DO DEA EM GESTANTES: o DEA é completamente seguro para usar em gestantes. A corrente elétrica não atinge o feto em níveis significativos. Coloque os eletrodos na posição padrão (não mova os eletrodos por causa da gravidez). A desfibrilação não deve ser adiada em gestantes com FV/TV documentada. CAUSAS REVERSÍVEIS (4H e 4T adaptadas para obstetrícia): Hipóxia, Hipovolemia (hemorragia), Hipo/Hipercalemia, Hipotermia | Tromboembolismo pulmonar, Tamponamento cardíaco, Toxinas (sulfato de magnésio — antídoto: gluconato de cálcio 1g IV), Tensão no tórax (pneumotórax).",
+        "dica_instrutor": "Destaque as causas obstétricas específicas (eclâmpsia/sulfato de magnésio, hemorragia pós-parto). Faça exercício de identificação das causas reversíveis.",
+        "erros_comuns": [
+          "Atrasar a desfibrilação por preocupação com o feto — DEA é seguro em gestantes",
+          "Usar acesso femoral como primeira escolha em gestante",
+          "Não investigar causas reversíveis obstétricas (sulfato de magnésio é causa tratável)"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cesárea perimortem — conceito e indicação",
+        "descricao": "A cesárea perimortem (CPM) é a extração do feto por via abdominal durante ou imediatamente após o colapso materno. Não é realizada pelo socorrista leigo ou paramédico — é procedimento médico especializado. O socorrista deve conhecer o conceito para comunicar corretamente ao SAMU e à equipe hospitalar. INDICAÇÃO: gestação ≥20 semanas (útero palpável), RCP sem ROSC em 4 minutos. A CPM deve ser realizada DENTRO DE 5 MINUTOS do colapso materno. RACIONAL: (1) a extração do feto elimina a compressão da VCI, melhorando dramaticamente a eficácia das compressões maternas, (2) o útero vazio é mais fácil de ressuscitar, (3) fetos ≥24 semanas têm chance de sobrevida extrauterina. PAPEL DO SOCORRISTA: continuar RCP de alta qualidade, comunicar ao SAMU o tempo de PCR e a idade gestacional estimada, preparar para receber o neonato (aquecimento, aspiração, RCP neonatal se necessário). A melhor intervenção para o feto é uma RCP materna eficaz — foque na mãe.",
+        "dica_instrutor": "Esclareça que o socorrista leigo não realiza CPM — apenas reconhece a indicação e comunica ao SAMU. Ressalte que a RCP materna de qualidade é o melhor tratamento para o feto.",
+        "erros_comuns": [
+          "Tentar realizar procedimentos obstétricos fora da competência do socorrista",
+          "Focar no feto e neglicenciar a qualidade da RCP materna",
+          "Não informar o SAMU sobre a gestação e o tempo de PCR"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "≥20 semanas: deslocamento uterino para esquerda é obrigatório durante toda a RCP",
+      "Deslocamento manual: socorrista dedicado puxa o útero para a esquerda continuamente",
+      "Inclinação alternativa: 15-30° para esquerda com cunha sob quadril direito",
+      "DEA é seguro em gestantes — não atrase a desfibrilação",
+      "Acesso vascular: prefira veias acima do diafragma",
+      "Causa tratável: sulfato de magnésio → antídoto gluconato de cálcio 1g IV",
+      "Cesárea perimortem em 5 min: beneficia mãe e feto — procedimento médico especializado"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Sem deslocamento uterino em gestante ≥20 semanas, a compressão da veia cava inferior reduz o retorno venoso em até 25%, tornando a RCP ineficaz. O deslocamento é tão importante quanto as compressões."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Não atrase a desfibrilação em gestante com FV/TV — o DEA é completamente seguro e a desfibrilação precoce é o principal determinante de sobrevida na FV."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Sulfato de magnésio (usado no tratamento de eclâmpsia/pré-eclâmpsia) pode causar PCR por hipocalcemia e bloqueio neuromuscular. Antídoto: gluconato de cálcio 1g IV — comunique ao SAMU se a gestante estava em uso."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente a necessidade de modificação em gestante ≥20 semanas", "peso": "Obrigatório" },
+      { "criterio": "Realiza deslocamento uterino manual para a esquerda durante as compressões", "peso": "Essencial" },
+      { "criterio": "Aplica DEA sem hesitação em gestante com ritmo desfibrilável", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma gestante de 30 semanas entra em PCR. O que deve ser feito de IMEDIATO além de iniciar as compressões?",
+        "alternativas": [
+          "Aguardar equipe obstétrica antes de iniciar a RCP",
+          "Realizar deslocamento uterino manual para a esquerda continuamente durante toda a RCP",
+          "Colocar a gestante em decúbito lateral esquerdo completo para RCP",
+          "Usar DEA apenas após confirmar ausência de batimentos fetais"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O deslocamento uterino manual para a esquerda deve ser iniciado imediatamente junto com as compressões em gestante ≥20 semanas. A posição lateral completa impossibilita compressões eficazes. O DEA é seguro e deve ser usado sem hesitação se disponível. A RCP não deve aguardar qualquer equipe especializada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o acesso venoso femoral é menos recomendado durante RCP em gestante?",
+        "alternativas": [
+          "Porque o feto pode ser atingido pela agulha durante o procedimento",
+          "Porque a compressão da veia cava inferior pelo útero pode impedir o fluxo de medicamentos infundidos via veia femoral",
+          "Porque a pressão arterial femoral é menor em gestantes",
+          "Porque o calibre das veias femorais é reduzido na gravidez"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A veia cava inferior, que drena as veias ilíacas e femorais, é comprimida pelo útero gravídico. Medicamentos infundidos via acesso femoral podem não chegar à circulação central de forma eficaz. Prefira acessos acima do diafragma (antecubital, jugular, subclávia)."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual o prazo máximo para realizar cesárea perimortem para maximizar o benefício à mãe e ao feto?",
+        "alternativas": [
+          "Dentro de 10 minutos do colapso",
+          "Dentro de 5 minutos do colapso",
+          "Apenas após 30 minutos de RCP sem sucesso",
+          "Apenas se a gestação for ≥32 semanas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A cesárea perimortem dentro de 5 minutos do colapso materno maximiza a sobrevida de mãe e feto. A extração fetal elimina a compressão da VCI, melhora dramaticamente a eficácia das compressões maternas e o útero vazio é mais fácil de ressuscitar. É considerada a partir de gestação ≥20 semanas para benefício materno, e a sobrevida fetal aumenta com ≥24 semanas."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Special Circumstances of Resuscitation", "ano": 2020, "doi": "10.1161/CIR.0000000000000916" },
+    { "org": "ILCOR", "titulo": "2020 International Consensus on CPR Science — Cardiac Arrest in Pregnancy", "ano": 2020 },
+    { "org": "ACOG", "titulo": "American College of Obstetricians and Gynecologists — Critical Care in Pregnancy", "ano": 2019 }
+  ],
+  "padrao_atual": { "organizacao": "AHA / ILCOR", "diretriz": "AHA 2020 Guidelines — Special Circumstances: Pregnancy", "versao": "2020", "ano": 2020 },
+  "proxima_aula": "NT-ESC-003-M05-A02",
+  "aula_anterior": "NT-ESC-003-M04-A05",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "NT-TAT-001-M04-A04",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M04",
+  "sequencia": 15,
+  "titulo": "Documentação TCCC — Cartão de Tratamento (DD Form 1380)",
+  "subtitulo": "O que não está documentado, não foi feito",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Preencher corretamente o cartão de tratamento TCCC (DD Form 1380) nos campos críticos",
+    "Registrar horário de aplicação de torniquete, medicamentos e intervenções com precisão",
+    "Fixar o cartão à vítima de forma que permaneça acessível durante o transporte",
+    "Compreender o sistema de cores de triagem e sua relação com o cartão",
+    "Garantir continuidade do cuidado através da documentação correta no handoff"
+  ],
+  "materiais": [
+    "Cópias impressas do DD Form 1380 (pelo menos 2 por aluno)",
+    "Caneta permanente (marker) à prova d'água",
+    "Cenário simulado de trauma com múltiplos ferimentos",
+    "Tabela de cores de triagem TCCC"
+  ],
+  "conteudo": {
+    "introducao": "O cartão de tratamento TCCC (DD Form 1380) é o documento que garante a continuidade do cuidado desde o campo até o hospital. Em situações de múltiplas vítimas, é impossível lembrar de todos os detalhes de cada paciente. Um cartão preenchido corretamente pode literalmente salvar vidas ao informar o médico de urgência sobre o horário do torniquete, medicamentos administrados e alergias. 'O que não está documentado, não foi feito' é o princípio da documentação em saúde.",
+    "contexto_clinico": "No sistema militar americano, o DD Form 1380 é obrigatório em qualquer atendimento TCCC. No sistema civil, formulários adaptados são usados por paramédicos e equipes TEMS. A filosofia é a mesma: um registro físico que acompanha a vítima independentemente de quem a atende. Estudos de conflitos armados mostram que vítimas com cartões preenchidos corretamente têm melhores desfechos porque as equipes hospitalares podem tomar decisões mais rápidas e precisas.",
+    "mnemonica": {
+      "acronimo": "HORA-TQ",
+      "descricao": "H — Hora e data do atendimento | O — Outros dados (nome se disponível, patente/ID) | R — Resultados dos sinais vitais (PA, FC, FR, GCS) | A — Ações e intervenções (torniquete, packing, IO, medicamentos) | T — Time do torniquete (horário exato — o campo mais crítico) | Q — Quem atendeu (identificação do socorrista)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Estrutura e campos do DD Form 1380",
+        "descricao": "O DD Form 1380 é um cartão resistente à água com campos específicos. CAMPOS OBRIGATÓRIOS: (1) DADOS DA VÍTIMA: nome (se identificado), número de identificação/matrícula/CPF, data e hora do ferimento. (2) MECANISMO DE TRAUMA: tipo de ferimento (bala, explosão, acidente, etc.), localização anatômica dos ferimentos. (3) CATEGORIA DE TRIAGEM: T1 (vermelho — imediato), T2 (amarelo — diferido), T3 (verde — mínimo), T4 (preto — expectante/óbito). Marque claramente com caneta permanente. (4) SINAIS VITAIS: registre com horário (ex: 14h35 — PA 90/60, FC 110, FR 20, GCS 14, SpO2 94%). Registre múltiplas aferições se possível. (5) INTERVENÇÕES REALIZADAS: Torniquete — localização exata (membro/lado) e HORÁRIO EXATO (campo crítico). Packing hemostático. Acesso IV/IO — calibre e local. Descompressão torácica. Selante torácico. (6) MEDICAMENTOS: nome, dose, via, horário. Morfina/fentanila (com dose), TXA (horário da 1ª dose), antibióticos, antieméticos. (7) ALERGIAS CONHECIDAS. (8) IDENTIFICAÇÃO DO SOCORRISTA.",
+        "dica_instrutor": "Distribua formulários impressos. Faça os alunos preencher durante um cenário simulado em tempo real — a pressão do ambiente aproxima-se da realidade. Enfatize a letra legível e a caneta permanente.",
+        "erros_comuns": [
+          "Preencher o horário do torniquete de memória horas depois — imprecisão fatal",
+          "Usar caneta comum — apaga com umidade/sangue em campo",
+          "Não identificar o membro e o lado do torniquete — equipe hospitalar não sabe onde está"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Fixação do cartão à vítima e cores de triagem",
+        "descricao": "FIXAÇÃO DO CARTÃO: o cartão deve ser fixado à vítima de forma que permaneça acessível durante o transporte mas não interfira no exame ou no tratamento. MÉTODOS: grampo na roupa do tórax (área peitoral — visível), preso ao equipamento tático, enrolado na faixa de torniquete com elástico, pressionado dentro de bolso de colete aberto. Nunca esconda embaixo de roupas ou cobertores. SISTEMA DE CORES DE TRIAGEM: T1 VERMELHO (imediato — tratável, risco de vida): tag vermelha ou marcação vermelha no cartão. T2 AMARELO (diferido — grave mas estável): tag amarela. T3 VERDE (mínimo — ferido leve, deambulando): tag verde. T4 PRETO (expectante — improvável sobrevivência, ou óbito): tag preta. A cor da categoria deve estar visível no cartão E preferencialmente em uma tag/etiqueta presa ao membro da vítima. VÍTIMA NÃO IDENTIFICADA: use 'John Doe' (masculino) ou 'Jane Doe' (feminino) com número sequencial. Registre características físicas descritivas. MÚLTIPLAS VÍTIMAS: em MCI, numeração sequencial das vítimas é obrigatória para controle.",
+        "dica_instrutor": "Simule a fixação do cartão com diferentes tipos de roupa e equipamento. Pratique o sistema de tags coloridas em múltiplas vítimas de MCI.",
+        "erros_comuns": [
+          "Fixar o cartão de forma inacessível — coberto por cobertor ou dentro de mochila",
+          "Não marcar a categoria de triagem claramente — equipe de saúde não sabe a prioridade",
+          "Perder o cartão durante o transporte — documentação se perde na transferência"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Handoff com o cartão e continuidade do cuidado",
+        "descricao": "O cartão é o elo de continuidade entre o atendimento no campo e o cuidado hospitalar. HANDOFF CORRETO: durante a transferência física da vítima, o cartão deve ser entregue PESSOALMENTE ao próximo profissional com uma comunicação verbal complementar (MIST). O cartão não substitui a comunicação verbal — complementa-a. INFORMAÇÕES CRÍTICAS A DESTACAR VERBALMENTE: (1) horário do torniquete (quando foi aplicado — o médico precisa calcular o tempo de isquemia), (2) medicamentos com horário (especialmente morfina — evitar sobredosagem), (3) alergias conhecidas, (4) mecanismo de trauma (explosão, arma, contuso). DIGITALIZAÇÃO PÓS-MISSÃO: após o atendimento, o cartão deve ser transcrito para o registro eletrônico oficial (sistema de informação hospitalar, formulário de ocorrência da corporação). ASPECTOS FORENSES E LEGAIS: em cenas de crime, o cartão é documento legal. Registre com objetividade (achados, não interpretações). A hora exata é fundamental para a cadeia cronológica de eventos.",
+        "dica_instrutor": "Simule o handoff completo: médico do emergência recebe a vítima e o socorrista entrega o cartão com comunicação MIST. Discuta a importância legal do documento.",
+        "erros_comuns": [
+          "Deixar o cartão com a vítima sem entregar pessoalmente — pode ser perdido ou não lido",
+          "Não complementar o cartão com comunicação verbal no handoff",
+          "Registrar interpretações ao invés de achados objetivos ('vítima parecia ter bebido' vs 'vítima inconsciente, odor de álcool')"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "DD Form 1380: preencher durante o atendimento, não depois — a memória falha sob stress",
+      "Campo mais crítico: horário exato de aplicação do torniquete (hora:minuto)",
+      "Caneta permanente à prova d'água — caneta comum apaga em campo",
+      "Fixar o cartão de forma VISÍVEL no tórax — não esconder sob cobertores",
+      "Cores de triagem: Vermelho (T1) → Amarelo (T2) → Verde (T3) → Preto (T4)",
+      "Handoff: entregue o cartão PESSOALMENTE e comunique as informações críticas verbalmente",
+      "Vítima não identificada: John/Jane Doe + número sequencial + características descritivas"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "O horário do torniquete é a informação mais crítica do cartão. Sem ele, o médico não consegue calcular o tempo de isquemia e pode remover prematuramente o torniquete causando hemorragia letal. Anote imediatamente após a aplicação."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Nunca registre doses de morfina ou outros opioides de memória — a dose errada pode causar sobredosagem no hospital. Se não registrou no momento, anote como 'morfina — dose e horário desconhecidos'."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em cenas de crime ou incidentes táticos, o cartão de tratamento tem valor forense. Registre achados objetivos, não interpretações. Evite linguagem que possa ser interpretada como especulação sobre a causa ou circunstâncias do ferimento."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Preenche o DD Form 1380 com todos os campos obrigatórios durante o cenário simulado", "peso": "Obrigatório" },
+      { "criterio": "Registra o horário exato do torniquete no cartão no momento da aplicação", "peso": "Essencial" },
+      { "criterio": "Fixa o cartão de forma visível e acessível na vítima", "peso": "Essencial" },
+      { "criterio": "Realiza handoff correto do cartão com comunicação verbal dos pontos críticos", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Por que o horário exato de aplicação do torniquete é considerado o campo mais crítico do cartão TCCC?",
+        "alternativas": [
+          "Porque determina o nível de dor que a vítima está sentindo",
+          "Porque permite ao médico calcular o tempo de isquemia e decidir sobre remoção segura do torniquete",
+          "Porque é exigido apenas por protocolo militar sem relevância clínica",
+          "Porque ajuda o SAMU a calcular o tempo de resposta"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O torniquete causa isquemia do membro. Após 2 horas, o risco de lesão permanente aumenta significativamente; após 6 horas, a viabilidade do membro pode ser comprometida. O médico usa o horário de aplicação para decidir se é seguro remover o torniquete e se intervenção vascular urgente é necessária. Sem esse dado, a decisão é feita às cegas."
+      },
+      {
+        "id": 2,
+        "pergunta": "Como deve ser fixado o cartão DD Form 1380 na vítima durante o transporte?",
+        "alternativas": [
+          "Dentro da bolsa da vítima para proteção contra chuva e sangue",
+          "Embaixo do cobertor térmico para não cair durante o transporte",
+          "Visivelmente no tórax da vítima (grampo na roupa, preso ao colete) — acessível sem tirar coberturas",
+          "Na mochila do socorrista para ser entregue apenas no hospital"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O cartão deve ser visível e acessível em qualquer posição da vítima, sem necessidade de remover cobertores ou equipamentos. A posição no tórax (area peitoral) é a mais acessível durante o transporte e no momento de handoff. Guardar em bolsas ou mochilas aumenta o risco de perda do documento durante a transferência."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines for Medical Personnel", "ano": 2023 },
+    { "org": "US DoD / JTTS", "titulo": "Joint Trauma System Clinical Practice Guidelines — Casualty Documentation", "ano": 2022 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / JTS", "diretriz": "TCCC Guidelines 2023 — Documentation", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-001-M05-A01",
+  "aula_anterior": "NT-TAT-001-M04-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

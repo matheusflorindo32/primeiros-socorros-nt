@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-002-M04-A03",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M04",
+  "sequencia": 14,
+  "titulo": "Documentação de APH Tático — Registros, Cadeia de Custódia e Aspectos Legais",
+  "subtitulo": "O registro é a continuação do atendimento por outros meios",
+  "duracao_minutos": 40,
+  "nivel": "avancado",
+  "objetivos": [
+    "Preencher corretamente o DD Form 1380 no contexto de múltiplas vítimas e missões prolongadas",
+    "Compreender a cadeia de custódia da documentação médica tática",
+    "Identificar os aspectos legais e forenses do registro de atendimento em operações",
+    "Adaptar a documentação ao contexto civil/policial (formulários de APH civil)",
+    "Garantir rastreabilidade de medicamentos e intervenções para fins de investigação e relatório"
+  ],
+  "materiais": [
+    "Formulários DD Form 1380 originais (ao menos 3 por aluno)",
+    "Formulário de APH civil (SAMU/Bombeiros) para comparação",
+    "Caneta permanente à prova de água",
+    "Cenário de incidente com múltiplas vítimas para preenchimento em tempo real"
+  ],
+  "conteudo": {
+    "introducao": "A documentação em atendimento pré-hospitalar tático serve a quatro propósitos fundamentais: continuidade do cuidado (informação disponível para a equipe receptora), segurança da vítima (dosagem de medicamentos, tempo de torniquete), aprendizado organizacional (dados para melhoria de doutrina) e aspectos legais/forenses (evidência para inquéritos e investigações). A falta de registro adequado não é apenas uma falha administrativa — é uma falha de cuidado que pode resultar em dano evitável à vítima.",
+    "contexto_clinico": "Operações prolongadas, incidentes com múltiplas vítimas e missões em ambiente degradado (sem iluminação, sob fogo) criam condições que desafiam a documentação. Sistemas de registro alternativos — pulseiras de triagem, marcações no corpo da vítima, registros de voz — são ferramentas complementares quando o preenchimento completo do formulário é impossível. O princípio é: registre o mínimo vital agora, complete depois.",
+    "mnemonica": {
+      "acronimo": "DRAD",
+      "descricao": "D — Data e hora (todo registro começa com data/hora precisa) | R — Registro objetivo (achados, não interpretações) | A — Assinatura e identificação (quem atendeu) | D — Destino e cadeia (para onde foi, quem recebeu)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Preenchimento completo do DD Form 1380 em condições adversas",
+        "descricao": "PRINCÍPIOS DE PREENCHIMENTO EM CAMPO ADVERSO: (1) PRIORIDADE DOS CAMPOS: se o tempo não permite preencher tudo, priorize: (a) Horário de aplicação do torniquete, (b) Medicamentos administrados com dose e horário, (c) Categoria de triagem e identificação da vítima. (2) LETRA LEGÍVEL: use letras maiúsculas de forma em situações de stress — legibilidade supera estética. (3) CANETA PERMANENTE: caneta comum apaga com sangue, chuva e suor. Caneta permanente (Sharpie, Pilot) é equipamento tático obrigatório. (4) MARCAÇÃO NO CORPO QUANDO NECESSÁRIO: em situação extrema, escreva no corpo da vítima com caneta permanente: 'TQ D 14h32' (torniquete direito às 14h32). Escreva na testa para horário de morfina. É documentação válida quando o formulário é impossível. (5) REGISTRO SEQUENCIAL EM MCI: em múltiplas vítimas, numere sequencialmente: Vítima 01, 02, 03... Registre características físicas para vítimas não identificadas. (6) CORREÇÃO DE ERROS: risque com uma linha e iniciale — nunca use corretivo (questão legal). (7) CÓPIAS: quando possível, faça cópia do cartão — entregue uma com a vítima e retenha uma para o relatório da missão.",
+        "dica_instrutor": "Pratique o preenchimento do DD Form 1380 em cenário noturno com iluminação mínima, luvas e sob estresse de tempo. Simule a situação de ter apenas 30 segundos para preencher o mínimo vital.",
+        "erros_comuns": [
+          "Usar caneta comum — conteúdo apaga com sangue e umidade",
+          "Preencher de memória horas após o atendimento — imprecisão fatal nos horários",
+          "Usar corretivo/liquid paper no formulário — invalida legalmente em alguns contextos"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Cadeia de custódia da documentação médica tática",
+        "descricao": "A cadeia de custódia garante que a documentação médica acompanhe a vítima de forma contínua e rastreável. CADEIA IDEAL: Socorrista de Zona Quente → Paramédico de Zona Fria → Médico do Ponto de Apoio → Médico do MEDEVAC → Equipe do Pronto-Socorro → Médico Hospitalar → Arquivo do Prontuário. RESPONSABILIDADE NA CADEIA: cada elo da cadeia deve: (a) receber o cartão fisicamente, (b) verificar se está completo, (c) adicionar suas próprias intervenções e horários, (d) transmitir para o próximo elo. CARTÃO ACUMULATIVO: o DD Form 1380 é um documento acumulativo — cada equipe ADICIONA informações, não substitui o cartão anterior. SISTEMA DE ACOMPANHAMENTO EM MCI: em incidentes com múltiplas vítimas, um registrador designado acompanha os cartões e registra o destino de cada vítima. Tags de triagem coloridas são retiradas da vítima quando transferida e mantidas pelo controle de MCI para contagem. RASTREABILIDADE DE MEDICAMENTOS: cada dose administrada deve constar do cartão com: nome do medicamento, dose, via, horário, identificação de quem administrou. Isso previne sobredosagem na cadeia (ex: morfina dada duas vezes por equipes diferentes sem comunicação).",
+        "dica_instrutor": "Simule a cadeia de custódia completa com múltiplos alunos como diferentes elos. Pratique a adição de intervenções ao cartão em cada estágio. Discuta o problema da morfina duplicada sem documentação.",
+        "erros_comuns": [
+          "Substituir o cartão em vez de adicionar informações — perde o histórico das intervenções anteriores",
+          "Perder o cartão durante a transferência — toda a informação da cadeia anterior se perde",
+          "Não registrar quem administrou cada medicamento — impossível identificar sobredosagem"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Aspectos legais, forenses e adaptação ao contexto civil",
+        "descricao": "ASPECTOS LEGAIS DO REGISTRO MÉDICO: (1) OBJETIVIDADE: registre ACHADOS, não interpretações. 'Vítima inconsciente, com odor de álcool' — não 'vítima bêbada'. 'Ferida com bordas irregulares em abdome direito' — não 'parece tiro'. (2) HORÁRIOS PRECISOS: em contexto de investigação criminal ou militar, o horário do registro é evidência. Use relógio sincronizado com a equipe. (3) NÃO ALTERE REGISTROS após o fato — qualquer adição deve ser datada e identificada como 'adicionado em'. (4) CONFIDENCIALIDADE: dados de saúde são protegidos por lei (LGPD no Brasil, HIPAA nos EUA). Não fotografe ou compartilhe formulários com dados pessoais sem autorização. ASPECTOS FORENSES: (5) Em cena de crime, o cartão de tratamento é evidência — trate-o com cuidado. Não o destrua mesmo que o atendimento seja encerrado. Registre sequência de eventos com horários precisos. (6) PRESERVAÇÃO DA CENA: registre intervenções que alteraram a posição da vítima (mudou de posição para RCP, aplicou torniquete alterando o membro). ADAPTAÇÃO CIVIL: (7) No Brasil, o formulário padrão é o relatório de APH das corporações (Bombeiros, SAMU, CISP). A estrutura é equivalente ao DD Form 1380, mas com nomenclatura civil. Os princípios são idênticos: objetivo, com horários, medicamentos documentados e cadeia de custódia registrada.",
+        "dica_instrutor": "Apresente exemplos de registros inadequados e suas consequências legais. Discuta a adaptação para o formulário civil. Pratique a linguagem objetiva com casos clínicos.",
+        "erros_comuns": [
+          "Registrar interpretações subjetivas ('estava drogado', 'agressividade simulada') — problema legal",
+          "Destruir o cartão após o atendimento — pode ser evidência em investigação",
+          "Não datar adições feitas após o atendimento — parece falsificação de documento"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Prioridade de campos: horário do TQ → medicamentos → triagem → identificação",
+      "Caneta permanente à prova de água — equipamento tático obrigatório",
+      "Em situação extrema: escreva diretamente no corpo da vítima com caneta permanente",
+      "Cartão acumulativo: adicione intervenções, não substitua o cartão anterior",
+      "Rastreabilidade de medicamentos: nome + dose + via + horário + identificação de quem administrou",
+      "Registros objetivos: achados clínicos, não interpretações ou julgamentos",
+      "Não destrua registros após o atendimento — podem ser evidência legal"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Documentação de medicamentos sem horário e dose pode causar sobredosagem na cadeia de cuidado. Dois atendentes diferentes podem administrar morfina sem saber que a outra dose foi dada. Sempre documente: nome, dose, via e HORÁRIO de cada medicação."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em cenas de crime ou incidentes táticos com potencial para investigação, o cartão de tratamento tem valor de evidência forense. Registre apenas fatos objetivos, preserve o documento e não o descarte mesmo que o atendimento encerre. Entregue-o à cadeia de custódia adequada."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A marcação direta no corpo da vítima (caneta permanente na testa para horário de morfina, no membro para horário do TQ) é uma técnica validada pelo CoTCCC para situações onde o preenchimento do formulário é impossível. É preferível à memória não registrada."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Preenche todos os campos críticos do DD Form 1380 em cenário de MCI simulado", "peso": "Obrigatório" },
+      { "criterio": "Usa linguagem objetiva (achados, não interpretações) no registro", "peso": "Essencial" },
+      { "criterio": "Demonstra a cadeia de custódia correta na transferência do cartão", "peso": "Essencial" },
+      { "criterio": "Documenta medicamentos com nome, dose, via, horário e identificação", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em uma cena com múltiplas vítimas, você não tem tempo para preencher o DD Form 1380 completamente. Quais campos devem ser preenchidos PRIMEIRO?",
+        "alternativas": [
+          "Nome completo e número de identificação — identificação é sempre prioridade",
+          "Horário do torniquete + medicamentos administrados + categoria de triagem",
+          "Sinais vitais completos com todas as aferições",
+          "Mecanismo de trauma detalhado para fins de investigação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em situação de tempo limitado, os campos de maior impacto clínico têm prioridade: (1) horário do torniquete — determina viabilidade do membro; (2) medicamentos administrados — previne sobredosagem na cadeia; (3) categoria de triagem — orienta priorização da equipe receptora. Identificação é importante, mas pode ser complementada depois. Sinais vitais e mecanismo, embora relevantes, têm menor impacto imediato que os três campos prioritários."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao registrar o atendimento, qual das frases abaixo é mais apropriada no formulário?",
+        "alternativas": [
+          "'Vítima claramente bêbada — estava em situação de rua provavelmente usando drogas'",
+          "'Vítima inconsciente, sem resposta verbal, com odor etílico intenso na hálito'",
+          "'Aparentemente sofreu ataque — sinais de violência são evidentes'",
+          "'Vítima simulando inconsciência para chamar atenção'"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Registros médicos devem conter achados objetivos, não interpretações ou julgamentos. 'Inconsciente, sem resposta verbal, odor etílico' são fatos observáveis que qualquer profissional poderia verificar. As alternativas A, C e D contêm interpretações subjetivas ('bêbada', 'sinais de violência evidentes', 'simulando') que são julgamentos, não achados clínicos, e podem ter implicações legais inadequadas."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — Documentation", "ano": 2023 },
+    { "org": "CFM / Brasil", "titulo": "Resolução CFM 1638/2002 — Prontuário Médico e Documentação Clínica", "ano": 2002 },
+    { "org": "Joint Trauma System", "titulo": "CPG — Casualty Documentation in Military Operations", "ano": 2022 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / JTS", "diretriz": "TCCC Guidelines 2023 — Documentation & Handoff", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-002-M05-A01",
+  "aula_anterior": "NT-TAT-002-M04-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

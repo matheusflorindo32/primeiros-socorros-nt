@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-002-M05-A03",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M05",
+  "sequencia": 17,
+  "titulo": "Blast Injury — Lesões por Explosão e Onda de Pressão",
+  "subtitulo": "A explosão que você não ouve é a que te machuca — lesões invisíveis do blast",
+  "duracao_minutos": 55,
+  "nivel": "avancado",
+  "objetivos": [
+    "Classificar os quatro mecanismos de lesão por explosão (primário, secundário, terciário, quaternário)",
+    "Reconhecer as lesões pulmonares por blast (blast lung) e suas apresentações",
+    "Identificar lesões intestinais por blast e o potencial de apresentação tardia",
+    "Manejar vítimas de múltiplas explosões simultâneas (MCI por blast)",
+    "Aplicar o protocolo TCCC em cenário integrado de blast com múltiplas lesões simultâneas"
+  ],
+  "materiais": [
+    "Material educativo sobre mecanismos de lesão por explosão",
+    "Diagrama anatômico das lesões por cada mecanismo",
+    "Manequim para cenário de blast injury",
+    "Equipamento TCCC completo para cenário integrado"
+  ],
+  "conteudo": {
+    "introducao": "Lesões por explosão (blast injury) são a principal causa de trauma em conflitos armados modernos, especialmente com o uso crescente de IEDs (Improvised Explosive Devices). A complexidade do blast injury está na coexistência de múltiplos mecanismos de lesão simultâneos — um único evento pode causar lesão pulmonar por onda de pressão, amputação traumática por fragmentação, TCE por desaceleração e queimaduras por flash, tudo na mesma vítima. O reconhecimento sistemático de todos os mecanismos é essencial para não perder lesões potencialmente letais.",
+    "contexto_clinico": "A sobrevivência em blast injury melhorou significativamente com avanços em proteção individual (coletes, capacetes), mas as lesões de partes moles internas — especialmente pulmão e intestino — permanecem subestimadas no campo. Vítimas de blast podem parecer 'ilesas' externamente e desenvolver insuficiência respiratória grave ou peritonite nas próximas horas por lesões internas. 'Walk and die' é o termo usado para descrever vítimas que caminham após a explosão e morrem horas depois de lesão interna não reconhecida.",
+    "mnemonica": {
+      "acronimo": "BLAST",
+      "descricao": "B — Barotrauma primário (onda de pressão — pulmão, intestino, ouvido) | L — Lacerações/fragmentos (secundário — metal, vidro, detritos) | A — Aceleração/desaceleração (terciário — arremesso do corpo, TCE) | S — Secundários ao ambiente (quaternário — queimadura, intoxicação, desabamento) | T — Todos os mecanismos podem coexistir na mesma vítima"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Quatro mecanismos de lesão por blast",
+        "descricao": "MECANISMO PRIMÁRIO (onda de pressão / barotrauma): A explosão gera uma onda de sobrepressão seguida de onda de subpressão que se propaga em todas as direções. As estruturas mais vulneráveis são as que contêm ar: (a) PULMÃO: blast lung — a mais letal das lesões primárias. Hemorragia alveolar, contusão pulmonar. Apresentação: hemoptise, hipóxia, dispneia com ausculta normal. Pode ser assintomático por horas. (b) INTESTINO: blast bowel — perfuração intestinal por onda de pressão. Apresentação tardia (horas a dias) com peritonite. Vítimas que parecem bem podem ter perfuração intestinal silenciosa. (c) OUVIDO: perfuração do tímpano — a lesão primária mais frequente (baixo limiar de pressão). Indica exposição significativa à onda de pressão — procure outras lesões primárias. (d) CÉREBRO: lesão cerebral difusa por blast sem impacto físico — TBI por onda de pressão. MECANISMO SECUNDÁRIO (fragmentação): fragmentos do dispositivo, do ambiente (vidro, metal, concreto) causam feridas penetrantes. Pode afetar qualquer parte do corpo. Múltiplos fragmentos pequenos são comuns — busque sistematicamente. MECANISMO TERCIÁRIO (deslocamento físico): a onda de pressão arremessa a vítima. Impacto contra superfícies sólidas causa TCE contuso, fraturas, luxações, lesão de coluna. MECANISMO QUATERNÁRIO (outros efeitos): queimaduras por flash, intoxicação por CO e HCN (gases de combustão), desabamento de estruturas, síndrome de esmagamento (crush syndrome) sob escombros.",
+        "dica_instrutor": "Apresente vídeos didáticos de física do blast. Use diagrama anatômico marcando cada tipo de lesão. Discuta casos reais de 'walk and die' por blast bowel não reconhecido.",
+        "erros_comuns": [
+          "Focar apenas nas lesões visíveis (fragmentos, queimaduras) e ignorar lesões primárias internas",
+          "Não associar perfuração de tímpano com exposição significativa ao blast — sinal indicador de lesão interna",
+          "Liberar vítima de blast aparentemente ilesa sem observação hospitalar"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Blast lung e blast bowel — lesões internas invisíveis",
+        "descricao": "BLAST LUNG (lesão pulmonar primária por blast): (1) Fisiopatologia: a onda de pressão comprime e descomprime o pulmão rapidamente, rompendo a interface alvéolo-capilar. Resulta em hemorragia alveolar, pneumotórax, hemotórax e embolia gasosa. (2) Apresentação clínica: hemoptise (sangue na tosse) — sinal mais específico. Hipóxia progressiva com ausculta inicialmente normal. Dispneia. Pode ser assintomático por 1-4 horas após o blast. (3) Paradoxo do blast lung: quanto mais próximo da explosão, maior a lesão; mas a vítima próxima pode ter morrido por outras causas. Vítimas a distância média podem ter blast lung grave sem outras lesões visíveis. (4) MANEJO: O2 a 100%, posição sentada, EVACUAÇÃO PRIORITÁRIA. ATENÇÃO: a ventilação com pressão positiva (BVM) em blast lung pode precipitar embolia gasosa fatal — use com extrema cautela e apenas se apneia. BLAST BOWEL (lesão intestinal primária por blast): (5) Fisiopatologia: a onda de pressão causa contusão hemorrágica e perfuração da parede intestinal, especialmente nas regiões cheias de ar (cólon). (6) Apresentação: inicialmente assintomático ou com dor abdominal leve. Peritonite desenvolve-se em horas a dias à medida que o conteúdo intestinal vaza para a cavidade peritoneal. (7) Sinal de alerta: vítima de blast com dor abdominal, mesmo leve, após aparente recuperação — suspeite de blast bowel. (8) MANEJO: observação hospitalar obrigatória em qualquer vítima de blast próximo (< 50 metros de IED / em espaço confinado), mesmo assintomática. Laparotomia exploradora pode ser necessária.",
+        "dica_instrutor": "Use diagrama de ondas de pressão e sua interação com órgãos cheios de ar. Discuta o caso de blast bowel com apresentação tardia. Enfatize a limitação da BVM em blast lung.",
+        "erros_comuns": [
+          "Usar BVM agressiva em suspeita de blast lung — embolia gasosa fatal",
+          "Liberar vítima de blast assintomática sem observação hospitalar",
+          "Não suspeitar de blast bowel em vítima com apenas 'dor abdominal leve'"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cenário integrado de blast — múltiplas lesões e MCI",
+        "descricao": "CENÁRIO TÍPICO DE BLAST COM MÚLTIPLAS VÍTIMAS: IED explode próximo a grupo de 6 pessoas. Vítima 1 (próxima ao epicentro): amputação traumática de membro inferior, queimaduras extensas, inconsciência — T1/Vermelho. Vítima 2: PAF por fragmento no tórax, blast lung suspeita, hipóxia progressiva — T1/Vermelho. Vítima 3: TCE por desaceleração, GCS 12, feridas menores por fragmento — T2/Amarelo. Vítima 4: perfuração de tímpano bilateral, confusão temporal, sem outras lesões aparentes — T3/Verde MAS suspeita de blast bowel/TBI = observação obrigatória. Vítima 5: queimadura 15% SCQ, consciente e orientado, sem lesão penetrante — T2/Amarelo. Vítima 6: histeria/reação aguda de estresse, sem lesão física aparente — T3/Verde com suporte emocional. PRIORIZAÇÃO: Aplique triagem START → Trate T1 primeiro. SEQUÊNCIA DE MANEJO: (1) Controle de hemorragia catastrófica (TQ para amputações). (2) Via aérea (Vítima 1 inconsciente). (3) Chest seal (Vítima 2 com PAF torácico). (4) Avaliação de blast lung (Vítima 2). (5) MARCHE para todas as vítimas após controle imediato. (6) Documentação e MIST-H para SAMU. (7) Atenção especial a Vítima 4 — assintomática mas em risco de deterioração tardia. COMUNICAÇÃO COM SAMU: informe: 'Explosão por IED, 6 vítimas: 2 vermelhos críticos (amputação + PAF torácico), 2 amarelos, 2 verdes. Suspeita de blast lung em V2. Necessidade de trauma center e UTI. ETA do SAMU?'",
+        "dica_instrutor": "Execute o cenário integrado completo com as 6 vítimas descritas acima. Distribua funções na equipe: triador, tratador V1, tratador V2, documentador, comunicador. Debriefe cada decisão após o cenário.",
+        "erros_comuns": [
+          "Focar em vítima com lesão mais dramática visualmente (queimado) e ignorar o crítico por lesão interna",
+          "Não comunicar antecipadamente ao hospital sobre a suspeita de blast lung",
+          "Liberar o 'ileso com perfuração de tímpano' sem observação hospitalar adequada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Quatro mecanismos de blast: Primário (onda pressão) → Secundário (fragmentos) → Terciário (arremesso) → Quaternário (outros)",
+      "Blast lung: hemoptise + hipóxia progressiva — BVM com cautela extrema (embolia gasosa)",
+      "Blast bowel: perfuração intestinal silenciosa — peritonite em horas/dias",
+      "Perfuração de tímpano = indicador de exposição significativa à onda de pressão — procure lesões internas",
+      "'Walk and die': vítima de blast aparentemente ilesa pode ter lesão interna fatal",
+      "Toda vítima de blast próximo = observação hospitalar obrigatória mesmo assintomática",
+      "MCI por blast: START → T1 primeiro → MARCHE → comunicação antecipada com hospital"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Ventilação com pressão positiva (BVM com pressão) em vítima com blast lung pode precipitar embolia gasosa sistêmica fatal. Se a vítima de blast tiver apneia, ventile com a menor pressão possível e apenas o volume necessário para elevar o tórax. A embolia gasosa em blast lung é uma complicação documentada da ventilação agressiva."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "'Walk and die' é real: vítimas de explosão que parecem ilesas externamente podem ter lesão pulmonar ou intestinal por onda de pressão que se manifesta horas depois. Nunca libere uma vítima de blast sem observação hospitalar de pelo menos 4-6 horas, independentemente do estado clínico no local."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em MCI por blast, a cena pode ter riscos de explosão secundária (dispositivos encadeados, estruturas instáveis, incêndio). Avalie a segurança da cena antes de entrar e estabeleça um perímetro de segurança adequado. O protocolo de segurança em blast é: não entre antes da liberação da equipe de segurança especializada (EOD/Bomb Squad)."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica os quatro mecanismos de blast em vítimas de cenário simulado", "peso": "Essencial" },
+      { "criterio": "Reconhece sinais de blast lung e indica corretamente a limitação da BVM", "peso": "Obrigatório" },
+      { "criterio": "Executa triagem START em MCI por blast com 6 vítimas simuladas", "peso": "Obrigatório" },
+      { "criterio": "Comunica adequadamente ao SAMU/hospital as necessidades específicas de blast injury", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima de explosão por IED está consciente, orientada, com perfuração bilateral de tímpano mas sem outras lesões visíveis. Qual a conduta correta?",
+        "alternativas": [
+          "Classificar como T3 Verde e liberar do local — não tem lesão visível",
+          "Classificar como T3 Verde mas indicar observação hospitalar obrigatória — risco de blast lung e blast bowel",
+          "Classificar como T1 Vermelho por exposição à onda de pressão",
+          "Realizar avaliação abdominal e se normal, liberar sem observação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Perfuração de tímpano indica exposição significativa à onda de pressão primária do blast. Esta vítima tem risco real de blast lung (lesão pulmonar assintomática nas primeiras horas) e blast bowel (perfuração intestinal silenciosa). Classificar como T3 Verde está correto para priorização em MCI, MAS é obrigatória a observação hospitalar de 4-6 horas mínimo com monitoramento de SpO2, ausculta pulmonar e exame abdominal seriados. Liberar do local sem observação é potencialmente fatal."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a principal razão para usar a BVM com cuidado mínimo em vítima com suspeita de blast lung?",
+        "alternativas": [
+          "Porque a BVM pode aumentar a dor da vítima durante a ventilação",
+          "Porque a pressão positiva pode precipitar embolia gasosa sistêmica fatal em pulmão com ruptura alveolar",
+          "Porque a BVM é ineficaz em blast lung e não melhora a oxigenação",
+          "Porque o regulamento do CoTCCC proíbe o uso de BVM em vítimas de explosão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Blast lung envolve ruptura da interface alvéolo-capilar. A ventilação com pressão positiva pode forçar ar para dentro dos vasos pulmonares através das rupturas, causando embolia gasosa sistêmica — uma complicação rara mas descrita e potencialmente fatal. Em vítima de blast com dispneia mas respiração espontânea, priorize O2 suplementar por máscara. Use BVM apenas se apneia e com a menor pressão/volume possível para elevar o tórax."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — Blast Injury", "ano": 2023 },
+    { "org": "DCoE / US Military", "titulo": "Blast-related Traumatic Brain Injury — Clinical Practice Guideline", "ano": 2022 },
+    { "org": "NAEMT/PHTLS", "titulo": "Prehospital Trauma Life Support, 10th Edition — Blast Injuries", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / PHTLS", "diretriz": "TCCC Guidelines 2023 + PHTLS 10th Ed. — Blast Injury", "versao": "2023", "ano": 2023 },
+  "proxima_aula": null,
+  "aula_anterior": "NT-TAT-002-M05-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-001-M05-A04",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M05",
+  "sequencia": 19,
+  "titulo": "Convulsões em Combate — Trauma Cranioencefálico e Crise Convulsiva no Campo",
+  "subtitulo": "Proteja, posicione e evacue — não segure, não coloque nada na boca",
+  "duracao_minutos": 35,
+  "nivel": "avancado",
+  "objetivos": [
+    "Reconhecer os diferentes tipos de crise convulsiva e diferenciar de outras causas de perda de consciência",
+    "Aplicar o manejo correto durante a crise (proteção, posicionamento, tempo)",
+    "Identificar o período pós-ictal e suas implicações táticas",
+    "Reconhecer os sinais de TCE associado à convulsão e indicar evacuação prioritária",
+    "Conhecer as causas de convulsão em combate (TCE, hipoglicemia, calor, intoxicação por organofosforados)"
+  ],
+  "materiais": [
+    "Manequim para demonstração de posicionamento lateral durante crise",
+    "Almofada ou capacete para proteção da cabeça durante demonstração",
+    "Material educativo sobre tipos de convulsão",
+    "Diagrama de causas de convulsão em combate"
+  ],
+  "conteudo": {
+    "introducao": "Convulsões em combate têm causas múltiplas e consequências táticas imediatas. Trauma cranioencefálico (TCE) por explosão ou projétil é a causa mais frequente, mas hipoglicemia, hipertermia, intoxicação por organofosforados (agentes de guerra química) e epilepsia preexistente também ocorrem. O manejo incorreto durante a crise pode causar lesões secundárias à vítima. O período pós-ictal (estado confusional após a crise) é frequentemente confundido com TCE grave ou intoxicação — o reconhecimento correto evita decisões táticas equivocadas.",
+    "contexto_clinico": "TCE leve a moderado por onda de pressão de explosão (blast) é a lesão característica dos conflitos com uso intenso de IEDs. A convulsão pós-traumática pode ocorrer imediatamente (impacto direto), precocemente (primeiras 24 horas) ou tardiamente (após 7 dias). A presença de convulsão após TCE é indicador de lesão cerebral significativa e critério de evacuação prioritária independentemente do nível de consciência atual. A intoxicação por organofosforados (agentes de guerra química como sarin, VX) pode causar convulsões refratárias como parte da síndrome colinérgica grave.",
+    "mnemonica": {
+      "acronimo": "CRISE",
+      "descricao": "C — Cronometre a duração (>5 min = status epilepticus — emergência) | R — Remova objetos perigosos ao redor | I — Incline lateralmente após a fase tônico-clônica | S — Segurança: NÃO segure os membros, NÃO coloque nada na boca | E — Evacue: TCE + convulsão = evacuação prioritária"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecimento da convulsão e causas em combate",
+        "descricao": "TIPOS DE CRISE CONVULSIVA: (1) TÔNICO-CLÔNICA GENERALIZADA (grande mal): perda súbita da consciência, fase tônica (rigidez muscular, apneia transitória, cianose), seguida de fase clônica (movimentos rítmicos de todos os membros, babando, incontinência urinária possível). Duração típica: 1-3 minutos. (2) FOCAL (parcial): movimentos convulsivos limitados a um membro ou lado do corpo — pode indicar lesão focal específica (fragmento, contusão). (3) AUSÊNCIA: olhar fixo, 'desligamento' breve — raro em adultos em contexto de combate. CAUSAS EM COMBATE: (A) TCE por explosão/projétil/impacto contuso: causa mais frequente. (B) Hipoglicemia: convulsão por glucose <40 mg/dL — verifique na avaliação. (C) Hipertermia/Golpe de calor: temperatura central >40°C em ambiente quente com equipamento tático. (D) Intoxicação por organofosforados (agentes de guerra química): convulsão refratária + síndrome colinérgica (SLUDGE: salivação, lacrimejamento, micção, defecação, vômito, broncospasmo). (E) Epilepsia preexistente: questione o histórico médico. DIAGNÓSTICO DIFERENCIAL: síncope (convulsão breve ao final, sem fase pós-ictal prolongada), hipóxia (movimentos irregulares, não clônicos), psicogênica (olhos fechados, sem incontinência, sem fase pós-ictal).",
+        "dica_instrutor": "Simule o reconhecimento visual de diferentes tipos de crise com vídeos ou dramatização. Enfatize o diagnóstico diferencial com síncope. Discuta as causas específicas do ambiente tático.",
+        "erros_comuns": [
+          "Confundir período pós-ictal com TCE grave — período pós-ictal é normal e transitório",
+          "Não cronometrar a duração da crise — informação crítica para o handoff médico",
+          "Não considerar organofosforados quando há convulsão + hipersecreção (SLUDGE)"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Manejo durante a crise convulsiva",
+        "descricao": "O QUE FAZER DURANTE A CRISE: (1) CRONOMETRE: anote o horário de início e duração. Crise >5 minutos = status epilepticus = emergência médica. (2) PROTEJA A CABEÇA: coloque algo macio embaixo da cabeça (roupa dobrada, capacete almofadado). Evite que a cabeça bata no chão, em pedras ou obstáculos. (3) REMOVA OBJETOS PERIGOSOS: afaste da vítima qualquer objeto que possa causar lesão (armas, pedras, equipamento tático). (4) NÃO RESTRINJA OS MOVIMENTOS: não segure os membros com força — pode causar fraturas. Os movimentos clônicos cessam espontaneamente. (5) POSIÇÃO LATERAL: após a fase clônica (quando os movimentos cessam), vire a vítima para o decúbito lateral — posição de recuperação. Isso previne broncoaspiração do excesso de saliva, sangue oral ou vômito. (6) AFROUXE ROUPAS: afrouxe gola, cinto e equipamento ao redor do pescoço e tórax. O QUE NÃO FAZER: (7) NUNCA coloque nada na boca (dedo, objeto, colher): o risco de broncoaspiração é maior que o de 'engolir a língua' (isso não acontece). Você pode ser mordido e causar lesão adicional à vítima. (8) NUNCA force a abertura da mandíbula. (9) NÃO dê água ou medicamentos orais durante a crise. STATUS EPILEPTICUS (>5 minutos): (10) Se disponível: midazolam IM (bucal ou nasal) ou diazepam retal são os anticonvulsivantes de primeira linha no pré-hospitalar. Em ambiente tático, a disponibilidade desses medicamentos é limitada. Evacuação de emergência.",
+        "dica_instrutor": "Pratique a sequência de manejo no manequim: proteção da cabeça → não restringir → posição lateral ao fim. Enfatize o que NÃO fazer (boca, restrição). Pratique a cronometragem.",
+        "erros_comuns": [
+          "Colocar objetos na boca — mito do 'engolir a língua' — causa lesão e risco de mordida",
+          "Segurar com força os membros durante a fase clônica — risco de fratura",
+          "Não posicionar lateralmente após a crise — risco de broncoaspiração do excesso de saliva"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Período pós-ictal, avaliação pós-crise e decisão de evacuação",
+        "descricao": "PERÍODO PÓS-ICTAL: após a crise, a vítima entra em período de confusão, sonolência e desorientação (período pós-ictal) que pode durar de 5 minutos a 1-2 horas. Características: confusão, sonolência, dificuldade de falar (afasia transitória), cefaleia. É NORMAL e autolimitado — NÃO indica TCE grave isoladamente. AVALIAÇÃO PÓS-CRISE: (1) Via aérea: confirme posição lateral ou abra a via aérea — posição pós-ictal pode obstruir. (2) Respiração: verifique frequência e amplitude. (3) Pulso e perfusão. (4) Glicemia (se disponível): exclua hipoglicemia como causa — se <60 mg/dL, administre glicose oral (se consciente) ou IM/IV. (5) Avaliação neurológica: escala de Glasgow (que pode estar reduzida no pós-ictal — registre e reavalie em 10-15 min). (6) Busque sinais de TCE: laceração no couro cabeludo, equimose periocular (olhos de guaxinim), equimose retroauricular (sinal de Battle), hematotímpano, saída de líquor pelo nariz ou ouvido. (7) Questione história: primeira crise ou epiléptico conhecido? Uso de medicamentos? Ingestão de substâncias? CRITÉRIOS DE EVACUAÇÃO PRIORITÁRIA: (A) Primeira crise convulsiva (sem história de epilepsia). (B) Crise associada a TCE. (C) Crise com duração >5 minutos (status epilepticus). (D) Múltiplas crises sem recuperação completa entre elas. (E) Deficit neurológico focal após a crise (hemiplegia, afasia persistente). (F) Nível de consciência que não retorna ao basal em 30 minutos.",
+        "dica_instrutor": "Simule um cenário de pós-ictal: vítima confusa, não cooperativa. Como diferenciar do TCE grave? Pratique a avaliação neurológica pós-ictal e a decisão de evacuação. Discuta o sinal de Battle e olhos de guaxinim como sinais de fratura de base de crânio.",
+        "erros_comuns": [
+          "Interpretar o estado pós-ictal como 'coma por TCE grave' e fazer intervenções desnecessárias",
+          "Não reavalie o nível de consciência em 15-30 minutos — o pós-ictal resolve, TCE pode persistir",
+          "Não registrar a duração e o tipo de crise no cartão TCCC — informação crítica para o especialista"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Cronometre a crise: >5 minutos = status epilepticus = emergência médica",
+      "Proteja a cabeça, remova objetos perigosos — NÃO segure membros, NÃO coloque nada na boca",
+      "Posição lateral APÓS a crise — previne broncoaspiração de saliva e vômito",
+      "Período pós-ictal (confusão pós-crise) é normal — pode durar até 2 horas",
+      "TCE + convulsão = evacuação prioritária independentemente do nível de consciência atual",
+      "Avalie glicemia pós-crise — hipoglicemia é causa tratável e reversível",
+      "Sinais de fratura de base de crânio: olhos de guaxinim, sinal de Battle, hematotímpano, liquor pelo nariz/ouvido"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA coloque objetos na boca de uma pessoa em crise convulsiva. O mito de 'engolir a língua' é falso — a língua não pode ser engolida. A inserção de objetos na boca causa risco de mordida para o socorrista, pode quebrar dentes (aspiração) e pode causar obstrução adicional. Posição lateral após a crise é suficiente."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Convulsão após TCE (mesmo que o paciente esteja lúcido após) é critério de evacuação PRIORITÁRIA. Indica lesão cerebral significativa que pode evoluir com hematoma e herniação cerebral. Não aguarde piora neurológica para evacuar."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em combate com uso de agentes de guerra química (organofosforados, nervosos): convulsão + hipersecreção (salivação excessiva, lacrimejamento, broncorreia) + miose = síndrome colinérgica por inibição da acetilcolinesterase. Evacuação imediata e uso de kit MARK 1 (atropina + pralidoxima) se disponível."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Cronometra a duração da crise e protege a cabeça sem restringir membros", "peso": "Obrigatório" },
+      { "criterio": "Posiciona a vítima corretamente (decúbito lateral) após cessação da crise", "peso": "Essencial" },
+      { "criterio": "Não coloca nada na boca da vítima durante a crise", "peso": "Obrigatório" },
+      { "criterio": "Identifica critérios de evacuação prioritária (TCE + crise, status epilepticus, deficit focal)", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante uma crise tônico-clônica, qual das condutas abaixo é CORRETA?",
+        "alternativas": [
+          "Segurar firmemente os membros para evitar que a vítima se machuque",
+          "Inserir uma régua ou colher entre os dentes para evitar que 'engula a língua'",
+          "Proteger a cabeça com objeto macio, remover obstáculos e cronometrar a duração da crise",
+          "Imobilizar a cabeça em posição neutra e iniciar RCP preventiva"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O manejo correto durante a fase ativa da crise é: proteger a cabeça de impactos (almofada ou roupa dobrada), remover objetos perigosos ao redor, cronometrar a duração. Segurar os membros pode causar fraturas. Inserir objetos na boca é contraindicado (mito do engolir a língua). RCP não é indicada em crise convulsiva com pulso presente. A posição lateral só é aplicada APÓS a cessação da fase clônica."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um combatente sofreu TCE por blast e convulsionou por 2 minutos. Após a crise, está confuso mas responde a comandos simples. Qual a conduta?",
+        "alternativas": [
+          "Observar por 1 hora e evacuar somente se houver nova crise",
+          "Evacuar em prioridade imediata — TCE + convulsão indica lesão cerebral significativa, independente do nível atual",
+          "Considerar período pós-ictal normal e manter em observação tática",
+          "Iniciar fluidos IV e aguardar a chegada do médico antes de evacuar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "TCE + convulsão = evacuação prioritária, independentemente do nível de consciência atual. A convulsão pós-traumática indica lesão cerebral significativa com risco de hematoma expansivo e herniação cerebral. O fato de estar responsivo no momento não garante estabilidade — o hematoma pode expandir nas próximas horas. A evacuação imediata para neurocirurgia é determinante para o prognóstico."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — Traumatic Brain Injury", "ano": 2023 },
+    { "org": "AHA / ILCOR", "titulo": "2020 Guidelines — Post-Cardiac Arrest Care and Seizure Management", "ano": 2020 },
+    { "org": "Epilepsy Foundation", "titulo": "Seizure First Aid — Official Guidelines", "ano": 2021 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / Epilepsy Foundation", "diretriz": "TCCC Guidelines 2023 — TBI / Seizure Management", "versao": "2023", "ano": 2023 },
+  "proxima_aula": null,
+  "aula_anterior": "NT-TAT-001-M05-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

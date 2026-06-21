@@ -1,0 +1,224 @@
+{
+  "id": "NT-TAT-002-M03-A05",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M03",
+  "sequencia": 11,
+  "titulo": "H — Hipotermia e TCE na Warm Zone — Prevenção e Monitoramento",
+  "subtitulo": "Tríade letal do trauma, prevenção de hipotermia tática e manejo do traumatismo cranioencefálico no campo",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Descrever a tríade letal do trauma (hipotermia, acidose, coagulopatia) e a interdependência entre esses três fatores",
+    "Implementar medidas sequenciais de prevenção de hipotermia na Warm Zone utilizando cobertor aluminizado, isolamento do solo e remoção de roupas molhadas",
+    "Realizar avaliação do TCE tático utilizando AVPU e GCS simplificado, identificando sinais de hipertensão intracraniana",
+    "Identificar a Tríade de Cushing como sinal de herniação cerebral iminente e comunicar urgência de evacuação",
+    "Aplicar o posicionamento adequado para vítima com TCE (cabeceira 30°) e metas ventilatórias (SpO2 >94%, ETCO2 35-45 mmHg se disponível)",
+    "Diferenciar as metas hemodinâmicas para vítimas com TCE isolado versus trauma combinado"
+  ],
+  "materiais": [
+    "Cobertor de emergência aluminizado (space blanket) — mínimo 1 por vítima",
+    "Cobertor de sobrevivência revestido a carvão ativado (se disponível — versão avançada)",
+    "Foam pad isolante (placa de espuma EVA ou equivalente para isolamento do chão)",
+    "Tesoura de trauma para remoção de roupas molhadas",
+    "Sacos plásticos (envolver extremidades úmidas se cobertor insuficiente)",
+    "Termômetro de campo (se disponível — tímpano ou axilar)",
+    "Oxímetro de pulso (monitorar SpO2 em TCE)",
+    "Capnógrafo portátil (se disponível — ETCO2 em TCE intubado)",
+    "Escala AVPU e GCS simplificado (cartão de referência)",
+    "Formulário DD 1380 para registro de sinais neurológicos seriados"
+  ],
+  "conteudo": {
+    "introducao": "A hipotermia é um assassino silencioso no trauma tático — a vítima pode chegar à Warm Zone normotérmica e entrar em hipotermia progressiva enquanto aguarda evacuação. Combinada com acidose (por hipoperfusão e ressuscitação com cristaloides) e coagulopatia, a hipotermia forma a tríade letal do trauma — três processos que se potencializam mutuamente, cada um tornando os outros piores. O TCE é a principal causa de morte evitável no grupo de vítimas que chega vivas ao hospital. Nesta aula, abordamos a prevenção ativa de hipotermia e o manejo especializado do TCE no campo, dois componentes críticos do H no protocolo MARCH-W.",
+    "contexto_clinico": "A hipotermia (temperatura central <35°C) impacta diretamente a coagulação: a cada grau Celsius de queda de temperatura, a taxa de coagulação reduz em 10%. Em vítimas de trauma com coagulopatia, hipotermia abaixo de 32°C pode resultar em sangramento incoagulável mesmo após controle cirúrgico. O TCE mata principalmente por duas vias: (1) lesão primária — irreversível no campo; (2) lesão secundária — por hipóxia, hipotensão e hipercapnia, todas PREVENÍVEIS com manejo adequado. Estudos demonstram que cada episódio de SpO2 <90% por mais de 5 minutos em TCE grave aumenta a mortalidade em 22%.",
+    "mnemonica": {
+      "acronimo": "TRÍADE",
+      "descricao": "T — Temperatura (hipotermia <35°C — impede coagulação) | R — Ressuscitação ácida (acidose por hipoperfusão e cristaloides — disfunção enzimática) | Í — Íons de coagulação (coagulopatia — sem fatores de coagulação, não há hemostasia) | A — Agrava mutuamente (cada um piora os outros — círculo vicioso) | D — Detectar precocemente (prevenir antes da instalação) | E — Evacuação urgente (o tratamento definitivo é no hospital)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Tríade letal — reconhecimento e prevenção sistematizada",
+        "descricao": "A tríade letal é composta por: HIPOTERMIA (temperatura central <35°C) + ACIDOSE (pH <7.35 por hipoperfusão tecidual e lactato elevado) + COAGULOPATIA (disfunção dos fatores de coagulação). INTERDEPENDÊNCIA: (1) Hipotermia → reduz atividade enzimática dos fatores de coagulação → coagulopatia; (2) Coagulopatia → hemorragia incontrolável → hipoperfusão tecidual → acidose metabólica; (3) Acidose → inibe ainda mais a coagulação → piora a coagulopatia → mais hemorragia → mais hipoperfusão; (4) Hipotermia + acidose + coagulopatia = mortalidade >80% em estudos de trauma grave. RECONHECIMENTO DA PROGRESSÃO: suspeite da tríade em: vítima de trauma há >30 minutos, hemorragia significativa, tempo de evacuação prolongado, ambiente frio ou úmido. PREVENÇÃO PRIMÁRIA NA WARM ZONE: (a) controle hemorrágico precoce (interrompe a cascata); (b) ressuscitação volêmica limitada (evita acidose dilucional); (c) medidas de aquecimento (quebra o componente hipotérmico); (d) evacuação rápida para cirurgia (única forma de reverter a coagulopatia de consumo).",
+        "dica_instrutor": "Use um diagrama de círculo vicioso para ilustrar a interdependência dos três componentes. Ressalte que o campo pode PREVENIR a tríade mas raramente pode TRATAR — o tratamento definitivo é cirúrgico/intensivista. Cada intervenção no campo deve ser vista como 'comprando tempo para a cirurgia'.",
+        "erros_comuns": [
+          "Tratar os três componentes separadamente sem entender a interdependência — melhorar apenas um não quebra o ciclo",
+          "Presumir que uma vítima com temperatura ambiente normal não vai desenvolver hipotermia — o choque causa hipotermia mesmo em ambiente quente",
+          "Não iniciar prevenção de hipotermia desde a Warm Zone — esperar até a Cold Zone é tarde demais em evacuações longas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Prevenção de hipotermia — técnica sequencial na Warm Zone",
+        "descricao": "A prevenção de hipotermia deve seguir uma sequência lógica de maior para menor impacto. PASSO 1 — REMOVA ROUPAS MOLHADAS: roupas encharcadas de sangue, suor ou água conduzem calor 25 vezes mais rápido que o ar — a remoção é a intervenção de maior impacto imediato. Use tesoura de trauma para cortar rapidamente. EXCEÇÃO: não remova roupas se houver risco de expor à chuva ou vento sem substituto disponível. PASSO 2 — ISOLE DO CHÃO: o chão conduz calor continuamente do corpo para a superfície fria. Use foam pad, mochila, galhos, qualquer isolante disponível entre a vítima e o chão. PASSO 3 — CUBRA COM COBERTOR ALUMINIZADO: o cobertor de emergência aluminizado (space blanket) reflete 90% do calor radiante de volta para o corpo. TÉCNICA DE APLICAÇÃO: envolva da cabeça aos pés (incluindo a cabeça — 30-40% da perda de calor é cefálica), com o lado prateado para dentro (reflexivo). Cubra sobre a vítima EMBRULHANDO, não apenas cobrindo. PASSO 4 — AQUECIMENTO ATIVO SE DISPONÍVEL: bolsas de calor químicas (heat packs) nas axilas e virilhas (onde os grandes vasos superficiais passam). Fluidos IV/IO aquecidos se disponíveis (solução a 39°C). PASSO 5 — PROTEJA DO VENTO E CHUVA: use qualquer barreira disponível (lonas, veículos, abrigos naturais). MONITORAMENTO: temperatura axilar ou timpânica a cada 10-15 minutos se termômetro disponível. Sinais de hipotermia progressiva: tremores cessam (paradoxalmente — sinal de hipotermia profunda >30 min sem shivering), confusão mental, bradicardia.",
+        "dica_instrutor": "Demonstrate o impacto do isolamento do chão: coloque um termômetro no chão cimentado e outro sobre o foam pad por 2 minutos — a diferença dramática justifica a intervenção. Treine a aplicação do cobertor aluminizado incluindo a cabeça.",
+        "erros_comuns": [
+          "Cobrir apenas o tronco com o cobertor aluminizado e deixar a cabeça exposta — 30-40% da perda de calor é cefálica",
+          "Não isolar do chão — o chão frio drena calor continuamente mesmo com cobertor por cima",
+          "Manter roupas encharcadas de sangue por medo de expor ferimentos — ferimentos já foram tratados; roupas molhadas são mais prejudiciais",
+          "Usar o cobertor aluminizado com o lado prateado para fora — o lado reflexivo deve ficar voltado para o corpo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Avaliação do TCE tático — AVPU e GCS simplificado",
+        "descricao": "O TCE no ambiente tático exige avaliação rápida e objetiva. AVPU: A (Alerta — GCS ≈ 15), V (resposta à Voz — GCS ≈ 13-14), P (resposta à Dor — GCS ≈ 8-12), U (Inconsciente — GCS ≤ 7). GCS SIMPLIFICADO DE CAMPO (3 componentes): (E) Abertura ocular: 4 = espontânea, 3 = à voz, 2 = à dor, 1 = ausente. (V) Resposta verbal: 5 = orientado, 4 = confuso, 3 = palavras inapropriadas, 2 = sons, 1 = ausente. (M) Resposta motora: 6 = obedece comandos, 5 = localiza dor, 4 = flexão normal, 3 = flexão anormal (decorticação), 2 = extensão (descerebração), 1 = ausente. GCS total: soma E+V+M. GCS ≤8 = TCE grave — via aérea comprometida, evacue urgentemente. GCS 9-12 = TCE moderado. GCS 13-15 = TCE leve. AVALIAÇÃO PUPILAR: pupilas simétricas e fotorreativas = normal; pupila unilateral dilatada e fixada = herniação temporal unilateral (emergência neurocirúrgica); pupilas bilaterais dilatadas e fixadas = herniação bilateral ou morte cerebral. MOTOR: verifique se a vítima move os quatro membros (tetraplegia pode indicar lesão medular cervical concomitante). DOCUMENTE: registre GCS inicial e a cada 5 minutos — deterioração de 2 ou mais pontos no GCS é sinal de agravamento intracraniano.",
+        "dica_instrutor": "Treine a aplicação completa do GCS em menos de 30 segundos. Apresente vídeos de posturas de decorticação e descerebração — são sinais que os alunos devem reconhecer imediatamente como TCE grave.",
+        "erros_comuns": [
+          "Aplicar o GCS apenas uma vez e não repetir — deterioração progressiva é o dado mais valioso",
+          "Não avaliar as pupilas em vítima de TCE — pupila midriática unilateral é emergência neurocirúrgica",
+          "Atribuir GCS baixo ao trauma/choque sem considerar TCE como causa primária",
+          "Não verificar movimentação dos quatro membros — déficit motor focal pode indicar lesão medular ou TCE localizado"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Hipertensão intracraniana — Tríade de Cushing e sinais de herniação",
+        "descricao": "A hipertensão intracraniana (HIC) é o processo fisiopatológico mais letal do TCE grave. Quando a pressão intracraniana sobe, o tronco cerebral é comprimido — levando à herniação e morte. TRÍADE DE CUSHING (sinal tardio mas específico de HIC grave): (1) HIPERTENSÃO ARTERIAL (PA sistólica elevada — resposta reflexa para manter perfusão cerebral contra a pressão intracraniana aumentada); (2) BRADICARDIA (reflexo vagal do tronco cerebral); (3) RESPIRAÇÃO IRREGULAR (padrão de Cheyne-Stokes, respiração em 'clusters' ou atáxica). OUTROS SINAIS DE HERNIAÇÃO EM CAMPO: pupila unilateral midriática e arreativa (nervo III comprimido pelo uncus do lobo temporal); postura de descerebração espontânea (extensão bilateral de membros); episódios de hipertensão extrema seguidos de colapso. MANEJO NO CAMPO PARA HIC SUSPEITA: (a) Elevação da cabeça 30° (reduz pressão intracraniana por drenagem venosa gravitacional); (b) Manter SpO2 >94% rigorosamente — hipóxia agrava edema cerebral; (c) EVITAR hipercapnia: se disponível ventilação assistida, alvo ETCO2 35-45 mmHg (hipercapnia vasodilata e piora HIC); (d) Hiperventilação discreta (ETCO2 30-35 mmHg) SOMENTE para herniação iminente — não usar rotineiramente pois causa vasoconstrição prejudicial; (e) Manter PAS ≥90 mmHg — hipotensão piora drasticamente o TCE.",
+        "dica_instrutor": "Demonstre a Tríade de Cushing em simulação com monitor: aumente a 'pressão intracraniana' e mostre a resposta hemodinâmica. Ressalte que a tríade é sinal TARDIO — o objetivo é identificar o TCE grave antes que a herniação ocorra.",
+        "erros_comuns": [
+          "Interpretar a hipertensão e bradicardia da Tríade de Cushing como choque cardiogênico — são processos opostos",
+          "Não elevar a cabeça a 30° em vítima de TCE — deixar em decúbito dorsal horizontal agrava HIC",
+          "Hiperventilar rotineiramente vítimas de TCE — vasoconstrição por hipocapnia reduz o fluxo cerebral e piora a lesão",
+          "Aplicar hipotensão permissiva em TCE — contraindicação absoluta: a hipotensão mata o cérebro lesado"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Metas de tratamento no TCE tático — integração com MARCH completo",
+        "descricao": "O manejo do TCE na Warm Zone é integrado com todos os outros componentes do MARCH. METAS ESPECÍFICAS DO TCE TÁTICO: (1) VIA AÉREA: manter pérvia — TCE grave (GCS ≤8) requer via aérea definitiva (NPA como mínimo, CRIC se indicado). (2) OXIGENAÇÃO: SpO2 >94% — use O2 suplementar se disponível; ventile com BVM se FR inadequada. (3) VENTILAÇÃO: ETCO2 35-45 mmHg se capnógrafo disponível; FR 12-16/min se ventilação assistida. (4) PRESSÃO ARTERIAL: PAS ≥90 mmHg — HIPOTENSÃO PERMISSIVA CONTRAINDICADA. Se PAS <90 mmHg: ressuscitar com cristaloides até PAS ≥90 mmHg. (5) POSICIONAMENTO: cabeceira 30° se não há suspeita de lesão espinhal; neutro com estabilização cervical se há suspeita de espinhal. (6) TEMPERATURA: normotermia — hipotermia agrava edema cerebral (o paradoxo: hipotermia terapêutica hospitalar é diferente de hipotermia acidental de campo). (7) GLICEMIA: se vítima em uso de insulina ou suspeita de hipoglicemia (diabetes), avalie — hipoglicemia mimetiza TCE e é tratável. EVACUAÇÃO: TCE grave (GCS ≤8) é prioridade de evacuação máxima — 'time to surgery' impacta diretamente a sobrevivência e sequelas neurológicas.",
+        "dica_instrutor": "Apresente o TCE como uma 'missão de preservação da hora de ouro cerebral' — cada intervenção correta no campo compra tempo neural precioso. Faça os alunos memorizarem as metas (SpO2 >94%, PAS ≥90, ETCO2 35-45, cabeceira 30°) como um protocolo integrado.",
+        "erros_comuns": [
+          "Focar apenas no manejo de hemorragia externa e negligenciar o TCE como prioridade de evacuação",
+          "Não monitorar SpO2 em vítima de TCE — qualquer dessaturação não detectada causa lesão cerebral secundária",
+          "Administrar fluidos excessivos em TCE para 'manter a PA' sem monitoramento — hipervolemia piora edema cerebral",
+          "Não comunicar o GCS inicial ao receptor da evacuação — perda de dado de referência para avaliação neurológica evolutiva"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Tríade letal: hipotermia + acidose + coagulopatia — cada uma piora as outras em ciclo vicioso progressivo",
+      "Hipotermia: remova roupas molhadas PRIMEIRO, depois isole do chão, depois cubra com cobertor aluminizado (lado prateado para dentro)",
+      "Cobertor aluminizado deve cobrir a CABEÇA — 30-40% da perda de calor corporal é cefálica",
+      "GCS ≤8 = TCE grave — via aérea definitiva e evacuação emergencial",
+      "Tríade de Cushing (HIC): hipertensão + bradicardia + respiração irregular — herniação iminente, evacuação imediata",
+      "TCE: SpO2 >94% (não <90% como no trauma geral), PAS ≥90 mmHg, cabeceira 30°, ETCO2 35-45 mmHg",
+      "Hipotensão permissiva é PROIBIDA no TCE — a hipotensão mata o cérebro lesado",
+      "Deterioração de ≥2 pontos no GCS em reavaliações = piora intracraniana — prioridade de evacuação máxima"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Hipotensão permissiva em TCE está ABSOLUTAMENTE CONTRAINDICADA. Manter PAS <90 mmHg em vítima com TCE grave pode causar morte cerebral mesmo com lesão primária sobrevivível. Em trauma combinado (penetrante + TCE), priorize sempre a meta hemodinâmica do TCE: PAS ≥90 mmHg."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Hiperventilação rotineira em TCE (ETCO2 <30 mmHg) causa vasoconstrição cerebral e PIORA a lesão isquêmica secundária. Use hiperventilação SOMENTE em herniação cerebral iminente (Tríade de Cushing + pupila unilateral dilatada) como medida de resgate temporária até a cirurgia."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A ausência da Tríade de Cushing NÃO exclui HIC. A tríade é sinal TARDIO, presente apenas quando a herniação já está ocorrendo. Avalie GCS seriado — deterioração progressiva é o sinal mais precoce de HIC evolutiva."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Hipotermia acidental de campo (indesejada) é prejudicial — agrava coagulopatia e edema cerebral. Hipotermia terapêutica controlada (hospitalar, 32-34°C por 24h) pode ter papel neuroprotetor em parada cardíaca — são conceitos DIFERENTES. No campo, sempre previna e trate a hipotermia."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Descreve corretamente a tríade letal e a interdependência entre hipotermia, acidose e coagulopatia", "peso": "Essencial" },
+      { "criterio": "Executa as medidas de prevenção de hipotermia na sequência correta (roupas molhadas → chão → cobertor → cabeça)", "peso": "Obrigatório" },
+      { "criterio": "Aplica GCS completo corretamente em cenário simulado e interpreta o grau de TCE", "peso": "Obrigatório" },
+      { "criterio": "Identifica a Tríade de Cushing no cenário e comunica urgência de evacuação de forma estruturada", "peso": "Essencial" },
+      { "criterio": "Posiciona vítima com TCE com cabeceira a 30° e mantém SpO2 >94% com as intervenções disponíveis", "peso": "Obrigatório" },
+      { "criterio": "Diferencia corretamente as metas hemodinâmicas para TCE (PAS ≥90 mmHg) versus trauma penetrante sem TCE (PAS 80-90 mmHg)", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima de trauma cranioencefálico grave apresenta PA de 180/40 mmHg, FC de 44 bpm e respiração irregular. O que esses sinais indicam?",
+        "alternativas": [
+          "Choque cardiogênico — tratar com fluidos e dopamina",
+          "Tríade de Cushing — sinal de hipertensão intracraniana grave com herniação iminente; evacuação emergencial",
+          "Resposta ao estresse cirúrgico — normal em trauma grave; não requer intervenção específica",
+          "Toxidrome por cocaína — investigar história de uso de drogas antes de tratar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A Tríade de Cushing (hipertensão + bradicardia + respiração irregular) é o sinal de alarme máximo de hipertensão intracraniana com herniação cerebral iminente. É uma resposta do tronco cerebral à isquemia — o organismo tenta aumentar a PA para vencer a pressão intracraniana e manter perfusão cerebral. Ação imediata: elevar cabeceira 30°, manter SpO2 >94%, considerar hiperventilação discreta de resgate, evacuação emergencial para neurocirurgia."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a meta de SpO2 para uma vítima com TCE grave, e por quê difere do trauma geral?",
+        "alternativas": [
+          "SpO2 >90% — igual ao trauma geral; o cérebro tem as mesmas necessidades de oxigenação que outros órgãos",
+          "SpO2 >94% — o cérebro lesado tem reserva de O2 reduzida e cada episódio de dessaturação agrava a lesão secundária",
+          "SpO2 >98% — o cérebro lesado precisa de oxigenação máxima para recuperação",
+          "SpO2 não é relevante em TCE — foque na PA e no GCS"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em TCE, a meta de SpO2 é >94%, mais rigorosa que os >90% do trauma geral. O cérebro lesado tem autoregulação vascular comprometida e capacidade de extração de O2 reduzida. Estudos demonstram que cada episódio de SpO2 <90% por mais de 5 minutos em TCE grave aumenta a mortalidade em 22% e piora o prognóstico neurológico. O limiar de dano cerebral hipóxico é muito mais sensível que o de outros órgãos."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está prevenindo hipotermia em uma vítima de trauma. Na sequência correta de intervenções, qual deve ser realizada PRIMEIRO?",
+        "alternativas": [
+          "Aplicar cobertor aluminizado em todo o corpo incluindo a cabeça",
+          "Remover roupas encharcadas de sangue e umidade antes de qualquer cobertura",
+          "Posicionar a vítima sobre foam pad para isolamento do chão",
+          "Aplicar bolsas de calor químicas nas axilas e virilhas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A remoção de roupas molhadas deve ser o PRIMEIRO passo, pois roupas encharcadas conduzem calor 25 vezes mais rápido que o ar seco. Manter roupas molhadas sobre a pele cancela qualquer benefício de cobertores e isolamento. A sequência correta é: (1) remover roupas molhadas, (2) isolar do chão com foam pad, (3) cobrir com cobertor aluminizado incluindo a cabeça, (4) adicionar aquecimento ativo se disponível."
+      },
+      {
+        "id": 4,
+        "pergunta": "Uma vítima de TCE moderado (GCS 10) apresenta PA de 75/40 mmHg. Qual é a estratégia hemodinâmica correta?",
+        "alternativas": [
+          "Hipotensão permissiva: manter PA atual, sem fluidos — TCE não altera o protocolo de trauma penetrante",
+          "Ressuscitar com cristaloides até PAS ≥90 mmHg — hipotensão é contraindicada no TCE",
+          "Ressuscitar até PAS 80-90 mmHg — o alvo de hipotensão permissiva se aplica também ao TCE",
+          "Não administrar fluidos — o TCE piora com hipervolemia"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No TCE, a meta hemodinâmica é PAS ≥90 mmHg. Hipotensão piora a pressão de perfusão cerebral (PPC = PAM - PIC) e agrava drasticamente a lesão secundária. Com PA de 75 mmHg, a PPC é inadequada — ressuscite com cristaloides até atingir PAS ≥90 mmHg. Hipotensão permissiva (alvo 80-90 mmHg) é restrita a trauma penetrante SEM TCE. Em qualquer combinação com TCE, prevalece a meta neurológica: PAS ≥90 mmHg."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Civilian TECC Guidelines — Hypothermia Prevention and TBI Management",
+      "ano": 2023
+    },
+    {
+      "org": "Brain Trauma Foundation",
+      "titulo": "Guidelines for the Management of Severe Traumatic Brain Injury, 4th Edition",
+      "ano": 2016
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Hypothermia Prevention and Traumatic Brain Injury",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Head Trauma and Hypothermia",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Neurotrauma",
+      "titulo": "Secondary Brain Injury Prevention in Tactical Settings: Oxygenation and Blood Pressure Targets",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "Civilian Tactical Emergency Casualty Care Guidelines — Hypothermia Prevention and TBI",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M04-A01",
+  "aula_anterior": "NT-TAT-002-M03-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "NT-ESC-STB-001-M03-A05",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M03",
+  "sequencia": 12,
+  "titulo": "Documentação, Gestão de Programa e Expansão do STB",
+  "subtitulo": "Um instrutor certifica 20 pessoas — um programa certifica 20.000",
+  "duracao_minutos": 45,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Manter os registros obrigatórios de instrutor e turmas conforme os requisitos da ACS",
+    "Renovar o credenciamento de instrutor Stop The Bleed® dentro do prazo (2 anos)",
+    "Planejar e escalar um programa de treinamento STB em organizações, escolas ou comunidades",
+    "Identificar parceiros estratégicos para expansão do programa (escolas, empresas, forças de segurança)",
+    "Compreender os indicadores de impacto do programa (vidas salvas, multiplicadores treinados)"
+  ],
+  "materiais": [
+    "Planilha de controle de turmas e credenciamento (modelo editável)",
+    "Guia de expansão de programas STB — ACS",
+    "Exemplos de parcerias bem-sucedidas de STB no Brasil",
+    "Mapa de necessidade do programa na comunidade (análise de público-alvo)"
+  ],
+  "conteudo": {
+    "introducao": "O objetivo final do programa Stop The Bleed® não é o certificado de cada participante — é a criação de uma comunidade de pessoas capazes de controlar hemorragia. Um único instrutor ativo, ministrando 2 turmas por mês de 15 participantes, forma 360 pessoas por ano. Uma rede de 10 instrutores multiplicadores forma 3.600 pessoas por ano. A documentação correta, o credenciamento mantido e a gestão estratégica do programa são os que diferenciam um instrutor isolado de um programa de impacto.",
+    "contexto_clinico": "O Hartford Consensus (2019) estabeleceu como meta nacional nos EUA que 20% da população esteja treinada em controle de hemorragia básico. Estudos de impacto do STB mostram que comunidades com alta taxa de treinamento têm menor mortalidade por trauma hemorrágico preventável em incidentes de massa. No Brasil, o programa é relativamente recente e a penetração é <1% da população — o potencial de impacto de cada novo instrutor ativo é enorme.",
+    "mnemonica": {
+      "acronimo": "GERAM",
+      "descricao": "G — Gestão de registros (turmas, participantes, credenciamento) | E — Expansão estratégica (parcerias, multiplicadores) | R — Renovação de credenciamento no prazo | A — Acompanhamento de impacto (quantas vidas seu programa alcançou?) | M — Multiplicadores: forme instrutores, não apenas participantes"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Registros obrigatórios e renovação de credenciamento",
+        "descricao": "REGISTROS OBRIGATÓRIOS DO INSTRUTOR: (1) REGISTRO DE TURMAS: para cada turma ministrada, mantenha localmente: data, local, número de participantes, aprovados/retraining, lista nominal com documento de identificação, cópia do registro na plataforma ACS. Formato sugerido: planilha digital com backup em nuvem. (2) REGISTRO DE MATERIAIS: controle de inventário de TQs (número de série se possível), curativos, manequins — data de compra, validade, condição. (3) REGISTRO DE PARCEIROS: empresas, escolas, organizações onde você ministrou — contato, próxima turma planejada. RENOVAÇÃO DE CREDENCIAMENTO: (4) O credenciamento de instrutor ACS tem validade de 2 ANOS. A renovação requer: (a) Comprovação de atividade docente: mínimo 4 turmas nos últimos 2 anos (ACS pode variar — confirme no site oficial). (b) Atualização de currículo: se houver mudanças no currículo STB (novas diretrizes), complete o módulo de atualização online. (c) Renovação do curso de instrutor: em caso de inatividade prolongada (>2 anos sem turma), pode ser exigida recertificação completa como instrutor. (5) Configure lembretes com 6 meses de antecedência para a renovação — evite expirar sem perceber. (6) Acesse periodicamente o portal ACS (stopthebleed.org) — atualizações de protocolo e mudanças curriculares são comunicadas por essa via.",
+        "dica_instrutor": "Crie uma pasta única (física ou digital) para cada turma, com: lista de presença, checklists de avaliação, cópia do registro ACS e feedback da turma. Organização agora evita problema de credenciamento depois.",
+        "erros_comuns": [
+          "Não monitorar a data de expiração do credenciamento — ministrar aulas com credenciamento expirado invalida os certificados emitidos",
+          "Não manter registros físicos além da plataforma ACS — sistema pode ter problemas e dados se perder",
+          "Não registrar participantes não aprovados — compromete a acurácia dos dados de impacto"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Planejamento e expansão do programa STB",
+        "descricao": "ANÁLISE DE PÚBLICO-ALVO: antes de expandir, identifique os grupos com maior impacto potencial por pessoa treinada: (1) ALTA PRIORIDADE: forças de segurança (policiais, bombeiros, guardas), profissionais de saúde (auxiliares, agentes comunitários), profissionais de risco (motoristas, professores, seguranças, trabalhadores de construção civil). (2) ALTA PENETRAÇÃO COMUNITÁRIA: escolas (professores + alunos = multiplicadores), empresas (todos os funcionários de um turno), associações comunitárias, igrejas. (3) ALTA MOTIVAÇÃO: pais e responsáveis de crianças, cuidadores de idosos, comunidades com histórico de violência ou acidentes. ESTRATÉGIA DE PARCERIA: (4) Escolas: contate secretarias de educação para inclusão no calendário de capacitação docente. Ensino médio tem currículo de 'Primeiros Socorros' em ciências — oportunidade de integração. (5) Empresas: ofereça certificação corporativa com registro ACS. Empresas com CIPA têm obrigação legal de capacitação em primeiros socorros — o STB complementa. (6) Forças de segurança: policiais e bombeiros que recebem STB tornam-se multiplicadores qualificados para a comunidade. (7) Hospitais e UBSs: profissionais de saúde de atenção básica treinados em STB reduzem a distância entre o incidente e o cuidado definitivo. FORMAÇÃO DE MULTIPLICADORES (PROGRAMA DE INSTRUTORES): (8) Identifique participantes com perfil de liderança e interesse em ensinar. (9) Oriente sobre o caminho para se tornar instrutor STB: participar de turma como participante → ser aprovado em avaliação somativa → completar o curso de instrutor ACS (16-20 horas) → ministrar turmas supervisionadas.",
+        "dica_instrutor": "Defina uma meta anual: 'Minha meta para 2026 é treinar 200 pessoas e formar 2 novos instrutores'. Metas documentadas têm 3x mais chance de ser atingidas que intenções não escritas.",
+        "erros_comuns": [
+          "Oferecer treinamento apenas para quem pede — abordagem passiva tem penetração mínima",
+          "Não identificar potenciais instrutores entre seus participantes — oportunidade de multiplicação perdida",
+          "Aceitar qualquer parceria sem considerar alinhamento de valores e qualidade do ambiente de treinamento"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Indicadores de impacto e desenvolvimento profissional contínuo",
+        "descricao": "INDICADORES DE IMPACTO DO PROGRAMA: monitore os indicadores que mostram o impacto real do seu trabalho: (1) Número de pessoas treinadas por ano (meta: crescimento de 20% ao ano). (2) Número de instrutores formados (meta: pelo menos 1 por ano). (3) Cobertura geográfica: bairros, cidades, estados onde você chegou. (4) Diversidade do público: porcentagem de leigos vs profissionais de saúde treinados. (5) Casos de aplicação real: participantes que reportaram ter usado as técnicas em situação real (colete feedback periódico dos participantes por e-mail ou WhatsApp). DESENVOLVIMENTO PROFISSIONAL CONTÍNUO DO INSTRUTOR: (6) Participe de fóruns e grupos de instrutores STB (plataforma ACS, grupos de WhatsApp de instrutores). (7) Assista a aulas de outros instrutores como observador — perspectiva externa identifica pontos cegos. (8) Atualize-se sobre diretrizes: AHA Guidelines (publicadas a cada 5 anos), CoTCCC Guidelines (anuais), ACS Committee on Trauma updates. (9) Considere cursos complementares: PHTLS, Stop The Bleed Advanced, TECC. Cada curso amplia sua base clínica e melhora a qualidade do ensino. RELATÓRIO ANUAL DE ATIVIDADES: (10) Elabore um relatório anual simples (1-2 páginas): turmas ministradas, participantes treinados, instrutores formados, parcerias estabelecidas, metas para o próximo ano. Envie para parceiros e organizações que o apoiam — fortalece relações e demonstra impacto.",
+        "dica_instrutor": "Mantenha um 'diário de instrutor' — depois de cada aula, anote em 3 linhas: o que funcionou bem, o que pode melhorar, e uma história de participante que te motivou. Essa prática reflexiva é a base do desenvolvimento contínuo.",
+        "erros_comuns": [
+          "Não medir impacto — sem dados, você não sabe se está crescendo ou estagnando",
+          "Isolar-se de outros instrutores — perda de aprendizado colaborativo e rede de suporte",
+          "Parar de se atualizar após a certificação — diretrizes mudam, sua prática deve acompanhar"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Registros obrigatórios: turmas (data, local, lista nominal, aprovados) + materiais + parceiros",
+      "Credenciamento ACS: validade 2 anos — configure lembrete com 6 meses de antecedência",
+      "Mínimo de atividade para renovação: 4 turmas nos 2 anos (confirme no portal ACS)",
+      "Expansão estratégica: escolas, forças de segurança, empresas com CIPA, UBSs",
+      "Formação de instrutores multiplicadores: 1 instrutor novo por ano = seu impacto dobra a cada 2 anos",
+      "Indicadores de impacto: número de treinados, instrutores formados, casos de aplicação real",
+      "Desenvolvimento contínuo: observe outros instrutores, atualize-se em novas diretrizes, diário de instrutor"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Ministrar turmas Stop The Bleed® com credenciamento de instrutor expirado invalida os certificados emitidos e expõe você a responsabilidade legal. Os participantes que usarem as técnicas em campo e sofrerem algum resultado adverso podem questionar a validade do treinamento. Monitore sua data de expiração e renove com antecedência."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Escalar um programa de treinamento sem garantir a qualidade de cada turma individual compromete o impacto real. Mais turmas com baixa qualidade resulta em mais pessoas com falsa confiança. Priorize: primeiro, a qualidade de cada aula que você mesmo ministra; depois, a formação de instrutores que mantêm o mesmo padrão."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O Stop The Bleed® no Brasil tem um potencial imenso e uma penetração ainda muito baixa. Cada instrutor ativo é um ponto estratégico de expansão. Conecte-se com a comunidade brasileira de instrutores STB, com o Colégio Americano de Cirurgiões Brasil, com o CFM e com o CFEn para avançar a adoção sistemática do programa no sistema de saúde público."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Apresenta um plano de 3 turmas STB (público-alvo, local, data estimada, material necessário)", "peso": "Obrigatório" },
+      { "criterio": "Demonstra sistema de registro de turmas com todos os campos obrigatórios preenchidos", "peso": "Essencial" },
+      { "criterio": "Identifica corretamente a data de expiração do seu credenciamento e o processo de renovação", "peso": "Obrigatório" },
+      { "criterio": "Apresenta estratégia de formação de pelo menos 1 instrutor multiplicador nos próximos 12 meses", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Seu credenciamento de instrutor STB expira em 3 meses. Você ainda não atingiu o mínimo de turmas para renovação. Qual a melhor conduta?",
+        "alternativas": [
+          "Ministrar turmas com credenciamento expirado até completar o requisito e renovar retroativamente",
+          "Contatar a ACS imediatamente, verificar os requisitos exatos de renovação e o processo para casos de atividade insuficiente",
+          "Não renovar e fazer o curso de instrutor novamente do zero",
+          "Registrar turmas fictícias na plataforma ACS para atingir o mínimo de atividade"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A conduta correta é contatar a ACS imediatamente — com 3 meses de antecedência há tempo para resolver. A ACS pode ter opções como: ministrar turmas intensivas para atingir o requisito antes da expiração, processo de renovação especial para instrutores com baixa atividade, ou orientação sobre recertificação completa se necessário. Ministrar com credenciamento expirado invalida os certificados emitidos. Registrar turmas fictícias é fraude com consequências graves."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma escola pública solicita que você ministre STB para 300 alunos do ensino médio em 2 meses. Você ministra turmas de 15 pessoas. O que analisar antes de aceitar?",
+        "alternativas": [
+          "Aceitar imediatamente — mais pessoas treinadas é sempre melhor",
+          "Recusar — 300 alunos é grande demais para um único instrutor",
+          "Avaliar se você pode ministrar 20 turmas em 2 meses ou se precisa recrutar instrutores adicionais; verificar material disponível e espaço adequado",
+          "Aceitar mas com turmas de 30 pessoas para caber no prazo"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "300 participantes em turmas de 15 = 20 turmas em 2 meses. Isso é factível para 1 instrutor (2-3 por semana) mas exige: planejamento detalhado de datas e locais, material suficiente para 15 pessoas por vez (5 TQs, manequins, luvas), possível recrutamento de co-instrutor. Aceitar turmas de 30 pessoas para caber no prazo comprime o tempo de prática individual abaixo do mínimo. Recusar sem avaliação é perda de oportunidade de impacto. A análise criteriosa é a conduta correta."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "ACS Stop The Bleed", "titulo": "Stop The Bleed Instructor Program — Credentialing and Renewal Guide", "ano": 2022 },
+    { "org": "Hartford Consensus", "titulo": "The Hartford Consensus IV: Implementation of Bleeding Control — THREAT", "ano": 2019 },
+    { "org": "ACS CoT", "titulo": "Stop The Bleed Program Impact Report 2023", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "ACS / Hartford Consensus", "diretriz": "Stop The Bleed® 2022 Program Management Standards", "versao": "2022", "ano": 2022 },
+  "proxima_aula": null,
+  "aula_anterior": "NT-ESC-STB-001-M03-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

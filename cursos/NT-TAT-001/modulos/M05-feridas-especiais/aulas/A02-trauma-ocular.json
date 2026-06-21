@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-001-M05-A02",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M05",
+  "sequencia": 17,
+  "titulo": "Trauma Ocular em Combate — Proteger a Visão no Campo Tático",
+  "subtitulo": "Uma visão perdida por falta de proteção é uma tragédia evitável",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Classificar os tipos de trauma ocular em combate (contuso, perfurante, corpos estranhos, queimaduras)",
+    "Aplicar proteção ocular rígida (Fox Shield ou copo rígido) em olho perfurado sem pressão",
+    "Realizar oclusão bilateral em trauma ocular unilateral",
+    "Executar irrigação correta em queimaduras químicas oculares",
+    "Reconhecer os sinais de gravidade que indicam evacuação prioritária"
+  ],
+  "materiais": [
+    "Fox Shield ou copo rígido (para demonstração de proteção ocular)",
+    "Gaze e adesivo para oclusão ocular bilateral",
+    "Soro fisiológico para irrigação ocular (demonstração)",
+    "Fotos educativas de tipos de trauma ocular"
+  ],
+  "conteudo": {
+    "introducao": "O trauma ocular é uma das lesões mais prevalentes em combate — representou 10-13% de todas as lesões no conflito do Afeganistão, com 80% relacionadas a explosões e fragmentação. É também uma das principais causas de incapacidade permanente em veteranos de guerra. A proteção ocular balística (eyepro) reduz o risco em 90%. Quando o trauma já ocorreu, o manejo pré-hospitalar correto — especialmente evitar qualquer pressão sobre o globo ocular — é determinante para a preservação da visão.",
+    "contexto_clinico": "O globo ocular perfurado é uma emergência oftalmológica com prognóstico diretamente relacionado ao tempo até a cirurgia e à ausência de pressão sobre o olho no período pré-operatório. Qualquer pressão sobre um globo perfurado pode extrudir o humor vítreo, a íris e até a retina através do orifício, causando perda visual permanente que seria evitável com proteção adequada.",
+    "mnemonica": {
+      "acronimo": "OLHO",
+      "descricao": "O — Oclusão rígida (Fox Shield) — nunca pressionar | L — Lateral (deitar de lado se necessário — evitar esforço) | H — Higienização (irrigação em queimaduras químicas — 2-3L) | O — Oclusão bilateral (ambos os olhos — movimento consensual)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificação do trauma ocular e reconhecimento de sinais de gravidade",
+        "descricao": "TIPOS DE TRAUMA OCULAR: (1) CONTUSO: impacto direto sem penetração (soco, fragmento de baixa velocidade). Hifema (sangue na câmara anterior — nível de sangue entre a íris e a córnea), edema periocular, equimose. (2) PERFURANTE/PENETRANTE: penetração do globo ocular. Sinais: ferida visível no globo, humor vítreo (gel transparente) ou aquoso extruído, pupila irregular ou puxada em direção à ferida, perda de visão parcial ou total. (3) CORPO ESTRANHO SUPERFICIAL: fragmento na conjuntiva ou córnea — sensação de areia, lacrimejamento, vermelhidão. (4) QUEIMADURA QUÍMICA: álcali (cal, soda cáustica) é mais grave que ácido — penetra mais profundamente. Dor intensa, lacrimejamento, fotofobia, opacificação da córnea. (5) BLAST: onda de pressão pode causar lesão sem fragmento visível — trauma fechado de alta energia. SINAIS DE GRAVIDADE (evacuação prioritária): humor vítreo (gel gelatinoso) ou aquoso fora do olho, pupila irregular, globo claramente deformado, fragmento empalado no globo, hifema.",
+        "dica_instrutor": "Use fotos clínicas de cada tipo de trauma (disponíveis em atlas de trauma ocular). Simule a avaliação ocular com luz direta — compare pupila normal vs irregular.",
+        "erros_comuns": [
+          "Confundir humor vítreo extruído com exsudato — sinal crítico de globo aberto",
+          "Pressionar sobre o olho para avaliar — pode extrudir o conteúdo ocular",
+          "Não cobrir o olho não afetado — movimento consensual pode movimentar o globo lesado"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Proteção ocular em globo perfurado — Fox Shield e oclusão bilateral",
+        "descricao": "PRINCÍPIO FUNDAMENTAL: NUNCA aplique qualquer pressão sobre o globo ocular perfurado ou com suspeita de perfuração. PROTEÇÃO COM FOX SHIELD (ou copo rígido): (1) Se disponível: use o Fox Shield (protetor ocular rígido com forma de cone invertido) colocado SOBRE (não tocando) o olho. O cone distribui a pressão de qualquer objeto que toque a área ocular para as bordas ósseas (osso zigomático e supraorbitário), nunca para o globo. (2) Alternativa: copo plástico rígido cortado (a metade inferior de um copo) posicionado sobre o olho e fixado com esparadrapo às bordas ósseas (nunca ao globo). (3) Se não disponível: rolos de gaze criando uma 'muralha' ao redor do olho, cobertos com gaze seca sem pressão. NUNCA use curativo de pressão no olho com suspeita de perfuração. OCLUSÃO BILATERAL OBRIGATÓRIA: cubra AMBOS os olhos — inclusive o olho são. Por quê? Movimentos oculares são conjugados (movimento consensual) — o olho são arrasta o olho lesado junto, aumentando o risco de extrusão do conteúdo. RESTRIÇÃO DE ESFORÇO: instrua a vítima a não forçar, não fazer força, não vomitar se possível — aumento da pressão intraocular pode piorar a lesão. Administre antiemético se disponível.",
+        "dica_instrutor": "Demonstre a aplicação do Fox Shield no manequim. Mostre a diferença entre curativo de pressão (proibido) e proteção rígida. Enfatize a oclusão bilateral.",
+        "erros_comuns": [
+          "Usar curativo de pressão no olho perfurado — pode extrudir o globo",
+          "Cobrir apenas o olho lesado — movimento conjugado move o olho lesado junto",
+          "Permitir que a vítima faça esforço (vômito, defecação) — aumenta PIO e piora a lesão"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Corpo estranho e queimadura química ocular",
+        "descricao": "CORPO ESTRANHO SUPERFICIAL: (1) Sob a pálpebra: peça à vítima para piscar repetidamente — pode expulsar o fragmento. (2) Irrigação: irrigue com soro fisiológico de lateral para medial (do canto externo para o interno), sem pressão direta no olho. (3) NUNCA tente remover corpo estranho penetrante — aplique Fox Shield e evacue. (4) NUNCA esfregue o olho — lacera a córnea. QUEIMADURA QUÍMICA OCULAR — EMERGÊNCIA MÁXIMA: (1) IRRIGAÇÃO IMEDIATA E MASSIVA: 2-3 litros de soro fisiológico (ou água limpa se SF não disponível) aplicados continuamente por 15-30 minutos. (2) Peça à vítima para piscar durante a irrigação para lavar sob as pálpebras. (3) Afaste as pálpebras gentilmente se necessário (abrir com os dedos, não instrumentos). (4) Álagali são mais graves que ácidos — penetram camadas mais profundas — irrigação mais prolongada. (5) Após irrigação, cubra com curativo úmido NÃO compressivo e evacue com prioridade. QUEIMADURA POR FLASH (arco elétrico, explosão): fotofobia intensa, lacrimejamento, blefaroespasmo. Geralmente afeta apenas o epitélio corneano (superficial). Curativo ocluído bilateral, escuridão, analgesia e evacuação.",
+        "dica_instrutor": "Simule a irrigação ocular no manequim. Mostre o volume necessário (2-3L). Discuta os álcalis comuns em campo (cal, produto de limpeza) vs ácidos.",
+        "erros_comuns": [
+          "Irrigar por apenas 1-2 minutos — insuficiente para queimaduras por álcali",
+          "Remover corpo estranho penetrante no olho em campo",
+          "Não irrigar por falta de SF — água limpa é aceitável em queimaduras químicas"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Nunca pressione sobre globo ocular suspeito de perfuração — risco de extrusão do conteúdo",
+      "Fox Shield ou copo rígido: proteção sem contato com o globo",
+      "Oclusão BILATERAL obrigatória — movimento conjugado arrasta o olho lesado",
+      "Restrição de esforço e vômito — aumentam PIO e pioram a lesão",
+      "Queimadura química: irrigação 2-3L por 15-30 min — álcali é pior que ácido",
+      "Corpo estranho penetrante: NUNCA remover — Fox Shield e evacuação urgente",
+      "Proteção ocular balística (eyepro) previne 90% dos traumas oculares em combate"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique pressão sobre o globo ocular perfurado. Qualquer curativo de pressão pode extrudir o humor vítreo, a íris e causar perda visual permanente que seria evitável. Use exclusivamente proteção rígida não compressiva (Fox Shield, copo rígido)."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Queimadura química ocular por álcali (cal, soda cáustica, cimento) exige irrigação IMEDIATA de 2-3 litros por 15-30 minutos. Cada minuto sem irrigação aumenta a profundidade da lesão. Não perca tempo procurando soro fisiológico — use água limpa se necessário."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Cubra AMBOS os olhos (bilateral) mesmo quando apenas um está lesado. O movimento ocular é conjugado — o olho são movimento o olho lesado junto. A oclusão bilateral reduz dramaticamente o risco de agravamento durante o transporte."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Aplica Fox Shield ou proteção rígida sem pressionar o globo ocular", "peso": "Obrigatório" },
+      { "criterio": "Realiza oclusão bilateral corretamente", "peso": "Essencial" },
+      { "criterio": "Executa irrigação correta em queimadura química ocular (2-3L, 15-30 min)", "peso": "Essencial" },
+      { "criterio": "Não remove corpo estranho penetrante ocular", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima tem lesão no olho direito com suspeita de perfuração do globo. Humor vítreo gelatinoso é visível. O que fazer?",
+        "alternativas": [
+          "Curativo de pressão bilateral para conter a hemorragia",
+          "Fox Shield no olho direito + oclusão não compressiva do olho esquerdo + restrição de esforço + evacuação prioritária",
+          "Irrigar o olho com soro fisiológico para limpar o humor vítreo",
+          "Remover o humor vítreo extruído com gaze estéril para evitar infecção"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Humor vítreo extruído confirma globo ocular aberto. A conduta é: Fox Shield (proteção rígida não compressiva) no olho lesado, oclusão do olho contralateral (impede movimento conjugado), restrição de qualquer esforço (evitar vômito, tosse forcada, defecação), e evacuação com prioridade máxima para cirurgia oftalmológica. Qualquer pressão ou irrigação pode piorar a extrusão do conteúdo ocular."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que é obrigatório cobrir AMBOS os olhos quando apenas um está lesado?",
+        "alternativas": [
+          "Para evitar infecção por luz solar no olho não lesado",
+          "Porque os movimentos oculares são conjugados — o olho são arrasta o olho lesado junto, aumentando risco de extrusão",
+          "Para reduzir a dor — a dor é menor quando ambos os olhos estão fechados",
+          "É apenas protocolo estético, sem benefício clínico comprovado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os movimentos oculares são controlados de forma conjugada pelo sistema nervoso oculomotor — ambos os olhos se movem simultaneamente em direção oposta. Se o olho são se mover, o olho lesado se moverá junto. Em um globo perfurado, qualquer movimento pode aumentar a pressão intraocular e extrudir o conteúdo ocular. A oclusão bilateral elimina esse risco durante o transporte."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — Ocular Trauma", "ano": 2023 },
+    { "org": "US Army Institute of Surgical Research", "titulo": "Ocular Trauma in Military Operations", "ano": 2022 },
+    { "org": "AAO — American Academy of Ophthalmology", "titulo": "Ocular Trauma — Preferred Practice Pattern", "ano": 2019 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / AAO", "diretriz": "TCCC Guidelines 2023 — Ocular Trauma Management", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-001-M05-A03",
+  "aula_anterior": "NT-TAT-001-M05-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

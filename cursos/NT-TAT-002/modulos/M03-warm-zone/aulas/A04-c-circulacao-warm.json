@@ -1,0 +1,229 @@
+{
+  "id": "NT-TAT-002-M03-A04",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M03",
+  "sequencia": 10,
+  "titulo": "C — Circulação na Warm Zone — Acesso Vascular, TXA e Hipotensão",
+  "subtitulo": "Ressuscitação hemodinâmica tática, acesso IO, ácido tranexâmico e analgesia no campo",
+  "duracao_minutos": 75,
+  "nivel": "avancado",
+  "objetivos": [
+    "Realizar reassessment hemodinâmico na Warm Zone utilizando pulso radial como estimativa de PAS e definir a abordagem de ressuscitação",
+    "Aplicar o princípio de hipotensão permissiva em trauma penetrante sem TCE (alvo PAS 80-90 mmHg)",
+    "Instalar acesso intravenoso periférico ou intraósseo (EZ-IO no úmero proximal) com técnica correta para ressuscitação volêmica",
+    "Administrar TXA dentro da janela terapêutica de 3 horas seguindo o protocolo TECC",
+    "Aplicar protocolo de analgesia tática (fentanila IM/IV) em vítima de trauma com dor",
+    "Indicar antibioticoterapia profilática para feridas contaminadas seguindo protocolo TECC"
+  ],
+  "materiais": [
+    "Cateter intravenoso calibre 18G e 16G",
+    "EZ-IO drill + agulha IO úmero proximal (rosa — adulto) e canela/tíbia (verde — alternativa)",
+    "Equipo de soro e torneira de 3 vias",
+    "Soro fisiológico 0,9% 500 mL ou Ringer Lactato 500 mL",
+    "Ampola de ácido tranexâmico (TXA) 1g/10 mL",
+    "Ampola de fentanila 50 mcg/mL (protocolo TEMS)",
+    "Cefazolina 1g IV ou cefalexina 500 mg oral (protocolo antibiótico)",
+    "Garrote, adesivo e gaze para acesso IV",
+    "Luvas de procedimento",
+    "Relógio ou cronômetro para registro de horários de administração"
+  ],
+  "conteudo": {
+    "introducao": "O manejo circulatório na Warm Zone vai além do controle de hemorragia — inclui ressuscitação hemodinâmica estratégica, acesso vascular, farmacologia de campo (TXA, analgesia, antibióticos) e decisão sobre hipotensão permissiva. O conceito de hipotensão permissiva — manter PAS 80-90 mmHg em trauma penetrante sem TCE — é contraintuitivo mas fundamentado em evidências: pressão arterial excessivamente restaurada pode 'soprar' o coágulo em formação e agravar a hemorragia interna. Esta aula aborda o algoritmo completo de ressuscitação circulatória na Warm Zone segundo C-TECC 2023.",
+    "contexto_clinico": "O estudo CRASH-2 (2010, 20.211 pacientes) demonstrou que TXA administrado nas primeiras 3 horas do trauma reduz a mortalidade por hemorragia em 30-35%. Após 3 horas, o TXA é ineficaz ou potencialmente prejudicial. O acesso intraósseo (IO) no úmero proximal é o preferido no protocolo TECC por ser rápido (<60 segundos), seguro e funcional mesmo em vítimas em choque profundo (veias periféricas colapsadas). Estudos demonstram que a infusão IO é equivalente à IV para ressuscitação com cristaloides e administração de medicamentos.",
+    "mnemonica": {
+      "acronimo": "REACT",
+      "descricao": "R — Reassessment hemodinâmico (pulso radial, PA estimada) | E — Establish access (acesso IV ou IO) | A — Administer TXA (dentro de 3 horas do trauma) | C — Crystalloid (cristaloides se PAS <80 mmHg) | T — Treatment of pain and antibiotics (analgesia e antibióticos)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reassessment hemodinâmico — pulso radial como estimativa de PAS",
+        "descricao": "Na Warm Zone, sem esfigmomanômetro disponível, o pulso radial é o melhor estimador de PAS. INTERPRETAÇÃO CLÍNICA: PULSO RADIAL PRESENTE = PAS estimada ≥80 mmHg (pressão mínima para perfusão radial). PULSO RADIAL AUSENTE, PULSO FEMORAL PRESENTE = PAS estimada 70-80 mmHg (perfusão renal mínima). PULSO FEMORAL AUSENTE, PULSO CAROTÍDEO PRESENTE = PAS estimada 50-70 mmHg (choque grave). TODOS AUSENTES = parada cardiorrespiratória ou choque irreversível. FREQUÊNCIA CARDÍACA: palpe o pulso radial por 15 segundos × 4. FC >120 bpm = alerta de choque. FC >150 bpm = choque grave. FC <40 bpm = bradiarritmia — suspeite de tamponamento ou hipóxia grave. AVALIAÇÃO DE PERFUSÃO: observe coloração (palidez, cianose), temperatura da pele (fria e úmida = choque), enchimento capilar (>2 segundos = perfusão reduzida em ambiente temperado). DECISÃO BASEADA NO REASSESSMENT: (a) PAS estimada ≥90 mmHg + FC <100 bpm: vítima compensada — monitore, sem ressuscitação volêmica obrigatória; (b) PAS estimada 80-90 mmHg: hipotensão permissiva aceitável em trauma penetrante sem TCE — não administre fluidos agressivamente; (c) PAS estimada <80 mmHg: ressuscitação com 500 mL cristaloide IV/IO em bolus; (d) PAS estimada <50 mmHg + FC >150 bpm: choque descompensado — acesso IO urgente + ressuscitação agressiva + evacuação emergencial.",
+        "dica_instrutor": "Treine a palpação de pulso radial com simultânea aferição de pressão por esfigmomanômetro em parceiros — os alunos devem calibrar sua percepção. Apresente cenários de choque progressivo e faça os alunos calcularem a PA estimada pelo pulso.",
+        "erros_comuns": [
+          "Usar apenas a FC para avaliar choque — FC pode estar normal em choque neurogênico ou em uso de beta-bloqueadores",
+          "Não palpar o pulso femoral e carotídeo quando o radial está ausente — perda de dados de gravidade",
+          "Interpretar pulso 'fraco' como ausente — pulso radial fraco ainda indica PAS ≥ 70-80 mmHg",
+          "Não considerar hipotermia como causa de bradicardia — hipotermia grave (<32°C) causa bradicardia mesmo sem choque circulatório"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Hipotensão permissiva em trauma penetrante",
+        "descricao": "O conceito de hipotensão permissiva representa uma mudança paradigmática no manejo do choque hemorrágico: em vez de restaurar a PA à normalidade (objetivo clássico), mantemos uma PA baixa mas compatível com perfusão orgânica mínima até o controle cirúrgico do sangramento. FUNDAMENTO: normalizar a PA com fluidos excessivos em vítima com hemorragia ativa interna 'sopra' os coágulos em formação, dilui os fatores de coagulação e causa acidose dilucional — tudo piorando a hemorragia. PROTOCOLO DE HIPOTENSÃO PERMISSIVA (C-TECC 2023): ALVO PAS 80-90 mmHg EM TRAUMA PENETRANTE SEM TCE. Se PAS estimada entre 80-90 mmHg: NÃO administre fluidos — mantenha monitorando. Se PAS <80 mmHg: administre 500 mL de soro fisiológico 0,9% ou Ringer Lactato em 15-20 minutos; reavalie; se PAS ainda <80 mmHg, outro bolus de 500 mL; limite total recomendado: 1-1,5 L em campo. EXCEÇÕES — HIPOTENSÃO PERMISSIVA CONTRAINDICADA EM: (a) TCE concomitante (manter PAS ≥90 mmHg — o cérebro lesado precisa de pressão de perfusão adequada); (b) Idosos (compensação cardiovascular limitada — seja mais agressivo); (c) Gestantes (perfusão placentária comprometi da com PA muito baixa). CRISTALOIDES DE ESCOLHA: Ringer Lactato é preferido ao SF 0,9% por menor risco de acidose hiperclorêmica com volumes maiores; porém SF 0,9% é igualmente aceitável.",
+        "dica_instrutor": "Diferencie explicitamente: trauma penetrante sem TCE = hipotensão permissiva (80-90 mmHg); TCE = não pode permitir hipotensão (PAS ≥90 mmHg); choque por outra causa = normalizar. Apresente cenários com TCE + trauma torácico onde as metas são conflitantes.",
+        "erros_comuns": [
+          "Aplicar hipotensão permissiva em vítima com TCE — hipotensão piora a lesão cerebral secundária",
+          "Administrar fluidos excessivos antes do controle da hemorragia — dilui coagulação e piora sangramento",
+          "Não reavaliaar a PA após cada bolus — pode superar inadvertidamente o alvo",
+          "Usar hipotensão permissiva em trauma contuso (acidentes de moto, atropelamento) — evidência é mais fraca que em penetrante"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Acesso vascular — IV periférico e intraósseo EZ-IO",
+        "descricao": "O acesso vascular na Warm Zone deve ser rápido e funcional. ACESSO IV PERIFÉRICO: use a extremidade não lesada. Prefira calibres 16G ou 18G em veias do antebraço ou fossa cubital. Em choque, as veias periféricas podem estar colapsadas — tente brevemente (máximo 2 tentativas em 60 segundos) e escale para IO. ACESSO INTRAÓSSEO (IO) — EZ-IO ÚMERO PROXIMAL (PREFERIDO NO TECC): indicado quando IV periférico não conseguido em 2 tentativas ou 60 segundos, ou quando a vítima está em choque grave. VANTAGENS DO IO UMERAL: maior taxa de fluxo que tíbia/canela (até 125 mL/min com pressão); acesso disponível mesmo em choques profundos; funciona em vítimas conscientes; o úmero está frequentemente acessível na posição de combate. TÉCNICA EZ-IO ÚMERO PROXIMAL: (1) Posicione o braço da vítima com a mão sobre o abdômen (adução). (2) Palpe o acrômio e deslize o dedo 2 cm abaixo e medialmente — esse é o ponto de inserção (tubérculo maior do úmero). (3) Conecte a agulha rosa (15 mm — adulto padrão) ao drill EZ-IO. (4) Perfure a pele perpendicularmente ao osso em ângulo de 45° dirigido distalmente (em direção ao cotovelo). (5) Aplique pressão firme ao drill até sentir resistência reduzida (entrada na medula). Retire o estilete. (6) Confirme posicionamento: aspire 2-5 mL de sangue/medula; injete 10 mL de SF e observe resistência (deve infundir facilmente); verifique ausência de extravasamento. (7) Administre 20-40 mg de lidocaína IO antes de infusão rápida se a vítima estiver consciente (reduz dor da infusão na medula). (8) Conecte equipo de soro e infunda sob pressão (manga de pressão ou empurrão manual). IO TIBIAL PROXIMAL: alternativa quando úmero inacessível — 2 cm abaixo e medial à tuberosidade tibial, perpendicularmente.",
+        "dica_instrutor": "Treine o EZ-IO em osso de porco ou simulador de IO. A palpação do tubérculo maior umeral é crítica — treine em parceiros antes de simular no campo. Ressalte: 'IO é o acesso de escolha no campo quando IV não é imediato — não perca tempo com veias difíceis'.",
+        "erros_comuns": [
+          "Tentar IV periférico repetidamente em vítima em choque profundo — perde tempo precioso sem sucesso",
+          "Inserir IO em ângulo errado (perpendicular quando deveria ser 45°) — pode não penetrar a cortical adequadamente",
+          "Não confirmar posicionamento antes de iniciar infusão — IO mal posicionado causa extravasamento muscular",
+          "Não usar lidocaína IO antes de infusão rápida em vítima consciente — causa dor intensa e pode levar à recusa de tratamento"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "TXA — ácido tranexâmico na Warm Zone",
+        "descricao": "O TXA (ácido tranexâmico) é um antifibrinolítico que previne a degradação de coágulos já formados, potencializando a hemostasia natural. INDICAÇÕES NO TECC: toda vítima de trauma com hemorragia significativa ou suspeita de hemorragia interna com tempo de trauma menor que 3 horas. PROTOCOLO DE ADMINISTRAÇÃO: DOSE: 1 g IV ou IO em 100 mL de SF 0,9% ou RL, infundido em 10 minutos. Uma segunda dose de 1 g pode ser administrada em 8 horas se necessário (protocolo hospitalar). JANELA TERAPÊUTICA CRÍTICA: (a) Administrado até 1 hora do trauma: reduz mortalidade em 35%. (b) 1-3 horas do trauma: reduz mortalidade em 20-25%. (c) Após 3 horas: SEM BENEFÍCIO e possivelmente prejudicial (aumenta risco de trombose). DOCUMENTAÇÃO: registre obrigatoriamente o horário do trauma, o horário de administração do TXA e a dose no DD 1380. CONTRAINDICAÇÕES: TXA não é indicado se: o tempo de trauma é desconhecido mas estimado >3 horas; histórico de tromboembolismo venoso recente (TEP ou TVP); uso de anticoagulantes que já previnem coagulação. DISPONIBILIDADE: no Brasil, TXA está disponível em alguns kits TEMS e ambulâncias médicas avançadas; confirme disponibilidade no seu kit antes da missão.",
+        "dica_instrutor": "Enfatize o cálculo da janela terapêutica. Se o horário do trauma não é conhecido, estime com base nos dados da cena (relatório de testemunhas, horário da chamada de emergência). Ressalte: 'TXA que chega tarde não ajuda — pergunte SEMPRE qual o horário do trauma antes de administrar'.",
+        "erros_comuns": [
+          "Administrar TXA sem registrar o horário do trauma — impossível calcular se está dentro da janela de 3 horas",
+          "Administrar TXA em infusão rápida (bolus direto em vez de 10 minutos) — pode causar hipotensão e convulsões",
+          "Não administrar TXA por falta de acesso IV (esquecendo que IO é igualmente eficaz)",
+          "Administrar após 3 horas do trauma sem evidências claras de sangramento ativo — sem benefício e com risco"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Analgesia tática e antibióticos — protocolos de campo",
+        "descricao": "ANALGESIA TÁTICA (PROTOCOLO TEMS): a dor inadequadamente tratada causa liberação de catecolaminas, taquicardia, vasoconstrição e piora do choque. Toda vítima consciente com dor moderada-grave deve receber analgesia. FENTANILA (opioide de escolha no campo): dose 1-2 mcg/kg IV ou IO (adulto típico 70 kg: 70-140 mcg = 1,5-3 mL de solução 50 mcg/mL). Via IM no deltóide: 2 mcg/kg (início de ação em 5-10 minutos vs 1-2 min IV). Titule a analgesia: dê metade da dose, reavalie a dor em 5 minutos, repita se necessário. MONITORAMENTO PÓS-ANALGESIA: FR e SpO2 a cada 5 minutos; rebaixamento de consciência ou FR <10/min = reversão com naloxona (0.4-0.8 mg IV). CONTRAINDICAÇÕES RELATIVAS: SpO2 <90% sem suporte de via aérea, FR <12/min, hipotensão grave (PAS <60 mmHg) sem acesso vascular e fluidos prontos. ANTIBIÓTICOS PROFILÁTICOS (PROTOCOLO TECC): feridas contaminadas por projétil ou fragmentos têm alto risco de infecção por Staphylococcus aureus, bacilos gram-negativos e anaeróbios. PROTOCOLO: (a) Via oral (vítima consciente e capaz de deglutir): cefalexina 500 mg VO cada 6 horas; início o mais cedo possível. (b) Via IV/IO (vítima inconsciente ou com acesso vascular): cefazolina 1g IV/IO cada 8 horas. Inicie na Warm Zone se possível. DOCUMENTAÇÃO: registre analgesia e antibióticos administrados com horário no DD 1380.",
+        "dica_instrutor": "Treine o cálculo de dose de fentanila para pacientes de diferentes pesos (50 kg, 70 kg, 90 kg). Ressalte que a analgesia MELHORA o prognóstico — não é apenas 'conforto' — por reduzir a cascata neuro-hormonal do estresse. Discuta as contraindicações de forma contextualizada.",
+        "erros_comuns": [
+          "Não tratar a dor por medo de 'mascarar' sintomas — em trauma bem avaliado, analgesia é segura e benéfica",
+          "Administrar dose fixa sem considerar o peso da vítima — subdose (ineficaz) ou sobredose (depressão respiratória)",
+          "Não monitorar FR e SpO2 após analgesia com opioide — depressão respiratória pode ser fatal",
+          "Não iniciar antibiótico precocemente — cada hora de atraso aumenta o risco de infecção em feridas contaminadas"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Pulso radial presente = PAS estimada ≥80 mmHg; ausente + femoral presente = 70-80 mmHg",
+      "Hipotensão permissiva: alvo PAS 80-90 mmHg em trauma penetrante SEM TCE — fluidos em excesso 'sopram' o coágulo",
+      "TCE: hipotensão permissiva CONTRAINDICADA — manter PAS ≥90 mmHg para preservar perfusão cerebral",
+      "IO umeral EZ-IO: acesso de eleição no TECC — mais rápido e confiável que IV em choque profundo",
+      "TXA: dose 1g IV/IO em 10 min; janela terapêutica de 3 horas — após 3h, sem benefício",
+      "TXA dentro de 1 hora: reduz mortalidade por hemorragia em 35% (CRASH-2)",
+      "Fentanila: 1-2 mcg/kg IV/IO; monitore FR e SpO2 após administração",
+      "Antibiótico profilático: cefalexina 500 mg VO ou cefazolina 1g IV — inicie na Warm Zone"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "TXA administrado APÓS 3 horas do trauma não tem benefício demonstrado e pode aumentar o risco trombótico. Confirme SEMPRE o horário do trauma antes de administrar. Se o horário é incerto e provavelmente >3 horas, não administre TXA."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Hipotensão permissiva é CONTRAINDICADA em TCE. Em trauma combinado (penetrante + TCE), priorize a segurança cerebral: mantenha PAS ≥90 mmHg. A lesão cerebral secundária por hipotensão é devastadora e irreversível."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Acesso IO no úmero proximal em vítima consciente causa dor significativa durante a infusão. Administre 20-40 mg de lidocaína a 2% (sem vasoconstritor) IO ANTES da infusão de qualquer fluido ou medicamento. Aguarde 60 segundos antes de iniciar a infusão principal."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Fentanila em vítima com hipotensão grave (PAS <60 mmHg) pode aprofundar o choque por vasodilatação. Restaure parcialmente a volemia (pelo menos 250 mL de cristaloide) antes de administrar opioides em vítimas hemodinamicamente instáveis."
+      },
+      {
+        "tipo": "nota",
+        "texto": "IO é a via de administração equivalente ao IV para todos os medicamentos do protocolo TECC (TXA, fentanila, cefazolina, adrenalina, atropina). Não retarde a farmacologia de campo pela ausência de acesso IV — instale o IO e administre."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Interpreta corretamente o estado hemodinâmico baseado na palpação dos pulsos e define a estratégia de ressuscitação no cenário", "peso": "Obrigatório" },
+      { "criterio": "Aplica hipotensão permissiva corretamente, diferenciando trauma com e sem TCE", "peso": "Essencial" },
+      { "criterio": "Instala acesso IO EZ-IO no úmero proximal com técnica correta em menos de 60 segundos no simulador", "peso": "Obrigatório" },
+      { "criterio": "Calcula e administra TXA corretamente verificando a janela de 3 horas no cenário", "peso": "Obrigatório" },
+      { "criterio": "Calcula dose de fentanila por peso da vítima e administra com monitoramento de FR e SpO2", "peso": "Essencial" },
+      { "criterio": "Documenta corretamente horários de TXA, analgesia e antibiótico no formulário DD 1380", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima de tiro penetrante no abdômen apresenta pulso radial ausente e pulso femoral presente. Ela não tem TCE. Qual é a meta de PAS e o volume inicial de cristaloide?",
+        "alternativas": [
+          "Alvo PAS 120 mmHg; administre 2 L de SF 0,9% em bolus rápido",
+          "Alvo PAS 80-90 mmHg; administre 500 mL de SF 0,9% ou Ringer Lactato e reavalie",
+          "Alvo PAS 70 mmHg; nenhum fluido — aguardar evacuação para não 'soprar' o coágulo",
+          "Alvo PAS 100 mmHg; administre plasma fresco congelado 500 mL"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Trauma penetrante abdominal sem TCE: hipotensão permissiva com alvo PAS 80-90 mmHg. Pulso radial ausente + femoral presente = PAS estimada 70-80 mmHg, abaixo do alvo. Administre 500 mL de cristaloide (SF 0,9% ou RL) e reavalie. Não administre volumes excessivos — normalizar a PA com fluidos antes do controle cirúrgico da hemorragia pode agravar o sangramento interno."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um ferido foi atingido por estilhaço às 14h00. Agora são 16h45. Você tem TXA disponível. Deve administrar?",
+        "alternativas": [
+          "Sim — o TXA é sempre benéfico em trauma, independente do tempo",
+          "Sim — 2h45min ainda está dentro da janela de 3 horas; administre 1g IV em 10 minutos",
+          "Não — 2h45min é muito próximo do limite; o risco supera o benefício",
+          "Não — o TXA só é benéfico nas primeiras 2 horas; após isso, não há indicação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "2h45min desde o trauma ainda está dentro da janela terapêutica de 3 horas do TXA. O estudo CRASH-2 demonstrou benefício de redução de mortalidade em até 34% quando administrado entre 1-3 horas do trauma. Administre 1g IV em 100 mL de SF em 10 minutos e documente o horário. A janela de 3 horas é o limite — qualquer tempo abaixo deste ainda justifica a administração."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você não conseguiu acesso IV periférico após 2 tentativas em vítima de trauma em choque. Qual é o próximo passo?",
+        "alternativas": [
+          "Tentar mais 3 vezes em diferentes locais — acesso IO é mais doloroso e deve ser evitado",
+          "Instalar acesso IO EZ-IO no úmero proximal — via equivalente ao IV para fluidos e medicamentos",
+          "Administrar TXA e fluidos por via oral enquanto aguarda evacuação",
+          "Aplicar MAST (calças militares anti-choque) e aguardar evacuação sem acesso vascular"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Após 2 tentativas fracassadas de IV periférico em 60 segundos, proceda imediatamente para IO. O EZ-IO umeral é o acesso IO preferido no TECC por maior taxa de fluxo e menor desconforto relativo. O IO permite infusão equivalente ao IV para todos os medicamentos do protocolo TECC. Cada minuto sem acesso vascular em choque descompensado aumenta o risco de morte."
+      },
+      {
+        "id": 4,
+        "pergunta": "Uma vítima consciente de explosão com amputação traumática de membro inferior (torniquete aplicado) relata dor intensa (9/10). Sua SpO2 é 95% e FC é 110 bpm. Qual é a abordagem analgésica correta?",
+        "alternativas": [
+          "Não administrar opioides — risco de depressão respiratória em ambiente tático sem suporte avançado",
+          "Administrar fentanila 1-2 mcg/kg IV/IO ou IM e monitorar FR e SpO2 a cada 5 minutos",
+          "Administrar morfina 10 mg IV como primeira linha — mais duradoura que fentanila",
+          "Administrar apenas dipirona 1g IV — evitar opioides em ambiente pré-hospitalar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Vítima consciente com dor grave, SpO2 adequada (95%) e hemodinâmica preservada (FC 110 bpm) tem indicação de analgesia com fentanila. Dose: 1-2 mcg/kg IV/IO ou 2 mcg/kg IM. A fentanila é o opioide de escolha no protocolo TEMS por início de ação rápido e duração curta (facilitando titulação). Monitor FR e SpO2 a cada 5 minutos. Negar analgesia a uma vítima com dor controlável piora o prognóstico pela cascata neuro-hormonal do estresse."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Civilian TECC Guidelines — Circulation and Shock Management",
+      "ano": 2023
+    },
+    {
+      "org": "CRASH-2 Collaborators",
+      "titulo": "Effects of Tranexamic Acid on Death, Vascular Occlusive Events, and Blood Transfusion in Trauma Patients — CRASH-2 Trial",
+      "ano": 2010
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Fluid Resuscitation and Intraosseous Access",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Shock and Resuscitation",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "Permissive Hypotension in Penetrating Trauma: Clinical Evidence and Limits",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "Civilian Tactical Emergency Casualty Care Guidelines — Circulation and Hemorrhagic Shock",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M03-A05",
+  "aula_anterior": "NT-TAT-002-M03-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

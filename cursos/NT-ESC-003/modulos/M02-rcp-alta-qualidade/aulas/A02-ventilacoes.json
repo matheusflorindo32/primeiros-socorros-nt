@@ -1,0 +1,232 @@
+{
+  "id": "NT-ESC-003-M02-A02",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M02",
+  "sequencia": 4,
+  "titulo": "Ventilações de Resgate — Técnica e Dispositivos",
+  "subtitulo": "Oxigenação eficaz: volume correto, técnica certa, sem hiperventilação",
+  "duracao_minutos": 60,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Executar a manobra de inclinação da cabeça/elevação do queixo (head-tilt chin-lift) para abertura da via aérea em vítimas sem suspeita de trauma",
+    "Aplicar a manobra de tração da mandíbula (jaw thrust) em vítimas com suspeita de lesão cervical",
+    "Realizar ventilação boca-a-boca, boca-a-nariz e boca-a-estoma com técnica correta e volume adequado",
+    "Utilizar máscara de bolso (pocket mask) com técnica de dois dedos para criar selo hermético",
+    "Identificar o volume correto de cada ventilação (0,5-0,6 L) pela expansão torácica visível",
+    "Aplicar a frequência correta de ventilações (1 a cada 5-6 segundos) quando a via aérea avançada está instalada",
+    "Reconhecer e prevenir a hiperventilação e seus efeitos deletérios na PCR",
+    "Selecionar a barreira protetora adequada para ventilação de resgate"
+  ],
+  "materiais": [
+    "Manequim adulto com via aérea simulada (indicador de expansão torácica)",
+    "Máscara de bolso (pocket mask) com válvula unidirecional — mínimo 1 por dupla de alunos",
+    "Escudo facial (face shield) para treino de boca-a-boca com barreira",
+    "Máscara de bolso pediátrica (para comparação de tamanho)",
+    "BVM adulto (bolsa-válvula-máscara) — introdução ao dispositivo (aprofundado em A02-bvm)",
+    "Manequim com traqueostomia simulada (para treino de boca-a-estoma) — se disponível",
+    "Projetor para exibição de vídeos de técnica"
+  ],
+  "conteudo": {
+    "introducao": "As ventilações de resgate fornecem oxigênio suplementar e eliminam CO2 de uma vítima que não respira ou respira de forma ineficaz. Em adultos em PCR por causa cardíaca (a maioria dos casos), as compressões torácicas são a prioridade máxima — o sangue ainda contém oxigênio residual suficiente por 4-6 minutos. Contudo, em afogamento, obstrução de via aérea, overdose de opioide e PCR pediátrica, as ventilações são igualmente prioritárias. A AHA 2020 mantém a relação 30:2 e enfatiza que ventilações EFICAZES (volume correto, sem hiperventilação) são tão importantes quanto a técnica de abertura da via aérea.",
+    "contexto_clinico": "A hiperventilação é um dos erros mais documentados na RCP pré-hospitalar e intra-hospitalar. Estudos mostram que socorristas profissionais ventilam a uma frequência de 30/min (o dobro do recomendado) em situações de estresse. O excesso de ventilações causa: (1) aumento da pressão intratorácica, reduzindo o retorno venoso e o débito cardíaco gerado pelas compressões; (2) alcalose respiratória, que causa vasoconstrição cerebral paradoxal; (3) insuflação gástrica com risco de regurgitação e broncoaspiração. O volume correto (0,5-0,6 L, visível pela expansão torácica) fornece oxigenação adequada sem os efeitos deletérios da hiperventilação.",
+    "mnemonica": {
+      "acronimo": "ABCDE-VR (Ventilação de Resgate)",
+      "descricao": "A — Abertura de via aérea (head-tilt chin-lift ou jaw thrust conforme o caso) | B — Barreira (use escudo facial, máscara de bolso ou BVM — nunca ventile sem barreira) | C — Crie o selo (vedação completa boca-a-boca ou máscara) | D — Devagar (1 segundo por ventilação — sopro lento e controlado) | E — Expansão torácica (se o tórax não subiu, a ventilação não foi eficaz — reposicione e tente de novo) | V — Volume correto (0,5-0,6 L — apenas até ver o tórax subir) | R — Ritmo certo (1 a cada 5-6 segundos com VA avançada; 2 ventilações a cada 30 compressões sem VA avançada)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Abertura da via aérea — head-tilt chin-lift e jaw thrust",
+        "descricao": "A abertura da via aérea é o pré-requisito de qualquer ventilação eficaz. Em adulto não responsivo, a musculatura da língua e da faringe relaxa, fazendo com que a língua obstrua a hipofaringe — a causa mais comum de obstrução de VA em inconscientes. MANOBRA HEAD-TILT CHIN-LIFT (Inclinação da cabeça/elevação do queixo): INDICAÇÃO: toda vítima adulta ou pediátrica sem suspeita de trauma cervical. TÉCNICA: (1) Coloque uma mão na testa da vítima e pressione firmemente para baixo, inclinando a cabeça para trás (extensão do pescoço); (2) Com a ponta dos dedos da outra mão, eleve suavemente a mandíbula pela parte óssea do queixo (nunca pela parte mole abaixo do queixo, pois pode comprimir a VA); (3) A abertura adequada da via aérea é alcançada quando o queixo e a orelha ficam alinhados horizontalmente (posição de 'farejamento' — sniffing position). MANOBRA JAW THRUST (Tração da mandíbula): INDICAÇÃO: vítimas com suspeita de trauma cervical (acidente de veículo, queda, mergulho em local raso, trauma por projétil de arma de fogo). Abre a VA sem estender o pescoço, minimizando o risco de lesão medular adicional. TÉCNICA: (1) Posicione-se atrás da cabeça da vítima (ou ao lado, para RCP com 2 socorristas); (2) Coloque os polegares nas maçãs do rosto e os dedos indicador e médio atrás dos ângulos da mandíbula bilateralmente; (3) Empurre a mandíbula para cima e para frente (subluxação) sem mover a cabeça; (4) Se a mandíbula não subluxar suficientemente com o jaw thrust e a vítima permanecer em apneia sem via aérea eficaz, a AHA 2020 afirma que pode ser necessário utilizar o head-tilt chin-lift mesmo com suspeita de trauma — a oxigenação é prioritária sobre o risco hipotético de lesão cervical adicional.",
+        "dica_instrutor": "Demonstre ambas as manobras no manequim e faça cada aluno realizar as duas. Mostre o efeito da não abertura de VA: tente ventilar sem a manobra e nada entra; depois abra a VA e mostre a diferença. Enfatize que a língua — não um corpo estranho sólido — é a causa mais comum de obstrução em inconscientes.",
+        "erros_comuns": [
+          "Comprimir a parte mole abaixo do queixo em vez da parte óssea — comprime a via aérea em vez de abri-la",
+          "Inclinação insuficiente da cabeça — abertura parcial da VA resulta em ventilação ineficaz",
+          "Usar head-tilt chin-lift em vítima de trauma sem confirmar ausência de suspeita cervical",
+          "Realizar jaw thrust sem posicionamento bilateral dos dedos — abertura unilateral inadequada",
+          "Mover a cabeça ao realizar jaw thrust em vítima com suspeita de trauma cervical"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Ventilação boca-a-boca, boca-a-nariz e boca-a-estoma",
+        "descricao": "VENTILAÇÃO BOCA-A-BOCA COM BARREIRA: É a técnica de ventilação de resgate mais acessível ao socorrista leigo. SEMPRE use barreira protetora (escudo facial ou máscara de bolso). TÉCNICA: (1) Mantenha a abertura da VA com head-tilt chin-lift; (2) Coloque o escudo facial sobre a boca da vítima (a maioria tem um filtro de HEPA unidirecional embutido); (3) Pince as narinas com o polegar e o indicador da mão que está na testa; (4) Crie um selo hermético em torno da boca da vítima com seus lábios; (5) Sopre lentamente por 1 segundo, observando se o tórax se eleva; (6) Afaste-se e permita a exalação passiva (1-2 segundos); (7) Repita para a 2ª ventilação; (8) Retorne IMEDIATAMENTE às compressões. VOLUME CORRETO: 0,5-0,6 L (meio litro a 600 mL) — NÃO é uma soprada forte; é um sopro controlado e lento que faz o tórax subir visivelmente. Um socorrista adulto médio tem capacidade de maré de ~500 mL — apenas um sopro normal e controlado é suficiente. VENTILAÇÃO BOCA-A-NARIZ: Indicada quando a boca da vítima está impossibilitada de ser selada (trauma facial grave, trismo, boca muito pequena). TÉCNICA: eleve o queixo com uma mão enquanto a outra fecha a boca da vítima; sele os lábios ao redor das narinas e sopre. VENTILAÇÃO BOCA-A-ESTOMA (TRAQUEOSTOMIA): Em laringectomizados ou traqueostomizados, a via respiratória superior está separada — a respiração ocorre pelo estoma no pescoço. TÉCNICA: (1) Mantenha a cabeça em posição neutra (não incline); (2) Sele os lábios diretamente sobre o estoma; (3) Ventile normalmente por 1 segundo com expansão torácica visível. Se a traqueostomia tiver cânula, ventile pela cânula.",
+        "dica_instrutor": "Use manequim com indicador de volume de ventilação. Peça que os alunos ventilam 'com toda a força' — mostre que o excesso causa insuflação gástrica (balão estomacal no manequim infla). Depois, mostre que um sopro controlado de 1 segundo move o tórax sem inflar o estômago. Se possível, use manequim com traqueostomia simulada.",
+        "erros_comuns": [
+          "Soprar com força excessiva — causa insuflação gástrica, regurgitação e aumento da pressão intratorácica",
+          "Soprar muito rapidamente (<1 segundo) — não dá tempo para o ar entrar na traqueia",
+          "Não pincear as narinas na ventilação boca-a-boca — o ar escapa pelas narinas sem ventilar os pulmões",
+          "Não criar selo hermético com os lábios — parte do volume se perde sem ventilar",
+          "Observar apenas se as bochechas incharam em vez de verificar a expansão do tórax"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Máscara de bolso (pocket mask) — técnica e vantagens",
+        "descricao": "A máscara de bolso (pocket mask) é o dispositivo de barreira preferencial para ventilação de resgate por socorristas treinados. É superior ao escudo facial por: (1) criar um selo hermético mais eficaz ao redor de boca E nariz simultaneamente; (2) ter uma válvula unidirecional que impede contato com o ar expirado da vítima; (3) muitos modelos têm entrada lateral para O2 suplementar (fluxo de 10-15 L/min eleva a FiO2 entregue para ~50-60%). COMPONENTES: corpo rígido transparente (visualização de vômito ou cianose), coxim inflável de vedação ao redor da borda, válvula unidirecional (protege o socorrista), conector para O2 (opcional — presente em modelos hospitalares). TÉCNICA DE 1 SOCORRISTA ('DEDOS EM E-C' SOBRE A MÁSCARA): (1) Posicione-se atrás ou ao lado da cabeça da vítima; (2) Coloque a máscara sobre o rosto — o ápice triangular da máscara sobre a base do nariz, a base sobre o mento (queixo); (3) Com a mão que ficará sobre a máscara, posicione os dedos em 'E-C': polegar e indicador formam um 'C' ao redor do conector central, pressionando a máscara contra o rosto; dedos médio, anelar e mínimo formam um 'E' sob o queixo, elevando a mandíbula (chin-lift integrado); (4) Com a outra mão, incline a cabeça (head-tilt); (5) Sele os lábios ao redor do conector da válvula e sopre por 1 segundo observando expansão torácica; (6) Afaste-se para a exalação passiva. TÉCNICA DE 2 SOCORRISTAS: Um socorrista usa as duas mãos para criar o selo E-C bilateral (mão esquerda e direita, cada uma formando o 'E-C' nos respectivos lados), mantendo a máscara com mais força. O segundo socorrista sopra através da válvula. Técnica de 2 socorristas é preferida pois cria vedação mais hermética.",
+        "dica_instrutor": "Faça cada aluno montar e usar a pocket mask do zero (tirar do estojo, inflar o coxim, posicionar E-C). Cronometre: deve ser possível começar a ventilar em menos de 10 segundos a partir do momento que a máscara está na mão. Demonstre a diferença de selo entre técnica de 1 mão (comum) e E-C correto.",
+        "erros_comuns": [
+          "Não inflar o coxim de vedação antes de usar — vedação inadequada com perda de ar",
+          "Posicionar a máscara invertida (ápice sobre o queixo, base sobre o nariz) — impossibilita vedação adequada",
+          "Usar apenas os polegares para segurar a máscara sem a elevação de mandíbula — via aérea não aberta",
+          "Soprar com os lábios sobre a borda externa da máscara em vez do conector central — contato direto com a vítima",
+          "Não verificar expansão torácica — ventilações ineficazes passam despercebidas"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Volume, frequência e prevenção da hiperventilação",
+        "descricao": "VOLUME CORRETO (0,5-0,6 L por ventilação): O volume de cada ventilação deve ser de aproximadamente 500-600 mL — suficiente apenas para ver o tórax se elevar visivelmente (expansão torácica). Este volume é igual à capacidade de maré normal de um adulto em repouso. NÃO é necessário 'encher o pulmão completamente'. Uma ventilação lenta de 1 segundo com volume moderado é mais eficaz e mais segura que uma soprada rápida e forte. COMO VERIFICAR: Observe o tórax da vítima durante a ventilação. Deve haver elevação visível da parede torácica anterior — se não houver, a ventilação foi ineficaz. Reposicione a via aérea e tente novamente. Ventilações não eficazes NÃO devem ser compensadas por mais ventilações — corrija a técnica. FREQUÊNCIA SEM VIA AÉREA AVANÇADA: Relação 30:2 — 2 ventilações a cada 30 compressões, com tempo máximo de 10 segundos para as 2 ventilações. FREQUÊNCIA COM VIA AÉREA AVANÇADA (TOT, LMA, King LT): 1 ventilação a cada 5-6 segundos = 10 ventilações por minuto. As compressões são contínuas — as ventilações são assíncronas. Use um cronômetro ou relógio para controlar a frequência, pois em situações de estresse a tendência é hiperventilar. PREVENÇÃO DA HIPERVENTILAÇÃO: A hiperventilação é o erro de frequência mais comum na RCP. Lembre: MENOS é MAIS. 10/min com VA avançada; 2 a cada 30 compressões sem VA. Sinais de hiperventilação: ventilações muito frequentes, volume excessivo, tórax expandindo demais. Consequências: (1) aumento da pressão intratorácica → redução do retorno venoso → menor débito cardíaco durante as compressões; (2) hipocapnia (queda de CO2) → vasoconstrição cerebral; (3) insuflação gástrica → regurgitação → broncoaspiração.",
+        "dica_instrutor": "Simule hiperventilação intencional (frequência alta, volume grande) com o manequim que tem balão gástrico. Mostre o balão gástrico inflando e discuta o risco de broncoaspiração. Depois, simule frequência correta de 10/min com timer visível. Os alunos ficam surpresos com o longo intervalo de 6 segundos entre ventilações.",
+        "erros_comuns": [
+          "Hiperventilar (>12 ventilações/min com VA avançada) por ansiedade na situação de PCR",
+          "Não usar timer/cronômetro para controlar frequência com VA avançada — tendência de acelerar",
+          "Confundir a relação 30:2 com 'uma ventilação a cada 30 compressões' — são 2 ventilações",
+          "Compensar ventilação ineficaz com mais ventilações em vez de corrigir a técnica",
+          "Interromper as compressões desnecessariamente para cada ventilação quando a VA avançada já está instalada"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Head-tilt chin-lift: via aérea padrão sem trauma; jaw thrust: suspeita de trauma cervical",
+      "Volume correto: 0,5-0,6 L — apenas até ver o tórax se elevar; NÃO sopre com força",
+      "Duração de cada ventilação: 1 segundo — sopro lento e controlado",
+      "Relação 30:2 sem VA avançada; 10/min (1 a cada 6s) com VA avançada — compressões contínuas",
+      "Hiperventilação é tão perigosa quanto hipoventilar — controle a frequência sempre",
+      "Pocket mask: prefira ao escudo facial — melhor vedação, válvula unidirecional, opcional conexão a O2",
+      "Técnica E-C: polegar + indicador pressionam a máscara; dedos médio/anelar/mínimo elevam o queixo",
+      "Ventilação boca-a-estoma: cabeça em posição neutra, sele diretamente sobre o estoma",
+      "Toda ventilação de resgate deve usar barreira protetora — nunca ventile sem proteção"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "HIPERVENTILAÇÃO em PCR aumenta a mortalidade. Frequência acima de 10/min com VA avançada (ou mais de 2 ventilações a cada 30 compressões) eleva a pressão intratorácica, reduz o retorno venoso, diminui o débito cardíaco gerado pelas compressões e pode causar vasoconstricção cerebral por hipocapnia."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Ventilações com volume excessivo causam insuflação gástrica (estômago cheio de ar) com risco de regurgitação e broncoaspiração — complicação grave que pode ser fatal. Ventile apenas até ver o tórax subir."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Se a vítima não expande o tórax com a primeira ventilação: reposicione a via aérea (reincline a cabeça ou eleve mais o queixo) e tente novamente. Se após 2 tentativas o tórax não expande, prossiga para o protocolo de corpo estranho em via aérea (OVACE)."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Jaw thrust em vítimas de trauma: se a abertura da VA com jaw thrust for inadequada e a vítima permanecer em apneia, a AHA 2020 indica que o head-tilt chin-lift deve ser utilizado — a oxigenação é prioritária sobre o risco hipotético de lesão medular adicional."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Proteção do socorrista: o risco de transmissão de doenças infecciosas pela ventilação boca-a-boca é muito baixo, mas não nulo. SEMPRE use barreira (escudo facial ou pocket mask). Se não houver barreira disponível e o socorrista for leigo, a AHA 2020 aceita RCP apenas com compressões torácicas (hands-only CPR) para adultos em PCR de causa cardíaca."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Realiza head-tilt chin-lift corretamente com abertura adequada da VA (queixo e orelha alinhados)", "peso": "Obrigatório" },
+      { "criterio": "Realiza jaw thrust bilateralmente com subluxação adequada da mandíbula", "peso": "Obrigatório" },
+      { "criterio": "Usa barreira protetora (pocket mask ou escudo facial) em todas as ventilações de resgate", "peso": "Obrigatório" },
+      { "criterio": "Aplica técnica E-C corretamente com a pocket mask, criando vedação hermética", "peso": "Essencial" },
+      { "criterio": "Ventilas com volume correto (tórax se eleva visivelmente sem insuflação excessiva)", "peso": "Essencial" },
+      { "criterio": "Mantém duração de 1 segundo por ventilação (sopro lento e controlado)", "peso": "Obrigatório" },
+      { "criterio": "Demonstra frequência correta de ventilação (10/min com VA avançada ou 2 a cada 30 compressões)", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é o volume correto de cada ventilação de resgate em adultos e como verificá-lo sem dispositivos de medição?",
+        "alternativas": [
+          "1,0-1,5 L — 'encher o pulmão completamente' para máxima oxigenação",
+          "0,5-0,6 L — sopro lento controlado de 1 segundo com expansão torácica visível",
+          "O maior volume possível em 1 soprada rápida — urgência na PCR exige máxima eficiência",
+          "Volume não importa; o que importa é que a frequência seja >20/min para oxigenar rapidamente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O volume de 0,5-0,6 L é suficiente para oxigenar adequadamente e é verificado pela expansão torácica visível. Volumes maiores causam insuflação gástrica e aumentam a pressão intratorácica, reduzindo o débito cardíaco durante as compressões. A frequência não deve exceder 10/min com VA avançada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que a manobra jaw thrust é preferida em vítimas de trauma com suspeita de lesão cervical?",
+        "alternativas": [
+          "Porque abre a via aérea de forma mais eficaz do que o head-tilt chin-lift em qualquer situação",
+          "Porque abre a via aérea sem estender o pescoço, minimizando o risco de lesão medular adicional",
+          "Porque é mais fácil de realizar e pode ser feita com apenas uma mão",
+          "Porque permite ao socorrista manter-se atrás da vítima durante toda a RCP"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O jaw thrust abre a VA por subluxação anterior da mandíbula sem requerer extensão cervical, preservando o alinhamento da coluna cervical. É indicado quando há suspeita de trauma. Se a abertura for insuficiente e houver apneia persistente, o head-tilt chin-lift pode ser necessário — a AHA 2020 prioriza a oxigenação."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a frequência correta de ventilações quando uma via aérea avançada (tubo orotraqueal) já está instalada?",
+        "alternativas": [
+          "30 ventilações por minuto — sincronizadas com as compressões na relação 1:1",
+          "2 ventilações a cada 30 compressões — a mesma relação do protocolo sem VA avançada",
+          "10 ventilações por minuto (1 a cada 5-6 segundos), assíncronas às compressões contínuas",
+          "20 ventilações por minuto para compensar o tempo sem ventilação antes da intubação"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Com VA avançada instalada, as compressões são contínuas (100-120/min) e as ventilações são assíncronas: 1 ventilação a cada 5-6 segundos = 10/min. As ventilações NÃO interrompem as compressões. A relação 30:2 é apenas para quando não há VA avançada."
+      },
+      {
+        "id": 4,
+        "pergunta": "Qual é a técnica correta para segurar a pocket mask com uma mão durante a ventilação de resgate?",
+        "alternativas": [
+          "Técnica E-C: polegar e indicador formam 'C' sobre o conector da máscara; dedos médio, anelar e mínimo formam 'E' elevando o queixo",
+          "Segurar pelos dois lados laterais da máscara com os polegares e soprar pelo conector",
+          "Pressionar a máscara com a palma inteira da mão e soprar pela lateral",
+          "Usar apenas o polegar e indicador para segurar, deixando os outros dedos livres"
+        ],
+        "resposta_correta": 0,
+        "justificativa": "A técnica E-C integra a abertura da VA (chin-lift pelos dedos em 'E') com a vedação da máscara (pressão do 'C' pelo polegar e indicador) em um único gesto. Os dedos que sustentam a mandíbula são o médio, anelar e mínimo — formando o 'E'. O 'C' (polegar + indicador) mantém a máscara pressionada contra o rosto."
+      },
+      {
+        "id": 5,
+        "pergunta": "Em uma vítima com laringectomia (laringectomizado), como deve ser realizada a ventilação de resgate?",
+        "alternativas": [
+          "Ventilação boca-a-boca normal com head-tilt chin-lift — a anatomia é idêntica internamente",
+          "Apenas com BVM conectado à máscara facial — a ventilação manual não é possível nessa situação",
+          "Boca-a-estoma: sele diretamente sobre o estoma no pescoço com a cabeça em posição neutra",
+          "Jaw thrust e boca-a-boca, pois o estoma é apenas uma via alternativa não utilizada em emergências"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Em laringectomizados, a via respiratória superior está desconectada — a respiração ocorre exclusivamente pelo estoma traqueal no pescoço. A ventilação deve ser feita diretamente pelo estoma, com a cabeça em posição neutra (sem extensão cervical) e vedação dos lábios ao redor do estoma."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (CoSTR)",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001173"
+    },
+    {
+      "org": "Aufderheide TP et al.",
+      "titulo": "Hyperventilation-induced hypotension during cardiopulmonary resuscitation — Circulation",
+      "ano": 2004,
+      "doi": "10.1161/01.CIR.0000126390.94584.D6"
+    },
+    {
+      "org": "SBC — Sociedade Brasileira de Cardiologia",
+      "titulo": "Atualização das Diretrizes de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência — SBC 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider Guidelines / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M02-A03",
+  "aula_anterior": "NT-ESC-003-M02-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

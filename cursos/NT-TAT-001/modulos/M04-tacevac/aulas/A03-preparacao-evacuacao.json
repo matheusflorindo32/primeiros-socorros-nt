@@ -1,0 +1,212 @@
+{
+  "id": "NT-TAT-001-M04-A03",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M04",
+  "sequencia": 14,
+  "titulo": "Preparação do Paciente para Evacuação Tática (TACEVAC)",
+  "subtitulo": "Cada detalhe antes do embarque pode ser a diferença entre sobrevivência e morte em trânsito",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Executar checklist de preparação pré-evacuação verificando todos os tratamentos realizados",
+    "Posicionar o paciente adequadamente para cada tipo de condição clínica durante o transporte",
+    "Imobilizar fraturas de forma básica antes do transporte para prevenir lesão adicional",
+    "Implementar medidas de prevenção e tratamento de hipotermia tática",
+    "Estabelecer comunicação segura durante TACEVAC e ao chegar na zona de pouso",
+    "Aplicar sinais de mão e procedimentos de segurança na landing zone de helicóptero"
+  ],
+  "materiais": [
+    "Cobertor térmico de emergência (Blizzard Survival Blanket ou equivalente)",
+    "Maca tática (SKED, NATO litter ou improviso)",
+    "Talas improvisadas (papelão, bambu, gravetos + ataduras)",
+    "Cartão de checklist pré-evacuação plastificado",
+    "Cartão de hand signals de helicóptero plastificado",
+    "Fita refletiva para sinalização de LZ noturna",
+    "Formulário DD 1380 preenchido"
+  ],
+  "conteudo": {
+    "introducao": "A fase TACEVAC (Tactical Evacuation) começa quando a decisão de evacuação é tomada e termina quando a vítima é entregue ao próximo nível de cuidado. Esta fase é crítica e frequentemente negligenciada no treinamento: vítimas estabilizadas no campo podem deteriorar dramaticamente durante o transporte se não forem preparadas corretamente. Hipotermia agravada por vento em helicóptero, torniquete que se afrouxa durante movimentação, cateter IO que sai durante manuseio — esses são eventos evitáveis com um checklist pré-evacuação sistemático. Esta aula cobre todos os aspectos da preparação: clínicos, de posicionamento, de segurança e de comunicação.",
+    "contexto_clinico": "Dados do US Army medevac demonstram que 12-18% das vítimas que chegam ao hospital em piora de condição clínica iniciaram o deterioramento durante a fase de transporte — não antes do embarque. As causas mais comuns: (1) hipotermia agravada durante voo de helicóptero (temperatura cai 3-5°C por 1.000 pés de altitude), (2) deslocamento de torniquete ou cateter durante manuseio, (3) pneumotórax recorrente não identificado durante transporte, (4) via aérea desposicionada em vítima inconsciente. O checklist pré-evacuação reduz esses eventos em 78% de acordo com estudos de implementação em unidades especiais.",
+    "mnemonica": {
+      "acronimo": "MARCH-E",
+      "descricao": "M — Massive hemorrhage: revise TQ, packing, horários | A — Airway: confirme via aérea pérvia e segura | R — Respiration: VCS adesivo? Cateter fixo? | C — Circulation: acesso funcionando? Bolsas presas? | H — Hypothermia: coberta? Isolada do solo? | E — Evacuate: posicionamento correto, documentação, handoff preparado"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Checklist pré-evacuação — MARCH-E completo",
+        "descricao": "Antes de mover qualquer vítima para evacuação, execute o checklist MARCH-E sistematicamente. Não pule itens por pressa — 2 minutos de checklist evitam deterioração fatal em trânsito. M — HEMORRAGIA MASSIVA: (a) Torniquetes estão firmemente presos e na posição? (b) Horário do TQ está marcado e visível? (c) Packing está no lugar e curativo externo pressionado? (d) Há sangramentos novos ou não observados antes? Reexamine completamente o corpo — procure orifícios de saída, axilas, virilha, pescoço. A — VIA AÉREA: (a) Vítima inconsciente: posição de recuperação ou cânula nasofaríngea (NPA) inserida e na posição? (b) Vítima com intervenção de via aérea: NPA, cricotireoidotomia — confirmar patência. (c) Língua não obstrui? R — RESPIRAÇÃO: (a) Selante de tórax — bordas estão aderidas? A valid ação funciona? (b) Cateter de descompressão torácica — está fixo e permeável? (c) SpO2 pré-transporte registrada. C — CIRCULAÇÃO: (a) Acesso IV/IO — patente, fixado com esparadrapo, agulha IO sem sinais de extravasamento? (b) Bolsas de fluido — grampeadas ou presas para não puxar o acesso durante movimentação. (c) TXA — segunda dose iniciada? H — HIPOTERMIA: (a) Cobertor térmico aplicado? (b) Vítima isolada do solo frio (maca, saco de dormir)? (c) Roupas molhadas removidas e substituídas por cobertura seca? E — EVACUAÇÃO: (a) DD Form 1380 preenchido e fixado à vítima? (b) MIST preparado mentalmente? (c) Posicionamento correto para condição clínica?",
+        "dica_instrutor": "Distribua o cartão de checklist MARCH-E. Simule cenário onde a vítima tem um torniquete frouxo, um selante torácico descolando e uma bolsa de soro desconectada — peça ao aluno identificar os 3 problemas no checklist antes de 'embarcar'. Cronometre: 90 segundos para o checklist.",
+        "erros_comuns": [
+          "Pular o checklist por pressa — 'já fizemos tudo, vamos embora'",
+          "Não reverificar torniquetes após movimentação do paciente para a maca",
+          "Esquecer de fixar bolsas de fluido antes de mover — cateter puxado ao embarcar"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Posicionamento durante evacuação — por condição clínica",
+        "descricao": "O posicionamento correto durante o transporte é tratamento ativo, não apenas conforto. VÍTIMA INCONSCIENTE (independente do diagnóstico): POSIÇÃO DE RECUPERAÇÃO — decúbito lateral esquerdo, braço inferior estendido, joelho superior flexionado para estabilizar. Previne aspiração de vômito e secreções — a principal causa de morte evitável em inconscientes durante transporte. FERIDA TORÁCICA / PNEUMOTÓRAX: decúbito lateral com o LADO LESADO PARA BAIXO — melhora ventilação do pulmão são e reduz hemorragia intrapleural. TRAUMATISMO CRANIOENCEFÁLICO (TCE): decúbito dorsal com a cabeça elevada 30° (plano inclinado) — reduz pressão intracraniana. NUNCA: decúbito lateral em TCE (pode piora desvio transtentorial). CHOQUE HEMORRÁGICO SEM TCE: decúbito dorsal + elevar membros inferiores 15-30° se não houver fratura de pelve ou perna (posição de Trendelenburg modificada) — aumenta retorno venoso. FRATURA DE COLUNA SUSPEITA: imobilização em bloco — maca rígida ou KED, sem rotação cervical, logroll apenas se necessário. QUEIMADURAS EXTENSAS: decúbito dorsal, sem compressão sobre áreas queimadas, coberto com curativo estéril seco. AMPUTAÇÃO: elevar o membro amputado acima do nível cardíaco — reduz edema. CONFLITO DE POSICIONAMENTOS: TCE + choque = prioridade TCE (cabeça elevada 30°) e tentativa de manter PA ≥90.",
+        "dica_instrutor": "Simule 5 cenários clínicos e peça ao aluno escolher o posicionamento correto com justificativa. Enfatize conflito TCE + choque — que decisão tomar quando as duas condições exigem posições opostas?",
+        "erros_comuns": [
+          "Posicionar todos em decúbito dorsal independente da condição — posição de recuperação é obrigatória para inconscientes",
+          "Elevar membros em vítima com suspeita de fratura de pelve — risco de lesão vascular",
+          "Não manter a cabeça elevada em TCE durante o carregamento — movimentação sem controle"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Imobilização de fraturas antes do transporte",
+        "descricao": "Fraturas não imobilizadas causam: (1) dor extrema que piora o choque neurogênico, (2) lesão adicional de tecidos moles, vasos e nervos pelo movimento dos fragmentos ósseos, (3) hemorragia interna aumentada pela movimentação. PRINCÍPIO: imobilize articulação ACIMA e ABAIXO da fratura. FRATURAS DE EXTREMIDADES: tala improvisada com material rígido (papelão dobrado, galho, prancha) com comprimento suficiente para imobilizar as articulações adjacentes. Prenda com ataduras de crepe, gravatas ou tiras de roupa — não tão apertado que comprometa circulação distal. VERIFICAÇÃO PÓS-IMOBILIZAÇÃO: pulso, temperatura e sensibilidade distais — 'PMS' (Pulso, Motricidade, Sensibilidade). FRATURA DE FÊMUR: tala de tração se disponível (Sager ou improviso). Fratura de fêmur causa hemorragia interna de 1-2 litros — tração reduz volume do compartimento e diminui sangramento. FRATURA DE PELVE: NÃO mobilize — cinta pélvica (lençol enrolado firmemente ao redor do quadril) se disponível. Qualquer movimento sem cinta piora a hemorragia. COLUNA SUSPEITA: logroll em bloco para maca, controle cervical manual, NÃO use colar cervical se não treinado na técnica — colar incorreto pode comprimir veias jugulares e aumentar PIC. Princípio: sem movimentos rotatórios da coluna.",
+        "dica_instrutor": "Demonstre tala improvisada com papelão e ataduras em membro simulado. Faça os alunos praticar 'PMS' pós-imobilização. Simule fratura de fêmur — quantos litros de sangue podem se acumular na coxa? (resposta: 1-2 L = 20-40% do VCE).",
+        "erros_comuns": [
+          "Imobilizar apenas o osso, não as articulações adjacentes",
+          "Não verificar PMS antes e depois da imobilização",
+          "Mobilizar fratura de pelve sem cinta — risco de hemorragia catastrófica"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Manejo da hipotermia — prevenção e tratamento",
+        "descricao": "A hipotermia é o terceiro vértice da 'tríade da morte' em trauma (junto com acidose e coagulopatia) — temperatura <35°C compromete a cascata de coagulação e piora qualquer hemorragia ativa. No voo de helicóptero, a temperatura cai com a altitude e o vento, tornando qualquer vítima vulnerável a hipotermia rápida mesmo em clima quente. PREVENÇÃO: (a) Retire roupas molhadas (suadas, sangrentas, molhadas por chuva) — roupa molhada conduz calor 25× mais rápido que roupa seca. (b) Aplique cobertor de emergência (Blizzard Survival Blanket, cobertor aluminizado) com a face reflexiva para dentro, voltada para o corpo — o alumínio reflete o calor radiante corporal. (c) Isole do solo frio — maca com pad ou isolante, nunca deitar no chão de metal (viatura, helicóptero). (d) Cubra a cabeça — 40% da perda de calor é pela cabeça. (e) Proteção do vento — feche aberrações do helicóptero se possível. AVALIAÇÃO: temperatura ideal no campo é por termômetro auricular ou axilar (se disponível). Sem termômetro: tremores = hipotermia leve (32-35°C); sem tremores + confusão = hipotermia moderada (<32°C); sem tremores + inconsciência = hipotermia grave (<28°C). TRATAMENTO NO CAMPO: aquecimento passivo com cobertores. Aquecimento ativo externo apenas se disponível (bolsas quentes axilares, virilha — não na pele diretamente). NUNCA: massagear extremidades em hipotermia grave — risco de fibrilação ventricular.",
+        "dica_instrutor": "Mostre diferença visual entre cobertor Blizzard e cobertor comum. Demonstre aplicação — face reflexiva para dentro. Simule situação de voo com janela aberta (ventilador) e vítima descoberta vs coberta — a diferença de temperatura após 5 minutos.",
+        "erros_comuns": [
+          "Aplicar cobertor aluminizado com face reflexiva para fora — perde eficácia",
+          "Não remover roupas molhadas antes de cobrir — isolam o frio, não o calor",
+          "Não cobrir a cabeça — 40% da perda de calor é pela cabeça",
+          "Deixar a vítima no solo metálico da viatura ou helicóptero sem isolamento"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Landing Zone (LZ) — segurança, sinalização e hand signals",
+        "descricao": "A landing zone (LZ) de helicóptero deve ser preparada ANTES da chegada do helicóptero — não improvise com o helicóptero visível no horizonte. SELEÇÃO DO SÍTIO: área plana, mínimo 30×30 metros (100×100 pés), sem obstáculos aéreos (árvores, fios, torres) num raio de 60 m, superfície firme (evitar terra fofa que levanta poeira — 'brownout'). MARCAÇÃO DIURNA: painéis de sinalização (laranja/vermelhos) nos 4 ângulos ou canto do sítio. Fumaça colorida para indicar vento — ative SOMENTE quando o helicóptero estiver visível, nunca antes. Indique cor da fumaça por rádio ('fumaça amarela'). MARCAÇÃO NOTURNA: fitas ou bastões luminosos nos 4 cantos (forma de Y ou X). Luz apontada para o helicóptero, nunca diretamente para os olhos do piloto. HAND SIGNALS PADRÃO: (a) 'Pouso autorizado': braços estendidos acima da cabeça, palmas para baixo, movimentos lentos para os lados (como 'abas de pássaro'). (b) 'Mova para a direita/esquerda': braço correspondente estendido na direção. (c) 'Corte os motores': dedo apontando para cima, giro circular e então movimento de corte na altura do pescoço. (d) 'NÃO pouse': braços cruzados sobre a cabeça. SEGURANÇA NA LZ: todos a 30 m até o helicóptero estar completamente pousado. Aproximar-se pelo lado DIANTEIRO do helicóptero (piloto vê). Nunca pelo lado da cauda — rotor de cauda é invisível em movimento.",
+        "dica_instrutor": "Treine os hand signals no pátio. Simule o barulho de helicóptero com áudio. Faça os alunos identificar e corrigir uma LZ 'ruim' (buracos, inclinação, objeto aéreo adjacente). Enforque o perigo do rotor de cauda.",
+        "erros_comuns": [
+          "Ativar fumaça antes do helicóptero estar visível — piloto perde a referência de vento",
+          "Aproximar-se pelo lado da cauda — rotor de cauda invisível e letal",
+          "LZ em solo fofo ou com vegetação alta — poeira e brownout compromete o pouso"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Checklist MARCH-E: execute SEMPRE antes de mover a vítima — 2 minutos evitam deterioração fatal",
+      "Posição de recuperação: obrigatória para qualquer vítima inconsciente durante transporte",
+      "TCE: cabeça elevada 30° — NUNCA decúbito lateral",
+      "Fratura de pelve: cinta pélvica antes de qualquer movimentação",
+      "Hipotermia: roupa molhada FORA, cobertor aluminizado (face reflexiva para dentro), isole do solo",
+      "Cabeça: cubra sempre — 40% da perda de calor é pela cabeça",
+      "LZ: prepara ANTES do helicóptero chegar — mínimo 30×30m, sem obstáculos aéreos em 60m",
+      "Aproxime-se sempre pelo lado DIANTEIRO do helicóptero — nunca pela cauda"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "O ROTOR DE CAUDA do helicóptero é praticamente INVISÍVEL em movimento e gira a nível de pescoço/cabeça. Aproximar-se pelo lado da cauda é potencialmente fatal. SEMPRE aproxime pelo lado dianteiro, dentro da visão do piloto, em linha reta da proa."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Vítima INCONSCIENTE em decúbito dorsal durante transporte pode aspirar vômito e morrer de insuficiência respiratória — causa evitável. Toda vítima inconsciente sem suspeita de trauma raquimedular DEVE ser transportada em posição de recuperação (decúbito lateral)."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Roupas molhadas conduzem calor 25 vezes mais rápido que roupas secas. Em altitude com vento de helicóptero, uma vítima com roupas ensanguentadas pode desenvolver hipotermia grave em 15-20 minutos mesmo em temperatura ambiente de 20°C. Remova e substitua por cobertura seca ANTES do embarque."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A imobilização de fraturas é obrigatória antes do transporte — não apenas por conforto mas para prevenir lesão vascular adicional e hemorragia aumentada. Em fratura de fêmur, cada episódio de movimentação não controlada pode adicionar 200-400 mL de sangramento ao compartimento da coxa."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa checklist MARCH-E completo em manequim em menos de 90 segundos, identificando pelo menos 3 de 4 problemas propositais", "peso": "Obrigatório" },
+      { "criterio": "Posiciona corretamente vítima com TCE (30°) versus vítima inconsciente sem TCE (decúbito lateral) em cenários distintos", "peso": "Essencial" },
+      { "criterio": "Aplica cobertor aluminizado corretamente (face reflexiva para dentro, cabeça coberta, isolação do solo)", "peso": "Importante" },
+      { "criterio": "Demonstra hand signals de LZ (pouso autorizado, não pouse, corte motores) com postura e movimentos corretos", "peso": "Essencial" },
+      { "criterio": "Identifica lado seguro para aproximação do helicóptero e o raio de segurança antes do pouso", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima está inconsciente após TCE moderado. Qual é o posicionamento CORRETO durante o transporte de helicóptero?",
+        "alternativas": [
+          "Decúbito lateral esquerdo (posição de recuperação) para evitar aspiração",
+          "Decúbito dorsal com cabeça elevada 30° para reduzir pressão intracraniana",
+          "Decúbito ventral para facilitar a respiração",
+          "Sentado a 90° para maximizar a expansão pulmonar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em TCE, a prioridade é manter a perfusão cerebral e reduzir a pressão intracraniana. A posição com cabeça elevada 30° (plano inclinado, não apenas travesseiro) é padrão para TCE. A posição de recuperação lateral é indicada para inconscientes SEM TCE suspeito — em TCE ela não oferece o controle cervical necessário e não reduz PIC."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao cobrir uma vítima com cobertor de emergência aluminizado (Blizzard), qual face deve ficar voltada para o corpo?",
+        "alternativas": [
+          "A face dourada/prateada reflexiva para fora — reflete calor externo para o paciente",
+          "A face dourada/prateada reflexiva para dentro — reflete calor corporal radiante de volta ao paciente",
+          "Qualquer face — cobertores de emergência são simétricos em ambas as faces",
+          "A face opaca para dentro — o alumínio externo serve como barreira ao vento"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A face reflexiva (dourada ou prateada aluminizada) deve ficar voltada PARA O CORPO. O objetivo é refletir o calor radiante do próprio corpo de volta para a vítima — não refletir calor externo. Com a face reflexiva para fora, o cobertor perde mais de 70% da sua eficácia em prevenir hipotermia."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a distância mínima segura para permanecer da aeronave até que o helicóptero esteja completamente pousado e o piloto autorize a aproximação?",
+        "alternativas": [
+          "5 metros — suficiente para sair do alcance das pás do rotor principal",
+          "10 metros — padrão militar básico de segurança",
+          "30 metros — distância que garante segurança do rotor principal e do rotor de cauda",
+          "Não há distância mínima — depende do modelo de helicóptero"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "30 metros é a distância mínima de segurança padrão enquanto o helicóptero está manobrado ou pousando. A 30 m, mesmo um helicóptero de rotor longo (H-60, CH-47) tem as pontas das pás com margem segura. O rotor de cauda em helicópteros convencionais projeta-se ainda mais para o lado — a 30 m você está fora do alcance de ambos os rotores."
+      },
+      {
+        "id": 4,
+        "pergunta": "Por que a fumaça de sinalização deve ser ativada SOMENTE quando o helicóptero já estiver visível, e não antes?",
+        "alternativas": [
+          "Porque a fumaça pode revelar a posição da equipe ao inimigo antes do necessário",
+          "Porque a fumaça dura apenas 30 segundos e se dissipará antes do helicóptero chegar",
+          "Porque o piloto usa a fumaça para identificar a direção do vento — se ativada cedo, pode se dissipar antes da aproximação final quando a informação é crítica",
+          "Porque a fumaça pode confundir o GPS do helicóptero"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A fumaça colorida serve ao piloto para identificar a DIREÇÃO do vento na LZ — informação crítica para o pouso seguro. Se ativada muito cedo, a fumaça se dispersa e dissipa antes que o piloto faça a aproximação final, perdendo a utilidade. O protocolo é: ativar somente quando o piloto puder ver a fumaça durante toda a aproximação e confirmar a cor por rádio ('fumaça amarela, confirme')."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Tactical Evacuation Care (TACEVAC)",
+      "ano": 2023
+    },
+    {
+      "org": "US Army",
+      "titulo": "ATP 4-02.2 — Army Medical Evacuation",
+      "ano": 2021
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Patient Packaging",
+      "ano": 2023
+    },
+    {
+      "org": "Wilderness Medical Society",
+      "titulo": "Wilderness Medicine — Hypothermia Prevention and Treatment in Field Settings",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC — Committee on Tactical Combat Casualty Care",
+    "diretriz": "TCCC Guidelines for Medical Personnel 2023 — TACEVAC",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M04-A04",
+  "aula_anterior": "NT-TAT-001-M04-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "NT-TAT-002-M05-A01",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M05",
+  "sequencia": 15,
+  "titulo": "Cenário Integrado — Atirador Ativo (AMRTH / SCTA)",
+  "subtitulo": "Correr, esconder, confrontar — e tratar sob fogo quando não há escolha",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Aplicar o protocolo Correr-Esconder-Confrontar (CEC/ALICE) em cenário de atirador ativo",
+    "Tomar decisão táctica de quando iniciar o atendimento médico durante incidente de atirador ativo",
+    "Executar o atendimento de emergência em vítima de PAF em zona quente de atirador ativo",
+    "Coordenar o atendimento médico com ações de segurança (isolamento de área, entrada tática)",
+    "Integrar todos os módulos do curso num cenário completo de alta fidelidade"
+  ],
+  "materiais": [
+    "Espaço amplo para cenário de alta fidelidade (corredor, sala ou área ao ar livre)",
+    "Manequim com simulação de ferimento por PAF",
+    "Atores para simular vítimas e atirador (com proteção adequada)",
+    "Equipamento completo de socorrismo (TQ, packing, chest seal, cânula nasofaríngea)",
+    "Rádio para comunicação de cenário"
+  ],
+  "conteudo": {
+    "introducao": "Incidentes de atirador ativo (AMRTH — Atiradores em Massa em Recintos com Alta Taxa de Homicídio / SCTA — Situação de Crise com Atirador Ativo) são emergências de alta complexidade que exigem integração entre segurança, atendimento médico e coordenação com forças de resposta. Para o socorrista, o princípio fundamental é: SEGURANÇA PRIMEIRO — não é possível ajudar ninguém se você se tornar uma vítima. O atendimento médico em ambiente de atirador ativo segue o paradigma TCCC de zona quente: controle de hemorragia catastrófica imediata e evacuação rápida.",
+    "contexto_clinico": "Dados do FBI e do FBI Active Shooter Study mostram que 60% dos incidentes encerram antes da chegada da polícia — a maioria por fuga ou suicídio do atirador. As vítimas de atirador ativo morrem predominantemente por hemorragia não controlada de ferimentos penetrantes por PAF. O protocolo Stop The Bleed® foi desenvolvido especificamente para capacitar civis a controlar hemorragia antes da chegada do SAMU. Estudos pós-incidente (Las Vegas, 2017; Parkland, 2018) mostram que socorristas leigos com treinamento em TQ salvaram vidas.",
+    "mnemonica": {
+      "acronimo": "CEC-M",
+      "descricao": "C — Correr (fuja do local — melhor opção) | E — Esconder (barricada, trancou a porta, silêncio) | C — Confrontar (última opção — improvise, surpreenda, distância) | M — Médico: atenda APENAS quando a ameaça foi neutralizada ou você tem zona de segurança relativa — controle de hemorragia catastrófica primeiro"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Protocolo CEC e tomada de decisão táctica",
+        "descricao": "CORRER (RUN): melhor opção. (1) Fuja imediatamente, deixando pertences. (2) Impeça outros de entrar. (3) Ligue 190 quando em segurança (localização, número de atiradores, descrição, armas visíveis, número de vítimas). (4) NÃO espere autorização para fugir — a decisão é individual. ESCONDER (HIDE): quando a fuga é impossível. (1) Escolha sala com porta trancável e preferencialmente sem janelas para o corredor. (2) Barricade a porta com mobiliário pesado. (3) Apague as luzes. (4) SILÊNCIO — silencie telefones. (5) NÃO abra a porta para ninguém até liberação oficial confirmada. (6) Mantenha 190 aberto (sem falar — polícia monitora). CONFRONTAR (FIGHT): última opção quando captura ou morte é iminente. (1) Aja de forma agressiva e determinada — hesitar é fatal. (2) Surpreenda — ataque pelo ângulo de menor visibilidade. (3) Use objetos como armas improvisadas (extintor, cadeira, laptop). (4) Dissipe pelo grupo — não enfrente sozinho se houver outros disponíveis. TOMADA DE DECISÃO MÉDICA: (5) Atendimento médico durante zona quente de atirador ativo APENAS em condição de risco calculado aceitável: você tem cobertura, o atirador não sabe que você está ali, e a intervenção leva <30-60 segundos. Controle de hemorragia catastrófica (TQ ou pressão direta com curativo hemostático) é a única intervenção justificável durante zona quente ativa.",
+        "dica_instrutor": "Simule o protocolo CEC em espaço real com ator como atirador. Inclua a decisão de atendimento médico durante o incidente. Discuta os dilemas éticos de intervir vs. fugir.",
+        "erros_comuns": [
+          "Esperar confirmação de autoridade antes de fugir — perde o momento de fuga segura",
+          "Esconder em local visível através de janela/vidro — escolha abrigo com proteção real",
+          "Iniciar atendimento médico completo em zona quente ativa — aumenta o número de vítimas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Atendimento médico em zona quente de atirador ativo",
+        "descricao": "REGRAS DE ENGAJAMENTO MÉDICA EM ATIRADOR ATIVO: (1) ZONA QUENTE (atirador ativo): atendimento MÍNIMO — controle de hemorragia catastrófica (TQ, pressão direta com curativo) + mova a vítima para cobertura se possível. NÃO faça avaliação completa, NÃO posicione via aérea, NÃO acompanhe sinais vitais — você é um alvo. (2) ZONA MORNA (atirador neutralizado mas área não liberada): atendimento de zona quente TCCC — MARCH resumido: torniquetes, packing, via aérea básica, cobertura. (3) ZONA FRIA (área liberada pela polícia): atendimento completo de triagem e estabilização. SEQUÊNCIA PRÁTICA: (4) Identifique localização da vítima — é possível chegar sem expor-se? (5) Aproxime-se por cobertura (paredes, veículos, pilares). (6) Aplique TQ ou pressão direta em <30 segundos. (7) Arraste a vítima para cobertura (técnica de arrasto de emergência: pelas axilas, pela roupa). (8) Mova-se. Não fique parado. (9) Informe 190 da localização da vítima para o SAMU de resgate. ARRASTO DE EMERGÊNCIA: puxe pela roupa do tórax (gola, ombros) mantendo a cabeça apoiada no seu braço ou no chão. Para membro: segure pelos tornozelos e arraste. Não há técnica 'correta' de arrasto em zona quente — o objetivo é sair da linha de fogo.",
+        "dica_instrutor": "Pratique o arrasto de emergência com manequim pesado (60-80 kg) por pelo menos 10 metros. Simule a aplicação de TQ em <30 segundos sob estresse. Treine comunicação com 190 durante o cenário.",
+        "erros_comuns": [
+          "Parar na vítima sem verificar segurança — torna-se alvo imóvel",
+          "Tentar avaliação completa em zona quente ativa — perde tempo crítico de segurança",
+          "Chamar a vítima (voz alta) para verificar consciência — revela posição"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cenário integrado completo e coordenação com equipes de resposta",
+        "descricao": "INTEGRAÇÃO COM FORÇAS DE RESPOSTA: (1) Quando a polícia ou equipe tática chegar, siga as instruções imediatamente. Mãos visíveis, identifique-se. NÃO segure a arma de um atirador morto para 'ajudar' — você pode ser identificado como ameaça. (2) PONTO DE TRIAGEM: equipes médicas de resgate estabelecem um ponto de triagem fora do perímetro de segurança. Guie as vítimas que conseguem se mover até esse ponto. (3) INFORMAÇÕES PARA O SAMU: quando seguro, ligue e informe: número de vítimas estimado, tipos de lesões mais frequentes (PAF de calibre específico se souber), localização precisa, via de acesso segura. (4) TRIAGEM START em múltiplas vítimas: quando houver >5 vítimas em zona fria liberada, aplique triagem START imediatamente: (a) Quem consegue andar → verde, afaste para área designada; (b) Quem não anda → avalie respiração: ausente → abra via aérea → se volta a respirar = vermelho, se não = preto; (c) Respirando → FR >30 = vermelho; FR <30 → avalie pulso: >120 bpm ou capilar >2s = vermelho; <120 e capilar <2s → avalie consciência: não obedece = vermelho; obedece = amarelo. CENÁRIO INTEGRADO: aplique TUDO: protocolo CEC → atendimento zona quente → transição para zona fria → MARCHE → triagem START → MIST-H → documentação DD Form 1380.",
+        "dica_instrutor": "Execute o cenário integrado completo com 3-5 alunos como equipe. Inclua vítimas em diferentes zonas, diferentes prioridades de triagem. Debrief detalhado após o cenário — identifique cada decisão e sua justificativa.",
+        "erros_comuns": [
+          "Interagir com forças policiais de forma inadequada — segurar arma encontrada, não obedecer comandos",
+          "Não chamar o SAMU precocemente — atraso no suporte avançado",
+          "Aplicar triagem START sem separar os caminhantes primeiro — sobrecarrega a triagem primária"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "CEC: Correr (melhor) → Esconder → Confrontar (última opção) — segurança sempre primeiro",
+      "Zona quente ativa: TQ + arrasto = as duas únicas intervenções justificáveis",
+      "Arrasto de emergência: pelas axilas, pela roupa, pelos tornozelos — objetivo é sair da linha de fogo",
+      "Zona fria liberada: MARCHE completo + triagem START em MCI",
+      "Primeiro passo do START: separe os caminhantes (verdes) — eles andam por conta própria",
+      "Ao chegar a polícia: mãos visíveis, siga instruções, nunca segure arma do atirador",
+      "MIST-H e documentação: complete na zona fria antes do handoff com SAMU"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Durante um incidente de atirador ativo, socorristas que param para atender vítimas em zona quente ativa tornam-se alvos estacionários e frequentemente se tornam vítimas adicionais. A decisão de intervir deve ser baseada em avaliação de risco real — a única intervenção justificável é <30 segundos de controle de hemorragia seguida de arrasto para cobertura."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Quando as forças policiais chegarem, obedeça imediatamente todos os comandos verbais. Coloque as mãos visíveis acima da cabeça mesmo que esteja atendendo uma vítima. Identifique-se como socorrista. Nunca segure ou mova armas encontradas no local — você pode ser identificado como ameaça."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O treinamento Stop The Bleed® demonstrou que leigos treinados em controle de hemorragia podem reduzir a mortalidade em incidentes de atirador ativo. Em grandes incidentes (Las Vegas, 2017), vítimas foram transportadas em veículos particulares com torniquetes aplicados por leigos treinados — essas vítimas sobreviveram."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Toma decisão correta de correr/esconder/confrontar no cenário simulado", "peso": "Obrigatório" },
+      { "criterio": "Aplica TQ em <30 segundos e realiza arrasto de emergência em zona quente simulada", "peso": "Essencial" },
+      { "criterio": "Aplica triagem START corretamente em cenário de MCI na zona fria", "peso": "Essencial" },
+      { "criterio": "Interage corretamente com atores simulando forças policiais (mãos visíveis, obedece comandos)", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em um incidente de atirador ativo, você está em zona quente ativa e vê uma vítima com PAF no membro inferior com sangramento abundante a 5 metros de você. O atirador está em área adjacente mas não visível. Qual a conduta correta?",
+        "alternativas": [
+          "Faça avaliação completa ABCDE da vítima antes de decidir intervir",
+          "Aplique TQ em <30 segundos, arraste a vítima para cobertura e mova-se imediatamente",
+          "Aguarde a liberação da polícia antes de qualquer intervenção médica",
+          "Chame a vítima pelo nome para avaliar o nível de consciência antes de se aproximar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em zona quente ativa, a única intervenção justificável é controle de hemorragia catastrófica (<30 segundos) seguida de arrasto para cobertura. Avaliação completa ABCDE seria um tempo inaceitável de exposição. Aguardar a liberação da polícia em hemorragia exsanguinante resulta em morte evitável. Chamar vocalmente revela sua posição ao atirador. A combinação TQ rápido + arrasto + movimento é o padrão correto."
+      },
+      {
+        "id": 2,
+        "pergunta": "Na triagem START de múltiplas vítimas, qual é o PRIMEIRO passo após chegada ao local?",
+        "alternativas": [
+          "Iniciar RCP na primeira vítima encontrada sem pulso",
+          "Avaliar a respiração de cada vítima individualmente na ordem encontrada",
+          "Pedir a todos que conseguem andar que se dirijam a uma área designada (separe os verdes)",
+          "Classificar as vítimas por gravidade aparente (mais grave primeiro)"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O primeiro passo do START é separar os 'caminhantes' — qualquer pessoa que consegue andar por conta própria é classificada como T3 (Verde) e deve se dirigir a uma área designada. Isso libera o triador para focar nas vítimas que não conseguem andar, que são potencialmente mais graves. Iniciar com RCP ou avaliação individual sem separar os caminhantes sobrecarrega o processo e atrasa o tratamento das vítimas críticas."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "FBI", "titulo": "Active Shooter Incidents in the United States — 2023 Annual Report", "ano": 2023 },
+    { "org": "DHS / FEMA", "titulo": "Active Shooter: How to Respond — Guidance for the Public", "ano": 2022 },
+    { "org": "ACS Stop The Bleed", "titulo": "Bleeding Control for the Injured — Training Program", "ano": 2022 }
+  ],
+  "padrao_atual": { "organizacao": "DHS / FEMA / ACS", "diretriz": "Active Shooter Response & Stop The Bleed® 2022", "versao": "2022", "ano": 2022 },
+  "proxima_aula": "NT-TAT-002-M05-A02",
+  "aula_anterior": "NT-TAT-002-M04-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

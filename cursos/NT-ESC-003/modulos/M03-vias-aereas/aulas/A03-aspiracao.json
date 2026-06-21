@@ -1,0 +1,148 @@
+{
+  "id": "NT-ESC-003-M03-A03",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M03",
+  "sequencia": 9,
+  "titulo": "Aspiração de Via Aérea — Técnica e Indicações",
+  "subtitulo": "Limpar a via aérea para salvar a ventilação",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Identificar as indicações de aspiração de via aérea em PCR e pacientes semiconscientes",
+    "Diferenciar sonda de aspiração rígida (Yankauer) de sonda flexível e suas indicações",
+    "Executar a técnica de aspiração orofaríngea de forma segura e eficaz",
+    "Limitar cada passagem de aspiração a no máximo 10-15 segundos",
+    "Reconhecer complicações da aspiração (hipóxia, bradicardia vagal, trauma)"
+  ],
+  "materiais": [
+    "Aspirador portátil ou fixo com frasco coletor",
+    "Sonda de aspiração rígida Yankauer (tamanho adulto)",
+    "Sondas de aspiração flexíveis (calibres 12 e 14 Fr)",
+    "Luvas de procedimento",
+    "Máscara facial (se disponível)",
+    "Manequim com via aérea e simulador de secreção"
+  ],
+  "conteudo": {
+    "introducao": "A aspiração de via aérea é um procedimento crítico para manter a perviedade da via aérea em vítimas que não conseguem eliminar secreções, sangue ou vômito por conta própria. Uma via aérea obstruída por vômito ou sangue torna a ventilação impossível e causa hipóxia rapidamente. O socorrista treinado deve reconhecer a indicação e executar a aspiração de forma segura, minimizando o tempo de interrupção da ventilação e o risco de complicações.",
+    "contexto_clinico": "Em PCR, o relaxamento muscular completo frequentemente resulta em regurgitação gástrica passiva. Estudos indicam que até 25% das vítimas de PCR apresentam vômito durante a ressuscitação. A broncoaspiração é uma complicação grave que pode comprometer o prognóstico mesmo após o ROSC. A aspiração eficaz e rápida é fundamental para manter a via aérea limpa durante a RCP.",
+    "mnemonica": {
+      "acronimo": "ASPIRA",
+      "descricao": "A — Ausculte (sons gurjulantes = secreção na via aérea) | S — Selecione a sonda adequada | P — Pré-oxigene antes e depois | I — Insira sem vácuo | R — Retire com vácuo e movimento giratório | A — Avalie resultado e repita se necessário"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Identificar a indicação e selecionar o equipamento",
+        "descricao": "INDICAÇÕES DE ASPIRAÇÃO: (1) Sons de 'gargarejo' ou 'borbulha' durante ventilação (secreção na orofaringe), (2) vômito visível na cavidade oral, (3) sangue na via aérea (trauma facial, hemoptise), (4) secreção espessa visível (edema pulmonar — espuma rósea), (5) dessaturação progressiva apesar de ventilação aparentemente adequada. SELEÇÃO DO EQUIPAMENTO: Sonda rígida Yankauer: indicada para aspiração orofaríngea de material espesso (vômito, sangue coagulado, secreções densas). Ponta curvada facilita acesso às laterais da faringe. Escolha preferencial em emergências. Sonda flexível (12-14 Fr): indicada para aspiração nasofaríngea, aspiração através de cânulas (NPA, tubo endotraqueal) ou quando secreção é mais fluida. Menos traumática para membranas mucosas. PRESSÃO DE ASPIRAÇÃO: regulada no aspirador, geralmente 80-120 mmHg para adultos. Em crianças e lactentes, usar pressão menor (60-80 mmHg) para evitar traumatismo de mucosa.",
+        "dica_instrutor": "Mostre o aspirador portátil e fixo. Demonstre as diferenças entre o Yankauer e a sonda flexível. Treine a identificação dos sons que indicam necessidade de aspiração (simule com água no manequim).",
+        "erros_comuns": [
+          "Usar sonda flexível para vômito espesso — inadequada para material viscoso",
+          "Pressão de aspiração excessiva em crianças — causa trauma e sangramento",
+          "Não reconhecer os sons de secreção na via aérea como indicação urgente"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica de aspiração orofaríngea segura",
+        "descricao": "Siga rigorosamente esta sequência para minimizar hipóxia e complicações: (1) PRÉ-OXIGENAÇÃO: antes de aspirar, forneça O2 suplementar por 30-60 segundos (máscara de O2 de alto fluxo ou ventilação com BVM por 5-6 ventilações) para aumentar a reserva de oxigênio. (2) POSICIONAMENTO: incline a cabeça para o lado (se não houver suspeita de trauma de coluna) para que secreção escorra para a boca e facilite a aspiração. (3) INSIRA SEM VÁCUO: introduza a sonda Yankauer na cavidade oral SEM ativar o vácuo — a sucção durante a inserção pode lesar a mucosa e remover ar das vias aéreas. Introduza pela comissura labial, direcionando para a orofaringe. (4) ASPIRE AO RETIRAR: ative o vácuo (cubra a abertura com o polegar no Yankauer ou pressione o botão no aspirador) ao iniciar a retirada da sonda com movimento giratório suave. (5) LIMITE DE TEMPO: cada passagem não deve exceder 10-15 segundos em adultos (tempo de contenção de respiração de um adulto saudável). Em crianças: 5-10 segundos. Interrompa se houver dessaturação (SpO2 <90%) ou bradicardia. (6) PÓS-ASPIRAÇÃO: forneça ventilação/O2 por pelo menos 30 segundos antes de nova aspiração. (7) AVALIE: verifique se a via aérea está limpa. Repita se necessário, sempre com pré-oxigenação entre as tentativas.",
+        "dica_instrutor": "Simule com manequim e água colorida no orofaringe. Cronometre cada passagem. Peça aos alunos para executar com olhos no cronômetro e no manequim simultaneamente.",
+        "erros_comuns": [
+          "Ativar o vácuo durante a inserção — trauma de mucosa e remoção de ar",
+          "Exceder 15 segundos por passagem — hipóxia grave",
+          "Não pré-oxigenar entre as tentativas de aspiração",
+          "Introduzir a sonda profundamente na traqueia (pode desencadear broncoespasmo ou arritmia vagal)"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Aspiração em situações especiais e complicações",
+        "descricao": "TRAUMA DE COLUNA CERVICAL: não incline a cabeça para o lado. Mantenha alinhamento neutro e aspire em posição neutra. Se necessário, log-roll com assistência. LACTENTES E CRIANÇAS: use sonda flexível macia, pressão reduzida (60-80 mmHg), limite de 5-10 segundos. Em neonatos, sonda 6-8 Fr. VÍTIMA COM TUBO ENDOTRAQUEAL (ET): use sonda flexível introduzida pelo tubo, com técnica estéril em ambiente hospitalar; no pré-hospitalar, use técnica limpa. Profundidade = comprimento do tubo + 1 cm. COMPLICAÇÕES: (1) Hipóxia/dessaturação: causada por aspiração de O2 e interrupção da ventilação — prevenida com pré-oxigenação e limite de tempo. (2) Bradicardia vagal: estimulação da orofaringe/laringe pode desencadear resposta vagal — interrompa imediatamente se FC cair abaixo de 60 bpm. (3) Trauma de mucosa: inserção vigorosa ou sem lubrificação — use técnica suave e lentamente. (4) Broncoespasmo: aspiração traqueal profunda — mantenha aspiração na orofaringe.",
+        "dica_instrutor": "Mostre o oxímetro de pulso durante a simulação — demonstre como a SpO2 cai durante aspiração prolongada. Discuta o dilema: via aérea obstruída vs. risco de hipóxia pela aspiração.",
+        "erros_comuns": [
+          "Ignorar bradicardia durante aspiração e continuar o procedimento",
+          "Não verificar SpO2 antes e após a aspiração",
+          "Usar a mesma sonda para múltiplas aspirações sem troca — contaminação"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Indicação principal: sons de 'gargarejo' ou vômito visível na via aérea",
+      "Yankauer: material espesso na orofaringe; sonda flexível: secreção fluida e vias aéreas artificiais",
+      "Nunca aspire com vácuo durante a inserção — apenas ao retirar",
+      "Máximo de 10-15 segundos por passagem em adultos (5-10s em crianças)",
+      "Pré-oxigene antes e pós-oxigene após cada tentativa",
+      "Interrompa se bradicardia ou SpO2 <90%",
+      "Pressão de aspiração: 80-120 mmHg adultos, 60-80 mmHg crianças"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Aspiração por mais de 15 segundos causa hipóxia grave. Em PCR, cada segundo sem ventilação é crítico. Limite rigorosamente o tempo de cada passagem e pré-oxigene antes e após."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Aspiração da orofaringe pode desencadear reflexo vagal (bradicardia, hipotensão). Se a FC cair abruptamente durante a aspiração, interrompa imediatamente e forneça atropina se indicada."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em vítimas de trauma, suspeite sempre de trauma de coluna cervical. Aspire mantendo alinhamento neutro, sem inclinação lateral da cabeça."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente a indicação de aspiração pelo som gurjulante", "peso": "Essencial" },
+      { "criterio": "Seleciona o equipamento adequado (Yankauer vs flexível)", "peso": "Essencial" },
+      { "criterio": "Executa pré-oxigenação antes da aspiração", "peso": "Obrigatório" },
+      { "criterio": "Insere a sonda sem vácuo e aspira ao retirar com movimento giratório", "peso": "Obrigatório" },
+      { "criterio": "Limita cada passagem a ≤15 segundos", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você está ventilando uma vítima de PCR com BVM quando percebe sons de borbulhamento durante as ventilações. Qual a conduta imediata?",
+        "alternativas": [
+          "Aumentar a frequência e o volume das ventilações para vencer a secreção",
+          "Pré-oxigenar por 30-60 segundos e então aspirar com Yankauer por no máximo 15 segundos",
+          "Inclinar mais a cabeça e tentar ventilar com maior força",
+          "Aguardar o SAMU chegar para aspirar, pois é procedimento especializado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Sons de borbulhamento indicam secreção na via aérea que impede ventilação efetiva. A conduta é pré-oxigenar (5-6 ventilações com BVM ou O2 alto fluxo), aspirar com Yankauer em no máximo 15 segundos e retomar a ventilação. Aumentar volume ou frequência sem remover a obstrução é ineficaz e aumenta risco de distensão gástrica."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a diferença principal entre a sonda Yankauer e a sonda de aspiração flexível?",
+        "alternativas": [
+          "A Yankauer é para crianças e a flexível para adultos",
+          "A Yankauer remove material espesso da orofaringe; a flexível é para secreção fluida e via aérea artificial",
+          "Não há diferença — podem ser usadas indistintamente",
+          "A Yankauer é estéril e a flexível é limpa apenas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A Yankauer é rígida e curvada, ideal para aspirar vômito, sangue coagulado e secreções espessas da orofaringe. A sonda flexível é macia, indicada para secreção fluida, aspiração nasofaríngea e aspiração através de vias aéreas artificiais (tubo ET, cânula de traqueostomia). Cada uma tem sua indicação específica."
+      },
+      {
+        "id": 3,
+        "pergunta": "Durante aspiração de via aérea, o paciente apresenta queda abrupta de FC para 42 bpm. O que fazer?",
+        "alternativas": [
+          "Continuar a aspiração rapidamente para concluir antes de tratar a bradicardia",
+          "Interromper a aspiração imediatamente e fornecer O2 — a bradicardia vagal geralmente reverte",
+          "Administrar adrenalina IV e continuar aspirando",
+          "Iniciar RCP imediatamente independentemente do ritmo"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A bradicardia durante aspiração é uma resposta vagal à estimulação da orofaringe/laringe. A conduta é interromper imediatamente a aspiração e fornecer O2 — a bradicardia vagal geralmente reverte com a retirada do estímulo e oxigenação. Se persistir e causar instabilidade, atropina 0,5 mg IV está indicada. Continuar aspirando piora o quadro."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines for CPR and ECC", "ano": 2020, "doi": "10.1161/CIR.0000000000000916" },
+    { "org": "NAEMT", "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "AHA", "diretriz": "BLS Provider Manual 2020", "versao": "2020", "ano": 2020 },
+  "proxima_aula": "NT-ESC-003-M04-A01",
+  "aula_anterior": "NT-ESC-003-M03-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

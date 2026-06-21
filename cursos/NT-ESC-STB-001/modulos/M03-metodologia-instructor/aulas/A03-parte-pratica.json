@@ -1,0 +1,133 @@
+{
+  "id": "NT-ESC-STB-001-M03-A03",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M03",
+  "sequencia": 10,
+  "titulo": "A Parte Prática do STB — Estações, Simuladores e Feedback Eficaz",
+  "subtitulo": "Praticar até acertar, não parar quando o tempo acaba",
+  "duracao_minutos": 55,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Configurar e gerenciar estações de treinamento prático de Stop The Bleed®",
+    "Supervisionar a prática de torniquete, wound packing e pressão direta com critérios de competência definidos",
+    "Construir e utilizar simuladores de ferida de baixo custo para treinamento",
+    "Aplicar critérios objetivos de competência para aprovação ou retraining",
+    "Gerenciar situações de stress físico/emocional durante a prática (participante que desmaia, enjoo)"
+  ],
+  "materiais": [
+    "Kit de montagem de simulador caseiro (espuma, gaze, corante vermelho)",
+    "Torniquetes CAT e SOFTT-W para prática (ao menos 5)",
+    "Critérios de competência impressos por estação",
+    "Checklist de supervisão de prática (para o instrutor)"
+  ],
+  "conteudo": {
+    "introducao": "A parte prática do Stop The Bleed® é o núcleo do treinamento — é onde a diferença entre saber e fazer se manifesta. Instrutores que dedicam menos de 40 minutos à prática em uma aula de 90 minutos entregam um produto inacabado. Esta aula prepara o instrutor para configurar estações eficazes, supervisionar com critérios claros e dar feedback formativo que desenvolve competência, não apenas confiança superficial.",
+    "contexto_clinico": "A habilidade de aplicar um torniquete eficaz (pulso distal ausente, posição correta, tempo <60 segundos) decai significativamente sem prática repetida. Estudos do Exército americano mostram que militares que não reaplicaram o TQ por 6 meses têm taxa de erro de 40-60%. Para leigos sem experiência prévia, a primeira tentativa tem taxa de sucesso de apenas 40-60% — 3-5 tentativas são necessárias para atingir 85-90% de sucesso.",
+    "mnemonica": {
+      "acronimo": "PRÁTICA",
+      "descricao": "P — Prepare as estações antes dos participantes chegarem | R — Rotação sistemática (todos praticam tudo) | Á — Ação com tempo limite (<60s para TQ) | T — Típicos erros antecipados (instrutor os conhece de cor) | I — Intervenção imediata no erro (não deixe o erro se fixar) | C — Critério claro de competência | A — Avaliação final individual antes de certificar"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Configuração e operação das estações de prática",
+        "descricao": "MONTAGEM DAS ESTAÇÕES: Para 12 participantes, configure 6 estações com 1 manequim/simulador cada. Cada estação tem material específico para UMA das três técnicas (ou rotação). ESTAÇÃO 1-2 — PRESSÃO DIRETA: Simulador de ferida (esponja com corante vermelho embaixo da gaze). Participante aplica pressão com gaze por 3 minutos contínuos. Critério: pressão mantida sem afrouxar, gaze não removida para verificar. ESTAÇÃO 3-4 — WOUND PACKING: Simulador de cavidade (tubo de papelão forrado com plástico, cheio de gaze). Participante embebe o Combat Gauze e aplica com dedo indicador fazendo movimento de 'entalar' até preencher completamente. Critério: cavidade totalmente preenchida, pressão contínua na saída por 3 minutos. ESTAÇÃO 5-6 — TORNIQUETE: Manequim de membro ou braço do parceiro (somente para demonstração leve — NÃO apertar torniquete em pessoa real). Critério: posicionado 5-7 cm acima da ferida, torção até parada do sangramento (pulso distal ausente no simulador), trava verificada, horário marcado. ROTAÇÃO: a cada 10-12 minutos, alterne os participantes entre estações. Todos devem completar as 3 estações. SIMULADORES DE BAIXO CUSTO: Ferida aberta: saco plástico com gelatina vermelha costurado em gaze. Membro com TQ: braço de manequim de loja com tubo de látex simulando artéria (sangra quando não comprimido). Cavidade de packing: tubo de PVC com câmara de borracha compressível.",
+        "dica_instrutor": "Visite as estações durante a prática — não fique parado observando de longe. A supervisão ativa é a diferença entre a prática que forma competência e a prática que reforça erros.",
+        "erros_comuns": [
+          "Deixar participante praticar TQ em colega sem supervisão — risco de lesão por aperto excessivo",
+          "Não rotacionar por todas as estações — participante certifica em apenas uma técnica",
+          "Estações sem critério definido — participante não sabe o que precisa alcançar"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Supervisão e feedback durante a prática",
+        "descricao": "MODELO DE SUPERVISÃO EM CIRCUITO: com 6 estações e 2 grupos em cada, circule a cada 2-3 minutos. Sequência: observa silenciosamente por 15-20 segundos, identifica o ponto mais crítico para corrigir, intervém com feedback específico, confirma a correção e segue para a próxima estação. CRITÉRIOS OBJETIVOS DE COMPETÊNCIA POR TÉCNICA: PRESSÃO DIRETA: (a) Gaze aplicada sobre a ferida (não ao redor), (b) pressão firme e contínua por 3 minutos sem afrouxar, (c) não remove a gaze para verificar o sangramento. WOUND PACKING: (a) Curativo embebido em agente hemostático se disponível, (b) inserido com dedo indicador em movimento de 'entalar' (não empurrar), (c) cavidade completamente preenchida, (d) pressão mantida na saída por 3 minutos. TORNIQUETE: (a) Posicionado 5-7 cm proximal à ferida (nunca sobre articulação), (b) cincho torcido até parada do sangramento (pulso distal ausente no simulador), (c) trava fixada, (d) horário marcado na etiqueta, (e) tempo de aplicação <60 segundos. FEEDBACK FORMATIVO vs SOMATIVO: formativo (durante a prática): 'O dedo está no centro da ferida — agora mantenha a pressão por mais 2 minutos'. Somativo (ao final): 'Você atingiu o critério de competência no TQ — parabéns. No packing, precise mais o movimento de entalar — vamos praticar mais uma vez.'",
+        "dica_instrutor": "Cronometre você mesmo aplicando um TQ antes da aula. Se você leva >40 segundos, pratique mais. O instrutor deve ser o mais rápido e o mais preciso na sala.",
+        "erros_comuns": [
+          "Feedback genérico ('está indo bem!') sem identificar o que especificamente está correto",
+          "Corrigir tudo ao mesmo tempo — o participante se perde. Priorize o erro mais crítico",
+          "Não retornar para verificar se a correção foi incorporada — feedback sem confirmação"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Gerenciamento de situações especiais na prática",
+        "descricao": "PARTICIPANTE QUE DESMAIA OU TEM MAL-ESTAR VAGO-VAGAL: a visão de sangue simulado e a situação de stress pode precipitar síncope vasovagal. (1) Sente o participante antes da prática — não permita que fique em pé se referir tontura. (2) Se desmaiar: CBER (Cabeceiro, Elevar membros inferiores, Baixar a cabeça). (3) Aguarde recuperação — geralmente 1-2 minutos. (4) Ofereça água, espaço e sem julgamento — é reação fisiológica. (5) Decida com o participante se continuará — não force. PARTICIPANTE COM REJEIÇÃO EMOCIONAL AO CONTEÚDO: feridas, sangue e situações de trauma podem ativar ansiedade ou traumas anteriores. (1) Não comente publicamente. (2) Aborde em particular: 'você está bem? Podemos pausar se necessário.' (3) Ofereça material alternativo (vídeo sem cenas gráficas) se disponível. PARTICIPANTE QUE NÃO ATINGE O CRITÉRIO: após 3 tentativas, se não atingiu o critério: (1) Retire para sessão individualizada durante a prática do grupo. (2) Reduza ao componente mais básico da habilidade. (3) Se necessário, indique retorno para próxima turma — não certifique quem não atingiu o critério mínimo. QUESTÕES CULTURAIS E DE GÊNERO: em grupos mistos, ofereça opção de praticar com colega do mesmo gênero para o wound packing no tórax. CRIANÇAS E ADOLESCENTES (público especial): simplifique a linguagem, use analogias lúdicas ('pressione como se estivesse amassando pão'), adapte os simuladores para tamanho menor.",
+        "dica_instrutor": "Tenha açúcar (bala ou suco) e bolsa de gelo disponíveis para participantes com síncope. Nunca exponha o participante que desmaiou — trate com discrição e respeito.",
+        "erros_comuns": [
+          "Certificar participante que não atingiu o critério por constrangimento — compromete a segurança pública",
+          "Deixar participante com tontura ficar em pé — risco de queda",
+          "Não ter plano para mal-estar durante a aula — situação frequente em primeiros treinamentos"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Critérios objetivos de competência: TQ (<60s, 5-7cm proximal, pulso ausente, trava, horário); Pressão (3 min, sem remover gaze); Packing (entalar + 3 min de pressão)",
+      "Circule as estações a cada 2-3 min — supervisão ativa, não passiva",
+      "Feedback específico: identifique O QUE está errado, COMO corrigir, CONFIRME a correção",
+      "Priorize 1 erro por intervenção — não corrija 5 coisas ao mesmo tempo",
+      "Síncope vasovagal: sente, CBER, aguarde sem julgamento",
+      "Não certifique quem não atingiu o critério — a certificação tem valor prático de segurança pública",
+      "Rotação obrigatória: TODOS praticam TODAS as 3 técnicas"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA permita que participantes pratiquem o aperto do torniquete uns nos outros sem supervisão direta e com TQ real. A pressão de oclusão arterial (<200 mmHg) é segura por curtos períodos, mas sem supervisão, participantes podem apertar excessivamente causando lesão por compressão. Use manequins ou simule o aperto sem chegar à oclusão real em pessoas."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Certificar um participante que não atingiu os critérios mínimos de competência para 'não constranger' ou 'não reprovar' é um ato de irresponsabilidade com potencial de dano público real. Um leigo que recebeu um certificado STB mas não consegue aplicar um torniquete pode ter confiança excessiva em campo, mas falhar em momento crítico. A certificação representa competência verificada."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Simuladores de ferida de baixo custo têm eficácia equivalente aos kits oficiais ACS para o aprendizado do packing. Estudos comparativos mostram que a transferência de habilidade para situações reais não difere entre grupos que treinaram com simuladores de alto custo vs baixo custo, desde que o curativo e a técnica de inserção sejam idênticos."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Configura 3 estações de prática com critérios de competência definidos para cada técnica", "peso": "Obrigatório" },
+      { "criterio": "Avalia corretamente se participante atingiu o critério de competência no TQ (checklist)", "peso": "Essencial" },
+      { "criterio": "Demonstra feedback específico e formativo em cenário de roleplay supervisionado", "peso": "Obrigatório" },
+      { "criterio": "Gerencia corretamente situação simulada de participante com mal-estar (síncope vasovagal)", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um participante aplica o torniquete na primeira tentativa mas posiciona sobre a articulação do joelho. Na segunda tentativa, posiciona corretamente mas demora 90 segundos. Na terceira tentativa, posiciona corretamente e completa em 45 segundos mas não marca o horário. Ele está pronto para certificação?",
+        "alternativas": [
+          "Sim — na terceira tentativa atingiu posição e tempo corretos",
+          "Não — não marcou o horário, que é um critério obrigatório de competência",
+          "Sim — dois de três critérios atingidos é suficiente para certificar",
+          "Depende do contexto — em turma grande, o critério pode ser flexibilizado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os critérios de competência do TQ são cumulativos — todos devem ser atingidos simultaneamente em uma tentativa. Posição correta + tempo <60 segundos + trava fixada + horário marcado são os quatro critérios mínimos. Não marcar o horário é um erro crítico: sem o horário, a equipe hospitalar não consegue calcular o tempo de isquemia e tomar a decisão de remoção segura. O participante precisa de mais uma tentativa para certificar."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a prática de wound packing, você observa um participante empurrando o curativo para dentro da ferida simulada com a palma da mão, em vez de 'entalar' com o dedo indicador. Qual o feedback mais eficaz e o próximo passo?",
+        "alternativas": [
+          "'Errado — você está empurrando. Refaça.' e deixar que tente novamente sozinho",
+          "'Observe: o curativo vai entrar com o dedo indicador, fazendo movimento de abrir e preencher a cavidade, não de empurrar. Agora tente novamente enquanto eu observo'",
+          "'Muito bom! Mas tente usar o dedo da próxima vez' e siga para a próxima estação",
+          "Demonstre novamente para toda a turma que o participante estava errando a técnica"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Feedback eficaz é: (1) descritivo ('o curativo vai entrar com o dedo indicador, fazendo movimento de abrir'), (2) imediato e privado (não expõe o participante), (3) seguido de nova tentativa supervisionada ('agora tente novamente enquanto eu observo'). Deixar praticar novamente sem supervisão não confirma se a correção foi incorporada. Destacar o erro para toda a turma é desnecessariamente constrangedor."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "ACS Stop The Bleed", "titulo": "Stop The Bleed Instructor Manual — 2nd Edition", "ano": 2022 },
+    { "org": "US Army / JSOM", "titulo": "Tourniquet Skill Retention in Combat First Responders", "ano": 2021 },
+    { "org": "NAEMSP", "titulo": "Bleeding Control for the Injured — Competency Assessment Guide", "ano": 2021 }
+  ],
+  "padrao_atual": { "organizacao": "ACS / NAEMSP", "diretriz": "Stop The Bleed® 2022 Instructor Curriculum", "versao": "2022", "ano": 2022 },
+  "proxima_aula": "NT-ESC-STB-001-M03-A04",
+  "aula_anterior": "NT-ESC-STB-001-M03-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

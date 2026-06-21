@@ -1,0 +1,133 @@
+{
+  "id": "NT-ESC-003-M05-A04",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M05",
+  "sequencia": 18,
+  "titulo": "PCR por Overdose de Opioides — Naloxona (Narcan)",
+  "subtitulo": "Reconhecer a tríade, agir antes da PCR",
+  "duracao_minutos": 30,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Reconhecer a tríade clínica da overdose de opioides (miose, depressão respiratória, inconsciência)",
+    "Compreender por que a RCP padrão tem prioridade sobre a naloxona em PCR",
+    "Descrever a técnica de administração intranasal de naloxona (0,4 mg/narina)",
+    "Reconhecer a latência e duração de ação da naloxona e a necessidade de reaplicação",
+    "Identificar os riscos da síndrome de abstinência aguda pós-naloxona"
+  ],
+  "materiais": [
+    "Dispositivo de atomização nasal (mucosal atomization device — MAD) com ampola de naloxona (demonstração)",
+    "Naloxona injetável 0,4 mg/mL (para demonstração da via IM)",
+    "Manequim para prática de posição de recuperação pós-naloxona",
+    "Material educativo sobre a tríade dos opioides"
+  ],
+  "conteudo": {
+    "introducao": "A epidemia de opioides é uma crise global de saúde pública. No Brasil, o uso de opioides analgésicos prescritos e heroína está em ascensão. A overdose de opioides mata por depressão respiratória progressiva que leva à hipóxia e PCR. A naloxona (Narcan) é um antagonista opioide puro que reverte a depressão respiratória em 2-5 minutos, mas sua eficácia depende da administração ANTES da PCR — em PCR por opioides, a RCP padrão tem prioridade absoluta sobre a naloxona.",
+    "contexto_clinico": "Nos EUA, opioides causam >80.000 mortes/ano — a principal causa de morte acidental. No Brasil, dados do SENAD apontam crescimento significativo do uso. A expansão do acesso à naloxona para leigos e familiares de usuários é uma estratégia de saúde pública comprovadamente eficaz em reduzir mortalidade. O AHA 2020 recomenda que socorristas leigos aprendam a reconhecer overdose de opioides e administrar naloxona intranasal.",
+    "mnemonica": {
+      "acronimo": "TRÍADE",
+      "descricao": "T — Tamanho das pupilas (miose — pupilas puntiformes) | R — Respiração lenta/ausente (<12 ipm) | Í — Inconsciência ou sonolência extrema | A — Aja: chame o SAMU e administre naloxona | D — Duração curta: reaplicar se o paciente regredir | E — Evite a abstinência: posição de recuperação após naloxona"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reconhecer a overdose de opioides",
+        "descricao": "A overdose de opioides tem apresentação característica que facilita o reconhecimento. TRÍADE CLÁSSICA: (1) MIOSE: pupilas muito pequenas, puntiformes (tamanho de alfinete), mesmo em ambiente de pouca luz. Causada por ação opioide nos núcleos pupilomotores. (2) DEPRESSÃO RESPIRATÓRIA: frequência respiratória <12 ipm, respiração superficial, lenta ou ausente. Pode haver respiração agônica (gasps). Palidez e cianose progressivas. (3) NÍVEL DE CONSCIÊNCIA REDUZIDO: de sonolência intensa a inconsciência. Difícil de despertar. Em casos leves: sedação extrema com voz arrastada ('speech like drunk'). OUTROS SINAIS: marcas de injeção nos membros (uso de heroína IV), seringa próxima à vítima, frascos de medicamentos opioides prescritos, ingestão de bebida alcoólica combinada (potencializa depressão respiratória), hipotermia. DIAGNÓSTICO DIFERENCIAL: AVC (mas AVC raramente causa miose), hipoglicemia, overdose de outros sedativos (benzodiazepínicos — sem miose tão proeminente). Na dúvida: administre naloxona — se for opioide, melhora em 2-5 min; se não for, não piora.",
+        "dica_instrutor": "Use fotos comparativas de miose vs midríase. Simule a avaliação com manequim e história clínica. Discuta o 'sinal da seringa' e outras pistas contextuais.",
+        "erros_comuns": [
+          "Confundir overdose com embriaguez alcoólica — álcool não causa miose acentuada",
+          "Não verificar a frequência respiratória — é o parâmetro mais crítico",
+          "Não procurar por seringas, frascos ou contexto que confirmem uso de opioides"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Naloxona — administração e dose",
+        "descricao": "A naloxona é um antagonista opioide puro que compete pelos mesmos receptores (mu, kappa, delta) com alta afinidade, revertendo rapidamente os efeitos dos opioides. PRIORIDADE: se a vítima estiver em PCR (apneia + ausência de pulso), INICIE RCP PADRÃO IMEDIATAMENTE. A naloxona em PCR estabelecida é de utilidade incerta — a RCP tem prioridade absoluta. A naloxona é mais útil ANTES da PCR, quando a vítima ainda tem pulso mas depressão respiratória grave. ADMINISTRAÇÃO INTRANASAL (via de primeira escolha para leigo): (1) Conecte o dispositivo de atomização nasal (MAD) à ampola de naloxona 0,4 mg/mL. (2) Incline levemente a cabeça da vítima para trás. (3) Insira o dispositivo na narina e pressione — libera 0,4 mg. (4) Repita na narina contralateral — total 0,8 mg (dose inicial recomendada). (5) Aguarde 2-5 minutos para o início de ação. ADMINISTRAÇÃO INTRAMUSCULAR (via de segunda escolha): 0,4 mg IM no músculo deltoide ou vasto lateral da coxa. Início de ação em 5-10 minutos. REAPLICAÇÃO: a maioria dos opioides tem duração de ação maior que a naloxona (30-90 min para a naloxona vs 4-6 h para morfina, >12h para metadona). Se a vítima melhorar e então regredir: reaplicar naloxona. Monitore por mínimo de 4 horas mesmo com melhora.",
+        "dica_instrutor": "Demonstre o dispositivo MAD com ampola. Pratique a inserção nasal no manequim. Enfatize que a naloxona é ineficaz em PCR — RCP primeiro.",
+        "erros_comuns": [
+          "Administrar naloxona antes de iniciar RCP em vítima em PCR",
+          "Não reaplicar quando a vítima regride após melhora inicial",
+          "Não monitorar as 4 horas após a naloxona — recorrência frequente"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Pós-naloxona — síndrome de abstinência e monitoramento",
+        "descricao": "A naloxona reverte os efeitos dos opioides abruptamente, podendo precipitar síndrome de abstinência aguda em dependentes físicos. SINTOMAS DE ABSTINÊNCIA AGUDA: agitação intensa, agressividade, náusea, vômito, diarreia, dor muscular, sudorese, taquicardia, hipertensão. A vítima que acordou com naloxona pode ficar agitada, confusa e até agressiva — não é malícia, é farmacologia. RISCOS PÓS-NALOXONA: (1) Vômito: a vítima que acorda abruptamente pode vomitar — posicione em POSIÇÃO DE RECUPERAÇÃO (decúbito lateral) para evitar broncoaspiração. (2) Abandono do local: vítimas em abstinência podem tentar usar opioides novamente para reverter a abstinência — monitore e evite que a vítima se afaste. (3) Recorrência da overdose: quando a naloxona perde o efeito, os opioides voltam a agir — monitore por ≥4 horas. CONDUTA: após administrar naloxona e vítima responsiva, posicione em decúbito lateral, mantenha calmo (não confronte a agitação), acione SAMU, impeça que se levante ou saia, monitore respiração continuamente. Em caso de vômito: aspire com o que tiver disponível ou limpe manualmente a via aérea.",
+        "dica_instrutor": "Role-play de vítima agitada pós-naloxona: como o socorrista deve se comunicar? Treine a posição de recuperação e monitoramento. Discuta o dilema ético de manter a vítima no local.",
+        "erros_comuns": [
+          "Deixar a vítima em decúbito dorsal após naloxona — risco de aspiração ao vomitar",
+          "Confrontar fisicamente a agitação pós-naloxona — risco de lesão para ambos",
+          "Considerar a intervenção concluída após a melhora — a recorrência é frequente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Tríade da overdose: miose + depressão respiratória + consciência reduzida",
+      "Em PCR: RCP PRIMEIRO, naloxona depois — a RCP tem prioridade absoluta",
+      "Naloxona intranasal: 0,4 mg/narina = 0,8 mg total (dose inicial)",
+      "Início de ação IN: 2-5 min; duração: 30-90 min (mais curta que a maioria dos opioides)",
+      "Reaplicar se a vítima regredir após melhora inicial",
+      "Pós-naloxona: posição de recuperação (lateral) — vômito é frequente",
+      "Monitorar ≥4 horas após a naloxona — recorrência é real"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Em PCR estabelecida (apneia + ausência de pulso), a RCP tem PRIORIDADE ABSOLUTA sobre a naloxona. Inicie as compressões imediatamente — a naloxona é de benefício incerto em PCR e não deve atrasar a RCP."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A naloxona tem duração de ação de 30-90 minutos, mas a maioria dos opioides age por 4-12+ horas. A vítima pode regredir para overdose quando a naloxona perde o efeito. Monitore por no mínimo 4 horas após a administração."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Síndrome de abstinência aguda após naloxona pode tornar a vítima agitada e agressiva. Mantenha a calma, não use força, coloque-a em posição de recuperação e monitore a respiração. A agitação é efeito farmacológico, não comportamento intencional."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Reconhece a tríade da overdose de opioides corretamente", "peso": "Essencial" },
+      { "criterio": "Inicia RCP antes de administrar naloxona em vítima em PCR", "peso": "Obrigatório" },
+      { "criterio": "Executa administração intranasal de naloxona com técnica correta (0,4 mg/narina)", "peso": "Essencial" },
+      { "criterio": "Posiciona vítima em recuperação após naloxona e monitora a respiração", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você encontra uma pessoa inconsciente com pupilas puntiformes e frequência respiratória de 4 ipm. A naloxona está disponível. O que fazer primeiro?",
+        "alternativas": [
+          "Administrar naloxona intranasal imediatamente e aguardar resposta",
+          "Verificar o pulso — se presente, administrar naloxona; se ausente, iniciar RCP antes da naloxona",
+          "Ligar ao SAMU e aguardar orientações antes de qualquer intervenção",
+          "Realizar 30 compressões antes de administrar qualquer medicamento"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A conduta depende do status de PCR: se houver pulso mas respiração inadequada, administre naloxona IN imediatamente (2-5 min de ação pode salvar a vida antes da PCR). Se estiver em PCR (sem pulso), inicie RCP antes da naloxona. Esta é a diferença fundamental: naloxona é mais eficaz ANTES da PCR; em PCR, RCP é a prioridade."
+      },
+      {
+        "id": 2,
+        "pergunta": "Após naloxona intranasal, a vítima acorda, fica agitada e tenta se levantar. Qual a conduta correta?",
+        "alternativas": [
+          "Segurar a vítima com força para impedi-la de sair",
+          "Deixá-la sair pois já está acordada e a intervenção foi bem-sucedida",
+          "Posicionar em decúbito lateral, manter calmamente no local, monitorar a respiração e acionar o SAMU",
+          "Administrar mais naloxona para sedar a agitação"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A agitação pós-naloxona é síndrome de abstinência aguda — efeito farmacológico previsível. A conduta é: posicionar em decúbito lateral (previne broncoaspiração se vomitar), comunicar calmamente, persuadir a ficar no local sem uso de força, acionar o SAMU, monitorar a respiração. Mais naloxona não é indicada (já há bloqueio opioide). A vítima não deve ser liberada — a recorrência da overdose é frequente quando a naloxona perde o efeito."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines — Opioid-Associated Emergency for Healthcare Providers", "ano": 2020 },
+    { "org": "SAMHSA", "titulo": "Opioid Overdose Prevention Toolkit — Naloxone for Opioid Overdose", "ano": 2023 },
+    { "org": "WHO", "titulo": "Community Management of Opioid Overdose — WHO Guidelines", "ano": 2014 }
+  ],
+  "padrao_atual": { "organizacao": "AHA / SAMHSA / WHO", "diretriz": "AHA 2020 — Opioid-Associated Out-of-Hospital Cardiac Arrest", "versao": "2020", "ano": 2020 },
+  "proxima_aula": null,
+  "aula_anterior": "NT-ESC-003-M05-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

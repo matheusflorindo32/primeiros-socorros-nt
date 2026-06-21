@@ -1,0 +1,223 @@
+{
+  "id": "NT-TAT-002-M03-A03",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M03",
+  "sequencia": 9,
+  "titulo": "R — Respiração na Warm Zone — Pneumotórax e Selante Torácico",
+  "subtitulo": "Avaliação respiratória avançada, descompressão pleural e manejo de feridas torácicas abertas",
+  "duracao_minutos": 75,
+  "nivel": "avancado",
+  "objetivos": [
+    "Realizar avaliação respiratória completa na Warm Zone utilizando AVPU, frequência respiratória, qualidade ventilatória e oximetria de pulso quando disponível",
+    "Executar descompressão pleural por agulha no 4°-5° espaço intercostal na linha axilar anterior para pneumotórax hipertensivo recorrente ou não tratado",
+    "Aplicar chest seal em 3 ou 4 pontos (HyFin Vent) na ferida torácica aberta com técnica correta",
+    "Diferenciar pneumotórax hipertensivo de tamponamento cardíaco com base nos sinais clínicos disponíveis no campo",
+    "Posicionar corretamente vítima com lesão torácica para otimizar ventilação",
+    "Realizar monitoramento contínuo da função respiratória após intervenções torácicas"
+  ],
+  "materiais": [
+    "Agulha de descompressão pleural calibre 14G comprimento 8 cm (ou 3.25 polegadas)",
+    "Chest seal HyFin Vent (ventilado — 3 ou 4 pontos)",
+    "Chest seal não ventilado (alternativa para hemotórax sem pneumotórax)",
+    "Oxímetro de pulso (se disponível)",
+    "Estetoscópio (para ausculta torácica)",
+    "Tesoura de trauma para exposição torácica rápida",
+    "Lenço limpo ou gaze não-aderente (curativo de 3 pontos improvisado)",
+    "Fita adesiva de alta aderência para fixação do chest seal",
+    "Manequim com simulador de pneumotórax e ferida torácica aberta"
+  ],
+  "conteudo": {
+    "introducao": "O manejo respiratório na Warm Zone vai além da simples aplicação de chest seal — requer avaliação sistematizada, identificação de pneumotórax hipertensivo (que pode ter recorrido após descompressão na Hot Zone), aplicação técnica correta de selantes torácicos e decisão sobre posicionamento. O pneumotórax hipertensivo não tratado é a terceira causa de morte evitável em trauma tático. Com mais tempo e segurança na Warm Zone, o provedor TECC pode realizar avaliação completa, incluindo ausculta se disponível, e reassessment de intervenções previamente realizadas na Hot Zone, seguindo as diretrizes C-TECC 2023.",
+    "contexto_clinico": "O pneumotórax hipertensivo mata por duas vias: hipóxia progressiva (colapso pulmonar) e colapso cardiovascular (desvio do mediastino comprimindo o coração e a veia cava). A descompressão por agulha é simples e pode ser realizada por provedores TECC, mas tem taxa de falha de 10-20% quando feita no 2° espaço intercostal linha hemiclavicular (posição clássica) — daí a preferência C-TECC 2023 pelo 4°-5° EIC linha axilar anterior (LAA), que tem menos musculatura e maior taxa de sucesso. O chest seal ventilado (HyFin Vent) previne tanto o pneumotórax aberto quanto o hipertensivo ao permitir saída de ar mas não sua entrada.",
+    "mnemonica": {
+      "acronimo": "RASH",
+      "descricao": "R — Rate (frequência respiratória — normal 12-20/min; >30 = alerta; <10 = crítico) | A — Adequacy (adequação — expansão torácica bilateral, uso de musculatura acessória, cianose) | S — Symmetry (simetria — assimetria de expansão = pneumotórax ou hemotórax) | H — Hemotórax/pneumotórax (suspeitar e tratar ativamente)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Avaliação respiratória completa na Warm Zone",
+        "descricao": "A avaliação respiratória na Warm Zone deve ser completa e sistematizada. PASSO 1 — AVPU e FR: vítima consciente (A ou V)? Avalie a frequência respiratória contando os ciclos respiratórios por 15 segundos e multiplicando por 4. Normal: 12-20/min. FR >30/min = angústia respiratória grave; FR <10/min = risco de parada respiratória; FR ausente = apneia, intervenha imediatamente. PASSO 2 — QUALIDADE: observe expansão torácica bilateral — assimetria indica pneumotórax ou hemotórax. Observe uso de musculatura acessória (pescoço, intercostais) — sinal de trabalho respiratório aumentado. Observe cianose de lábios e leito ungueal (hipóxia). PASSO 3 — OXIMETRIA: se oxímetro disponível, meça SpO2. Alvo em vítimas sem TCE: SpO2 >90%. Alvo em vítimas COM TCE: SpO2 >94% (hipóxia piora lesão cerebral). SpO2 <90% exige intervenção imediata. PASSO 4 — AUSCULTA (se estetoscópio disponível): ausculte em 4 pontos (ápices e bases bilateral). Murmúrio vesicular abolido unilateralmente + desvio de traqueia para o lado oposto + hipotensão = pneumotórax hipertensivo — descompressão imediata. Macicez à percussão unilateral = hemotórax. PASSO 5 — REASSESSMENT DE INTERVENÇÕES PRÉVIAS: chest seal aplicado na Hot Zone — está aderido? Vedado? Há acúmulo de ar sob o selante? Descompressão prévia foi eficaz? Há sinais de recorrência de pneumotórax?",
+        "dica_instrutor": "Treine a contagem de FR em 15 segundos em parceiros enquanto realizam outras atividades — ressalte que a FR é frequentemente negligenciada mas é um dos melhores preditores de deterioração clínica. Use simulador de pneumotórax com assimetria de expansão torácica.",
+        "erros_comuns": [
+          "Não avaliar frequência respiratória — é o sinal vital mais negligenciado e mais preditivo",
+          "Não verificar oximetria quando disponível — SpO2 é dado objetivo que guia a urgência da intervenção",
+          "Não fazer reassessment do chest seal aplicado anteriormente — pode ter descollado durante movimentação",
+          "Confundir murmúrio vesicular diminuído bilateralmente (hipoventilação global) com pneumotórax unilateral"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Pneumotórax hipertensivo — reconhecimento e descompressão pleural por agulha",
+        "descricao": "RECONHECIMENTO: o pneumotórax hipertensivo no campo raramente apresenta a tríade clássica completa. Suspeite com: (a) ferida torácica penetrante ou trauma torácico de alta energia MAIS (b) qualquer combinação de: dificuldade respiratória crescente, hipotensão sem hemorragia aparente, murmúrio vesicular abolido unilateralmente, desvio de traqueia (sinal tardio e difícil de palpar), turgência de jugulares (ausente em choque hipovolêmico concomitante — não é critério confiável no trauma). Na dúvida entre pneumotórax hipertensivo e tamponamento cardíaco: descomprima o pneumotórax primeiro — o procedimento é rápido e seguro; se não melhorar, o problema pode ser cardíaco. DESCOMPRESSÃO POR AGULHA — TÉCNICA 4°-5° EIC LINHA AXILAR ANTERIOR (C-TECC 2023): (1) Identifique o 4° ou 5° EIC na linha axilar anterior (linha imaginária que desce da parte anterior da axila) — mais fácil de identificar que o 2° EIC e tem menos musculatura. (2) Limpe a pele com álcool se disponível. (3) Insira agulha calibre 14G de 8 cm perpendicularmente à parede torácica, na BORDA SUPERIOR da costela (evita o feixe vasculonervoso que corre na borda inferior). (4) Avance até sentir resistência perdida (pop) ou até ouvir saída de ar — indica que entrou na cavidade pleural. (5) Remova o estilete e deixe o cateter (tubo) no lugar. (6) Observe melhora da respiração, da SpO2 e da hemodinâmica. (7) Fixe o cateter com fita adesiva para evitar deslocamento. PONTO ALTERNATIVO (backup): 2° EIC linha hemiclavicular — ponto clássico, mas com maior taxa de falha por musculatura.",
+        "dica_instrutor": "Treine a identificação do 4°-5° EIC na linha axilar anterior em parceiros — contar as costelas a partir do esterno ou da clavícula. Simule a descompressão em manequim torácico. Ressalte: 'borda superior da costela, não inferior — o feixe vasculonervoso fica embaixo'.",
+        "erros_comuns": [
+          "Inserir agulha na borda inferior da costela — risco de lesar artéria intercostal e causar hemotórax iatrogênico",
+          "Usar agulha muito curta (<3.5 cm) — pode não alcançar a cavidade pleural em vítimas com musculatura desenvolvida ou adiposas",
+          "Não deixar o cateter após remover o estilete — perda do acesso pleural",
+          "Descomprimir o lado errado — sempre ausculte e compare antes de inserir",
+          "Não verificar melhora clínica após descompressão — se não melhorou, considere outro diagnóstico ou reposicione"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Ferida torácica aberta — aplicação de chest seal HyFin Vent",
+        "descricao": "A ferida torácica aberta (sucking chest wound) ocorre quando há comunicação entre a cavidade pleural e o ambiente externo, permitindo pneumotórax por pressão negativa na inspiração. INDICAÇÃO: qualquer ferida penetrante torácica >2/3 do diâmetro da traqueia. CHEST SEAL VENTILADO (HyFin Vent, Halo, SAM Chest Seal): tem válvula que permite saída de ar (expirando) mas impede entrada (inspirando) — previne tanto o pneumotórax aberto quanto o hipertensivo. TÉCNICA DE APLICAÇÃO: (1) EXPONHA: remova roupa, limpe e SEQUE completamente a pele ao redor da ferida — sangue e suor impedem a aderência. (2) POSICIONE: sele a ferida em expiração (a saída de ar positivo 'limpa' a superfície). (3) APLIQUE O CHEST SEAL: pressione firmemente, partindo do centro para as bordas, garantindo selagem completa em todos os pontos. O HyFin Vent tem 3 pontos de aplicação escalonados para garantir hermeticidade. (4) VERIFIQUE: o chest seal não deve borbulhar na inspiração (indica selagem incompleta). (5) FERIDA POSTERIOR: lembre-se de verificar o dorso — toda ferida de entrada tem potencial ferida de saída. Aplique chest seal na ferida de saída também. CHEST SEAL NÃO VENTILADO (improvisado ou selante simples): use apenas se chest seal ventilado não disponível. Aplique em 3 pontos (deixe 1 lado aberto para funcionar como válvula unidirecional improvisada). Monitorize cuidadosamente para pneumotórax hipertensivo.",
+        "dica_instrutor": "Simule a aplicação em manequim com torso artificialmente suado/sangrando para treinar a preparação da superfície. Demonstre a diferença entre chest seal que borbulha (selagem incorreta) e selagem adequada. Faça os alunos procurarem a ferida de saída no dorso.",
+        "erros_comuns": [
+          "Não secar a pele antes da aplicação — chest seal não adere em superfície úmida ou suja",
+          "Não verificar o dorso para ferida de saída — hemopneumotórax posterior não tratado",
+          "Aplicar chest seal não ventilado em todas as 4 bordas — cria pneumotórax hipertensivo por ausência de válvula",
+          "Não monitorar após aplicação — chest seal pode deslocar durante transporte ou movimento da vítima"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Hemotórax suspeito e tamponamento cardíaco — identificação e manejo no campo",
+        "descricao": "HEMOTÓRAX: suspeite em feridas torácicas penetrantes com macicez à percussão unilateral (quando ausculta disponível) e/ou hipotensão sem hemorragia externa significativa. Manejo no campo: posição semi-sentada com o lado lesado para baixo (facilita expansão do pulmão saudável); acelerar evacuação — drenagem torácica não é procedimento de campo TECC padrão. Se chest seal ventilado foi aplicado, mantenha — o pneumotórax concomitante será aliviado pela válvula. TAMPONAMENTO CARDÍACO: ocorre por sangramento no pericárdio que comprime o coração. TRÍADE DE BECK (clássica): (1) hipotensão, (2) turgência das jugulares, (3) abafamento das bulhas cardíacas. PROBLEMA: em choque hipovolêmico concomitante, a turgência de jugulares pode estar ausente; abafamento de bulhas é difícil de avaliar sem ausculta em ambiente ruidoso. SINAIS MAIS PRÁTICOS NO CAMPO: vítima com ferida penetrante no tórax anterior (zona do coração: entre 2° EIC e reborde costal, entre as linhas hemiclaviculares), hipotensão refratária sem hemorragia externa significativa, sem melhora após descompressão pleural bilateral. MANEJO NO CAMPO: pericardiocentese de emergência não é procedimento TECC padrão. Urgência máxima de evacuação para cirurgia torácica. Acesso vascular + fluidos para temporariamente manter pressão de enchimento cardíaco.",
+        "dica_instrutor": "Diferencie os cenários em discussão de caso: (1) pneumotórax hipertensivo — melhora com descompressão; (2) tamponamento — não melhora com descompressão, requer cirurgia; (3) choque hemorrágico simples — sem assimetria torácica. Ressalte que a diferença clínica é crítica para guiar a prioridade de evacuação.",
+        "erros_comuns": [
+          "Concluir tamponamento cardíaco sem primeiro descomprimir o pneumotórax bilateral — pode haver pneumotórax bilateral mascarando a apresentação",
+          "Não suspeitar de tamponamento em ferida penetrante anterior ao coração (área entre linhas hemiclaviculares)",
+          "Ignorar a zona cardíaca e focar apenas na respiração — tamponamento mata sem sinais respiratórios óbvios"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Posicionamento tático para lesão torácica e monitoramento contínuo",
+        "descricao": "O posicionamento correto pode fazer diferença significativa na oxigenação da vítima com lesão torácica. PRINCÍPIO: posicione o lado LESADO para baixo quando a vítima está consciente e há pneumotórax ou hemotórax unilateral — o pulmão sadio (superior) expande melhor, enquanto o pulmão lesado (inferior) drena o hemotórax por gravidade. POSIÇÃO PARA LESÃO TORÁCICA UNILATERAL CONSCIENTE: decúbito lateral com o lado lesado para baixo e cabeça elevada (posição de Fowler lateral). POSIÇÃO PARA LESÃO TORÁCICA EM INCONSCIENTE: posição de recuperação lateral com lado lesado para baixo. EXCEÇÃO: suspeita de tamponamento cardíaco — posição supina com elevação das pernas melhora o retorno venoso e pressão de enchimento cardíaco. MONITORAMENTO CONTÍNUO: a cada 5 minutos ou após movimentação da vítima, verifique: (a) chest seal aderido? (b) cateter de descompressão posicionado? (c) FR e qualidade respiratória, (d) SpO2 se disponível, (e) nível de consciência. Qualquer deterioração exige reassessment imediato — pneumotórax hipertensivo pode recorrer após descompressão.",
+        "dica_instrutor": "Demonstre como o posicionamento lateral correto melhora a SpO2 no simulador ou em vídeos de casos reais. Treine o posicionamento correto e o reassessment integrado como parte do fluxo completo de cuidado na Warm Zone.",
+        "erros_comuns": [
+          "Posicionar o lado SADIO para baixo em pneumotórax unilateral — reduz ventilação do pulmão funcional",
+          "Não verificar se o cateter de descompressão está dobrado ou ocluído durante o transporte",
+          "Não reavaliaar a função respiratória após reposicionamento da vítima"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "FR >30/min ou <10/min são alertas críticos — mensure a FR em todos os pacientes de trauma",
+      "SpO2 alvo: >90% em trauma sem TCE; >94% com TCE concomitante",
+      "Pneumotórax hipertensivo: descompressão no 4°-5° EIC linha axilar anterior (C-TECC 2023) — mais seguro e eficaz que o 2° EIC clássico",
+      "Agulha de descompressão: 14G, mínimo 8 cm, inserida na borda SUPERIOR da costela",
+      "Chest seal ventilado (HyFin Vent): pele SECA e LIMPA é requisito — sem isso, o selante não adere",
+      "Sempre verifique o dorso para ferida de saída — aplique chest seal em ambas as feridas",
+      "Tamponamento cardíaco: não melhora com descompressão pleural — evacuação cirúrgica urgente",
+      "Posicione a lesão torácica para BAIXO em vítimas conscientes — favorece o pulmão sadio"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Pneumotórax hipertensivo causa morte em minutos por colapso cardiovascular. Se houver ferida torácica penetrante + hipotensão súbita + piora respiratória: DESCOMPRIMA IMEDIATAMENTE sem aguardar confirmação por ausculta. Em cenário tático, a descompressão empírica é segura e pode salvar a vida."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Chest seal não ventilado aplicado em TODAS as 4 bordas (vedação completa) em vítima com pneumotórax concomitante pode criar pneumotórax hipertensivo. Use sempre chest seal ventilado (HyFin Vent) ou técnica de 3 pontos como improvisação."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A descompressão pleural por agulha pode FALHAR se a agulha for muito curta (<3.5 cm) ou em vítimas com grande massa muscular ou espessura torácica. Verifique melhora clínica após o procedimento. Se não melhorou, tente o ponto alternativo (2° EIC linha hemiclavicular) ou reposicione a agulha."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Pneumotórax hipertensivo pode RECORRER após descompressão por agulha — o cateter pode dobrar, ocluir ou sair de posição durante o transporte. Reassessment de respiração a cada 5 minutos é obrigatório após qualquer descompressão."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Mensura FR corretamente e interpreta adequadamente os valores (normal/angústia/crítico)", "peso": "Obrigatório" },
+      { "criterio": "Identifica corretamente os sinais de pneumotórax hipertensivo no cenário simulado", "peso": "Essencial" },
+      { "criterio": "Executa descompressão pleural no 4°-5° EIC LAA com técnica correta (borda superior da costela, calibre 14G)", "peso": "Obrigatório" },
+      { "criterio": "Aplica chest seal HyFin Vent com pele seca, posicionamento correto e verificação de selagem", "peso": "Obrigatório" },
+      { "criterio": "Verifica o dorso da vítima para ferida de saída no cenário de ferida penetrante torácica", "peso": "Essencial" },
+      { "criterio": "Realiza posicionamento correto para lesão torácica (lado lesado para baixo em consciente)", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima com ferida por projétil no hemitórax direito apresenta FR de 38/min, expansão assimétrica (direita menor), SpO2 de 84% e hipotensão. Qual ponto de descompressão é preconizado pelo C-TECC 2023?",
+        "alternativas": [
+          "2° espaço intercostal direito na linha hemiclavicular — ponto clássico universal",
+          "4°-5° espaço intercostal direito na linha axilar anterior",
+          "3° espaço intercostal direito na linha paraesternal",
+          "5° espaço intercostal direito na linha axilar média"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O C-TECC 2023 preconiza o 4°-5° EIC na linha axilar anterior como ponto preferencial de descompressão, por apresentar menor espessura muscular e maior taxa de sucesso em comparação ao 2° EIC hemiclavicular clássico. Estudos demonstraram que o 2° EIC clássico falha em 10-20% dos casos por musculatura peitoral, especialmente em militares e atletas."
+      },
+      {
+        "id": 2,
+        "pergunta": "Você aplicou um chest seal não ventilado em 3 pontos em uma ferida torácica aberta. Qual é o ponto que deve ficar ABERTO para funcionar como válvula?",
+        "alternativas": [
+          "O ponto superior — facilita drenagem de sangue por gravidade",
+          "O ponto inferior — permite drenagem de sangue e saída de ar por gravidade e pressão",
+          "O ponto lateral — evita oclusão pela posição de decúbito",
+          "Qualquer ponto — a posição do ponto aberto não interfere na função da válvula improvisada"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Na técnica improvisada de 3 pontos, o ponto INFERIOR deve ficar aberto. Isso serve a dois propósitos: (1) a saída de ar ocorre por pressão positiva na expiração pelo ponto dependente; (2) o sangue e fluidos pleurais podem drenar por gravidade pelo ponto inferior. O ponto aberto na posição inferior maximiza a função de válvula unidirecional improvisada."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima com ferida penetrante anterior no tórax (zona do coração) não melhora após descompressão pleural bilateral. Hipotensão grave persiste. Qual diagnóstico diferencial é prioritário agora?",
+        "alternativas": [
+          "Hemotórax bilateral massivo — drenagem bilateral indicada no campo",
+          "Tamponamento cardíaco — evacuação cirúrgica urgente",
+          "Falha técnica da descompressão — repetir o procedimento no mesmo local",
+          "Choque neurogênico por lesão medular — tratar com vasopressor"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Ferida penetrante na zona cardíaca (entre linhas hemiclaviculares, 2° EIC ao reborde costal) + hipotensão refratária + ausência de melhora após descompressão bilateral = tamponamento cardíaco até prova em contrário. O pericárdio preenchido com sangue impede o enchimento ventricular. Não há procedimento de campo para tamponamento — evacuação cirúrgica urgente é o único tratamento definitivo."
+      },
+      {
+        "id": 4,
+        "pergunta": "Uma vítima consciente com ferida penetrante no hemitórax esquerdo e pneumotórax confirmado deve ser posicionada como?",
+        "alternativas": [
+          "Decúbito dorsal com elevação dos membros inferiores — melhora o retorno venoso",
+          "Decúbito lateral com o lado LESADO (esquerdo) para baixo — favorece o pulmão sadio direito",
+          "Decúbito lateral com o lado SADIO (direito) para baixo — preserva o pulmão lesado",
+          "Sentada com tronco a 90° — melhora a mecânica respiratória"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O princípio do posicionamento em pneumotórax/hemotórax unilateral é colocar o lado LESADO para baixo. Isso permite que o pulmão sadio (que ficará superior) expanda livremente e assuma a ventilação efetiva. O pulmão lesado inferior ainda pode ter alguma função residual e o hemotórax drena por gravidade. Posicionar o lado sadio para baixo comprimiria o único pulmão funcional."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Civilian TECC Guidelines — Respiration and Chest Wound Management",
+      "ano": 2023
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Tension Pneumothorax and Chest Seal Application",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Thoracic Trauma",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "Needle Decompression of Tension Pneumothorax: Anterior vs Lateral Approach Success Rates",
+      "ano": 2022
+    },
+    {
+      "org": "Prehospital Emergency Care",
+      "titulo": "Vented vs Non-Vented Chest Seals: Clinical Outcomes in Penetrating Thoracic Trauma",
+      "ano": 2021
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "Civilian Tactical Emergency Casualty Care Guidelines — Respiration and Chest Trauma",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M03-A04",
+  "aula_anterior": "NT-TAT-002-M03-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

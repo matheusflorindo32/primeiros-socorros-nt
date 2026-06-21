@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-001-M05-A01",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M05",
+  "sequencia": 16,
+  "titulo": "Feridas Penetrantes no Abdome e Tórax — Manejo Tático em Campo",
+  "subtitulo": "Estabilizar e evacuar — intervenção cirúrgica não é no campo",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Manejar evisceração intestinal com cobertura adequada (curativo úmido ou plástico)",
+    "Aplicar selante torácico (chest seal) em ferida torácica aberta",
+    "Reconhecer os sinais de pneumotórax hipertensivo associado à ferida penetrante",
+    "Identificar quando NÃO remover objetos empalados",
+    "Posicionar corretamente a vítima de ferida abdominal (joelhos fletidos)"
+  ],
+  "materiais": [
+    "Selante torácico HyFin ou Halo (ventilado e não ventilado — para demonstração)",
+    "Gaze vaselinada e plástico estéril (para ferida abdominal com evisceração)",
+    "Simulador de tórax com ferida penetrante",
+    "Objeto empalado simulado para demonstração de estabilização"
+  ],
+  "conteudo": {
+    "introducao": "Feridas penetrantes no tórax e abdome são emergências cirúrgicas que não têm tratamento definitivo no campo. O objetivo do atendimento pré-hospitalar é estabilizar, tratar complicações imediatas (pneumotórax aberto, hemorragia) e evacuar o mais rápido possível para o centro cirúrgico. Intervenções desnecessárias ou incorretas podem piorar o prognóstico — saber o que NÃO fazer é tão importante quanto saber o que fazer.",
+    "contexto_clinico": "Feridas por projétil de arma de fogo (PAF) e arma branca são as principais causas de ferida penetrante em trauma tático. A mortalidade por ferida abdominal penetrante é de 5-15% com atendimento hospitalar rápido, mas sobe para >50% sem intervenção cirúrgica em 6 horas. Ferida torácica penetrante com pneumotórax aberto causa morte em minutos se não tratada. A Golden Hour do trauma se aplica integralmente às feridas penetrantes — cada minuto conta.",
+    "mnemonica": {
+      "acronimo": "PEN-TAT",
+      "descricao": "P — Proteja a ferida (cobertura, não exploração) | E — Evisceração: cobrir com plástico úmido | N — Não remova objetos empalados | T — Tórax penetrante: chest seal imediato | A — Avalie pneumotórax (sinais e sintomas) | T — Transporte urgente ao centro cirúrgico"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Ferida abdominal penetrante — evisceração e manejo",
+        "descricao": "EVISCERAÇÃO (saída de alças intestinais pela ferida): (1) NÃO recoloque o intestino eviscertado — aumenta o risco de perfuração adicional, contaminação e lesão vascular. (2) NÃO pressione sobre as alças intestinais. (3) CUBRA com curativo estéril úmido (gaze embebida em soro fisiológico ou água limpa) ou envolta em plástico estéril limpo (saco plástico estéril). O intestino seca e necrotiza em contato com o ar. (4) Mantenha a cobertura umedecida durante o transporte. (5) POSICIONAMENTO DA VÍTIMA: deitar em decúbito dorsal com joelhos fletidos (posição supina com joelhos dobrados) — reduz a tensão na parede abdominal, alivia a dor e diminui a tendência de mais evisceração. (6) Controle de hemorragia visível da parede abdominal com pressão direta moderada sem comprimir as alças. (7) FERIDA SEM EVISCERAÇÃO: curativo oclusivo estéril e pressão direta se houver hemorragia da parede. (8) IMPALEMENT (objeto empalado no abdome): NUNCA remova em campo. A remoção pode liberar hemorragia catastrófica de vasos comprimidos pelo objeto. Imobilize o objeto (ao redor, não no objeto) e transporte.",
+        "dica_instrutor": "Use simulador de evisceração (intestino artificial com gaze molhada) para demonstrar a cobertura. Mostre a posição de joelhos fletidos no manequim. Dramatize a cena de objeto empalado.",
+        "erros_comuns": [
+          "Recolocar intestino eviscertado — perfuração adicional e contaminação peritoneal",
+          "Não umedecer a cobertura — intestino seca e necrotiza",
+          "Remover objeto empalado — pode liberar hemorragia exsanguinante imediata"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Ferida torácica penetrante — pneumotórax aberto e selante",
+        "descricao": "FERIDA TORÁCICA ABERTA (sucking chest wound): ferida na parede torácica comunicando-se com a cavidade pleural. A cada inspiração, ar entra pela ferida em vez de pelos pulmões (via de menor resistência), causando colapso pulmonar progressivo. RECONHECIMENTO: ferida aberta no tórax, som de 'sucção' durante a inspiração, bolhas de sangue e ar na ferida, dificuldade respiratória progressiva. MANEJO: (1) APLIQUE O SELANTE TORÁCICO (chest seal) imediatamente: limpe ao redor da ferida (sangle e contaminação) sem limpar dentro da ferida. Abra a embalagem do chest seal. Retire o papel protetor. Aplique centralizando sobre a ferida, pressionando firmemente para eliminar bolhas de ar sob o selante, iniciando pelo centro e pressionando para as bordas. (2) CHEST SEAL VENTILADO (HyFin Vent, Halo Seal) vs NÃO VENTILADO: o ventilado (com válvula unidirecional) é preferido pois permite a saída de ar acumulado prevenindo o pneumotórax hipertensivo. O não ventilado deve ser aplicado em 3 lados (deixando o 4° lado aberto como válvula improvisada). (3) SE DOIS ORIFÍCIOS (entrada E saída): aplique selante em AMBOS. (4) MONITORE: se após o selante o paciente piorar (pneumotórax hipertensivo se desenvolvendo), descomprima com agulha imediatamente.",
+        "dica_instrutor": "Pratique a aplicação do chest seal em simulador de tórax sob pressão de tempo. Demonstre a diferença entre ventilado e não ventilado. Treine a aplicação em orifício de saída nas costas.",
+        "erros_comuns": [
+          "Não limpar a pele ao redor — o selante não adere em superfície com sangue",
+          "Aplicar apenas em um orifício quando há entrada e saída",
+          "Usar chest seal não ventilado sem deixar o 4° lado aberto — pode causar pneumotórax hipertensivo"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Pneumotórax hipertensivo — reconhecimento e descompressão",
+        "descricao": "O pneumotórax hipertensivo (PTX-H) é a complicação mais letal e mais tratável da ferida torácica penetrante no campo. FISIOPATOLOGIA: ar continua entrando na cavidade pleural (pela ferida ou por laceração pulmonar) sem saída, causando colapso pulmonar e desvio do mediastino para o lado oposto — comprime o coração e os grandes vasos. SINAIS E SINTOMAS (MARCH-R): dificuldade respiratória progressiva, taquicardia, hipotensão, desvio traqueal para o lado oposto (sinal tardio e difícil de palpar em campo), ausência de murmúrio vesicular no lado afetado, distensão das veias do pescoço (sinal tardio). Em trauma tático com ferida torácica + piora hemodinâmica = suspeite de PTX-H e trate empiricamente. DESCOMPRESSÃO COM AGULHA (Needle Decompression): técnica já aprendida no M03-R. Em campo com chest seal já aplicado: se o paciente piorar, levante uma borda do chest seal (se não ventilado) para liberar pressão; se não melhorar em 5-10 segundos, reaplique e descomprima com agulha. Posicionamento: 2° espaço intercostal (EIC) na linha hemiclavicular (LHC) OU 4°-5° EIC na linha axilar anterior (LAA) — este último é atualmente preferido pelo CoTCCC 2023 (menor risco de complicações e maior espessura de parede).",
+        "dica_instrutor": "Reconecte com a aula de descompressão torácica (M03-R). Simule a deterioração do paciente após aplicação do chest seal e a decisão de descomprimir.",
+        "erros_comuns": [
+          "Não suspeitar de PTX-H quando o paciente piora após aplicação do chest seal",
+          "Usar apenas o desvio de traqueia como critério — é um sinal tardio e difícil de palpar em campo",
+          "Não descomprimir bilateralmente em trauma bilateral suspeito"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Evisceração: cobrir com plástico/gaze úmida — NUNCA recolocar o intestino",
+      "Posição na ferida abdominal: decúbito dorsal com joelhos fletidos",
+      "Objeto empalado: NUNCA remover em campo — imobilize e transporte",
+      "Ferida torácica aberta: chest seal imediatamente (ventilado preferido)",
+      "Dois orifícios (entrada + saída): selante em ambos",
+      "Piora após chest seal = suspeitar de PTX-H = descomprimir com agulha",
+      "Evacuar urgente: feridas penetrantes toraco-abdominais precisam de cirurgia"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA remova um objeto empalado no abdome ou tórax em campo. A remoção pode liberar hemorragia catastrófica de vasos comprimidos pelo objeto, causando morte imediata. Imobilize o objeto e evacue com urgência."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA recoloque intestino eviscertado. A manipulação aumenta o risco de perfuração adicional e contaminação peritoneal. Cubra com cobertura úmida e transporte."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Pneumotórax hipertensivo pode se desenvolver mesmo com chest seal aplicado corretamente (especialmente com selos não ventilados). Monitore continuamente — piora respiratória e hemodinâmica após o selante = suspeite de PTX-H e considere descompressão."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Cobre a evisceração corretamente (cobertura úmida, sem recolocar intestino)", "peso": "Obrigatório" },
+      { "criterio": "Aplica chest seal sobre ferida torácica com técnica correta", "peso": "Essencial" },
+      { "criterio": "Reconhece sinais de PTX-H e indica descompressão", "peso": "Obrigatório" },
+      { "criterio": "Não remove objeto empalado simulado", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Você encontra uma vítima com alças intestinais saindo pela ferida abdominal (evisceração). Qual a conduta correta?",
+        "alternativas": [
+          "Recolocar o intestino delicadamente e aplicar curativo compressivo",
+          "Cobrir com saco plástico estéril ou gaze úmida sem tocar nas alças — NUNCA recolocar",
+          "Pressionar sobre as alças com curativo seco para conter a hemorragia",
+          "Irrigar com água corrente para limpar e então recolocar"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A conduta é cobrir as alças intestinais com material úmido (gaze embebida em soro fisiológico ou plástico estéril) sem manipular ou recolocar o intestino. A recolocação pode causar perfuração adicional e contaminação peritoneal grave. O intestino exposto ao ar seca rapidamente, causando necrose — por isso a cobertura úmida é essencial."
+      },
+      {
+        "id": 2,
+        "pergunta": "Após aplicar chest seal ventilado em ferida torácica por PAF, o paciente piora progressivamente com hipotensão e dificuldade respiratória extrema. O que considerar?",
+        "alternativas": [
+          "O chest seal está funcionando corretamente — a piora é por hemorragia interna",
+          "Suspeitar de pneumotórax hipertensivo e realizar descompressão com agulha imediatamente",
+          "Remover o chest seal e reaplicar com mais pressão",
+          "Aumentar a velocidade de infusão de cristalóides"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Piora respiratória e hemodinâmica progressiva após chest seal em ferida torácica = suspeita de pneumotórax hipertensivo. O ar pode continuar acumulando por laceração pulmonar mesmo com a ferida da parede selada. A descompressão com agulha (2° EIC LHC ou 4-5° EIC LAA) é o tratamento imediato. Se o chest seal não for ventilado, tente levantar uma borda primeiro para liberar pressão acumulada."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023", "ano": 2023 },
+    { "org": "NAEMT/PHTLS", "titulo": "Prehospital Trauma Life Support, 10th Edition", "ano": 2023 },
+    { "org": "ATLS — American College of Surgeons", "titulo": "Advanced Trauma Life Support, 10th Edition", "ano": 2018 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC", "diretriz": "TCCC Guidelines 2023", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-001-M05-A02",
+  "aula_anterior": "NT-TAT-001-M04-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

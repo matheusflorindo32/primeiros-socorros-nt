@@ -1,0 +1,133 @@
+{
+  "id": "NT-TAT-002-M04-A01",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M04",
+  "sequencia": 12,
+  "titulo": "Checklist de Transição — Do Quente ao Frio",
+  "subtitulo": "A zona quente nunca termina realmente — o risco migra, a ameaça muda",
+  "duracao_minutos": 40,
+  "nivel": "avancado",
+  "objetivos": [
+    "Executar a transição sistematizada da zona quente para a zona fria usando checklist estruturado",
+    "Reclassificar a vítima após estabilização na zona quente (C-ABCDE completo)",
+    "Identificar lesões secundárias não tratadas durante o atendimento inicial sob fogo",
+    "Reassessar intervenções realizadas na zona quente (torniquetes, curativos, via aérea)",
+    "Priorizar informações para handoff com a equipe de suporte avançado"
+  ],
+  "materiais": [
+    "Checklist de transição impresso (formato plastificado)",
+    "Manequim com múltiplas intervenções simuladas (TQ, curativo, via aérea)",
+    "Cartão de tratamento TCCC (DD Form 1380)",
+    "Cenário tático simulado com zona quente e zona fria demarcadas"
+  ],
+  "conteudo": {
+    "introducao": "A transição da zona quente (sob fogo direto) para a zona fria (área de segurança relativa) é o momento mais crítico para a reclassificação da vítima. Na zona quente, o foco é exclusivamente no controle de hemorragia catastrófica e via aérea básica — outros problemas são deliberadamente ignorados. Na zona fria, com segurança relativa, é o momento de reavaliação sistemática, identificação de lesões secundárias e preparação para a evacuação. Erros nessa transição — especialmente não reclassificar lesões — têm resultado em mortes evitáveis documentadas em conflitos recentes.",
+    "contexto_clinico": "Estudos de mortalidade preventável em combate (Eastridge et al., 2012) identificaram que lesões não tratadas detectáveis no pré-hospitalar representam 25% das mortes preventáveis. A reavaliação sistemática na transição entre zonas é uma das intervenções com maior impacto na sobrevivência. O checklist estruturado reduz erros de omissão em condições de alta carga cognitiva e stress.",
+    "mnemonica": {
+      "acronimo": "MARCHE",
+      "descricao": "M — Massive hemorrhage (reassessment) | A — Airway (reavaliação e confirmação) | R — Respiration (pneumotórax, tórax instável, chest seal) | C — Circulation (perfusão, pulso, acesso IV/IO, TXA) | H — Hypothermia prevention (cobertor, fluidos aquecidos) | E — Everything else (lesões adicionais, analgesia, antibióticos, documentação)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reassessment de hemorragia e intervenções da zona quente",
+        "descricao": "PRIMEIRO PASSO NA ZONA FRIA — reassessment sistemático de hemorragia: (1) TORNIQUETES: verifique cada torniquete aplicado na zona quente. Confirme: posicionamento correto (5-7 cm acima da ferida), tensão adequada (pulso distal ausente e sangramento controlado), horário registrado. Se mal posicionado ou insuficiente: reaplique ou adicione segundo TQ proximal ao primeiro. NUNCA remova torniquete no campo sem suporte médico avançado. (2) CURATIVOS COMPRESSIVOS (wound packing): inspecione a ferida — o curativo ainda está no lugar? Há sangramento ativo? Se deslocado: reaplique packing com curativo hemostático e compressão manual por 3-5 minutos. (3) NOVAS HEMORRAGIAS: faça a varredura de corpo completo (head-to-toe scan) — procure sangue em áreas não examinadas na zona quente. Verifique: couro cabeludo, face, pescoço, virilhas (área juncional — não acessível por TQ), axilas (área juncional). (4) HEMORRAGIA JUNCIONAL: axilas e virilha — use curativo hemostático com pressão direta intensa ou dispositivo específico (JETTQ, Combat Gauze com pressão). ÁREA JUNCIONAL DO PESCOÇO: pressão direta mantida sem comprimir a traqueia bilateralmente.",
+        "dica_instrutor": "Simule reassessment completo de hemorragia no manequim com TQ mal posicionado e packing deslocado. Pratique a decisão de reposicionar vs. manter. Enfatize o scan de áreas juncionais.",
+        "erros_comuns": [
+          "Assumir que o TQ aplicado na zona quente está correto sem reassessar — pode estar insuficiente",
+          "Não inspecionar áreas juncionais (axilas, virilhas) — hemorragia oculta frequente",
+          "Remover curativo hemostático para inspecionar — desfaz o tamponamento formado"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Reavaliação de via aérea, respiração e circulação",
+        "descricao": "VIA AÉREA (A): (1) Confirme perviedade — vítima inconsciente: posição lateral de segurança ou adjuvantes de via aérea (cânula nasofaríngea). Verifique se a cânula está posicionada e não obstruída. Se posição da cabeça adequada: reclinaçao + elevação do mento. (2) Vítima com ferida penetrante cervical ou queimadura facial: reavalie sinais de obstrução (estridor, rouquidão, edema). (3) Resolução de obstrução: manobra de Heimlich se corpo estranho; cricotireoidotomia se obstrução intransponível com kit disponível. RESPIRAÇÃO (R): (4) Chest seal aplicado na zona quente: verifique se está aderido. Se o paciente piorou: suspeite de PTX-H — levante a borda do chest seal (se não ventilado) por 2-3 segundos para alívio. Se não melhorar: descompressão com agulha no 2°-5° EIC. (5) Avalie ambos os lados do tórax: ausculta (murmúrio vesicular) ou percussão (hipertimpanismo no PTX). (6) Tórax instável: vários segmentos costais fraturados — ventilação paradoxal. Aplicar pressão manual gentil ou curativo oclusivo não compressivo. CIRCULAÇÃO (C): (7) Acesso vascular: se não estabelecido na zona quente — IV periférico 14-16G ou IO se acesso impossível. (8) Reposição volêmica: ringer lactato ou plasma liofilizado se disponível. TCCC recomenda hipotensão permissiva (PAS 80-90 mmHg em trauma penetrante sem TCE; 90 mmHg se TCE). (9) TXA (ácido tranexâmico): se não administrado na zona quente e indicado (trauma penetrante grave, <3 horas do trauma) — 1g IV em 10 min. (10) Analgesia: Fentanila intranasal (1,5 mcg/kg) ou oral (OTFC — pastilha) se dor intensa e paciente alerta. Evitar morfina IV sem monitoração.",
+        "dica_instrutor": "Pratique o MARCHE completo em sequência no manequim. Simule PTX-H com deterioração após chest seal. Pratique acesso IO em cenário de estresse de tempo. Discuta hipotensão permissiva.",
+        "erros_comuns": [
+          "Não reavaliar o chest seal na zona fria — pode ter descolado durante o transporte",
+          "Infundir grande volume de cristalóides em trauma penetrante — dilui fatores de coagulação e piora hemorragia",
+          "Administrar TXA >3 horas após o trauma — perde eficácia e pode ser prejudicial"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Prevenção de hipotermia, analgesia, antibióticos e documentação",
+        "descricao": "HIPOTERMIA (H): (1) PREVENÇÃO PRIORITÁRIA: a tríade letal (hipotermia + acidose + coagulopatia) aumenta a mortalidade exponencialmente. Meta: manter temperatura central >36°C. (2) Remova roupas molhadas com sangue ou chuva. (3) Envolva com cobertor aluminizado (Blizzard Survival Blanket). (4) Fluidos aquecidos se disponíveis. (5) Proteja do vento e do chão frio (isolante embaixo da vítima). TUDO O MAIS (E — Everything else): (6) SCAN SECUNDÁRIO: examine sistematicamente cabeça → pescoço → tórax → abdome → pelve → membros inferiores → membros superiores → dorso. Busque lesões não identificadas na zona quente — fraturas, luxações, feridas ocultas. (7) IMOBILIZAÇÃO DE FRATURAS: fraturas de membros: tala improvisada com material disponível (bandagem israelense + graveto, maca dobrável). Fratura pélvica suspeita: cinto pélvico (pelvic binder) ou lençol dobrado. (8) ANALGESIA: Fentanila ou morfina conforme protocolos disponíveis. Registre no cartão. (9) ANTIBIÓTICOS: em ferida penetrante aberta (visceral, óssea, contaminada) — administrar antibiótico se disponível no kit (ertapenem IM ou moxifloxacino VO conforme protocolo da missão). (10) DOCUMENTAÇÃO: Preencha o DD Form 1380 com TODAS as intervenções, horários e medicamentos. Fixe visivelmente à vítima. Este é o momento — no handoff, a informação do campo é transmitida e o cartão deve estar completo.",
+        "dica_instrutor": "Execute o scan secundário sistematizado no manequim. Simule o preenchimento do cartão TCCC sob pressão de tempo. Pratique aplicação de cinto pélvico improvisado. Discuta a tríade letal.",
+        "erros_comuns": [
+          "Não cobrir com cobertor aluminizado por 'não ser necessário' — hipotermia é silenciosa e letal",
+          "Não fazer scan secundário na zona fria — fraturas e lesões adicionais são frequentemente descobertas nesta fase",
+          "Preencher o cartão de memória após o handoff — imprecisão nos horários críticos"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "MARCHE: Massive hemorrhage → Airway → Respiration → Circulation → Hypothermia → Everything else",
+      "Reassessment de TQ: posição, tensão, horário — reaplique se inadequado",
+      "Scan de áreas juncionais (axilas, virilha, pescoço) — hemorragia oculta frequente",
+      "Chest seal reavaliado: PTX-H = levantar borda ou descompressão com agulha",
+      "Hipotensão permissiva: PAS 80-90 mmHg (trauma penetrante); 90 mmHg (com TCE associado)",
+      "TXA somente nas primeiras 3 horas do trauma — após, pode ser prejudicial",
+      "Cobertor aluminizado OBRIGATÓRIO — tríade letal (hipotermia + acidose + coagulopatia) é fatal"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "A tríade letal do trauma (hipotermia + acidose metabólica + coagulopatia dilucional) amplifica exponencialmente a mortalidade. A prevenção da hipotermia na zona fria é tão importante quanto o controle da hemorragia — envolva a vítima em cobertor aluminizado em TODOS os casos de trauma grave."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "TXA (ácido tranexâmico) perde eficácia e pode ser prejudicial quando administrado após 3 horas do trauma. Confirme o horário do trauma antes de administrar. Se o horário for desconhecido e o trauma aparentar ser recente, administre — o benefício supera o risco na dúvida das primeiras horas."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O checklist de transição deve ser executado independentemente de quão 'estável' a vítima parece após a zona quente. Lesões secundárias não detectadas são responsáveis por 25% das mortes preventáveis em combate. O checklist não é burocracia — é medicina baseada em evidência."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa o MARCHE completo em sequência correta durante a transição simulada", "peso": "Obrigatório" },
+      { "criterio": "Reassessa os TQs da zona quente e identifica inadequação quando simulada", "peso": "Essencial" },
+      { "criterio": "Aplica cobertor aluminizado e medidas anti-hipotermia", "peso": "Obrigatório" },
+      { "criterio": "Preenche o DD Form 1380 com todas as intervenções durante o cenário", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Na reavaliação do chest seal na zona fria, o paciente apresenta piora respiratória progressiva com hipotensão. Qual a conduta imediata?",
+        "alternativas": [
+          "Remover o chest seal e aplicar curativo compressivo de três lados",
+          "Levantar a borda do chest seal (se não ventilado) por 2-3 segundos para alívio de pressão; se não melhorar, descomprimir com agulha",
+          "Administrar adrenalina IV e monitorar a resposta",
+          "Aumentar o fluxo de oxigênio e aguardar a chegada do suporte médico avançado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Piora respiratória + hipotensão após chest seal = pneumotórax hipertensivo até prova em contrário. O manejo escalonado é: (1) levantar a borda do chest seal não ventilado para liberar pressão acumulada — se melhorar, reaplicar; (2) se não melhorar em 5-10 segundos, descomprimir com agulha (2° EIC LHC ou 4°-5° EIC LAA). Remover o chest seal sem substituição aumenta o risco de pneumotórax aberto. Adrenalina não trata pneumotórax hipertensivo."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a meta de pressão arterial sistólica recomendada pelo TCCC em trauma penetrante SEM TCE associado?",
+        "alternativas": [
+          "≥120 mmHg — pressão normal para garantir perfusão orgânica",
+          "80-90 mmHg — hipotensão permissiva para reduzir perda hemorrágica e diluição de fatores",
+          "≤70 mmHg — hipotensão profunda para minimizar qualquer hemorragia",
+          "≥100 mmHg — pressão mínima para perfusão cerebral adequada"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A hipotensão permissiva (PAS 80-90 mmHg) em trauma penetrante sem TCE é recomendada pelo CoTCCC e pelo PHTLS. Manter pressão mais alta aumenta a hemorragia (maior pressão hidrostática na ferida) e dilui os fatores de coagulação com excesso de cristalóides. A exceção é TCE associado: nesse caso, a meta é PAS ≥90 mmHg para manter a perfusão cerebral mínima."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023", "ano": 2023 },
+    { "org": "Eastridge BJ et al.", "titulo": "Death on the battlefield (2001-2011): implications for the future of combat casualty care", "ano": 2012 },
+    { "org": "NAEMT/PHTLS", "titulo": "Prehospital Trauma Life Support, 10th Edition", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC", "diretriz": "TCCC Guidelines 2023 — Tactical Field Care", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-002-M04-A02",
+  "aula_anterior": "NT-TAT-002-M03-A05",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

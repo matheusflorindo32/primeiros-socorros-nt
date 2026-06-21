@@ -1,0 +1,149 @@
+{
+  "id": "NT-ESC-003-M03-A02",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M03",
+  "sequencia": 8,
+  "titulo": "Ventilação com BVM — Bolsa-Válvula-Máscara",
+  "subtitulo": "Dominando o dispositivo que mantém oxigenação durante a RCP",
+  "duracao_minutos": 90,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Identificar os componentes da BVM e suas funções (bolsa, válvula, máscara, reservatório)",
+    "Selecionar o tamanho correto de máscara para adultos e crianças",
+    "Aplicar a técnica E-C de vedação da máscara com um e dois socorristas",
+    "Fornecer volume correto de ventilação (expansão torácica visível, 0,5-0,6 L)",
+    "Conectar a BVM ao oxigênio suplementar (10-15 L/min)",
+    "Reconhecer e corrigir falhas de vedação e hiperventilação"
+  ],
+  "materiais": [
+    "BVM adulto completa (bolsa, máscara, válvula unidirecional, reservatório de O2)",
+    "BVM pediátrica (para demonstração comparativa)",
+    "Conjunto de máscaras (tamanhos 3, 4, 5 para adultos)",
+    "Manequim adulto com via aérea pérvia",
+    "Fonte de oxigênio com fluxômetro (se disponível)",
+    "Luvas de procedimento"
+  ],
+  "conteudo": {
+    "introducao": "A bolsa-válvula-máscara (BVM), também chamada AMBU (do fabricante original), é o dispositivo de ventilação manual mais importante na ressuscitação pré-hospitalar. Permite fornecer ventilações de resgate com volume controlado e, quando conectada ao oxigênio, atingir FiO2 superior a 90%. O domínio técnico da BVM é fundamental para qualquer profissional de saúde ou socorrista treinado — uma vedação inadequada é a causa mais comum de falha ventilatória durante a RCP.",
+    "contexto_clinico": "Estudos demonstram que a ventilação com BVM é tecnicamente desafiadora: até 40% dos socorristas solitários não conseguem manter vedação e volume adequados simultaneamente. A técnica de dois socorristas é significativamente superior em qualidade ventilatória. O AHA 2020 recomenda ventilação a cada 6 segundos quando via aérea avançada está instalada, e relação 30:2 sem via aérea avançada para minimizar interrupções nas compressões.",
+    "mnemonica": {
+      "acronimo": "BVM E-C",
+      "descricao": "E — dedos E (indicador e médio) seguram a máscara | C — polegar e anelar/mínimo formam o C na mandíbula | Criar vedação hermética | Comprimir apenas 1/3 da bolsa | Volume = expansão torácica visível"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Selecionar e montar a BVM corretamente",
+        "descricao": "Inspecione os componentes antes do uso: (1) BOLSA: autoinflável, rígida o suficiente para gerar pressão, com válvula de segurança de pressão pop-off (desbloqueie em RCP para garantir entrega do volume). (2) VÁLVULA UNIDIRECIONAL: garante fluxo de ar em uma direção apenas — saída da bolsa para a vítima durante insuflação, exalação da vítima para o ambiente. Nunca ao contrário. (3) MÁSCARA: transparente (para visualizar cianose e vômito), com cuff inflável, anatomicamente adaptada ao rosto. SELEÇÃO DO TAMANHO: Posicione a máscara sobre o rosto — a borda superior deve cobrir a ponte do nariz sem atingir os olhos, e a borda inferior deve se apoiar no sulco mentolabial (entre queixo e lábio inferior). Tamanhos comuns: 3 (face pequena/criança maior), 4 (adulto médio), 5 (adulto grande). (4) RESERVATÓRIO DE O2: conecte ao sistema de O2 com fluxo de 10-15 L/min para FiO2 >90%. Sem reservatório, a FiO2 é de apenas ~40-60%. (5) CONEXÃO: encaixe a máscara na válvula e a válvula na bolsa. Verifique a permeabilidade do conjunto antes de aplicar na vítima.",
+        "dica_instrutor": "Mostre as peças desmontadas e peça aos alunos para montar. Demonstre a diferença de FiO2 com e sem reservatório. Mostre a válvula pop-off e quando desativá-la.",
+        "erros_comuns": [
+          "Máscara de tamanho incorreto — vedação impossível",
+          "Esquecer de conectar o reservatório de O2 — FiO2 inadequada",
+          "Válvula unidirecional invertida — impede ventilação"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica E-C de vedação com um socorrista",
+        "descricao": "A técnica E-C é o método padrão para manter vedação hermética com uma mão enquanto a outra comprime a bolsa. POSICIONAMENTO: posicione-se atrás da cabeça da vítima. TÉCNICA: (1) Com a mão dominante: polegar e indicador formam o 'C' sobre a máscara (indicador na parte superior, polegar na inferior), pressionando firmemente para criar vedação. Os dedos médio, anelar e mínimo formam o 'E' sob a mandíbula, tracioando-a para cima e para frente (inclinação da cabeça com elevação do queixo). (2) Com a outra mão: comprima 1/3 da bolsa (adulto = ~500-600 mL — apenas o suficiente para VER o tórax subir). (3) FREQUÊNCIA: uma ventilação a cada 5-6 segundos quando houver via aérea avançada; relação 30:2 sem via aérea avançada (pausa de 1-1,5s para a ventilação). (4) VERIFIQUE: o tórax deve subir visivelmente a cada ventilação. Escape de ar pela máscara (ruído) = vazamento = reposicione a máscara. TÉCNICA DE DOIS SOCORRISTAS: socorrista 1 usa ambas as mãos para vedação E-C bilateral (quatro dedos sob cada lado da mandíbula, polegares sobre a máscara); socorrista 2 comprime a bolsa com as duas mãos. Esta técnica produz ventilações de qualidade significativamente superior.",
+        "dica_instrutor": "Treine a técnica em manequim com inspeção visual de expansão torácica. Faça alunos tentarem com uma mão — depois com dois socorristas. A diferença de vedação é imediatamente percebida.",
+        "erros_comuns": [
+          "Pressionar apenas a máscara sem tracionar a mandíbula — obstrui a via aérea",
+          "Comprimir toda a bolsa — hiperventilação e distensão gástrica",
+          "Não verificar expansão torácica como confirmação de ventilação efetiva",
+          "Pausas excessivas nas compressões para ventilar — >10 segundos é prejudicial"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Hiperventilação — o erro mais perigoso",
+        "descricao": "Hiperventilação durante a RCP é um erro comum e potencialmente fatal. CONSEQUÊNCIAS: (1) aumento da pressão intratorácica que impede o retorno venoso ao coração (reduz débito cardíaco durante compressões), (2) distensão gástrica com risco de regurgitação e broncoaspiração, (3) hipocapnia (CO2 baixo) que causa vasoconstrição cerebral. COMO EVITAR: (1) Volume correto = apenas o suficiente para o tórax subir visivelmente (~500-600 mL em adulto = 1/3 da bolsa adulto). (2) Duração da ventilação = 1 segundo. (3) Frequência = não exceder 10 ventilações/minuto (1 a cada 6 segundos com via aérea avançada). (4) Sem via aérea avançada: 30 compressões → 2 ventilações (1 segundo cada). CONEXÃO AO O2: fluxo de 10-15 L/min garante reservatório cheio entre as ventilações. Fluxo menor não recarrega o reservatório adequadamente. MONITORAMENTO: em ambiente com capnógrafo, ETCO2 de 35-40 mmHg indica ventilação adequada durante a RCP.",
+        "dica_instrutor": "Use manequim com estômago inflável para demonstrar distensão gástrica. Simule o regurgitação (com água) ao esvaziar o estômago — impacto visual forte nos alunos.",
+        "erros_comuns": [
+          "Ventilar a cada compressão (técnica de 1:1) — hiperventilação grave",
+          "Comprimir a bolsa muito rapidamente sem pausa para a ventilação",
+          "Não reconhecer distensão abdominal como sinal de hiperventilação"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Tamanho da máscara: ponte do nariz à prega mentolabial — trop grande = sem vedação",
+      "Técnica E-C: C segura a máscara, E traciona a mandíbula para frente",
+      "Volume correto = 1/3 da bolsa = tórax subir visivelmente = ~500-600 mL",
+      "Hiperventilação é letal: não exceder 10 ventilações/min com VA avançada",
+      "2 socorristas: vedação bilateral E-C + compressão com duas mãos = muito superior",
+      "O2 a 10-15 L/min com reservatório = FiO2 >90%",
+      "Sem reservatório de O2: FiO2 apenas 40-60% — insuficiente em PCR"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Hiperventilação durante a RCP aumenta a pressão intratorácica, reduz o retorno venoso e pode causar regurgitação com broncoaspiração. Mantenha o ritmo de 1 ventilação a cada 6 segundos (10/min) com via aérea avançada."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Vedação inadequada (escape de ar) anula a ventilação. Reposicione a máscara antes de continuar — compressões sem ventilação efetiva são preferíveis a tentar ventilar sem vedação."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A válvula pop-off de segurança da BVM deve ser DESATIVADA durante a RCP para garantir a entrega do volume programado, especialmente em vias aéreas resistentes (broncoespasmo, obesidade)."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Seleciona o tamanho correto de máscara e monta a BVM corretamente", "peso": "Essencial" },
+      { "criterio": "Aplica técnica E-C com vedação efetiva (sem escape audível)", "peso": "Obrigatório" },
+      { "criterio": "Fornece ventilação com volume correto (expansão torácica visível, não excessiva)", "peso": "Obrigatório" },
+      { "criterio": "Mantém frequência de ventilação correta (não hiperventila)", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante RCP com via aérea avançada instalada, qual a frequência correta de ventilações com BVM?",
+        "alternativas": [
+          "1 ventilação a cada 2 segundos (30 ventilações/min)",
+          "1 ventilação a cada 6 segundos (10 ventilações/min)",
+          "2 ventilações a cada 30 compressões (assíncrono)",
+          "1 ventilação a cada 2 compressões (1:2)"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Com via aérea avançada (tubo ET, máscara laríngea), as ventilações são assíncronas às compressões: 1 ventilação a cada 6 segundos (10/min). Sem via aérea avançada, usa-se 30:2. Frequências maiores causam hiperventilação, aumentam pressão intratorácica e reduzem a eficácia das compressões."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual a FiO2 aproximada atingida com BVM conectada a O2 a 15 L/min COM reservatório?",
+        "alternativas": [
+          "21% (ar ambiente)",
+          "40-60%",
+          "Maior que 90%",
+          "100%"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "BVM com reservatório e O2 a 10-15 L/min atinge FiO2 >90%. Sem reservatório, atinge apenas 40-60% pois o ar ambiente dilui o O2 durante a fase inspiratória. A FiO2 de 100% é atingida apenas com sistemas de circuito fechado e fluxo adequado."
+      },
+      {
+        "id": 3,
+        "pergunta": "O que significa 'técnica E-C' na ventilação com BVM?",
+        "alternativas": [
+          "E = expiração, C = compressão — refere-se ao ciclo ventilatório",
+          "E = os três dedos sob a mandíbula em forma de E; C = polegar e indicador em C sobre a máscara",
+          "E = extensão do pescoço; C = compressão da bolsa",
+          "E = elevar a cabeça; C = cobrir o nariz com a máscara"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A técnica E-C descreve a posição dos dedos: o polegar e indicador formam o 'C' sobre a máscara para pressionar e vedar, enquanto os dedos médio, anelar e mínimo formam o 'E' sob a mandíbula para tracionar a via aérea para frente. Esta técnica simultânea mantém a via aérea aberta e a vedação da máscara."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines for CPR and ECC", "ano": 2020, "doi": "10.1161/CIR.0000000000000916" },
+    { "org": "ILCOR", "titulo": "2020 International Consensus on CPR Science with Treatment Recommendations", "ano": 2020 },
+    { "org": "NAEMT", "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "AHA", "diretriz": "BLS Provider Manual 2020 + Focused Updates 2023", "versao": "2020/2023", "ano": 2023 },
+  "proxima_aula": "NT-ESC-003-M03-A03",
+  "aula_anterior": "NT-ESC-003-M03-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

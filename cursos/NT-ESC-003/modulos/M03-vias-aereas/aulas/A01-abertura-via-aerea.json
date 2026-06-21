@@ -1,0 +1,231 @@
+{
+  "id": "NT-ESC-003-M03-A01",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M03",
+  "sequencia": 7,
+  "titulo": "Abertura de Via Aérea — Manobras Manuais e Cânulas",
+  "subtitulo": "A via aérea é prioridade: abrir, manter, proteger",
+  "duracao_minutos": 60,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Executar a manobra de inclinação da cabeça/elevação do queixo (head-tilt chin-lift) com técnica correta, indicando suas contraindicações",
+    "Realizar a manobra de tração da mandíbula (jaw thrust) em vítima com suspeita de trauma cervical",
+    "Selecionar o tamanho correto da cânula orofaríngea (Guedel) usando o método lóbulo da orelha à comissura labial",
+    "Inserir a cânula orofaríngea com técnica correta usando espátula (abaixador de língua)",
+    "Identificar as contraindicações absolutas da cânula orofaríngea (paciente consciente/semiconsciente)",
+    "Inserir a cânula nasofaríngea (NPA) com técnica lubrificada e lateralidade correta",
+    "Identificar as contraindicações da cânula nasofaríngea (suspeita de fratura de base do crânio)"
+  ],
+  "materiais": [
+    "Manequim adulto com via aérea anatômica para inserção de cânulas",
+    "Conjunto de cânulas orofaríngeas (Guedel) tamanhos 0 ao 5 (neonato ao adulto grande)",
+    "Conjunto de cânulas nasofaríngeas (NPA) tamanhos 6, 7, 8 mm de DI",
+    "Abaixadores de língua (espátulas de madeira e de metal)",
+    "Gel lubrificante hidrossolúvel (para NPA)",
+    "Luvas de procedimento",
+    "Régua ou fita métrica (para demonstração do método de seleção de tamanho)",
+    "Manequim de lactente/criança (para demonstração pediátrica)"
+  ],
+  "conteudo": {
+    "introducao": "A manutenção de uma via aérea (VA) pérvia é a intervenção mais imediatamente salvadora em qualquer emergência. Antes de qualquer medicamento, qualquer compressão, qualquer desfibrilação — a via aérea precisa estar aberta. Em vítimas inconscientes, o relaxamento da musculatura faríngea e a queda da língua para a hipofaringe são a causa mais comum de obstrução — e uma obstrução simples de língua pode ser revertida em segundos com uma manobra manual correta. As cânulas orofaríngea (COF/Guedel) e nasofaríngea (CNF/NPA) são dispositivos de suporte à via aérea que mantêm a abertura criada pelas manobras manuais, especialmente úteis quando o socorrista precisa das mãos para outras tarefas.",
+    "contexto_clinico": "Estudos de ressuscitação pré-hospitalar mostram que a falha em manter a via aérea aberta é a causa de hipóxia progressiva em até 30% dos casos de PCR fora do hospital. A obstrução de VA em inconscientes é um processo dinâmico: a abertura criada pelo head-tilt chin-lift pode se desfazer se o socorrista desvia a atenção por segundos. As cânulas orofaríngeas são dispositivos de baixo custo, simples de usar e altamente eficazes para manter a VA pérvia em vítimas inconscientes — e são parte integrante do kit BLS de socorristas profissionais. A seleção incorreta do tamanho (grande ou pequena demais) pode causar obstrução adicional ou reflexo laríngeo com broncoespasmo e laringoespasmo.",
+    "mnemonica": {
+      "acronimo": "ABRIR-VA",
+      "descricao": "A — Avalie o nível de consciência (consciente = NÃO use COF; inconsciente = considere COF/NPA) | B — Base da língua obstrui? (sim em 90% dos inconscientes — manobra manual primeiro) | R — Realize head-tilt chin-lift (sem trauma) ou jaw thrust (trauma cervical) | I — Insira cânula se necessário (COF: tamanho correto; NPA: lubrificada, sem FBC suspeita) | R — Reavalie patência após cada manobra (expansão torácica nas ventilações confirma VA aberta) | V — Via aérea definitiva se necessário (TOT/LMA — profissional habilitado) | A — Aspire se houver secreção/vômito obstruindo (técnica de aspiração — ver A03)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Manobras manuais de abertura de VA: head-tilt chin-lift e jaw thrust",
+        "descricao": "HEAD-TILT CHIN-LIFT (Inclinação da cabeça/elevação do queixo): MECANISMO: A extensão do pescoço traciona a musculatura pré-traqueal e o osso hióide para cima e para frente, elevando a base da língua da parede posterior da faringe. A elevação do queixo complementa esse mecanismo tracionando a mandíbula e a língua nela fixada. INDICAÇÃO: Toda vítima adulta ou pediátrica sem suspeita de trauma cervical. TÉCNICA DETALHADA: (1) Posicione uma mão na fronte da vítima, com a palma plana; (2) Pressione firmemente para baixo e para trás — a cabeça deve estender no pescoço, não apenas rodar; (3) Com a ponta dos dedos médio e anelar da outra mão, eleve a sínfise mentoniana (parte óssea do queixo) para cima — nunca comprima a parte mole abaixo do queixo, pois isso comprime a VA; (4) O posicionamento ideal é atingido quando o lóbulo da orelha e o mento estão no mesmo plano horizontal ou quando o canal auditivo externo está alinhado com o ombro (para adultos). CONTRAINDICAÇÃO: Suspeita de trauma cervical (acidente de veículo, queda de altura, mergulho em local raso, trauma direto na cabeça/pescoço). JAW THRUST (Tração da mandíbula): MECANISMO: Subluxação anterior da mandíbula sem movimentação cervical — a mandíbula desloca para frente arrastando a língua e abrindo a faringe posterior. INDICAÇÃO: Toda vítima com suspeita de lesão da coluna cervical. TÉCNICA: (1) Posicione-se atrás da cabeça da vítima; (2) Coloque os polegares nas maçãs do rosto bilateralmente; (3) Posicione os dedos indicador, médio e anelar atrás dos ângulos posteriores da mandíbula bilateralmente; (4) Empurre a mandíbula para cima e para frente (sentido cefalocaudal e anterior) — a mandíbula deve deslocar sem que a cabeça se mova. HIERARQUIA DE ABERTURA: Se o jaw thrust for insuficiente para abrir a VA e a vítima permanecer em apneia, use o head-tilt chin-lift — a hipóxia mata mais rápido do que a lesão medular hipotética.",
+        "dica_instrutor": "Faça cada aluno realizar ambas as manobras no manequim e observar a diferença na posição da língua (se o manequim tiver VA transparente). Simule o cenário de trauma: 'Você chegou a um acidente de carro. A vítima está inconsciente. O que você faz?' — observe se o aluno usa head-tilt (errado) ou jaw thrust (correto).",
+        "erros_comuns": [
+          "Comprimir a parte mole sob o queixo ao invés da parte óssea — fecha a VA em vez de abrir",
+          "Extensão insuficiente da cabeça — língua permanece caída sobre a hipofaringe",
+          "Usar head-tilt chin-lift em vítima de trauma sem justificativa clínica documentada",
+          "Realizar jaw thrust assimetricamente (apenas de um lado) — abertura inadequada da VA",
+          "Não manter a manobra durante toda a ventilação — a VA se fecha entre as compressões na peça"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Cânula orofaríngea (Guedel/COF) — seleção, inserção e contraindicações",
+        "descricao": "DISPOSITIVO: A cânula orofaríngea (COF), também chamada cânula de Guedel ou cânula de Mayo, é um dispositivo rígido de plástico em forma de arco que se insere pela boca e mantém a língua afastada da parede posterior da faringe, preservando a permeabilidade da via aérea sem esforço manual contínuo. TAMANHOS DISPONÍVEIS: 0 (neonato) / 1 (lactente) / 2 (criança pequena) / 3 (adulto pequeno) / 4 (adulto médio — mais comum) / 5 (adulto grande). Cada tamanho é identificado por código de cores nos dispositivos padronizados. SELEÇÃO DO TAMANHO CORRETO: Método lóbulo da orelha à comissura labial: segure a cânula ao longo da lateral do rosto da vítima — a flange (aba) deve ficar na comissura labial e a ponta curva deve alcançar o lóbulo da orelha. Método alternativo: da comissura labial ao ângulo da mandíbula. Uma cânula PEQUENA demais não afasta a língua suficientemente. Uma cânula GRANDE demais pode estimular o reflexo de vômito ou causar laringoespasmo, além de empurrar a epiglote para frente obstruindo a VA. TÉCNICA DE INSERÇÃO COM ESPÁTULA (PREFERIDA): (1) Selecione o tamanho correto; (2) Abra a boca da vítima com a técnica cruzada (dedo indicador no maxilar superior e polegar na mandíbula, com movimento de tesoura); (3) Use um abaixador de língua (espátula) para deprimir a língua lateralmente ou inferiormente; (4) Insira a cânula com a curvatura voltada para baixo (ponta para cima/palatina) seguindo a curvatura natural da língua e do palato, deslizando sobre a espátula; (5) Avance até que a flange esteja nos lábios. TÉCNICA DE INSERÇÃO ALTERNATIVA (SEM ESPÁTULA — ADULTOS): Inserir com a curvatura para cima (invertida/rotacionada 180°) e, ao atingir a base da língua, girar 180° para a posição final. NÃO use essa técnica em crianças — risco de laceração de palato mole. CONTRAINDICAÇÕES ABSOLUTAS: (1) Paciente consciente ou semiconsciente com reflexo de vômito preservado — a estimulação da orofaringe causa vômito com risco de broncoaspiração; (2) Trauma oral extenso com sangramento (pode piorar o sangramento); (3) Suspeita de obstrução completa por corpo estranho sólido (corpo estranho sólido — usar técnica OVACE).",
+        "dica_instrutor": "Demonstre a seleção do tamanho no manequim e em um aluno voluntário (apenas medir, não inserir no aluno). Mostre a diferença visual entre cânula correta, pequena demais e grande demais. Faça cada aluno inserir no manequim com e sem espátula. Simule a contraindicação: 'O paciente gemeu e reagiu — o que fazer com a cânula?' (remova imediatamente).",
+        "erros_comuns": [
+          "Inserir sem espátula em criança com técnica rotacionada — lacera o palato mole",
+          "Não medir o tamanho — inserir a cânula 'no olho' resulta em tamanho frequentemente errado",
+          "Inserir em paciente com reflexo de vômito preservado — indução de vômito e broncoaspiração",
+          "Avançar com força se houver resistência — pode lacerar ou obstruir em vez de abrir a VA",
+          "Não fixar a cânula após a inserção — pode ser expelida pelo reflexo de vômito"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cânula nasofaríngea (NPA) — indicações, seleção e inserção",
+        "descricao": "DISPOSITIVO: A cânula nasofaríngea (NPA — Nasopharyngeal Airway) é um tubo flexível de borracha ou silicone que é inserido por uma narina e posicionado na nasofaringe, mantendo uma via de comunicação entre o ar externo e a faringe superior. É melhor tolerada do que a COF em pacientes semiconscientes ou com reflexo de vômito leve. INDICAÇÕES ESPECÍFICAS DA NPA: (1) Paciente semiconsciente com reflexo de vômito que não tolera a cânula orofaríngea; (2) Trismo (contração espástica dos masseteres) impossibilitando abertura da boca para COF; (3) Trauma oral/maxilofacial impedindo o uso de COF; (4) Criança cooperativa que necessita de VA mas reage à COF. SELEÇÃO DO TAMANHO: O diâmetro interno (DI) correto equivale ao diâmetro da narina (teste clínico: a NPA deve deslizar na narina sem resistência excessiva). Referência prática: o dedo mindinho da própria vítima tem diâmetro similar à NPA correta. Tamanhos comuns: DI 6 mm (criança grande/adulto pequeno), DI 7 mm (adulto médio — mais comum), DI 8 mm (adulto grande). O COMPRIMENTO é tão importante quanto o diâmetro: da narina à lóbulo da orelha + 2 cm. NPA muito longa pode estimular a laringe e causar laringoespasmo ou broncoespasmo. TÉCNICA DE INSERÇÃO: (1) Use luvas; (2) Lubrifique a cânula externamente com gel hidrossolúvel (lidocaína gel 2% se disponível — anestesia local); (3) Selecione a narina DIREITA como padrão (a curvatura da NPA corresponde à anatomia nasal direita na maioria dos modelos); se a narina direita estiver obstruída, use a esquerda; (4) Insira a ponta suavemente com o bisel (chanfro) voltado para o septo nasal; (5) Avance suavemente com movimento de rotação leve — NUNCA force; se houver resistência significativa, tente a outra narina; (6) Avance até que a flange (aba externa) esteja na narina; (7) Verifique a patência da VA com ventilação e expansão torácica. CONTRAINDICAÇÕES: (1) Suspeita de FRATURA DE BASE DO CRÂNIO: os sinais incluem equimose periorbitária bilateral (olhos de guaxinim/panda), equimose retroauricular (sinal de Battle), hemotímpano (sangue no canal auditivo), rinorreia liquórica (líquor pelo nariz), otorreia liquórica. Nesses casos, a NPA pode penetrar na fossa craniana anterior através da fossa cribriforme e causar lesão intracraniana adicional; (2) Coagulopatia grave — sangramento de difícil controle pela narina após inserção; (3) Suspeita de fratura de ossos nasais com deformidade (relativa).",
+        "dica_instrutor": "Demonstre os sinais de fratura de base do crânio usando imagens clínicas (sinal de Battle, olhos de guaxinim). Faça os alunos memorizarem esses sinais antes de praticar a inserção da NPA — a contraindicação é absoluta e pode salvar vidas. Peça que cada aluno insira a NPA lubrificada no manequim, prestando atenção no ângulo de inserção e na rotação suave.",
+        "erros_comuns": [
+          "Inserir NPA sem lubrificação — resistência aumentada, possível laceração da mucosa nasal e epistaxe",
+          "Inserir com bisel voltado lateralmente em vez de para o septo — trauma da turbina nasal",
+          "Forçar a inserção com resistência — pode fraturar cornetos nasais",
+          "Ignorar sinais de fratura de base do crânio e inserir NPA — risco de penetração intracraniana",
+          "Não verificar a patência da VA após inserção — a cânula pode estar dobrada ou mal posicionada"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Monitoramento e manutenção da via aérea após a inserção",
+        "descricao": "A abertura da via aérea não é uma ação pontual — é um processo contínuo de monitoramento. VERIFICAÇÃO DE PATÊNCIA APÓS QUALQUER INTERVENÇÃO: A VA aberta é confirmada por: (1) Expansão torácica visível durante as ventilações; (2) Fluxo de ar audível/palpável durante a expiração; (3) Ausência de resistência ao insuflar (ventilação fácil); (4) Se disponível: capnografia (CO2 expirado confirmado). VA PARCIALMENTE OBSTRUÍDA: Sons: estridor inspiratório (gargarejo ou chiado de alta frequência) = obstrução parcial da VA superior, geralmente acima das cordas vocais. Tratamento: reposicionamento ou troca de tamanho da cânula, ou sucção de secreções. VA TOTALMENTE OBSTRUÍDA: Ausência de fluxo de ar, tórax não se eleva nas tentativas de ventilação. Tratamento imediato: reposicionar a via aérea (head-tilt/jaw thrust mais agressivo), trocar o tamanho da cânula, aspirar secreções, ou se for corpo estranho sólido — protocolo OVACE. MONITORAMENTO CONTÍNUO DA COF/NPA: Verifique a cada 2-3 minutos se: (1) A cânula permanece bem posicionada (não foi deslocada); (2) Não há vômito ou secreção obstruindo; (3) O paciente permanece inconsciente (emergência de consciência = remova a COF imediatamente). Se o paciente em uso de COF tosse, gag (reflexo de engasgo) ou vomitar: remova a COF imediatamente, lateralize a cabeça, aspire o vômito e reavalie a VA.",
+        "dica_instrutor": "Simule o cenário de emergência de consciência com COF: o manequim 'reage' (instrutor movimenta o manequim simulando engasgo). O aluno deve reconhecer o reflexo de engasgo e remover a COF imediatamente. Treine a remoção rápida — puxar diretamente para fora com movimento suave.",
+        "erros_comuns": [
+          "Não verificar a expansão torácica após inserir a cânula — confirmar patência é passo obrigatório",
+          "Manter a COF em paciente que começa a reagir (reflexo de engasgo) — provoca vômito e aspiração",
+          "Não aspirar secreções que obstruem a cânula após a inserção",
+          "Confundir estridor com ventilação adequada — estridor indica obstrução parcial, não VA livre",
+          "Assumir que a cânula permanece na posição inicial sem reavaliar periodicamente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Head-tilt chin-lift: sem trauma cervical — estenda a cabeça e eleve o queixo pela parte ÓSSEA",
+      "Jaw thrust: trauma cervical suspeito — subluxe a mandíbula para frente SEM mover o pescoço",
+      "COF (Guedel): tamanho = comissura labial ao lóbulo da orelha; SOMENTE em inconscientes",
+      "COF contraindicada em: conscientes/semiconscientes com reflexo de vômito intacto",
+      "NPA: melhor tolerada em semiconscientes; lubrificar sempre; inserir pela narina DIREITA com bisel para o septo",
+      "NPA contraindicada em: suspeita de fratura de base do crânio (sinal de Battle, olhos de guaxinim, hemotímpano, rinorreia liquórica)",
+      "Patência da VA confirmada por: expansão torácica visível + ausência de resistência nas ventilações",
+      "Remova a COF imediatamente se o paciente tossir, engasgar ou vomitar"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA insira cânula nasofaríngea (NPA) em vítima com suspeita de fratura de base do crânio. Sinais: equimose retroauricular (sinal de Battle), equimose periorbitária bilateral (olhos de guaxinim/panda), hemotímpano, rinorreia ou otorreia de líquor. A NPA pode penetrar na fossa craniana anterior através da lâmina cribriforme e causar lesão cerebral irreversível."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "A cânula orofaríngea (COF/Guedel) é CONTRAINDICADA em pacientes conscientes ou semiconscientes com reflexo de vômito preservado. A estimulação da orofaringe desencadeia vômito imediato e risco de broncoaspiração grave. Se o paciente reagir após a inserção, remova a cânula IMEDIATAMENTE."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Cânula orofaríngea de tamanho incorreto pode PIORAR a obstrução de VA: cânula grande demais empurra a epiglote para frente, obstruindo a glote; cânula pequena demais não mantém a língua afastada. A medição correta (comissura labial ao lóbulo da orelha) é obrigatória."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "NUNCA insira a cânula nasofaríngea com força. Se houver resistência significativa ao avançar: tente rotacionar levemente ou use a outra narina. Forçar pode fraturar os cornetos nasais, causar epistaxe grave e criar falso trajeto."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em crianças, a técnica de inserção da COF com rotação 180° (sem espátula) é CONTRAINDICADA — pode lacerary o palato mole que é mais vascularizado e frágil. Use SEMPRE a espátula (abaixador de língua) para inserir a COF na posição final (curvatura para baixo desde o início) em crianças e lactentes."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa head-tilt chin-lift com extensão adequada e elevação pela parte óssea do queixo", "peso": "Obrigatório" },
+      { "criterio": "Executa jaw thrust bilateralmente com subluxação adequada sem mover o pescoço", "peso": "Obrigatório" },
+      { "criterio": "Seleciona corretamente o tamanho da COF pelo método comissura labial-lóbulo da orelha", "peso": "Obrigatório" },
+      { "criterio": "Insere a COF com espátula em posição anatômica correta (curvatura para baixo desde o início)", "peso": "Essencial" },
+      { "criterio": "Identifica as contraindicações da COF e demonstra remoção imediata ao sinal de reflexo de vômito", "peso": "Obrigatório" },
+      { "criterio": "Seleciona tamanho correto da NPA e insere com lubrificação, bisel para o septo, sem forçar", "peso": "Essencial" },
+      { "criterio": "Lista corretamente os sinais de fratura de base do crânio que contraindicam a NPA", "peso": "Obrigatório" },
+      { "criterio": "Verifica a patência da VA após cada manobra/inserção por expansão torácica nas ventilações", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Como selecionar o tamanho correto da cânula orofaríngea (Guedel) para um paciente adulto?",
+        "alternativas": [
+          "Selecionar o tamanho 4 para todos os adultos — é o tamanho universal para adultos acima de 18 anos",
+          "Medir da comissura labial ao lóbulo da orelha — a flange deve ficar nos lábios e a ponta deve alcançar o lóbulo",
+          "Selecionar pelo peso corporal: <60 kg = tamanho 3; 60-80 kg = tamanho 4; >80 kg = tamanho 5",
+          "Inserir e observar se o paciente reage — se não reagir, o tamanho está correto"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O método correto de seleção da COF é pela medida externa: a flange deve ficar na comissura labial e a ponta deve alcançar o lóbulo da orelha ao posicionar a cânula ao longo da lateral do rosto. Selecionar pelo peso ou inserir e verificar a reação é incorreto e pode resultar em tamanho errado com obstrução adicional da VA."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é a contraindicação ABSOLUTA para o uso de cânula nasofaríngea (NPA)?",
+        "alternativas": [
+          "Paciente com sangramento nasal leve (epistaxe)",
+          "Suspeita de fratura de base do crânio (sinal de Battle, olhos de guaxinim, hemotímpano, rinorreia liquórica)",
+          "Paciente semiconsciente que reage à cânula orofaríngea — indicação para NPA, não contraindicação",
+          "Presença de prótese dentária — impede a abertura adequada da boca para visualizar a NPA"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A fratura de base do crânio é contraindicação absoluta para a NPA pois a cânula pode penetrar na fossa craniana anterior através da lâmina cribriforme fraturada, causando lesão cerebral direta. Os sinais incluem: sinal de Battle (equimose retroauricular), olhos de guaxinim (equimose periorbitária bilateral), hemotímpano, rinorreia ou otorreia de líquor."
+      },
+      {
+        "id": 3,
+        "pergunta": "Por que a técnica de inserção da COF com rotação de 180° é contraindicada em crianças?",
+        "alternativas": [
+          "Porque crianças sempre necessitam de espátula menor — a rotação só é possível com espátulas de adulto",
+          "Porque o palato mole das crianças é mais vascularizado e frágil — a rotação pode lacerá-lo causando sangramento significativo",
+          "Porque crianças têm reflexo de vômito mais intenso e a rotação estimula mais a orofaringe",
+          "Não há contraindicação — a técnica com rotação é igualmente válida em adultos e crianças"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em crianças, o palato mole é mais vascularizado, mais frágil e tem anatomia diferente. A rotação de 180° da cânula durante a inserção pode laceralizar o palato mole, causando sangramento que pode obstruir a VA. Em crianças, use sempre a espátula (abaixador de língua) para deprimir a língua e inserir a COF na posição final (curvatura para baixo) desde o início."
+      },
+      {
+        "id": 4,
+        "pergunta": "Você instalou uma cânula orofaríngea em um paciente inconsciente. Minutos depois, o paciente começa a tossir e a apresentar reflexo de vômito. Qual é a conduta correta?",
+        "alternativas": [
+          "Manter a cânula e administrar antieméticos — o reflexo é esperado e cede espontaneamente",
+          "Pressionar a cânula com mais força para mantê-la na posição enquanto o reflexo passa",
+          "Remover a cânula imediatamente, lateralizar a cabeça da vítima, aspirar se houver vômito e reavaliar a VA",
+          "Substituir por cânula nasofaríngea mantendo a COF até a troca para não perder a abertura de VA"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Reflexo de tosse e gag após instalação da COF indica que o paciente está recuperando a consciência e o reflexo de proteção da VA. A COF deve ser REMOVIDA imediatamente para evitar vômito induzido. Lateralize a cabeça para prevenir aspiração, aspire secreções se necessário e reavalie se ainda há necessidade de suporte de VA."
+      },
+      {
+        "id": 5,
+        "pergunta": "Em qual situação o jaw thrust é preferível ao head-tilt chin-lift, mesmo que seja tecnicamente mais difícil?",
+        "alternativas": [
+          "Em pacientes obesos, pois a inclinação da cabeça é insuficiente pelo excesso de tecido adiposo no pescoço",
+          "Em pacientes em PCR sem pulso, pois o jaw thrust gera mais fluxo coronariano durante as compressões",
+          "Em vítimas de trauma com suspeita de lesão da coluna cervical, pois abre a VA sem estender o pescoço",
+          "Em todos os lactentes, pois o head-tilt chin-lift é contraindicado abaixo de 1 ano de idade"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O jaw thrust é indicado especificamente em vítimas de trauma com suspeita de lesão cervical (acidentes de veículo, quedas, mergulho em raso, trauma direto no pescoço/cabeça). Ele abre a VA por subluxação anterior da mandíbula sem requerer extensão do pescoço, minimizando o risco de lesão medular secundária. Se o jaw thrust for insuficiente e houver apneia persistente, o head-tilt é indicado como último recurso — a hipóxia é mais imediata e fatal."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (CoSTR)",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001173"
+    },
+    {
+      "org": "Roberts JR, Custalow CB, Thomsen TW",
+      "titulo": "Roberts and Hedges' Clinical Procedures in Emergency Medicine and Acute Care, 7th Edition — Airway Management",
+      "ano": 2019
+    },
+    {
+      "org": "SBC — Sociedade Brasileira de Cardiologia",
+      "titulo": "Atualização das Diretrizes de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência — SBC 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider Guidelines / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M03-A02",
+  "aula_anterior": "NT-ESC-003-M02-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "NT-TAT-001-M05-A03",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M05",
+  "sequencia": 18,
+  "titulo": "Queimaduras em Combate — Fogo, Explosão e Agentes Químicos",
+  "subtitulo": "Queimadura não mata no campo — hemorragia e vias aéreas matam",
+  "duracao_minutos": 45,
+  "nivel": "avancado",
+  "objetivos": [
+    "Classificar queimaduras por profundidade (1°, 2° e 3° grau) e estimar a área corporal queimada (Regra dos Noves)",
+    "Identificar queimaduras de via aérea e sinais de inalação de fumaça com indicação de evacuação prioritária",
+    "Aplicar o resfriamento correto (água corrente por 20 minutos) nas primeiras horas",
+    "Cobrir queimaduras com curativos não aderentes e manter a temperatura da vítima",
+    "Reconhecer queimaduras químicas e realizar descontaminação adequada antes de qualquer outro cuidado"
+  ],
+  "materiais": [
+    "Curativo não aderente (Telfa, gaze vaselinada) para demonstração",
+    "Cobertor de emergência aluminizado (Blizzard Survival Blanket)",
+    "Diagrama da Regra dos Noves impresso para cada aluno",
+    "Fotos educativas de queimaduras de 1°, 2° e 3° grau"
+  ],
+  "conteudo": {
+    "introducao": "Queimaduras representam 5-10% das lesões em combate moderno, com explosões e incêndio de veículos sendo as causas predominantes. Embora graves, as queimaduras raramente causam morte imediata no campo — hemorragia e obstrução de via aérea matam em minutos; a queimadura mata em horas a dias. A prioridade tática é tratar ameaças à vida (hemorragia, via aérea) ANTES de tratar a queimadura. O manejo pré-hospitalar correto da queimadura, no entanto, impacta diretamente o prognóstico a longo prazo.",
+    "contexto_clinico": "A mortalidade por queimadura está diretamente relacionada à extensão da superfície corporal queimada (SCQ%) e à profundidade. Queimaduras >20% SCQ causam resposta inflamatória sistêmica e choque distributivo. A queimadura de via aérea por inalação de fumaça quente ou gases tóxicos (CO, HCN) representa a complicação mais letal e exige evacuação imediata. No ambiente tático, a hipotermia é o principal agravante das queimaduras — a perda da barreira cutânea aumenta dramaticamente a perda de calor.",
+    "mnemonica": {
+      "acronimo": "QUEIM",
+      "descricao": "Q — Queimadura de via aérea? (evacuação prioritária) | U — Ufrie com água corrente 20 min (primeiras horas) | E — Estimativa da área (Regra dos Noves) | I — Isole com curativo não aderente | M — Mantenha aquecido (cobertor aluminizado) — hipotermia é letal"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificação da queimadura e Regra dos Noves",
+        "descricao": "PROFUNDIDADE: (1) PRIMEIRO GRAU (superficial): afeta apenas a epiderme. Pele vermelha, seca, dolorosa, sem bolhas. Exemplo: queimadura solar leve. NÃO inclui no cálculo da SCQ. (2) SEGUNDO GRAU (espessura parcial): afeta epiderme e derme. Pele vermelha, úmida, com BOLHAS (flictenas), muito dolorosa. Dois subtipos: superficial (rosado, úmido, muito doloroso — bom prognóstico) e profundo (pálido/esbranquiçado, menos doloroso por destruição de terminações nervosas — pior prognóstico, pode necessitar enxerto). (3) TERCEIRO GRAU (espessura total): destrói todas as camadas da pele, pode atingir gordura, músculo e osso. Pele escura/branca/cinza, coriácea, SEM dor (terminações nervosas destruídas), não forma bolhas. Sempre necessita enxerto. REGRA DOS NOVES (adulto): Cabeça + pescoço = 9% | Tórax anterior = 9% | Abdome anterior = 9% | Dorso superior = 9% | Dorso inferior = 9% | Cada braço = 9% | Cada coxa = 9% | Cada perna + pé = 9% | Períneo = 1%. CRIANÇA: cabeça = 18%, cada perna = 13.5% (proporções diferentes). QUEIMADURA DE MÃOS/PALMA: a palma da mão da vítima ≈ 1% da SCQ — útil para estimativas rápidas de pequenas áreas.",
+        "dica_instrutor": "Use o diagrama impresso da Regra dos Noves. Pratique estimativas com casos clínicos variados. Enfatize que queimadura de 1° grau NÃO entra no cálculo. Mostre fotos das diferentes profundidades.",
+        "erros_comuns": [
+          "Incluir queimadura de 1° grau no cálculo da SCQ — superestima a gravidade",
+          "Confundir queimadura de 3° grau com 2° grau profundo pela ausência de dor",
+          "Não considerar a face posterior do corpo — subestima a SCQ em queimados no dorso"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Queimadura de via aérea e sinais de inalação — evacuação prioritária",
+        "descricao": "A queimadura de via aérea por inalação de ar quente, vapor ou gases tóxicos de combustão é a complicação mais letal das queimaduras em ambiente fechado. SINAIS DE QUEIMADURA DE VIA AÉREA: (1) Queimadura facial (sobrancelhas, cílios, pelos nasais chamuscados). (2) Rouquidão, voz alterada, estridor (sons respiratórios de alta frequência). (3) Tosse com expectoração preta/carbonácea (fuligem na tosse). (4) Edema orofaríngeo visível (língua, palato edemaciados). (5) Dispneia progressiva. (6) Exposição a incêndio em espaço confinado (veículo, edificação). FISIOPATOLOGIA: o calor lesa diretamente a mucosa supraglótica. Gases tóxicos (monóxido de carbono — CO, cianeto de hidrogênio — HCN) causam intoxicação sistêmica. O EDEMA DA VIA AÉREA PROGRIDE RAPIDAMENTE — uma vítima com rouquidão pode perder a via aérea em 30-60 minutos. MANEJO NO CAMPO: (1) Oxigênio a 100% (máscara não reinalante) — mesmo sem hipóxia aparente — para deslocar CO da hemoglobina. (2) Posição sentada ou semissentada se consciente. (3) EVACUAÇÃO IMEDIATA — não espere evolução dos sinais. A intubação preventiva é procedimento hospitalar. TOXICIDADE POR CO: cefaleia, confusão, perda de consciência em exposição prolongada. Pele rósea-cereja é sinal tardio e incomum. Oximetria de pulso pode ser falsamente normal (CO-oxímetro é necessário para diagnóstico preciso).",
+        "dica_instrutor": "Mostre fotos de queimadura facial com cílios chamuscados. Simule a decisão de evacuação versus manejo no campo. Discuta a intoxicação por CO e a limitação da oximetria de pulso convencional.",
+        "erros_comuns": [
+          "Não reconhecer rouquidão como sinal de queimadura de via aérea — sinal crítico de obstrução iminente",
+          "Atrasar evacuação esperando 'piora dos sintomas' — a via aérea fecha rapidamente",
+          "Confiar na SpO2 normal em suspeita de intoxicação por CO — falsa tranquilidade"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Manejo da queimadura no campo — resfriamento, cobertura e prevenção da hipotermia",
+        "descricao": "PRIORIDADES NO CAMPO: (1) TRATE AMEAÇAS À VIDA PRIMEIRO: controle de hemorragia e via aérea têm PRIORIDADE ABSOLUTA sobre o tratamento da queimadura. (2) REMOVA A CAUSA: remova roupas em chamas (rolar no chão) ou saturadas de agente químico. ATENÇÃO: não remova roupas grudadas na pele — corte ao redor. Remova joias e relógios (edema progressivo pode causar síndrome compartimental). RESFRIAMENTO (primeiras 3 horas): (3) Água corrente fria (não gelada — 15-25°C) por 20 MINUTOS CONTÍNUOS nas queimaduras de 2° e 3° grau. Reduz dor, profundidade e inflamação. Gelo é CONTRAINDICADO — causa vasoconstrição e aprofunda a lesão. Após 3 horas, o resfriamento tem menor benefício. (4) PARA QUEIMADURAS >20% SCQ: resfrie localmente (não imersão total — hipotermia). COBERTURA: (5) Curativo NÃO ADERENTE (Telfa, gaze vaselinada, curativo hidrogel ou plástico alimentar estéril) — não use algodão nem gaze seca (adere à ferida). Cubra levemente, sem pressão. (6) Não estoure bolhas — proteção contra infecção. (7) Não aplique pasta de dente, manteiga, mel ou outros 'remédios caseiros' — aumentam risco de infecção. PREVENÇÃO DE HIPOTERMIA (PRIORITÁRIA): (8) Envolva a vítima em cobertor aluminizado após a cobertura da queimadura. A perda da barreira cutânea causa perda calórica massiva — hipotermia é o principal agravante em queimados. QUEIMADURA QUÍMICA: (9) DESCONTAMINAÇÃO ANTES DE TUDO: lave com água corrente abundante por 20-30 minutos. Remova roupas contaminadas com proteção (luvas). Para pó (cal viva): REMOVA O PÓ PRIMEIRO com escovação seca antes de lavar (a água ativa a cal, piorando a queimadura). QUEIMADURA ELÉTRICA: (10) Desconecte a fonte. Avalie disritmia (monitorização cardíaca). Há ponto de entrada E saída — lesão interna pode ser extensa.",
+        "dica_instrutor": "Simule a sequência completa: apagar fogo → remover roupas → resfriamento → cobertura → cobertor aluminizado. Enfatize gelo como contraindicado. Demonstre a técnica de queimadura química com descontaminação.",
+        "erros_comuns": [
+          "Usar gelo para resfriamento — aprofunda a queimadura por vasoconstrição",
+          "Estourar bolhas no campo — rompe a barreira protetora natural",
+          "Não cobrir com cobertor aluminizado — hipotermia agrava dramaticamente o prognóstico",
+          "Lavar queimadura por cal viva com água sem remover o pó primeiro — reação exotérmica piora a lesão"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Hemorragia e via aérea têm PRIORIDADE sobre tratamento da queimadura — sequência MARCH",
+      "Queimadura de via aérea: rouquidão + queimadura facial = evacuação imediata",
+      "Regra dos Noves: cabeça 9%, tronco anterior 18%, tronco posterior 18%, braço 9%, perna 18%, períneo 1%",
+      "Resfriamento: água corrente (não gelada, não gelo) por 20 minutos — apenas nas primeiras 3 horas",
+      "Cobertura: curativo não aderente (Telfa, plástico alimentar) — NUNCA gaze seca ou algodão",
+      "Cobertor aluminizado OBRIGATÓRIO — hipotermia é o maior agravante do queimado",
+      "Queimadura química por pó (cal): remova o pó ANTES de lavar com água"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Queimadura de via aérea (rouquidão, estridor, queimadura facial, tosse com fuligem) exige EVACUAÇÃO IMEDIATA. O edema da via aérea progride rapidamente — uma rouquidão leve pode evoluir para obstrução completa em 30-60 minutos. Oxigênio a 100% e evacuação sem demora."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA use gelo no resfriamento de queimaduras. O gelo causa vasoconstrição intensa que aprofunda a lesão e pode causar necrose adicional. Use somente água corrente em temperatura ambiente (15-25°C) por 20 minutos contínuos."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Hipotermia é o principal agravante do queimado. A destruição da barreira cutânea elimina o isolamento térmico — a perda de calor é massiva. Após cobertura da queimadura, cubra TODA a vítima com cobertor aluminizado, mesmo em ambientes com temperatura aparentemente adequada."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica sinais de queimadura de via aérea e indica evacuação imediata", "peso": "Obrigatório" },
+      { "criterio": "Calcula SCQ corretamente usando a Regra dos Noves em cenário simulado", "peso": "Essencial" },
+      { "criterio": "Executa resfriamento correto (água corrente, não gelo, 20 min)", "peso": "Essencial" },
+      { "criterio": "Cobre com curativo não aderente e aplica cobertor aluminizado", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um combatente com queimadura após explosão de veículo apresenta rouquidão, pelos nasais chamuscados e tosse com expectoração enegrecida. Qual a prioridade de manejo?",
+        "alternativas": [
+          "Resfriamento imediato da face com água corrente por 20 minutos",
+          "Oxigênio a 100% e evacuação imediata — sinais de queimadura de via aérea com obstrução iminente",
+          "Calcular a SCQ e decidir a evacuação com base na extensão da queimadura",
+          "Aplicar curativo facial úmido e observar por 30 minutos antes de decidir a evacuação"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Rouquidão + pelos nasais chamuscados + tosse com fuligem são sinais clássicos de queimadura de via aérea. O edema da mucosa supraglótica progride rapidamente — pode causar obstrução completa em 30-60 minutos. A prioridade é oxigênio a 100% (desloca CO e reduz hipóxia) e evacuação imediata para intubação preventiva hospitalar. Aguardar piora dos sintomas é uma decisão perigosa e potencialmente fatal."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que o uso de gelo no resfriamento de queimaduras é contraindicado?",
+        "alternativas": [
+          "Porque aumenta a dor da vítima e dificulta a avaliação",
+          "Porque causa vasoconstrição que aprofunda a lesão e pode causar necrose adicional",
+          "Porque é menos eficaz que água corrente para reduzir a temperatura",
+          "Porque o gelo pode contaminar a ferida com microrganismos"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O gelo causa vasoconstrição intensa na pele adjacente à queimadura. Isso reduz o fluxo sanguíneo na zona de estase (área de queimadura parcial ao redor da zona central necrótica) e pode converter uma queimadura de espessura parcial em espessura total. O resfriamento correto usa água em temperatura ambiente (15-25°C) por 20 minutos — suficiente para reduzir a temperatura tecidual sem causar vasoconstrição."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "CoTCCC", "titulo": "Tactical Combat Casualty Care Guidelines 2023 — Burns", "ano": 2023 },
+    { "org": "ABA — American Burn Association", "titulo": "Burn Center Referral Criteria and Prehospital Burn Care", "ano": 2022 },
+    { "org": "NAEMT/PHTLS", "titulo": "Prehospital Trauma Life Support, 10th Edition — Burns", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "CoTCCC / ABA", "diretriz": "TCCC Guidelines 2023 — Burn Management", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-001-M05-A04",
+  "aula_anterior": "NT-TAT-001-M05-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

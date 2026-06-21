@@ -1,0 +1,242 @@
+{
+  "id": "NT-ESC-003-M02-A03",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M02",
+  "sequencia": 5,
+  "titulo": "RCP com 2 Socorristas — Coordenação e Troca",
+  "subtitulo": "Trabalho em equipe na PCR: mais que dobrar pessoas, é dobrar eficiência",
+  "duracao_minutos": 60,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Dividir as funções de compressão e ventilação corretamente entre dois socorristas",
+    "Aplicar comunicação verbal estruturada durante a RCP em equipe (anúncios, confirmações, contagem em voz alta)",
+    "Realizar troca de socorristas em menos de 5 segundos sem interrupção adicional das compressões além das ventilações",
+    "Coordenar a análise de ritmo do DEA com mínima interrupção das compressões (<10 segundos)",
+    "Exercer o papel de líder de equipe na PCR: delegação, monitoramento e tomada de decisão",
+    "Identificar erros comuns de coordenação em equipe durante a RCP e como corrigi-los em tempo real"
+  ],
+  "materiais": [
+    "Manequim adulto com feedback de compressões",
+    "DEA de treinamento (AED Trainer) — simulação de análise e choque",
+    "Pocket mask ou BVM adulto para treino de ventilações em dupla",
+    "Cronômetro para controle de ciclos de 2 minutos",
+    "Metrônomo (app) para manutenção do ritmo de compressões",
+    "Câmera ou espelho para que as duplas observem sua própria técnica e coordenação"
+  ],
+  "conteudo": {
+    "introducao": "A RCP com 2 socorristas é significativamente superior à RCP realizada por um único socorrista em termos de qualidade das compressões, frequência de ventilações e sustentabilidade ao longo do tempo. No entanto, a mera presença de um segundo socorrista não garante melhora — equipes mal coordenadas podem gerar interrupções adicionais, confusão de funções e queda da fração de compressão torácica. Esta aula aborda a RCP de alta qualidade com 2 socorristas, com ênfase na comunicação estruturada, divisão clara de funções, protocolo de troca eficiente e integração com o DEA — seguindo as Diretrizes AHA 2020 BLS Provider.",
+    "contexto_clinico": "Estudos de simulação e casos reais documentam que equipes de 2 socorristas mal coordenadas podem ter FCT (fração de compressão torácica) menor do que um único socorrista treinado. Os problemas mais comuns: (1) ambos tentam realizar compressões simultaneamente; (2) troca demorada (>20 segundos) por reposicionamento; (3) ventilador empurra o compressor durante a ventilação, gerando pausa; (4) nenhum socorrista controla o tempo de 2 minutos para a troca. O treinamento de RCP em equipe deve incluir cenários completos com papéis definidos, comunicação verbal e avaliação de qualidade por terceiro.",
+    "mnemonica": {
+      "acronimo": "EQUIPE-RCP",
+      "descricao": "E — Estabeleça funções imediatamente (compressor vs ventilador — não improvise) | Q — Quem lidera? (defina o líder — geralmente quem chegou primeiro ou tem mais treino) | U — Use comunicação verbal (conte em voz alta, anuncie trocas, confirme ações) | I — Integre o DEA (comprime até 'afaste-se', retoma em 5-10s após o choque) | P — Pause apenas o necessário (<10s para análise, <10s para ventilações) | E — Execute a troca a cada 2 min (<5s de pausa adicional) | R — Reveze funções sistematicamente (compressor se cansa em 90s) | C — Corrija em tempo real (líder observa e corrige qualidade durante a RCP) | P — Perfusão é prioridade (FCT >60% — compressões antes de qualquer outra ação)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Divisão de funções e posicionamento da equipe",
+        "descricao": "Ao chegar ao local com duas pessoas, a divisão de funções deve ocorrer IMEDIATAMENTE — antes de iniciar a RCP. Funções não precisam ser negociadas: o primeiro a chegar ou quem tem a bagagem de equipamentos inicia as compressões; o segundo assume as ventilações e o DEA. COMPRESSOR (Socorrista 1): Posiciona-se ao lado do tórax da vítima, ajoelhado ou em pé (conforme o leito/maca). Responsável pelas compressões torácicas de alta qualidade: posição correta das mãos, profundidade 5-6 cm, frequência 100-120/min, retração completa, contagem em voz alta. Controla o ritmo de 30 compressões. Anuncia 'TROCA' ao chegar na 30ª compressão quando o cronômetro indicar 2 minutos. VENTILADOR/OPERADOR DE DEA (Socorrista 2): Posiciona-se atrás da cabeça da vítima (se realizando ventilações boca-a-bolsa) ou ao lado oposto do compressor. Responsável por: (1) abertura da via aérea e ventilações (2 ventilações a cada 30 compressões); (2) instalação e operação do DEA; (3) monitoramento do cronômetro de 2 minutos; (4) anuncio antecipado da troca ('PRÓXIMA TROCA EM 30 SEGUNDOS'). LIDERANÇA: Em equipes de 2, o ventilador tende a assumir a liderança por ter as mãos livres entre os ciclos. Pode monitorar a qualidade das compressões e o cronômetro simultaneamente. Em equipes maiores (3+), um terceiro membro deve ser designado exclusivamente como líder de equipe (Team Leader), sem função manual.",
+        "dica_instrutor": "Faça duplas praticarem a chegada ao manequim e a divisão de funções em menos de 10 segundos. Cronometre. Identifique as duplas que ficam paradas discutindo quem faz o quê — isso custa segundos preciosos. Depois de treinar a divisão rápida, combine os papéis em cenário completo de 5 minutos.",
+        "erros_comuns": [
+          "Ambos se posicionam para compressão sem designar ventilador — PCR sem ventilações",
+          "Negociar funções por vários segundos antes de iniciar — atraso no início da RCP",
+          "Ventilador posicionado do mesmo lado do compressor — interferência nos movimentos",
+          "Compressor sem ninguém controlando o cronômetro de 2 minutos — não realiza troca a tempo",
+          "Assumir que 'o mais experiente sempre comprime' — quem chega primeiro comprime; reveza após 2 min"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Comunicação verbal estruturada durante a RCP",
+        "descricao": "A comunicação verbal clara é o alicerce da RCP em equipe eficaz. Sem comunicação explícita, os socorristas ficam dessincronizados, as trocas são tardias e os erros passam sem correção. ELEMENTOS DA COMUNICAÇÃO ESTRUTURADA: (1) CONTAGEM EM VOZ ALTA: O compressor conta em voz alta a cada compressão — '1, 2, 3, 4, 5... 28, 29, 30'. Isso permite ao ventilador preparar a máscara durante as últimas compressões. (2) ANÚNCIO DE VENTILAÇÃO: Ao terminar as 30 compressões, o compressor pode dizer 'VENTILA'. O ventilador responde com as 2 ventilações e declara 'OK, COMPRIME'. (3) ANÚNCIO DE TROCA: Quando o cronômetro de 2 minutos se aproxima (aos 1min30s), o ventilador deve anunciar 'PRÓXIMA TROCA EM 30 SEGUNDOS'. O compressor confirma ('ENTENDIDO'). Ao completar 30 compressões do ciclo de 2 minutos, o compressor declara 'TROCA!' — o novo compressor assume durante as ventilações. (4) FEEDBACK DE QUALIDADE: O líder ou ventilador pode fornecer feedback rápido ao compressor: 'COMPRIMA MAIS FUNDO', 'FREQUÊNCIA OK', 'RETRAÇÃO COMPLETA'. Correções devem ser feitas sem interromper as compressões. (5) CONFIRMAÇÃO DE AÇÕES DO DEA: Ao preparar o DEA, anuncie: 'DEA LIGADO, ANALISANDO — AFASTE-SE'. Após análise: 'INDICADO/NÃO INDICADO CHOQUE'. Antes do choque: '3, 2, 1, CHOQUE — EU AFASTEI, VOCÊS AFASTARAM?'. Após o choque: 'REINICIA RCP — COMPRIME'. LOOP FECHADO: Toda instrução do líder deve ser confirmada verbalmente pelo receptor ('ENTENDIDO', 'CONFIRMADO'). Isso evita que ordens sejam perdidas no ambiente caótico de uma emergência.",
+        "dica_instrutor": "Simule dois cenários: um sem comunicação verbal (em silêncio) e outro com comunicação estruturada completa. Grave em vídeo e reproduza para a turma. A diferença em coordenação e qualidade é imediata e visível. Treine especificamente o anúncio antecipado de troca — é o elemento mais negligenciado.",
+        "erros_comuns": [
+          "Compressor não conta em voz alta — ventilador se surpreende com o início das ventilações",
+          "Nenhum dos dois controla o cronômetro — troca não ocorre nos 2 minutos",
+          "Feedback de qualidade feito em tom de crítica agressiva — gera estresse e piora a performance",
+          "DEA ligado sem aviso prévio — outros tocam na vítima durante a análise",
+          "Confirmações silenciosas (acenos de cabeça) em ambiente com estresse visual — não substituem a comunicação verbal"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Protocolo de troca entre socorristas — menos de 5 segundos",
+        "descricao": "A troca deve ser um procedimento protocolado — rápido, previsível e sem adição de pausa além das 2 ventilações já previstas no ciclo 30:2. PROTOCOLO DE TROCA EM 4 TEMPOS: T1 — ANTECIPAÇÃO: O ventilador anuncia 'PRÓXIMA TROCA EM 30 SEGUNDOS' quando o cronômetro atingir 1min30s. O novo compressor (até então ventilador) se posiciona imediatamente ao lado oposto do compressor atual, com as mãos prontas. T2 — ANÚNCIO: Ao completar a 30ª compressão do ciclo de troca, o compressor diz 'TROCA!' e mantém as mãos no esterno por 0,5 segundos enquanto o novo compressor posiciona as mãos logo abaixo. T3 — TRANSIÇÃO: O novo compressor coloca as mãos sobre as do compressor anterior. O compressor anterior retira as mãos ao mesmo tempo (troca simultânea). O novo compressor inicia IMEDIATAMENTE após as 2 ventilações. T4 — CONFIRMAÇÃO: O novo compressor diz '1, 2, 3...' retomando a contagem em voz alta. O antigo compressor assume a função de ventilador na próxima rodada. OBJETIVO TEMPORAL: Do anúncio 'TROCA!' ao início da 1ª compressão do novo ciclo: menos de 5 segundos (apenas o tempo das 2 ventilações). TROCA DURANTE A ANÁLISE DO DEA: Quando o DEA indicar análise de ritmo, o ciclo de 2 minutos geralmente coincide com a análise. O protocolo de troca pode ser integrado com a análise: enquanto o DEA analisa (5-10 segundos), os socorristas trocam de posição. Após o choque (ou 'nenhum choque indicado'), o novo compressor retoma IMEDIATAMENTE.",
+        "dica_instrutor": "Treine a troca em câmera lenta (simulada) e depois em tempo real. Cronometre cada troca. Meta: <5 segundos. Pares que demoram mais de 10 segundos devem repetir até atingir a meta. Use videogravação para mostrar onde ocorre o atraso (geralmente no reposicionamento das mãos).",
+        "erros_comuns": [
+          "Novo compressor se posiciona APÓS o anúncio 'TROCA!' — atraso de 3-5 segundos extras",
+          "Compressor anterior retira as mãos antes do novo compressor posicioná-las — pausa total sem compressão",
+          "Troca realizada com as compressões em andamento (no meio do ciclo de 30) — aumenta o tempo sem ventilação",
+          "Novo compressor demora a iniciar por reposicionamento demorado do corpo",
+          "Pausa adicional de 10-15 segundos para avaliação de pulso durante a troca — acumula tempo sem compressão"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Integração do DEA na RCP com 2 socorristas",
+        "descricao": "O DEA deve ser integrado à RCP com mínima interrupção das compressões. Com 2 socorristas, enquanto o compressor realiza compressões, o ventilador instala o DEA. PROTOCOLO DE INTEGRAÇÃO DEA-RCP: ETAPA 1 — PREPARAÇÃO DO DEA ENQUANTO COMPRIME: O ventilador (ou 3º membro se disponível) liga o DEA, abre os eletrodos e os cola na vítima — tudo enquanto as compressões continuam sem interrupção. A maioria dos DEAs permite colar os eletrodos sem parar as compressões (as pás autoadesivas não requerem que o socorrista pare). ETAPA 2 — ANÁLISE DE RITMO: Quando o DEA emitir 'ANALISANDO O RITMO — NÃO TOQUE NA VÍTIMA', o compressor PARA as compressões. O líder anuncia em voz alta: 'TODOS AFASTADOS! NÃO TOQUE NA VÍTIMA!'. A análise dura 5-10 segundos. ETAPA 3a — CHOQUE INDICADO: DEA emite 'CHOQUE INDICADO — AFASTE-SE'. Líder verifica visualmente que ninguém toca na vítima. Confirma: 'EU AFASTEI — CARREGANDO'. Aperta o botão de choque. Imediatamente após o choque (em <5 segundos), o novo compressor (a troca pode ocorrer aqui) inicia as compressões. Evite pulso check antes de reiniciar — reinicie imediatamente. ETAPA 3b — SEM CHOQUE INDICADO: DEA emite 'NENHUM CHOQUE INDICADO'. Reinicie compressões IMEDIATAMENTE. Não verifique pulso antes de 2 minutos completos de RCP. CICLO DE 2 MINUTOS: O DEA emitirá sinal de 'iniciar análise' a cada 2 minutos — use esse momento para realizar a troca de socorristas, pois as compressões precisam pausar para a análise.",
+        "dica_instrutor": "Simule cenário completo: 2 minutos de RCP → análise DEA → choque → reinício → 2 minutos → análise → troca. Cronometre cada pausa. Meta: análise + choque em <15 segundos. Ressalte que o DEA deve ser conectado enquanto as compressões continuam — é o erro mais comum dos iniciantes (parar tudo para instalar o DEA).",
+        "erros_comuns": [
+          "Parar as compressões para instalar os eletrodos do DEA — pode levar 30-60 segundos extras sem compressão",
+          "Não verificar se todos se afastaram antes de apertar o botão de choque — risco de choque em socorrista",
+          "Verificar o pulso após cada análise 'sem choque indicado' — interrupção desnecessária",
+          "Demorar a reiniciar compressões após o choque — cada segundo conta; reinicie em <5s",
+          "Não integrar troca de socorristas com a análise do DEA — desperdiça a janela natural de pausa"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Liderança de equipe na PCR",
+        "descricao": "Em toda RCP em equipe, deve existir um líder claramente identificado. O líder NÃO realiza funções manuais (não comprime nem ventila) — sua função exclusiva é coordenar a equipe, monitorar a qualidade e tomar decisões clínicas. RESPONSABILIDADES DO LÍDER DE EQUIPE: (1) DELEGAÇÃO CLARA: 'Fulano, comprime. Ciclano, ventila e instala o DEA. Eu coordeno.' (2) MONITORAMENTO DA QUALIDADE: Observa profundidade, frequência, retração e FCT. Corrige erros em tempo real sem interromper o procedimento. (3) CONTROLE DO TEMPO: Cronometra ciclos de 2 minutos e anuncia trocas. (4) TOMADA DE DECISÃO: 'Choque indicado — aplica o choque.' 'Pupilas fixas e dilatadas há 40 minutos — chamar médico para decisão de terminar RCP.' (5) COMUNICAÇÃO COM SAMU: Transmite informações da vítima enquanto a equipe trabalha. (6) GESTÃO DE RECURSOS: Orienta membros adicionais que chegam ao local. Em equipes de 2 socorristas (sem líder externo), a liderança rotaciona: o ventilador tende a ser líder por ter as mãos mais livres entre os ciclos. PRINCÍPIOS DE LIDERANÇA NA PCR: Direcionamento claro (pelo nome, não 'alguém'); tom de voz calmo e assertivo (não agressivo); aceita feedbacks da equipe; reconhece erros sem punição ('entendido, obrigado — corrige e segue').",
+        "dica_instrutor": "Treine o papel de líder separadamente: coloque um aluno APENAS como líder observando e coordenando enquanto outros 2 realizam a RCP. O líder deve dar ao menos 5 correções/anúncios em 5 minutos. Depois, discuta o que cada liderança fez bem e o que poderia melhorar.",
+        "erros_comuns": [
+          "Líder que também realiza compressões — não consegue coordenar e comprimir simultaneamente",
+          "Ausência de líder: todos agem intuitivamente sem coordenação — caos de equipe",
+          "Líder que grita ou usa tom agressivo — aumenta estresse e piora performance da equipe",
+          "Delegação impessoal ('alguém comprime aí!') — ninguém sabe se é para si ou para o outro",
+          "Líder que não monitora o cronômetro — trocas não ocorrem, qualidade cai progressivamente"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Divida funções imediatamente: compressor vs ventilador/operador DEA — não improvise",
+      "Contagem em voz alta: 1, 2, 3... 30 — coordena ventilador e antecipa trocas",
+      "Troca de socorristas: anuncie 30s antes, troque durante as ventilações, menos de 5 segundos",
+      "DEA: instale eletrodos enquanto compressões continuam — não pare para instalá-los",
+      "Análise de ritmo: pausa máxima de 10s; reinício <5s após choque ou 'sem choque indicado'",
+      "Comunicação: fechada (confirmação verbal), assertiva (pelo nome) e respeitosa",
+      "Líder de equipe: coordena, não comprime — delega, monitora, corrige e decide",
+      "FCT alvo: >60% — toda pausa não essencial reduz a sobrevivência"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique o choque do DEA sem verificar visualmente que todos se afastaram da vítima. Um choque acidental em socorrista pode causar PCR no socorrista. Anuncie em voz alta 'TODOS AFASTADOS' e confirme visualmente antes de apertar o botão."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Instalar o DEA com as compressões paradas pode adicionar 30-60 segundos sem perfusão. Os eletrodos autoadesivos da maioria dos DEAs modernos podem ser colados ENQUANTO o parceiro comprime. Nunca pare as compressões para instalar o DEA."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A troca de socorristas que demora mais de 10 segundos cancela a vantagem de ter uma equipe. Treine a troca até alcançar consistentemente menos de 5 segundos. O antecipado posicionamento do novo compressor é o segredo da troca rápida."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Equipes de 2 sem liderança definida frequentemente geram conflitos de funções (ambos tentam comprimir) ou omissões (nenhum instala o DEA). Defina o líder nos primeiros 10 segundos, antes de qualquer ação."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Em equipes de BLS sem via aérea avançada, a relação permanece 30:2 mesmo com 2 socorristas. A mudança para compressões contínuas com ventilações assíncronas só ocorre quando um dispositivo de via aérea avançada (TOT, LMA) é instalado por um profissional habilitado."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Divide funções (compressor/ventilador) em menos de 10 segundos ao chegar ao cenário", "peso": "Obrigatório" },
+      { "criterio": "Compressor conta em voz alta durante todo o ciclo de 30 compressões", "peso": "Obrigatório" },
+      { "criterio": "Realiza troca completa (compressor para novo compressor) em menos de 5 segundos", "peso": "Essencial" },
+      { "criterio": "Anuncia a troca com 30 segundos de antecedência ('próxima troca em 30 segundos')", "peso": "Recomendado" },
+      { "criterio": "Instala os eletrodos do DEA enquanto as compressões continuam sem pausa", "peso": "Essencial" },
+      { "criterio": "Verifica afastamento de todos antes do choque com anúncio verbal e verificação visual", "peso": "Obrigatório" },
+      { "criterio": "Reinicia compressões em menos de 5 segundos após o choque do DEA", "peso": "Obrigatório" },
+      { "criterio": "Demonstra comunicação em loop fechado (confirmação verbal de ordens)", "peso": "Recomendado" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Por que o DEA deve ser instalado enquanto as compressões continuam, e não com a RCP pausada?",
+        "alternativas": [
+          "Não há diferença — o DEA só funciona corretamente se as compressões pararem durante a instalação",
+          "Parar as compressões para instalar adiciona 30-60 segundos sem perfusão coronariana; os eletrodos autoadesivos modernos podem ser colados com compressões em andamento",
+          "O DEA nunca é instalado enquanto a RCP ocorre — a instalação sempre exige pausa total",
+          "Apenas o DEA Philips permite instalação durante RCP; o Zoll e outros exigem pausa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os eletrodos autoadesivos dos DEAs modernos podem ser colados na vítima enquanto um parceiro realiza compressões, pois não é necessário contato com a área de compressão (tórax anterior). Parar para instalar adiciona 30-60 segundos de ausência de compressões, reduzindo drasticamente a FCT."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual é o protocolo correto de troca de socorristas na RCP com 2 pessoas?",
+        "alternativas": [
+          "O compressor avisa 'TROCA' a qualquer momento; o parceiro para as ventilações e assume as compressões",
+          "A troca ocorre durante a ventilação (após as 30 compressões), com o novo compressor já posicionado, levando <5 segundos",
+          "A troca só pode ocorrer durante a análise do DEA — fora desse momento, não é seguro trocar",
+          "O compressor continua até sentir fadiga e então sinaliza com a mão para o parceiro assumir"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A troca ocorre durante as 2 ventilações (após as 30 compressões), quando as compressões já estão pausadas. O novo compressor deve estar posicionado antes do anúncio 'TROCA', para que a transição leve menos de 5 segundos. A troca não se limita à análise do DEA, embora esse momento seja conveniente."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual é a função principal do líder de equipe em uma RCP com múltiplos socorristas?",
+        "alternativas": [
+          "Realizar as compressões torácicas — por ser o mais experiente, garante a melhor qualidade",
+          "Coordenar a equipe, monitorar a qualidade, controlar o cronômetro e tomar decisões, sem realizar funções manuais",
+          "Operar o DEA exclusivamente, pois é o equipamento mais complexo",
+          "Comunicar-se apenas com o SAMU enquanto outros dois realizam a RCP"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O líder de equipe tem função EXCLUSIVAMENTE coordenadora: delega tarefas, monitora qualidade, controla tempo, toma decisões e se comunica com serviços de emergência. Não realiza compressões nem ventilações — quem faz função manual perde a capacidade de coordenar globalmente."
+      },
+      {
+        "id": 4,
+        "pergunta": "O que é 'comunicação em loop fechado' (closed-loop communication) e por que é importante na RCP?",
+        "alternativas": [
+          "É comunicar apenas em grupo fechado (equipe) sem informar a família da vítima",
+          "É o sistema em que o receptor de uma instrução confirma verbalmente que a recebeu e executou, evitando perda de ordens no ambiente caótico",
+          "É usar fones de ouvido para comunicação sem ruído externo durante a RCP",
+          "É a comunicação apenas entre líder e SAMU, sem comunicação interna na equipe"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O loop fechado significa que toda instrução é confirmada verbalmente pelo receptor ('Entendido — comprimindo agora') e o emissor aguarda a confirmação antes de dar a próxima instrução. Isso evita que ordens se percam no ambiente caótico de uma emergência, garantindo que cada ação seja de fato executada."
+      },
+      {
+        "id": 5,
+        "pergunta": "Após o DEA indicar 'NENHUM CHOQUE INDICADO', qual é a ação IMEDIATA correta?",
+        "alternativas": [
+          "Verificar o pulso carotídeo por 10 segundos antes de reiniciar as compressões",
+          "Reiniciar as compressões imediatamente, sem verificação de pulso, e continuar por 2 minutos antes da próxima análise",
+          "Aguardar o DEA emitir um segundo aviso antes de agir para confirmar o diagnóstico",
+          "Interromper a RCP, pois 'nenhum choque indicado' significa que o coração já voltou ao ritmo normal"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "'Nenhum choque indicado' significa que o ritmo não é chocável (ex: assistolia, AESP) — NÃO significa que o coração voltou ao normal. As compressões devem ser reiniciadas IMEDIATAMENTE. A verificação de pulso é feita apenas após 2 minutos de RCP de qualidade, e somente se houver sinais de RCE (movimentação, respiração normal)."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000918"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (CoSTR)",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001173"
+    },
+    {
+      "org": "Hunziker S et al.",
+      "titulo": "Teamwork and leadership in cardiopulmonary resuscitation — Journal of the American College of Cardiology",
+      "ano": 2011,
+      "doi": "10.1016/j.jacc.2011.03.017"
+    },
+    {
+      "org": "SBC — Sociedade Brasileira de Cardiologia",
+      "titulo": "Atualização das Diretrizes de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência — SBC 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider Guidelines / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M02-A04",
+  "aula_anterior": "NT-ESC-003-M02-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

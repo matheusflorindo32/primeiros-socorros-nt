@@ -1,0 +1,226 @@
+{
+  "id": "NT-TAT-001-M03-A04",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M03",
+  "sequencia": 10,
+  "titulo": "C — Circulation: Acesso IV/IO, Hipotensão Permissiva e TXA",
+  "subtitulo": "Ressuscitação volêmica tática: menos é mais, e o tempo é o TXA",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Compreender o princípio de hipotensão permissiva e suas indicações e contraindicações em trauma penetrante",
+    "Realizar acesso venoso periférico com cateter de calibre e local adequados ao contexto tático",
+    "Executar acesso intraósseo (IO) com dispositivo EZ-IO em úmero proximal e tíbia proximal",
+    "Indicar corretamente o ácido tranexâmico (TXA) conforme protocolo TCCC — janela de 3 horas",
+    "Administrar TXA na dose, via e velocidade corretas segundo CoTCCC 2023",
+    "Identificar contraindicações ao TXA e situações de hesitação versus tratamento"
+  ],
+  "materiais": [
+    "Cateter intravenoso periférico calibre 16G e 18G",
+    "Dispositivo EZ-IO com agulha rosa (úmero/tíbia adulto) e agulha azul (tíbia adulto obeso)",
+    "Solução fisiológica 0,9% 500 mL (bolsa) com equipo de macro-gotejamento",
+    "TXA — Ácido Tranexâmico 1 g/10 mL (ampola) ou kit pré-carregado tático",
+    "Torniquete de borracha / garrote para punção venosa",
+    "Luvas de procedimento",
+    "Seringa 10 mL e 20 mL",
+    "Adesivo fixador de cateter e curativo transparente",
+    "Esfigmomanômetro (ou monitor portátil de PA)"
+  ],
+  "conteudo": {
+    "introducao": "A ressuscitação volêmica no trauma hemorrágico evoluiu radicalmente nas últimas duas décadas. O paradigma anterior de 'volume a qualquer custo' foi substituído pela estratégia de hipotensão permissiva: manter a pressão arterial sistólica (PAS) entre 80-90 mmHg em trauma penetrante sem TCE — suficiente para perfundir órgãos vitais mas insuficiente para 'empurrar' os coágulos em formação. Paralelamente, o ácido tranexâmico (TXA) consolidou-se como o medicamento antihemorragia mais eficaz disponível para uso pré-hospitalar tático, com redução de mortalidade documentada no CRASH-2 e em protocolos militares do Iraque e Afeganistão. Esta aula abrange o 'C' do MARCH: acesso vascular, ressuscitação controlada e farmacoterapia antihemorragia.",
+    "contexto_clinico": "O choque hemorrágico é classificado em 4 classes pela ATLS: Classe I (<15% VCE), Classe II (15-30%), Classe III (30-40%), Classe IV (>40%). No campo tático, a ressuscitação agressiva com cristaloide — prática de décadas — demonstrou aumentar a mortalidade por três mecanismos: (1) HEMODILUIÇÃO: dilui fatores de coagulação e plaquetas, piora a coagulopatia traumática, (2) PERTURBAÇÃO DO COÁGULO: aumento abrupto da pressão arterial desfaz coágulos em formação nos vasos lesados, (3) HIPOTERMIA: soluções frias exacerbam a 'tríade da morte' (hipotermia + acidose + coagulopatia). O estudo CRASH-2 (2010, 20.000+ pacientes, 40 países) demonstrou que TXA administrado nas primeiras 3 horas do trauma reduz mortalidade por hemorragia em 32% — e que TXA administrado APÓS 3 horas AUMENTA mortalidade. Esses dados transformaram permanentemente o manejo do trauma hemorrágico.",
+    "mnemonica": {
+      "acronimo": "HALT",
+      "descricao": "H — Hemorragia controlada? (verifique TQ e curativos antes de infundir volume) | A — Acesso (IV periférico preferencialmente, IO se IV falhar 2×) | L — Limite de PAS (meta 80-90 mmHg — não 'normalizar' a PA em penetrante) | T — TXA (dentro de 3 horas — dose única 1g seguida de 1g em 8h)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Hipotensão permissiva — a nova meta de ressuscitação",
+        "descricao": "A hipotensão permissiva (HP) é a estratégia de manter PAS entre 80-90 mmHg em vítimas de trauma penetrante sem TCE associado — ao invés de normalizar a PA para 120 mmHg como se fazia anteriormente. FUNDAMENTO FISIOLÓGICO: em trauma hemorrágico, o organismo ativa mecanismos de hemostasia (vasoconstrição, agregação plaquetária, cascata de coagulação). Um coágulo está se formando no local da lesão vascular. Infundir grande volume de cristaloide aumenta a PA abruptamente, desfazendo esse coágulo — o paciente 'reangra' cada vez que recebe fluido. Além disso, cristaloide em grandes volumes dilui os fatores de coagulação. META PARA TRAUMA PENETRANTE SEM TCE: PAS 80-90 mmHg. Raciocínio: suficiente para perfundir coração, rim e cérebro; insuficiente para deslocar coágulos em vasos lesados. META PARA TRAUMA COM TCE ASSOCIADO: PAS ≥90 mmHg (alguns protocolos ≥110 mmHg). Raciocínio: o cérebro lesionado é extremamente sensível à hipoperfusão — hipotensão agrava o dano secundário. COMO AVALIAR A PA NO CAMPO: (1) Pulso radial palpável ≈ PAS ≥80 mmHg. (2) Pulso femoral palpável, radial ausente ≈ PAS 70-80 mmHg. (3) Apenas pulso carotídeo palpável ≈ PAS 50-70 mmHg. (4) Nenhum pulso periférico — choque grave, risco iminente. Quando não tiver monitor de PA: use o pulso radial como indicador funcional — se palpável, não infunda volume ainda (exceto se sangramento ativo controlado e TXA dado).",
+        "dica_instrutor": "Use o esquema de pulsos como referência prática — PA <80 = sem pulso radial. Simule 3 cenários: penetrante sem TCE (meta 80-90), penetrante com TCE (meta ≥90), e contuso (meta ≥90). Reforce que 'normal' em trauma penetrante pode matar.",
+        "erros_comuns": [
+          "Infundir 2 litros de SF imediatamente 'como sempre se fez' — hemodiluição e deslocamento de coágulos",
+          "Não diferenciar trauma penetrante de TCE associado na meta de PA",
+          "Usar a ausência de pulso radial como sinal tardio em vez de ferramenta de monitoramento precoce"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Acesso venoso periférico — técnica e sítios preferenciais",
+        "descricao": "O acesso venoso periférico é a primeira escolha para ressuscitação volêmica quando o paciente está estável o suficiente para permitir. CALIBRE: use cateter 16G (laranja) como padrão tático. O 18G (verde) é aceitável se o 16G não for possível — mas a velocidade de infusão é significativamente menor. Para ressuscitação de emergência, 14G (laranja escuro) se disponível. Nunca use 20G ou menor para infusão de volume em emergência — o fluxo é insuficiente. SÍTIOS PREFERENCIAIS EM TRAUMA: (1) Veias do antebraço (cefálica, basílica, mediana do cotovelo) — primeira escolha se acessíveis e sem lesão ipsilateral. (2) Veia jugular externa — alternativa em acesso difícil; calibre bom, visível em pescoço. (3) Veia femoral — quando outros sítios falham; risco de infecção maior. CONTRAINDICAÇÕES RELATIVAS: não acesse o membro com suspeita de fratura proximal à punção, não acesse membro com lesão vascular proximal (o fluido pode vazar pela lesão), não acesse membro amputado. TÉCNICA: (1) Aplique garrote 10 cm acima da veia escolhida. (2) Antissepsia com álcool 70%. (3) Tracione a pele distalmente para fixar a veia. (4) Insira o cateter em ângulo de 15-30°, bisel para cima. (5) Confirme refluxo de sangue no canhão. (6) Avance o cateter plástico, retire a agulha. (7) Conecte o equipo e fixe. DICA TÁTICA: em campo, priorize a velocidade sobre a perfeição técnica. Um cateter funcionando rapidamente vale mais que dois tentados com técnica impecável demorada.",
+        "dica_instrutor": "Treine punção em braço de manequim ou phantom de veia. Simule cenário de acesso difícil (veia colapsada por hipovolemia) — ensine a veia jugular externa como alternativa. Cronometre o aluno — meta de 90 segundos para acesso e infusão iniciada.",
+        "erros_comuns": [
+          "Usar cateter 20G para infusão de volume — fluxo insuficiente em emergência",
+          "Tentar acesso em membro com lesão proximal à punção",
+          "Não confirmar refluxo de sangue antes de avançar o cateter",
+          "Prender o garrote por mais de 2 minutos — veia colapsa, hematoma"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Acesso intraósseo (IO) — EZ-IO e indicações",
+        "descricao": "O acesso intraósseo (IO) é a alternativa mandatória quando 2 tentativas de acesso venoso periférico falharam OU quando a vítima está em estado crítico que não permite perder tempo com tentativas de IV. A medula óssea é uma rede venosa não colapsável — permanece patente mesmo em choque grave. O dispositivo EZ-IO (Vidacare/Teleflex) é o padrão CoTCCC 2023 para acesso IO tático. SÍTIOS PARA EZ-IO: (1) ÚMERO PROXIMAL — sítio PREFERIDO em adulto, especialmente quando o paciente está em maca ou com equipamento restringindo acesso à tíbia. Localização: paciente com mão no umbigo (braço em rotação interna), o ponto de inserção é a face anteromedial do úmero proximal, 2 cm abaixo e lateral ao processo coracoide — palpe a tuberosidade maior e insira 1 cm medialmente a ela. Agulha rosa 25mm ou azul 45mm para obesos. (2) TÍBIA PROXIMAL — alternativa clássica; 2 cm abaixo e 2 cm medialmente à tuberosidade tibial. TÉCNICA EZ-IO: (1) Identifique e palpe o sítio. (2) Antissepsia rápida. (3) Perfure a pele com o dispositivo EZ-IO — pressione firmemente contra o osso e acione o gatilho (drilling por 5-10 segundos). (4) Retire o estilete girando 90°. (5) Conecte a seringa de 10 mL com SF e aspire — deve confirmar posição intramedular (conteúdo medular ou sangue). (6) Infunda 10 mL de SF em bolus para confirmar patência e reduzir dor (IO é MUITO doloroso em vítimas conscientes). (7) Conecte o equipo. LIDOCAÍNA IO: em pacientes conscientes, 20-40 mg de lidocaína 1% IO antes da infusão reduz significativamente a dor do procedimento (infundir lento em 60 segundos).",
+        "dica_instrutor": "Treine inserção IO em osso de frango ou simulador de IO. Demonstre claramente o 'drill' do EZ-IO e o 'click' de confirmação ao atravessar o córtex. Enfatize a dor do procedimento — alunos frequentemente subestimam isso em vítimas conscientes.",
+        "erros_comuns": [
+          "Não verificar patência com aspiração e bolus de SF antes de infundir medicamentos",
+          "Esquecer de remover o EZ-IO no mesmo sítio — use apenas 1x por sítio",
+          "Não anunciar ao paciente consciente que será doloroso — perda de confiança",
+          "Tentar IO em osso com fratura proximal ao sítio — fluido extravasa pela fratura",
+          "Pressão insuficiente durante o drilling — não penetra o córtex"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Ressuscitação com cristaloides — quando e quanto",
+        "descricao": "INDICAÇÃO: infusão de cristaloide somente quando PAS <80 mmHg (ausência de pulso radial) E após controle do sangramento externo. NÃO infunda volume se o sangramento ativo não estiver controlado — você apenas 'bombeia' sangue para fora mais rapidamente. SOLUÇÃO: soro fisiológico 0,9% (SF) ou Ringer Lactato (RL) — RL é preferível por menor risco de acidose hiperclorêmica, mas SF é aceitável. Sem recomendação para coloides (gelatinas, amidos) no pré-hospitalar tático atual. VOLUME: 500 mL em bolus IV/IO rápido (pressão de infusão com manguito de pressão se disponível). Reavalie o pulso radial após. Se pulso radial VOLTOU: pare o volume e monitore. Se pulso radial NÃO voltou: repita 500 mL. Limite: até 1.000 mL (2 bolsas) de cristaloide no campo — acima disso, o benefício é improvável e o dano por hemodiluição é certo. TEMPERATURA: aqueça a solução se possível — soluções frias agravam hipotermia e coagulopatia. Ideal: soluções aquecidas a 38-40°C. Se não tiver aquecedor: use a solução do jeito que estiver mas monitore hipotermia. SANGUE: se disponível (protocolo de Blood en Route), a prioridade é sangue total ou plasma/hemácias na relação 1:1. Sangue é o cristaloide perfeito para o trauma hemorrágico.",
+        "dica_instrutor": "Simule avaliação de PA pelo pulso: radial palpável = não infunda; ausente = 500 mL e reavalie. Faça o aluno praticar a sequência: checar sangramento controlado → checar pulso radial → decidir volume → reavaliar. Reforce o limite de 1.000 mL de cristaloide.",
+        "erros_comuns": [
+          "Infundir volume antes de controlar o sangramento externo",
+          "Continuar infundindo após o pulso radial retornar",
+          "Ultrapassar 1.000 mL de cristaloide no campo",
+          "Não reavaliar o pulso após cada bolus de 500 mL"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Ácido Tranexâmico (TXA) — indicações, dose e administração",
+        "descricao": "O ácido tranexâmico (TXA) é um antifibrinolítico — bloqueia a lise do coágulo ao inibir a ativação do plasminogênio, preservando os coágulos que já se formaram e permitindo que novos se consolidem. É o medicamento mais eficaz para reduzir mortalidade por hemorragia traumática no pré-hospitalar. INDICAÇÕES TCCC 2023: administre TXA quando TODOS os critérios estiverem presentes: (1) Hemorragia significativa ou risco de hemorragia potencialmente fatal (não é para trauma leve), (2) DENTRO de 3 horas do momento do trauma. DOSE: (1) PRIMEIRA DOSE: 1 g de TXA diluído em 100 mL de SF ou RL, infundido em 10 minutos por via IV ou IO. Infusão lenta — não em bolus rápido (risco de hipotensão). (2) SEGUNDA DOSE: 1 g em 250-500 mL de SF/RL infundido em 8 horas (ou durante o transporte — handoff ao nível de cuidado seguinte). CONTRAINDICAÇÕES: (1) Mais de 3 HORAS do trauma: TXA após 3h NÃO é neutro — aumenta trombose e mortalidade (dado do CRASH-2). Se não sabe o horário exato, assuma que é dentro de 3h se razoável; (2) Trauma sem hemorragia significativa — risco de tromboembolismo sem benefício; (3) TCE isolado sem hemorragia sistêmica — evidência fraca, mas CoTCCC cautela. ANOTAÇÃO: registre horário de administração do TXA no formulário DD 1380 — essencial para a segunda dose.",
+        "dica_instrutor": "Mostre o gráfico do CRASH-2: curva de mortalidade versus tempo de TXA. Simule preparação da dose em seringa/equipo. Enfatize: 3 horas é o limite absoluto — não é uma sugestão. Faça os alunos identificar contraindicações em cenários variados.",
+        "erros_comuns": [
+          "Administrar TXA após 3 horas do trauma — aumenta mortalidade",
+          "Administrar em bolus IV rápido — risco de hipotensão e convulsão",
+          "Não registrar o horário de administração no formulário",
+          "Usar TXA em trauma leve sem hemorragia significativa — risco de trombose sem benefício",
+          "Confundir TXA (antifibrinolítico) com anticoagulante — são efeitos opostos"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Hipotensão permissiva: PAS 80-90 mmHg em penetrante sem TCE — 'normalizar' a PA mata",
+      "Pulso radial palpável ≈ PAS ≥80 mmHg — use como monitor clínico de campo",
+      "IV periférico: cateter ≥16G — nunca 20G para ressuscitação de emergência",
+      "IO: mandatório após 2 falhas de IV ou vítima crítica — úmero proximal preferido",
+      "EZ-IO: confirme posição com aspiração + bolus 10 mL SF antes de qualquer medicamento",
+      "Volume: 500 mL bolus → reavalie pulso → repita se necessário → limite 1.000 mL de cristaloide",
+      "TXA: 1 g IV/IO em 10 min — SOMENTE dentro de 3 horas do trauma",
+      "TXA após 3 horas = CONTRAINDICADO — aumenta mortalidade (CRASH-2)",
+      "Sangramento não controlado = não infunda volume — controle primeiro, hidrate depois"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "TXA administrado APÓS 3 horas do trauma NÃO é neutro — o estudo CRASH-2 demonstrou aumento significativo da mortalidade em pacientes tratados além desse limite. A janela terapêutica de 3 horas é rígida. Se houver dúvida sobre o horário do trauma, considere o momento do tratamento como referência e administre se razoável — mas nunca administre sabendo que passaram mais de 3 horas."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA infunda volume em vítima com sangramento ATIVO não controlado — você está 'lavando' o coágulo e aumentando a perda sanguínea. Controle primeiro o sangramento (torniquete, packing, selante de tórax), depois avalie a necessidade de volume."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O acesso IO EM VÍTIMA CONSCIENTE é MUITO DOLOROSO durante a infusão rápida. Antecipe com 20-40 mg de lidocaína 1% IO em 60 segundos antes da infusão principal. A falha em avisar e tratar a dor compromete a cooperação do paciente e causa sofrimento desnecessário."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Em vítima de trauma penetrante COM TCE associado, a meta de PA muda: PAS ≥90 mmHg (não 80-90 mmHg). O cérebro lesionado é intolerante à hipoperfusão. Identifique sinais de TCE (inconsciência, assimetria pupilar, deterioração neurológica) e ajuste a meta de ressuscitação."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A dose de TXA no campo (1 g em 10 min) representa apenas a primeira dose. A segunda dose (1 g em 8 horas) deve ser iniciada durante o transporte ou entregue ao próximo nível de cuidado no handoff — documente no DD Form 1380 o horário da primeira dose para garantir a segunda no tempo correto."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Avalia a necessidade de volume usando o pulso radial como proxy de PAS e não infunde volume com pulso radial presente e sangramento controlado", "peso": "Obrigatório" },
+      { "criterio": "Realiza acesso IV periférico com cateter ≥16G em menos de 90 segundos", "peso": "Essencial" },
+      { "criterio": "Executa acesso IO com EZ-IO no úmero proximal ou tíbia proximal, confirmando posição antes de infundir", "peso": "Obrigatório" },
+      { "criterio": "Calcula corretamente a indicação de TXA (hemorragia significativa dentro de 3 horas) e prepara a dose de 1g para infusão em 10 minutos", "peso": "Essencial" },
+      { "criterio": "Identifica corretamente a contraindicação de TXA em cenário com >3h de trauma", "peso": "Obrigatório" },
+      { "criterio": "Documenta horário do TXA e inicia segunda dose durante transporte simulado", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a meta de pressão arterial sistólica (PAS) em vítima de trauma PENETRANTE abdominal SEM sinais de TCE, segundo hipotensão permissiva?",
+        "alternativas": [
+          "PAS ≥120 mmHg — normalizar a PA é sempre o objetivo",
+          "PAS 80-90 mmHg — suficiente para perfusão sem deslocar coágulos",
+          "PAS <70 mmHg — quanto menor a PA, menor a perda sanguínea",
+          "PAS ≥110 mmHg — margem de segurança para trocas táticas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A hipotensão permissiva em trauma penetrante sem TCE visa PAS 80-90 mmHg. Esta faixa garante perfusão mínima de órgãos vitais sem elevar a pressão a ponto de deslocar os coágulos em formação nos vasos lesados. Manter PAS ≥120 mmHg no campo através de infusão maciça de cristaloide aumenta a hemodiluição, a coagulopatia e a mortalidade."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima com ferida penetrante no abdome está em choque hemorrágico. Você não consegue acesso venoso após 2 tentativas. Qual a próxima conduta CORRETA?",
+        "alternativas": [
+          "Tentar mais 3 vezes o acesso venoso periférico antes de desistir",
+          "Estabelecer acesso intraósseo (IO) com EZ-IO e iniciar ressuscitação",
+          "Aguardar o helicóptero — o IO só é indicado em parada cardiorrespiratória",
+          "Realizar acesso venoso central femoral com cateter de grosso calibre"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Após 2 falhas de acesso venoso periférico — ou imediatamente em vítima crítica sem tempo para tentativas — o acesso intraósseo (IO) é o próximo passo mandatório pelo TCCC. A medula óssea é não colapsável mesmo em choque grave. O IO com EZ-IO pode ser estabelecido em segundos por operadores treinados e permite infusão de volume, TXA e qualquer outro medicamento necessário."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima de trauma penetrante recebeu TXA 1g às 14h30. O handoff para o próximo nível de cuidado ocorre às 17h00. O que deve ser comunicado sobre o TXA?",
+        "alternativas": [
+          "Nada — uma dose de TXA é suficiente em campo",
+          "Que o TXA foi dado e que a segunda dose (1g em 8h) deve ser iniciada ou continuada pelo próximo nível",
+          "Que o TXA foi contraindicado pois já passaram 2,5 horas",
+          "Que a segunda dose deve ser administrada somente se a PA cair novamente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O protocolo TXA prevê DUAS doses: 1g na primeira hora (campo) e 1g em 8 horas (transporte/hospital). O horário da primeira dose deve estar documentado no DD Form 1380 e comunicado no handoff para que o próximo nível de cuidado inicie ou continue a segunda dose no momento adequado. A segunda dose não é opcional — omiti-la reduz a eficácia do tratamento."
+      },
+      {
+        "id": 4,
+        "pergunta": "Por que TXA administrado APÓS 3 horas do trauma está CONTRAINDICADO?",
+        "alternativas": [
+          "Porque o medicamento perde eficácia e simplesmente não funciona mais",
+          "Porque o estudo CRASH-2 demonstrou que TXA tardio aumenta trombose e mortalidade",
+          "Porque o fígado não consegue metabolizar o TXA após 3 horas de choque",
+          "Porque há risco de anafilaxia grave após o período de 3 horas"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O estudo CRASH-2 (20.000+ pacientes) mostrou que enquanto TXA precoce reduz mortalidade em 32%, TXA administrado após 3 horas AUMENTA mortalidade. A hipótese é que após esse período o sistema fibrinolítico está sendo usado pelo organismo para limpar microtrombos prejudiciais — inibir a fibrinólise tardiamente provoca trombose microvascular e isquemia de órgãos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CRASH-2 Trial Collaborators",
+      "titulo": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients — CRASH-2 randomised controlled trial",
+      "ano": 2010,
+      "doi": "10.1016/S0140-6736(10)60835-5"
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel 2023 — Circulation and TXA",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Special Operations Medicine",
+      "titulo": "Intraosseous Access in Tactical Combat Casualty Care — Evidence Review",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC — Committee on Tactical Combat Casualty Care",
+    "diretriz": "TCCC Guidelines for Medical Personnel 2023",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M03-A05",
+  "aula_anterior": "NT-TAT-001-M03-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

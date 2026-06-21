@@ -1,0 +1,133 @@
+{
+  "id": "NT-ESC-STB-001-M03-A02",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M03",
+  "sequencia": 9,
+  "titulo": "Estrutura da Aula Stop The Bleed® — Do Teórico ao Prático",
+  "subtitulo": "A aula que salva vida dura 90 minutos — cada minuto precisa ter propósito",
+  "duracao_minutos": 50,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Estruturar uma aula Stop The Bleed® de 90 minutos com proporção teórica/prática adequada",
+    "Selecionar e organizar o material didático para a aula (manequins, TQs, curativos, simuladores)",
+    "Adaptar o conteúdo para diferentes públicos (leigos, profissionais de saúde, forças de segurança)",
+    "Gerenciar o tempo da aula mantendo o engajamento dos participantes",
+    "Utilizar técnicas de ensino ativo (demonstração-prática-feedback) em primeiros socorros"
+  ],
+  "materiais": [
+    "Manual do Instrutor Stop The Bleed® (ACS 2022)",
+    "Plano de aula modelo Stop The Bleed® (90 minutos)",
+    "Lista de verificação de materiais para aula STB",
+    "Cronômetro para prática de gerenciamento de tempo"
+  ],
+  "conteudo": {
+    "introducao": "A aula Stop The Bleed® foi projetada pela American College of Surgeons (ACS) para ser ministrada em 90 minutos — suficiente para ensinar os três princípios fundamentais (pressão direta, packing e torniquete) com prática supervisionada. O desafio do instrutor não é incluir o máximo de conteúdo possível, mas selecionar o conteúdo de maior impacto e garantir que cada participante pratique as habilidades até a competência mínima antes de deixar a sala.",
+    "contexto_clinico": "Dados do ACS mostram que hemorragia externa não controlada mata em 3-5 minutos. O treinamento de 90 minutos é suficiente para capacitar leigos a controlar hemorragia em 80-90% dos casos encontráveis. A curva de aprendizado para aplicação de torniquete comercial em adulto sem treinamento prévio é de 3-5 tentativas supervisionadas. O instrutor que permite que os participantes saiam sem essa prática comprometeu a eficácia do treinamento.",
+    "mnemonica": {
+      "acronimo": "AULA",
+      "descricao": "A — Abertura: conexão + objetivos (10 min) | U — Unfold (desenvolver) o conteúdo teórico com casos reais (20 min) | L — Ligar teoria à prática: demonstração pelo instrutor (15 min) | A — Ação: prática supervisionada dos participantes com feedback (45 min)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Estrutura temporal da aula de 90 minutos",
+        "descricao": "DISTRIBUIÇÃO TEMPORAL RECOMENDADA ACS: (1) ABERTURA (10 minutos): boas-vindas, identificação dos participantes (perguntar se há profissionais de saúde — adapte o nível), estatísticas de impacto ('hemorragia mata em 3-5 min'), caso real local de Stop The Bleed bem-sucedido para motivar, objetivos da aula ('ao final, você saberá como parar um sangramento com pressão, packing e torniquete'). (2) TEORIA ESSENCIAL (20 minutos): anatomia simplificada (artérias x veias), reconhecimento de sangramento arterial vs venoso, três técnicas (não detalhadas ainda — apenas conceito), quando chamar o SAMU (sempre, imediatamente), autopreparação mental ('você vai conseguir — é simples'). (3) DEMONSTRAÇÃO PELO INSTRUTOR (15 minutos): demonstre CADA técnica no manequim antes de deixar os participantes praticar: pressão direta → wound packing → torniquete. Demonstre erros comuns. Destaque pontos críticos ('o curativo tem que ser comprimido com força total por 3 minutos'). (4) PRÁTICA SUPERVISIONADA (45 minutos): grupos de 2-3 pessoas por estação. Cada participante pratica TODAS as três técnicas. Circule e dê feedback individual. Identifique os que tiveram maior dificuldade e dedique mais tempo. (5) FECHAMENTO (5 minutos): quiz de dois casos práticos, revisão dos pontos-chave, entrega de materiais (onde comprar TQ, cartão de referência rápida).",
+        "dica_instrutor": "Prepare um cronômetro visível para si mesmo. A tendência é gastar demais na teoria e pouco na prática — 45 minutos de prática é o mínimo. Se o tempo apertar, reduza a teoria, não a prática.",
+        "erros_comuns": [
+          "Gastar 50+ minutos na teoria e deixar apenas 20 min para prática — compromete a competência",
+          "Não demonstrar antes de mandar praticar — participantes praticam errado",
+          "Não identificar profissionais de saúde no início — desperdiça tempo em conteúdo que já conhecem"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Seleção e organização do material didático",
+        "descricao": "MATERIAIS MÍNIMOS PARA UMA AULA STB (por 10 participantes): (1) MANEQUINS/SIMULADORES DE FERIDA: ao menos 5 (1 para cada 2 participantes). Podem ser caseiros: membros de manequim recheados com espuma, braços de silicone, simuladores de ferida com gaze molhada em vermelho simulando sangramento. O ACS vende kits de simulador oficial. (2) TORNIQUETES COMERCIAIS: pelo menos 5 CAT ou SOFTT-W (preferencialmente os que os participantes terão acesso). Evite demonstrar com TQ que o público não poderá adquirir. (3) CURATIVOS HEMOSTÁTICOS (simulados): Combat Gauze ou equivalente (pelo menos 5 peças — podem ser reutilizadas se lavadas). Para treino, curativos comuns dobrados têm a mesma função. (4) LUVAS DE PROCEDIMENTO: pelo menos 20 pares. Inclua tamanhos P, M, G. (5) CANETA PERMANENTE (para simular marcação do TQ). (6) MATERIAL DE APOIO VISUAL: slides ou banner com os três princípios, imagens de feridas, fotos de TQ correto vs incorreto. ORGANIZAÇÃO DAS ESTAÇÕES: (7) Configure 5 estações com espaço suficiente para que 2 participantes trabalhem confortavelmente. (8) Cada estação tem: 1 manequim, 1 TQ, 2 pares de luvas, 1 curativo simulado, 1 cartão de referência rápida. (9) Numere as estações — facilita a rotação. ADAPTAÇÃO POR NÍVEL DO PÚBLICO: leigos: foque nos 3 princípios básicos sem anatomia complexa. Profissionais de segurança: inclua o contexto tático. Profissionais de saúde: pule a teoria básica e vá direto às técnicas avançadas (juncional).",
+        "dica_instrutor": "Prepare as estações 15 minutos antes dos participantes chegarem. Teste cada TQ disponível — alguns podem estar vencidos ou defeituosos. Tenha material extra.",
+        "erros_comuns": [
+          "Ter apenas 1-2 manequins para 15 participantes — tempo de prática individual cai para 5 minutos",
+          "Não testar os TQs antes da aula — TQ com fecho quebrado durante a demonstração",
+          "Não ter luvas suficientes — participantes recusam praticar sem luva"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Técnicas de ensino ativo e gestão do grupo",
+        "descricao": "TÉCNICA DEMONSTRAÇÃO-PRÁTICA-FEEDBACK (DPF): o modelo mais eficaz em habilidades psicomotoras: (1) DEMONSTRAÇÃO: instrutor demonstra a técnica completa no ritmo normal ('observe como faço'). Em seguida, demonstra novamente lentamente descrevendo cada etapa. (2) PRÁTICA: participante executa a técnica. Instrutor observa sem intervir inicialmente. (3) FEEDBACK: feedback imediato específico ('o torniquete está 5 cm acima da ferida? É abaixo do virilhal — veja que está cruzando a dobra') — nunca 'está errado', sempre 'observe a posição'. GESTÃO DO GRUPO: (4) PARTICIPANTE DOMINANTE: quem responde todas as perguntas. Estratégia: 'obrigado, X. Quero ouvir alguém que ainda não falou.' (5) PARTICIPANTE RETICENTE: quem parece inibido para praticar. Estratégia: demonstre em você mesmo primeiro, depois peça para ele repetir em você. (6) PARTICIPANTE COM EXPERIÊNCIA ANTERIOR: quem sabe mais que o esperado. Estratégia: convide para auxiliar a demonstração — 'você pode ajudar a segurar o braço enquanto demonstro?' (7) PERGUNTAS FORA DO ESCOPO: responda brevemente ('essa é uma ótima pergunta para um curso de nível avançado — aqui vamos focar nos fundamentos'). GESTÃO DO TEMPO: (8) Marque os momentos de transição: 'agora vamos para a prática — todos para as estações, por favor'. Visível e diretivo. (9) Avise 5 minutos antes do fim de cada estação.",
+        "dica_instrutor": "Grave-se ministrando uma aula e reveja depois. Instrutores iniciantes geralmente identificam: tempo de teoria muito longo, feedback genérico ('muito bem!'), perda de controle de grupo. A autocrítica baseada em vídeo é a ferramenta mais eficaz de desenvolvimento.",
+        "erros_comuns": [
+          "Feedback genérico ('ótimo!') sem especificidade — participante não sabe o que está correto",
+          "Não gerenciar o participante dominante — outros ficam passivos e não praticam",
+          "Perder o controle do tempo e encerrar sem a fase de feedback final"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "90 minutos: 10 abertura + 20 teoria + 15 demonstração + 45 prática + 5 fechamento",
+      "NUNCA reduza o tempo de prática para compensar teoria longa — prática é a entrega real do treinamento",
+      "DPF: Demonstração → Prática → Feedback específico — para cada habilidade",
+      "Material mínimo: 1 manequim + 1 TQ para cada 2 participantes",
+      "Identifique o nível do público no início — adapte a profundidade sem alterar as técnicas",
+      "Feedback específico: 'o TQ está a 5 cm acima da ferida' — não 'está errado'",
+      "Grave suas aulas e reveja — desenvolvimento de instrutores é um processo contínuo"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Uma aula Stop The Bleed® com 20 minutos de prática por participante NÃO forma um socorrista competente. A competência mínima exige que cada participante aplique o torniquete corretamente pelo menos 3 vezes consecutivas. Se o tempo não permite isso, reduza o número de técnicas ensinadas — ensine UMA técnica bem ao invés de TRÊS técnicas mal."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Adaptação para o público não significa simplificar a técnica correta — significa simplificar a explicação. A pressão do wound packing, a posição do torniquete e a força da tração do cincho são os mesmos para leigos e paramédicos. O que muda é o nível de detalhamento teórico e o contexto de uso."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Estudos da ACS mostram que participantes de Stop The Bleed® retêm 70-80% das habilidades após 3 meses sem retraining. O ideal é um curso de atualização anual. Informe os participantes sobre esse dado e incentive-os a praticar periodicamente."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Ministra uma aula de 90 minutos dentro das margens de tempo por seção (±5 min)", "peso": "Obrigatório" },
+      { "criterio": "Demonstra cada técnica antes de mandar os participantes praticar", "peso": "Essencial" },
+      { "criterio": "Oferece feedback específico e corretivo para pelo menos 3 participantes", "peso": "Obrigatório" },
+      { "criterio": "Garante que cada participante pratica as três técnicas pelo menos uma vez", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em uma aula de 90 minutos, você percebe após 45 minutos que ainda tem 50% do conteúdo teórico para apresentar. Qual a melhor conduta?",
+        "alternativas": [
+          "Continue com toda a teoria planejada e reduza o tempo de prática para 15 minutos",
+          "Reduza o conteúdo teórico restante aos pontos essenciais e mantenha pelo menos 40-45 minutos de prática",
+          "Estenda a aula para 2 horas para cobrir o conteúdo completo",
+          "Distribua o material teórico restante como leitura para casa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O tempo de prática supervisionada é inegociável em uma aula de habilidades psicomotoras. Participantes que praticam por apenas 15 minutos são improvável que retenham a competência necessária para aplicar um torniquete em situação real. O conteúdo teórico pode ser resumido, simplificado ou distribuído como material de apoio — a prática não pode ser compensada fora do ambiente de treinamento supervisionado."
+      },
+      {
+        "id": 2,
+        "pergunta": "Ao observar um participante aplicar o torniquete, você percebe que ele posicionou o cincho sobre a articulação do joelho. Qual o feedback mais eficaz?",
+        "alternativas": [
+          "'Errado — refaça'",
+          "'O torniquete está na posição incorreta'",
+          "'O torniquete está sobre a articulação do joelho — posicione 5-7 cm acima da ferida, no meio da coxa, e tente novamente'",
+          "'Muito bom, mas pense onde o torniquete deveria estar'"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Feedback eficaz é específico, descritivo e direcional. A opção C identifica exatamente o erro ('sobre a articulação do joelho'), diz onde deveria estar ('5-7 cm acima da ferida, no meio da coxa') e pede uma nova tentativa. 'Errado' não informa o que está errado. 'Posição incorreta' é vaga. 'Muito bom, mas...' é incoerente e confunde o participante."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "ACS Stop The Bleed", "titulo": "Stop The Bleed Instructor Manual — 2nd Edition", "ano": 2022 },
+    { "org": "ACS Stop The Bleed", "titulo": "Stop The Bleed Course Curriculum Guide", "ano": 2022 },
+    { "org": "NAEMSP / ACS", "titulo": "Bleeding Control for the Injured (B-Con) — Training Guide", "ano": 2021 }
+  ],
+  "padrao_atual": { "organizacao": "ACS / NAEMSP", "diretriz": "Stop The Bleed® 2022 Instructor Curriculum", "versao": "2022", "ano": 2022 },
+  "proxima_aula": "NT-ESC-STB-001-M03-A03",
+  "aula_anterior": "NT-ESC-STB-001-M03-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

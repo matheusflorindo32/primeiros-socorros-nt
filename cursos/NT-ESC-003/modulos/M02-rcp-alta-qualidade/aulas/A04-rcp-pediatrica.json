@@ -1,0 +1,244 @@
+{
+  "id": "NT-ESC-003-M02-A04",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M02",
+  "sequencia": 6,
+  "titulo": "RCP Pediátrica de Alta Qualidade — 1 e 2 Socorristas",
+  "subtitulo": "Criança não é adulto pequeno: adaptações críticas para cada faixa etária",
+  "duracao_minutos": 90,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Diferenciar as técnicas de RCP para adultos, crianças (1-8 anos) e lactentes (<1 ano)",
+    "Executar compressões na profundidade correta para criança (5 cm) e lactente (4 cm ou 1/3 do diâmetro AP)",
+    "Aplicar a técnica dos 2 dedos e a técnica dos 2 polegares encirculantes no lactente conforme o número de socorristas",
+    "Aplicar a relação 30:2 com 1 socorrista e 15:2 com 2 socorristas em crianças",
+    "Distinguir a sequência C-A-B padrão da sequência A-B-C indicada em afogamento pediátrico",
+    "Determinar quando acionar o SAMU antes versus após 2 minutos de RCP em crianças",
+    "Identificar as frequências respiratórias e cardíacas normais nas diferentes faixas etárias pediátricas"
+  ],
+  "materiais": [
+    "Manequim adulto para comparação de tamanho (referência)",
+    "Manequim de criança (1-8 anos) com indicador de profundidade de compressão",
+    "Manequim de lactente (<1 ano) para técnica de 2 dedos e 2 polegares",
+    "Pocket mask pediátrica (tamanho neonato/lactente)",
+    "BVM pediátrico (bolsa de 250-500 mL)",
+    "Tabela de referência de valores normais pediátricos (frequência cardíaca, respiratória, pressão arterial por faixa etária)",
+    "DEA de treinamento com pás pediátricas (redutoras de dose — 50-75 J)"
+  ],
+  "conteudo": {
+    "introducao": "A RCP pediátrica difere da adulta em aspectos fundamentais: causa predominante de PCR, técnica de compressão, profundidade, relação compressão:ventilação, sequência de ativação do SAMU e considerações específicas por faixa etária. Em adultos, a maioria das PCRs é de causa cardíaca primária (fibrilação ventricular); em crianças, a grande maioria é de causa respiratória primária (obstrução de VA, apneia, afogamento, broncoespasmo grave, sepse) — o que explica por que a oxigenação tem papel ainda mais central na ressuscitação pediátrica. Conhecer essas diferenças é essencial para o socorrista BLS que pode atender crianças.",
+    "contexto_clinico": "No Brasil, causas respiratórias (afogamento, OVACE, broncoespasmo, pneumonia grave) e traumas respondem pela maioria das PCRs pediátricas fora do hospital. A PCR em crianças frequentemente é precedida por um período de deterioração progressiva (desequilíbrio respiratório → falência respiratória → parada cardíaca), diferente do colapso súbito do adulto. Isso significa que reconhecer a dificuldade respiratória precoce e agir antes da PCR é a maior oportunidade de salvar uma criança. Quando a PCR já ocorreu, as diretrizes AHA 2020 mantêm ênfase nas 2 ventilações iniciais antes das compressões em afogamento e causas respiratórias primárias — embora a sequência C-A-B padrão (compressões primeiro) seja mantida para os demais casos.",
+    "mnemonica": {
+      "acronimo": "PED-RCP",
+      "descricao": "P — Profundidade adaptada (1/3 do diâmetro AP: 5 cm criança, 4 cm lactente) | E — Entre 100-120/min (mesma frequência que adulto) | D — Dois dedos em lactente com 1 socorrista; Dois polegares encirculantes com 2 socorristas | R — Relação 30:2 com 1 socorrista; 15:2 com 2 socorristas em crianças e lactentes | C — Causa respiratória: 2 min de RCP antes de chamar SAMU (sem testemunhas) | P — Pediátrico não é adulto: adapte o volume de ventilação, o tamanho dos dispositivos e a profundidade"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Diferenças anatômicas e fisiológicas: adulto vs criança vs lactente",
+        "descricao": "DEFINIÇÕES POR FAIXA ETÁRIA (AHA 2020): NEONATO: primeiras 4 semanas de vida — protocolo específico neonatal (não abordado neste curso BLS). LACTENTE: do 1º mês até completar 1 ano. CRIANÇA: de 1 ano até o início da puberdade (surgimento de pelos axilares em meninos e desenvolvimento de mamas em meninas — geralmente 8-10 anos). ADOLESCENTE/ADULTO: pós-puberdade — utilize o protocolo adulto. VALORES NORMAIS RELEVANTES PARA O SOCORRISTA: Lactente (1-12 meses): FC normal 100-160 bpm; FR normal 30-60 irpm; via aérea muito estreita, língua proporcionalmente grande, laringe mais alta e anterior. Criança pré-escolar (1-5 anos): FC normal 80-120 bpm; FR normal 20-30 irpm. Criança escolar (6-12 anos): FC normal 70-110 bpm; FR normal 18-25 irpm. DIFERENÇAS ANATÔMICAS QUE IMPACTAM A RCP: (1) VIA AÉREA: proporcionalmente menor, língua maior → obstrução mais fácil → abertura de VA é ainda mais crítica; em lactentes, evite hiperestensão do pescoço (posição 'farejamento' neutra ou levemente estendida — hiperestensão dobra a traqueia cartilaginosa); (2) TÓRAX: menor diâmetro anteroposterior → profundidade de compressão menor em números absolutos mas equivalente em proporção (1/3 do diâmetro AP); (3) CORAÇÃO: posição mais horizontal e central → ponto de compressão no terço inferior do esterno em crianças, abaixo da linha intermamilar nos lactentes; (4) CAUSA DA PCR: predominantemente respiratória em crianças → ventilações têm peso relativo maior do que no adulto.",
+        "dica_instrutor": "Coloque os três manequins lado a lado (adulto, criança, lactente). Compare visualmente o tamanho da via aérea, o diâmetro do tórax e o ponto de compressão. Use régua para mostrar que 1/3 do diâmetro AP resulta em ~5 cm na criança e ~4 cm no lactente — os mesmos 1/3 mas em números absolutos menores.",
+        "erros_comuns": [
+          "Usar técnica adulta completa em criança pequena — compressão muito profunda com risco de lesão",
+          "Confundir a faixa etária: tratar um escolar de 10 anos como lactente por ser pequeno",
+          "Hiperestender o pescoço do lactente tentando abrir a VA — dobra a traqueia cartilaginosa",
+          "Não adaptar o tamanho da máscara de bolso ou BVM — máscara adulta em lactente impede ventilação eficaz",
+          "Assumir que FC de 90 bpm é bradicardia em adulto e não em criança — valores normais diferem"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Técnica de compressão em criança (1-8 anos) e lactente (<1 ano)",
+        "descricao": "COMPRESSÃO EM CRIANÇA (1 ANO ATÉ INÍCIO DA PUBERDADE): PONTO DE COMPRESSÃO: Terço inferior do esterno — mesma referência do adulto. PROFUNDIDADE: 5 cm ou 1/3 do diâmetro anteroposterior do tórax (o maior desses dois valores). TÉCNICA COM 1 SOCORRISTA: Use 1 ou 2 mãos conforme o tamanho da criança — se a criança for pequena e o socorrista adulto grande, 1 mão pode ser suficiente; se a criança for maior (escolar 7-8 anos), use 2 mãos como no adulto. FREQUÊNCIA: 100-120/min — igual ao adulto. RELAÇÃO: 30:2 com 1 socorrista; 15:2 com 2 socorristas de saúde treinados. COMPRESSÃO EM LACTENTE (<1 ANO): PONTO DE COMPRESSÃO: Logo abaixo da linha imaginária que une os mamilos (linha intermamilar), no terço inferior do esterno. NÃO comprima sobre o apêndice xifoide — em lactentes ele é muito proeminente e mole. PROFUNDIDADE: 4 cm ou 1/3 do diâmetro AP do tórax. TÉCNICA DOS 2 DEDOS (1 SOCORRISTA): Com o lactente em superfície rígida, use o dedo médio e anelar (ou indicador e médio) posicionados transversalmente logo abaixo da linha intermamilar. Comprima com as pontas dos 2 dedos, perpendicular ao esterno. TÉCNICA DOS 2 POLEGARES ENCIRCULANTES (2 SOCORRISTAS — PREFERIDA): Envolva o tórax do lactente com as duas mãos — 4 dedos de cada mão sustentam o dorso do lactente e os 2 polegares se posicionam lado a lado no ponto de compressão (logo abaixo da linha intermamilar). Comprima com os polegares enquanto os outros dedos apoiam o dorso. Essa técnica gera maior pressão sistólica e diastólica durante a RCP e é PREFERIDA quando há 2 socorristas. FREQUÊNCIA: 100-120/min.",
+        "dica_instrutor": "Demonstre ambas as técnicas de lactente (2 dedos e 2 polegares) nos dois manequins disponíveis. Faça cada aluno praticar as duas. Meça a profundidade — 4 cm é surpreendentemente profundo em um manequim de lactente e requer mais força do que os alunos esperam inicialmente.",
+        "erros_comuns": [
+          "Comprimir sobre a linha intermamilar em vez de abaixo dela — compressão sobre o xifóide",
+          "Usar apenas 1 dedo — força insuficiente para atingir 4 cm de profundidade",
+          "Comprimir com os polegares de forma assimétrica (1 mais alto que o outro) — força desviada",
+          "Usar técnica adulta com 2 mãos em lactente — profundidade excessiva com risco de lesão fatal",
+          "Não envoltar completamente o tórax do lactente na técnica de 2 polegares — base de apoio instável"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Relação compressão:ventilação pediátrica e sequência C-A-B vs A-B-C",
+        "descricao": "RELAÇÃO COMPRESSÃO:VENTILAÇÃO PEDIÁTRICA: COM 1 SOCORRISTA (criança e lactente): 30:2 — mesma relação do adulto com 1 socorrista. COM 2 SOCORRISTAS DE SAÚDE TREINADOS (criança e lactente): 15:2 — 15 compressões para 2 ventilações. A justificativa é que crianças têm PCR predominantemente respiratória; aumentar a proporção de ventilações (mais ventilações por compressão comparado ao adulto) é benéfico. A relação 15:2 com 2 socorristas é específica da pediatria — adultos com 2 socorristas mantêm 30:2. COM VIA AÉREA AVANÇADA: compressões contínuas 100-120/min + 1 ventilação a cada 2-3 segundos (20-30/min em lactentes, 15-20/min em crianças). SEQUÊNCIA C-A-B vs A-B-C: PADRÃO (causa cardíaca, causa desconhecida): C-A-B — compressões primeiro, depois abertura de VA e ventilações. Mesmo para crianças na maioria dos casos. EXCEÇÃO — AFOGAMENTO E CAUSA RESPIRATÓRIA PRIMÁRIA CONFIRMADA: A AHA 2020 reconhece que para afogamento, o socorrista pode considerar iniciar com 2-5 ventilações iniciais antes das compressões (A-B-C), pois a causa é hipoxia pura e as ventilações imediatas podem restaurar o ritmo antes do coração entrar em fibrilação. Entretanto, a AHA não muda formalmente a sequência C-A-B para leigos — encoraja que QUALQUER RCP seja iniciada imediatamente, na ordem que o socorrista for capaz. O mais importante é NÃO HESITAR.",
+        "dica_instrutor": "Use cenários distintos: (1) Criança de 3 anos que desmaiou na sala — causa desconhecida: C-A-B. (2) Criança de 5 anos retirada de piscina inconsciente, cianótica, sem respiração — afogamento: considere ventilações iniciais. Faça os alunos justificarem suas escolhas baseadas na causa suspeita.",
+        "erros_comuns": [
+          "Usar relação 15:2 com 1 socorrista em criança — 15:2 é apenas para 2 socorristas treinados",
+          "Usar relação 30:2 com 2 socorristas em criança — perde a oportunidade de mais ventilações",
+          "Iniciar compressões imediatamente em afogamento óbvio sem considerar ventilações iniciais",
+          "Aplicar sequência pediátrica (15:2) em adolescente pós-púbere — utilize protocolo adulto",
+          "Confundir 'causa respiratória' com qualquer criança — a maioria das crianças em PCR sem causa óbvia deve seguir C-A-B"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Ativação do SAMU: antes ou após 2 minutos de RCP?",
+        "descricao": "A decisão de quando acionar o SAMU (192) é diferente em adultos e crianças: ADULTO COM PCR TESTEMUNHADA (colapso súbito): Chame o SAMU IMEDIATAMENTE (antes de iniciar RCP), pois provavelmente é causa cardíaca — o DEA deve ser usado o mais rápido possível. CRIANÇA COM PCR TESTEMUNHADA E SOCORRISTA SOZINHO: Se o socorrista está SOZINHO e não tem celular acessível: faça 2 MINUTOS DE RCP primeiro (5 ciclos de 30:2), depois acione o SAMU. A justificativa: crianças têm PCR predominantemente respiratória — 2 minutos de RCP podem reverter a hipoxia antes de a FV se instalar. Chamar o SAMU primeiro deixa a criança sem compressões por muito tempo. Se há OUTRA PESSOA presente: envie a segunda pessoa chamar o SAMU enquanto você inicia a RCP — não há pausa nas compressões. CRIANÇA SEM TESTEMUNHAS (socorrista chega e encontra criança já em PCR): Realiza 2 minutos de RCP primeiro, depois aciona o SAMU (presume-se que a PCR tem causa respiratória e o tempo de hipoxia já está avançado). LACTENTE: Mesma regra da criança. EXCEÇÃO PARA CRIANÇA EM PCR COM CAUSA CARDÍACA CONFIRMADA (criança cardiopata, colapso súbito em exercício com ausência de respiração precedida por colapso abrupto sem deterioração prévia): Chame o SAMU imediatamente, como no adulto — a FV é mais provável. RESUMO PRÁTICO: Regra geral criança sozinha = 2 minutos RCP, DEPOIS SAMU. Com 2 pessoas = um chama o SAMU, outro inicia RCP — simultaneamente.",
+        "dica_instrutor": "Treine os dois cenários explicitamente: (1) Você está sozinho com uma criança em PCR — o que faz primeiro? (2) Há outra pessoa presente — o que faz primeiro? O erro mais comum é acionar o SAMU antes de qualquer compressão quando o socorrista está sozinho com uma criança — isso desperdiça os 2 minutos mais críticos.",
+        "erros_comuns": [
+          "Acionar SAMU antes de qualquer compressão quando sozinho com criança — perda dos 2 minutos críticos",
+          "Fazer apenas 1 minuto de RCP antes de acionar o SAMU — insuficiente para reverter hipoxia",
+          "Não enviar a segunda pessoa para chamar o SAMU quando há 2 pessoas disponíveis",
+          "Aplicar a mesma regra 'chame primeiro' do adulto cardíaco para qualquer criança indiscriminadamente",
+          "Interromper a RCP por mais de 10 segundos para fazer a ligação para o SAMU quando sozinho"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Ventilação pediátrica: adaptações de volume, dispositivos e frequência",
+        "descricao": "VOLUME DE VENTILAÇÃO PEDIÁTRICO: O princípio é o mesmo do adulto — 'apenas até ver o tórax subir'. Em lactentes, o volume de cada ventilação pode ser tão pequeno quanto 20-30 mL (o equivalente a um sopro suave de ar de dentro da boca, sem usar a capacidade pulmonar). Em crianças maiores, o volume cresce proporcionalmente. A tendência de hiperventilar crianças é ainda maior que em adultos porque o socorrista subestima o pequeno volume necessário. DISPOSITIVOS DE VENTILAÇÃO PEDIÁTRICA: Pocket mask pediátrica: tamanhos específicos para lactente e criança (cônica para lactentes, triangular para crianças). A máscara adulta em lactente cobre olhos e nariz — impossibilita vedação e risco de pressão ocular. BVM pediátrico: bolsas de 250 mL (neonato) ou 450-500 mL (criança) em vez da bolsa adulta de 1.500-2.000 mL. Use a bolsa menor para evitar volumes excessivos. Ventilação boca-a-boca-e-nariz (lactente): como a face do lactente é pequena, o socorrista pode cobrir boca E nariz simultaneamente com sua boca — sem necessidade de pincear a narina separadamente. FREQUÊNCIA COM VA AVANÇADA: Lactentes: 1 ventilação a cada 2-3 segundos (20-30/min). Crianças: 1 ventilação a cada 3-5 segundos (12-20/min). ABERTURA DE VA EM LACTENTE: Posição de 'farejamento' (sniffing position) — extensão leve do pescoço, não hiperestensão. Para evitar hiperestensão acidental, coloque uma toalha pequena dobrada sob os ombros do lactente (não sob a cabeça) para manter a posição correta naturalmente.",
+        "dica_instrutor": "Demonstre a ventilação boca-a-boca-e-nariz no manequim de lactente. Mostre que o volume necessário é mínimo — 'como assoprar uma vela pequena a 30 cm de distância'. Compare com o excesso: sopro forte → balão gástrico do manequim infla visivelmente → regurgitação simulada.",
+        "erros_comuns": [
+          "Usar BVM adulto em criança/lactente — volume excessivo causa insuflação gástrica e barotrauma",
+          "Hiperestender o pescoço do lactente — dobra a traqueia cartilaginosa e obstrui a VA",
+          "Soprar com força normal de adulto em lactente — volume 10x maior que o necessário",
+          "Não cobrir nariz E boca simultaneamente em lactente — perda de volume pelas narinas abertas",
+          "Usar máscara adulta em lactente — vazamento total, sem ventilação eficaz"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Lactente: <1 ano; Criança: 1 ano até puberdade; Adolescente: pós-puberdade → protocolo adulto",
+      "Profundidade: criança = 5 cm (1/3 do AP); lactente = 4 cm (1/3 do AP)",
+      "Técnica lactente: 2 dedos (1 socorrista) ou 2 polegares encirculantes (2 socorristas — preferida)",
+      "Relação criança/lactente: 30:2 com 1 socorrista; 15:2 com 2 socorristas de saúde treinados",
+      "Ativação SAMU: sozinho com criança = 2 min RCP PRIMEIRO, depois SAMU; com 2 pessoas = simultaneamente",
+      "Afogamento pediátrico: considerar ventilações iniciais (causa hipóxica primária)",
+      "Volume ventilação pediátrica: minimo — 'apenas até ver o tórax subir'; use BVM pediátrico (250-500 mL)",
+      "Lactente: posição de farejamento (leve extensão) — nunca hiperestender (dobra traqueia)",
+      "Frequência de compressão: 100-120/min — igual ao adulto"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA use BVM adulto (1.500-2.000 mL) em lactente ou criança pequena. O volume excessivo causa barotrauma pulmonar e insuflação gástrica grave com risco de regurgitação e broncoaspiração. Use sempre BVM pediátrico de tamanho adequado à faixa etária."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "Hiperestensão do pescoço em lactentes dobra a traqueia cartilaginosa, fechando a via aérea em vez de abri-la. Use a posição de 'farejamento' (sniffing position) — extensão LEVE com toalha sob os ombros para manter a posição correta."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A regra '2 minutos de RCP antes de chamar o SAMU' se aplica apenas quando o socorrista está SOZINHO com uma criança em PCR. Se houver outra pessoa disponível, ela deve chamar o SAMU IMEDIATAMENTE enquanto o primeiro socorrista inicia a RCP — não desperdice a segunda pessoa."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A relação 15:2 (com 2 socorristas) é específica da RCP pediátrica para socorristas de saúde treinados. Socorristas leigos sem treinamento diferenciado devem usar 30:2 independentemente do número de socorristas — simplifica o protocolo e evita erros de troca."
+      },
+      {
+        "tipo": "nota",
+        "texto": "DEA em crianças: use eletrodos/pás pediátricas (redutoras de dose — 50-75 J) em crianças até 8 anos ou 25 kg. Se não houver pás pediátricas disponíveis, use as pás adultas — o benefício do choque supera o risco de dose maior. Coloque uma pá anterior e uma posterior (anteroposterior) em crianças pequenas para evitar sobreposição."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente a faixa etária (lactente/criança/adulto) e seleciona o protocolo adequado", "peso": "Obrigatório" },
+      { "criterio": "Executa compressão em lactente com 2 dedos com profundidade de ~4 cm no ponto correto (abaixo da linha intermamilar)", "peso": "Essencial" },
+      { "criterio": "Executa compressão em lactente com técnica de 2 polegares encirculantes com suporte dorsal bilateral", "peso": "Essencial" },
+      { "criterio": "Executa compressão em criança na profundidade de ~5 cm com técnica de 1 ou 2 mãos conforme o porte", "peso": "Obrigatório" },
+      { "criterio": "Aplica relação 30:2 com 1 socorrista e 15:2 com 2 socorristas em cenário pediátrico", "peso": "Obrigatório" },
+      { "criterio": "Demonstra abertura correta da VA em lactente (posição de farejamento, sem hiperestensão)", "peso": "Obrigatório" },
+      { "criterio": "Decide corretamente quando acionar o SAMU (antes vs após 2 min de RCP) conforme o cenário", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a profundidade correta das compressões em um lactente de 6 meses?",
+        "alternativas": [
+          "2 cm — lactentes são muito frágeis para compressões mais profundas",
+          "4 cm ou 1/3 do diâmetro anteroposterior do tórax, o que for maior",
+          "5-6 cm — mesma profundidade do adulto, pois o coração precisa da mesma compressão relativa",
+          "A profundidade não importa em lactentes; apenas a frequência (>120/min) é relevante"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A profundidade recomendada para lactentes é 4 cm ou 1/3 do diâmetro anteroposterior do tórax. Compressões rasas (<4 cm) são ineficazes; compressões excessivas (>5 cm) causam lesão hepática, esplênica ou pulmonar. O 1/3 do AP é o parâmetro universal pediátrico."
+      },
+      {
+        "id": 2,
+        "pergunta": "Quando dois socorristas de saúde realizam RCP em uma criança de 3 anos, qual é a relação compressão:ventilação correta?",
+        "alternativas": [
+          "30:2 — mesma relação do adulto independentemente do número de socorristas",
+          "15:2 — relação específica para 2 socorristas em RCP pediátrica (criança e lactente)",
+          "5:1 — máxima proporção de ventilações pois crianças têm causa respiratória",
+          "50:1 — minimizar ventilações para maximizar a fração de compressão torácica como no adulto"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A relação 15:2 é específica para 2 socorristas de saúde treinados em RCP pediátrica. A lógica é que crianças têm PCR predominantemente respiratória, tornando as ventilações relativamente mais importantes. Com 1 socorrista, usa-se 30:2 para não reduzir excessivamente as compressões."
+      },
+      {
+        "id": 3,
+        "pergunta": "Você está sozinho e encontra uma criança de 4 anos sem responsividade e sem respiração eficaz. Qual é a sequência correta das suas primeiras ações?",
+        "alternativas": [
+          "Chamar o SAMU imediatamente (192), aguardar orientações e então iniciar RCP conforme instruído",
+          "Iniciar RCP por 2 minutos (5 ciclos de 30:2), depois chamar o SAMU e retomar a RCP",
+          "Verificar o pulso por 30 segundos antes de qualquer ação para confirmar PCR",
+          "Realizar apenas ventilações (sem compressões) por 2 minutos, pois a causa é provavelmente respiratória"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Sozinho com criança em PCR sem testemunha, realize 2 minutos de RCP primeiro (5 ciclos de 30:2), depois acione o SAMU. A causa provavelmente é respiratória; 2 minutos de RCP podem reverter a hipoxia. Chamar o SAMU primeiro deixa a criança sem compressões durante a ligação. Com 2 pessoas, um chama o SAMU enquanto o outro inicia a RCP."
+      },
+      {
+        "id": 4,
+        "pergunta": "Qual é a técnica de compressão PREFERIDA em um lactente quando há 2 socorristas disponíveis?",
+        "alternativas": [
+          "2 dedos (indicador e médio) de 1 socorrista — a segunda pessoa só ventila, nunca comprime",
+          "1 polegar de cada socorrista alternadamente — técnica mais eficiente com 2 pessoas",
+          "2 polegares encirculantes com ambas as mãos envolvendo o tórax e os outros dedos apoiando o dorso",
+          "1 mão inteira (3 dedos) de 1 socorrista — mais força do que 2 dedos com 1 socorrista"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A técnica de 2 polegares encirculantes é PREFERIDA com 2 socorristas pois gera maior pressão sistólica e diastólica durante a RCP de lactentes, comparada à técnica de 2 dedos de 1 socorrista. Os polegares comprimem o esterno enquanto as outras mãos encirculam o tórax e sustentam o dorso, criando base de apoio e contra-pressão."
+      },
+      {
+        "id": 5,
+        "pergunta": "Em um afogamento pediátrico com criança inconsciente retirada de piscina, sem respiração, por que considera-se iniciar com ventilações antes das compressões?",
+        "alternativas": [
+          "Porque a AHA mudou a sequência para A-B-C (via aérea primeiro) em todos os casos pediátricos a partir de 2020",
+          "Porque no afogamento a causa é hipoxia pura — ventilações iniciais podem reverter a hipoxia e o ritmo cardíaco antes da FV se instalar, diferente da PCR de causa cardíaca primária",
+          "Porque compressões são contraindicadas em afogamento devido ao risco de regurgitar água aspirada",
+          "Porque crianças afogadas não desenvolvem fibrilação ventricular, tornando o DEA desnecessário e as compressões ineficazes"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No afogamento, a PCR é causada por hipoxia progressiva — o coração está hipóxico mas pode ainda estar em ritmo organizado. Ventilações iniciais podem fornecer oxigênio suficiente para restaurar a função cardíaca antes de a fibrilação ventricular hipóxica se instalar. A AHA 2020 reconhece esse raciocínio sem alterar formalmente a sequência C-A-B, mas permite que socorristas considerem ventilações iniciais nesse contexto específico."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Part 4: Pediatric Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000901"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations — Pediatric Life Support",
+      "ano": 2023,
+      "doi": "10.1161/CIR.0000000000001173"
+    },
+    {
+      "org": "Atkins DL et al.",
+      "titulo": "Pediatric Life Support: 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000894"
+    },
+    {
+      "org": "SBC — Sociedade Brasileira de Cardiologia",
+      "titulo": "Atualização das Diretrizes de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência — SBC 2023",
+      "ano": 2023
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 Pediatric BLS Guidelines / ILCOR CoSTR Pediatric 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M03-A01",
+  "aula_anterior": "NT-ESC-003-M02-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

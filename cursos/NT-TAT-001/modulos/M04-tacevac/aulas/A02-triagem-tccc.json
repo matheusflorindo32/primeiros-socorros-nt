@@ -1,0 +1,200 @@
+{
+  "id": "NT-TAT-001-M04-A02",
+  "curso_id": "NT-TAT-001",
+  "modulo_id": "NT-TAT-001-M04",
+  "sequencia": 13,
+  "titulo": "Triagem TCCC em Múltiplas Vítimas — Mass Casualty",
+  "subtitulo": "O maior bem para o maior número: ética e pragmatismo no Mass Casualty",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Aplicar o princípio ético de triagem em mass casualty: 'o maior bem para o maior número'",
+    "Classificar vítimas nas 4 categorias TCCC (T1 a T4) com critérios objetivos",
+    "Executar triagem primária rápida usando o método START adaptado para contexto tático",
+    "Priorizar a evacuação por categoria de triagem e disponibilidade de recursos",
+    "Reavaliar dinamicamente as categorias de triagem após cada ciclo de tratamento",
+    "Lidar com dilemas éticos de triagem em combate — incluindo a categoria T4 Expectante"
+  ],
+  "materiais": [
+    "Fitas de triagem coloridas (vermelho, amarelo, verde, preto) ou marcadores",
+    "Formulário de triagem mass casualty (ou impresso específico)",
+    "Cartão de referência de categorias TCCC plastificado",
+    "Cronômetro",
+    "Cenários de massa crítica com 6-10 vítimas (fichas ou manequins)",
+    "Material de simulação de lesões"
+  ],
+  "conteudo": {
+    "introducao": "Mass Casualty (MASCAL) é qualquer evento em que o número de vítimas supera a capacidade de cuidado disponível com os recursos presentes. A triagem não é abandono — é otimização: identificar quem morrerá sem tratamento imediato, quem pode aguardar e quem, infelizmente, não sobreviverá mesmo com tratamento máximo disponível. Em combate, MASCAL pode ocorrer após emboscadas, explosões, acidentes de viatura ou ataques massivos. A triagem TCCC usa categorias adaptadas ao ambiente tático, com decisões tomadas em segundos por qualquer membro da equipe treinado. A eficácia da triagem depende da velocidade, da objetividade e da disciplina para resistir ao impulso de tratar o primeiro ferido que você vê — que pode não ser o que mais precisa de você agora.",
+    "contexto_clinico": "O modelo de triagem moderna deriva do sistema desenvolvido pelo barão Larrey, cirurgião de Napoleão, no século XIX. No contexto TCCC contemporâneo, a triagem é integrada ao protocolo MARCH e às três fases (CUF, TFC, TACEVAC). A triagem primária deve ser completada em MENOS DE 30 SEGUNDOS por vítima — o objetivo é ter uma visão global de todas as vítimas antes de tratar qualquer uma em profundidade. Somente após a triagem primária completa se inicia o tratamento prioritário para T1. Estudos de conflitos recentes (Iraque, Afeganistão, Síria) mostram que a triagem tardia — tratar a primeira vítima encontrada em profundidade antes de avaliar todas — resultou em mortes evitáveis de vítimas T1 que aguardaram tratamento enquanto um T3 era extensamente tratado.",
+    "mnemonica": {
+      "acronimo": "SALT",
+      "descricao": "S — Sort (classifique: caminhe até mim, acene com a mão — separa T3 de imediato) | A — Assess (avalie: respiração, pulso, nível de consciência) | L — Lifesaving interventions (intervenções salva-vida: TQ, posição de recuperação) | T — Treatment and transport (trate a categoria e evacue por prioridade) — Método adaptado ao TCCC para MASCAL"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Princípios éticos da triagem em combate",
+        "descricao": "A triagem inverte o instinto natural do socorrista: em vez de correr para o ferido mais aparente ou o que grita mais, você avalia todos sistematicamente antes de tratar qualquer um profundamente. O princípio fundamental é o UTILITARISMO MÉDICO: 'o maior bem para o maior número'. Em contexto de recursos limitados, tratar um T4 (expectante) que consumirá todos os recursos e morrerá de qualquer forma significa não tratar 3 vítimas T1 que sobreviveriam. Essa decisão É ética — não é abandono. É a única forma de maximizar o número total de sobreviventes. CONFLITO INTERNO: triadores experientes relatam que a decisão mais difícil é classificar um colega ou superior como T4. O treinamento existe para que essa decisão seja baseada em critérios objetivos, não em emoção. REAVALIAR: a categoria T4 não é permanente. Se recursos ficarem disponíveis (mais meios, evacuação de T1, chegada de reforços médicos), o T4 pode ser reclassificado para T1. A triagem é um processo DINÂMICO.",
+        "dica_instrutor": "Apresente dilemas éticos concretos antes do conteúdo técnico. Caso 1: colega de equipe vs desconhecido T4. Caso 2: vítima T4 que está consciente e pedindo ajuda. Deixe os alunos debater, depois apresente os critérios objetivos. O desconforto é educativo.",
+        "erros_comuns": [
+          "Tratar o primeiro ferido encontrado antes de completar a triagem primária de todos",
+          "Deixar um T4 consciente sem qualquer comunicação — explique brevemente que voltará quando puder",
+          "Reclassificar emocionalmente um T4 para T1 por pressão de outros membros da equipe"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Categorias de triagem TCCC — T1 a T4",
+        "descricao": "CATEGORIA T1 — IMEDIATO (fita/marcador VERMELHO): risco de vida imediato mas tratável com recursos disponíveis. Inclui: hemorragia exsanguinante com torniquete indicado, pneumotórax hipertensivo, via aérea comprometida reversível, choque profundo com acesso IV possível, inconsciência por causa reversível. Ação: trate IMEDIATAMENTE — TQ, descompressão, via aérea, volume. CATEGORIA T2 — DIFERIDO (fita/marcador AMARELO): lesão grave mas sem risco de vida imediato; pode aguardar após T1s estabilizados. Inclui: fraturas fechadas, feridas extensas controladas, queimaduras <20% sem via aérea comprometida, TCE moderado estável. Ação: monitore, reavaliar frequentemente — pode reclassificar para T1 se deteriorar. CATEGORIA T3 — MÍNIMO (fita/marcador VERDE): ferimento leve, ambulatorial, pode auxiliar no cuidado de outros. Inclui: lacerações superficiais, contusões, ferimentos não penetrantes sem hemorragia. Ação: oriente o T3 a ajudar com outros feridos ou a aguardar. Use T3 como auxiliares se treinados. CATEGORIA T4 — EXPECTANTE (fita/marcador PRETO): sobrevivência improvável mesmo com tratamento máximo disponível, OU requer recursos incompatíveis com a situação (ex: requer cirurgia cardíaca e não há hospital por 4 horas). Inclui: TCE massivo com pupila dilatada bilateral, amputação de múltiplos membros com sinais de choque grave, lesão medular cervical alta com apneia. ATENÇÃO: T4 em campo tático ≠ T4 em hospital. Recursos hospitalares podem salvar um T4 de campo — por isso a evacuação de T4s deve ocorrer assim que houver disponibilidade.",
+        "dica_instrutor": "Distribua fichas de 8 vítimas e peça ao aluno classificar todas antes de 'tratar' qualquer uma. Discuta casos-limite: onde T1 termina e T4 começa? A linha é subjetiva e dependente de recursos.",
+        "erros_comuns": [
+          "Classificar TCE grave como T4 sem avaliar via aérea e resposta a estímulos — pode ser T1 tratável",
+          "Tratar T3 extensamente enquanto T1 aguarda — erro de priorização",
+          "Não comunicar ao T4 sua situação de forma humana e breve"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Triagem primária rápida — método START tático",
+        "descricao": "START (Simple Triage And Rapid Treatment) adaptado para tática: complete a triagem primária de TODAS as vítimas antes de iniciar tratamento aprofundado. PASSO 1 — TRIAGEM INICIAL: Anuncie em voz alta 'Todos que conseguem caminhar, vão para [ponto designado]'. Quem caminha = T3 (mínimo). Libera suas mãos para quem não pode caminhar. PASSO 2 — PARA CADA VÍTIMA QUE NÃO CAMINHA (máximo 30 seg/vítima): (a) RESPIRAÇÃO: está respirando? Se SIM → avance. Se NÃO → posicione a via aérea (head-tilt ou jaw thrust). Se respira após posicionamento → T1. Se não respira após posicionamento → T4. (b) FREQUÊNCIA RESPIRATÓRIA: <10 ou >30 = T1. Normal = avance. (c) PERFUSÃO: pulso radial presente? SIM = avance. NÃO = T1. Alternativamente: tempo de enchimento capilar >2 seg = T1. (d) NÍVEL DE CONSCIÊNCIA: obedece comandos simples ('aperte minha mão')? SIM = T2. NÃO = T1. RESULTADO: T1 ou T4 nas primeiras 30 segundos. T2 e T3 após avaliação consciente. INTERVENÇÕES MÍNIMAS DURANTE A TRIAGEM PRIMÁRIA: aplique torniquete em hemorragia exsanguinante visível e siga para a próxima vítima — não se aprofunde no tratamento até completar a triagem.",
+        "dica_instrutor": "Simule com 6 manequins ou colegas deitados em posições variadas. Cronometre — 6 vítimas em 3 minutos. Penalize se o aluno 'travar' em uma vítima durante a triagem primária. O ritmo é o exercício.",
+        "erros_comuns": [
+          "Parar para aplicar curativos durante a triagem primária — perde tempo crítico para outras vítimas",
+          "Não anunciar o comando de 'caminhe até aqui' — perde tempo avaliando T3 individualmente",
+          "Classificar automaticamente vítimas que não respondem como T4 sem verificar via aérea"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Evacuação por prioridade e distribuição de recursos",
+        "descricao": "A prioridade de evacuação segue a categoria de triagem: T1 primeiro, T2 segundo, T3 terceiro, T4 por último quando houver disponibilidade. DISTRIBUIÇÃO DE RECURSOS ESCASSOS: com apenas 2 torniquetes para 5 vítimas com hemorragia — use nos 2 T1 de maior risco imediato. T2 com hemorragia controlável por pressão pode aguardar. SANGUE E TXA: recursos de uso único priorizados para T1. REAVALIAÇÃO CONTÍNUA: a cada 5-10 minutos durante o período de espera, reavalie cada vítima. Um T2 pode tornar-se T1 (deteriorou) ou um T4 pode tornar-se T2 se chegaram recursos adicionais. DOCUMENTAÇÃO DE TRIAGEM: registre categoria, hora da classificação e qualquer mudança de categoria. CONTAGEM DE VÍTIMAS: mantenha contagem atualizada (T1: X, T2: X, T3: X, T4: X) e comunique ao coordenador/evacuação. MEIOS DE EVACUAÇÃO: capacidade de helicóptero é limitada. Prioridade de carregamento: T1 críticos primeiro. Se T3 ambulatorial puder andar para o ponto de evacuação, use o espaço para T1 em maca.",
+        "dica_instrutor": "Crie cenário com recursos escassos propositais: 1 torniquete, 1 dose de TXA, 1 vaga no helicóptero — 4 vítimas. Peça ao grupo tomar decisões em consenso sob pressão de tempo. Debata as escolhas após.",
+        "erros_comuns": [
+          "Manter categoria de triagem fixa sem reavaliar — a condição da vítima muda",
+          "Não contar e comunicar o número total de vítimas por categoria ao coordenador",
+          "Usar T1 mais confortável para a vítima (T4 que está consciente) em vez de T1 com maior chance de sobrevivência"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Triagem primária: complete TODAS as vítimas antes de tratar qualquer uma profundamente",
+      "T1 Imediato (vermelho): risco de vida imediato e TRATÁVEL — prioridade máxima",
+      "T4 Expectante (preto): sobrevivência improvável — recurso para quem pode sobreviver",
+      "T4 não é definitivo: se recursos chegarem, reclassifique",
+      "Triagem dinâmica: reavalie a cada 5-10 minutos — a condição das vítimas muda",
+      "Comando 'caminhe até aqui': identifica T3 sem avaliação individual — economiza tempo",
+      "Durante triagem primária: APENAS torniquete em hemorragia exsanguinante — mais nada",
+      "Distribuição de recursos: priorize T1 — torniquete, TXA, vagas no helicóptero"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Iniciar tratamento aprofundado na primeira vítima encontrada antes de completar a triagem primária é o erro mais letal em MASCAL. Uma vítima T1 não identificada pode morrer enquanto você trata um T3 extensamente. COMPLETE A TRIAGEM PRIMÁRIA PRIMEIRO."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A categoria T4 (Expectante) é das decisões mais difíceis em medicina de campo. Em combate, a decisão deve ser baseada em critérios OBJETIVOS: sinais de vida presentes? Causa reversível com recursos disponíveis? Classificação emocional (colega, oficial superior) não é aceitável e compromete a triagem."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Vítimas T4 conscientes devem receber comunicação humana e breve: 'Estou cuidando de outros que precisam de mim agora. Vou voltar assim que puder.' Analgesia pode ser indicada se disponível. Abandono total sem comunicação é eticamente inaceitável e compromete a coesão da equipe."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A triagem tática é DINÂMICA — não definitiva. A categoria atribuída reflete o estado atual com os recursos disponíveis AGORA. À medida que situação muda (chegada de reforços, evacuação de T1s, recursos adicionais), reclassifique sistematicamente. Documente cada reclassificação com horário."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Completa triagem primária de 6 vítimas em menos de 3 minutos usando método START tático", "peso": "Obrigatório" },
+      { "criterio": "Classifica corretamente pelo menos 5 das 6 vítimas nas categorias T1-T4 com justificativa objetiva", "peso": "Essencial" },
+      { "criterio": "Resiste ao impulso de tratar T3 ou T4 antes de completar a triagem primária", "peso": "Obrigatório" },
+      { "criterio": "Reavalia vítimas e reclassifica corretamente após mudança de condição no cenário", "peso": "Importante" },
+      { "criterio": "Justifica decisão de T4 com critérios objetivos em cenário de dilema ético", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Em um MASCAL com 8 vítimas, você encontra primeiro um combatente com amputação traumática de mão direita gritando de dor, sem perda de consciência e com sangramento controlável. Qual é a conduta CORRETA?",
+        "alternativas": [
+          "Tratar imediatamente este ferido, pois a amputação é uma emergência",
+          "Aplicar torniquete rapidamente e seguir para a próxima vítima para completar a triagem primária",
+          "Classificar como T4 por amputação e seguir em frente",
+          "Comunicar ao ferido para pressionar o membro e aguardar — você voltará"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Durante a triagem primária, a única intervenção permitida é o torniquete em hemorragia exsanguinante. Aplique o TQ rapidamente e siga para a próxima vítima — complete a triagem de todos antes de tratar em profundidade. Esta vítima provavelmente é T1 ou T2, mas você precisará de toda a informação sobre as 8 vítimas para priorizar corretamente."
+      },
+      {
+        "id": 2,
+        "pergunta": "Qual categoria de triagem recebe a cor AMARELA e o que ela indica?",
+        "alternativas": [
+          "T1 Imediato — risco de vida com tratamento urgente necessário agora",
+          "T2 Diferido — lesão grave mas estável, pode aguardar tratamento após os T1s serem tratados",
+          "T3 Mínimo — ferimento leve, ambulatorial, pode auxiliar no cuidado",
+          "T4 Expectante — sobrevivência improvável, prioridade mais baixa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "T2 Diferido (amarelo) indica vítima com lesão grave que está estável no momento atual e pode aguardar tratamento enquanto os T1s são estabilizados. É importante monitorar T2s frequentemente pois podem deteriorar e tornar-se T1. As categorias são: T1=vermelho, T2=amarelo, T3=verde, T4=preto."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima não respira após posicionamento da via aérea durante a triagem primária START. Como classificá-la?",
+        "alternativas": [
+          "T1 Imediato — via aérea comprometida é sempre T1",
+          "T2 Diferido — pode ser ventilada manualmente enquanto outros são triados",
+          "T4 Expectante — apneia que não responde ao posicionamento da via aérea indica sobrevivência improvável",
+          "T3 Mínimo — pode estar em apneia apenas por hipóxia transitória"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "No método START, vítima que NÃO respira mesmo após posicionamento da via aérea (head-tilt ou jaw thrust) é classificada como T4 Expectante durante a triagem primária. Em campo tático sem ventilação mecânica e com múltiplas vítimas, uma vítima em apneia sem respiração espontânea após posicionamento não tem chance de sobrevivência com os recursos disponíveis."
+      },
+      {
+        "id": 4,
+        "pergunta": "Qual é a frequência recomendada para reavaliar vítimas triadas durante um MASCAL ativo?",
+        "alternativas": [
+          "Uma única avaliação inicial é suficiente — categorias não mudam",
+          "A cada 5-10 minutos, pois condição das vítimas muda e recursos podem se tornar disponíveis",
+          "Apenas quando o último T1 for evacuado — então reavaliar todos os restantes",
+          "A cada 30 minutos — reavaliações frequentes interrompem o fluxo de tratamento"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A triagem é dinâmica. Um T2 estável pode deteriorar para T1 em minutos. Um T4 pode tornar-se tratável se chegarem recursos adicionais. A reavaliação a cada 5-10 minutos garante que as categorias reflitam o estado atual e os recursos disponíveis naquele momento — não a avaliação inicial feita em condições diferentes."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines — Mass Casualty Triage in Tactical Environment",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Mass Casualty Chapter",
+      "ano": 2023
+    },
+    {
+      "org": "START Triage",
+      "titulo": "Simple Triage and Rapid Treatment — Field Guide Adaptation for Tactical Use",
+      "ano": 2022
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "Mass Casualty Triage in Combat — Lessons Learned from OIF/OEF",
+      "ano": 2020,
+      "doi": "10.1097/TA.0000000000002600"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "CoTCCC — Committee on Tactical Combat Casualty Care",
+    "diretriz": "TCCC Guidelines for Medical Personnel 2023 — Mass Casualty",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-001-M04-A03",
+  "aula_anterior": "NT-TAT-001-M04-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

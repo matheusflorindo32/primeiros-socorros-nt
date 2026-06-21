@@ -1,0 +1,244 @@
+{
+  "id": "NT-ESC-STB-001-M02-A03",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M02",
+  "sequencia": 6,
+  "titulo": "Técnica 3A — Torniquete de Extremidade: CAT, SOFTT-W e RATS",
+  "subtitulo": "Domínio completo dos torniquetes comerciais e improvisados para ensinar com segurança e eficácia",
+  "duracao_minutos": 120,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Enumerar as indicações clínicas precisas para aplicação de torniquete em hemorragia de extremidade, diferenciando dos casos em que a pressão direta é suficiente",
+    "Demonstrar a técnica completa do CAT (Combat Application Tourniquet) com uma e duas mãos em menos de 60 segundos, incluindo autoaplicação unilateral",
+    "Distinguir as características técnicas e indicações do SOFTT-W e do RATS em relação ao CAT, escolhendo o modelo adequado para cada cenário de treinamento",
+    "Ensinar a montagem correta de torniquete improvisado com material de pelo menos 4 cm de largura, utilizando a técnica bastão-nó",
+    "Aplicar a progressão didática demonstração → prática guiada → prática independente cronometrada ao conduzir estações de torniquete",
+    "Avaliar a competência dos alunos nos 7 critérios oficiais STB para torniquete, identificando erros críticos que exigem reprova imediata"
+  ],
+  "materiais": [
+    "CAT (Combat Application Tourniquet) Generation 7 — mínimo 1 por dupla de alunos",
+    "SOFTT-W (Special Operations Forces Tactical Tourniquet Wide) — mínimo 1 para demonstração",
+    "RATS (Rapid Application Tourniquet System) — mínimo 1 para demonstração",
+    "Manequim de braço ou perna com simulação de hemorragia (mínimo 1 por estação)",
+    "Gravata, cinto largo ou atadura de crepe de 10 cm dobrada (para torniquete improvisado)",
+    "Bastões rígidos (canetas, palitos de sorvete grossos) para torniquete improvisado",
+    "Caneta marcadora permanente (para anotar horário na janela do torniquete)",
+    "Cronômetro ou smartphone com cronômetro visível",
+    "Checklist de competência STB — torniquete (1 por aluno)",
+    "Guia rápido plastificado de anatomia dos pontos de compressão arterial",
+    "Projetor ou tela para apresentação de slides com imagens anatômicas"
+  ],
+  "conteudo": {
+    "introducao": "O torniquete é a intervenção de maior impacto na redução de mortalidade por hemorragia em extremidades. Os dados do Comitê de Trauma em Combate (CoTCCC) mostram redução de 87% na mortalidade por hemorragia de extremidade quando o torniquete é aplicado precocemente — antes da instalação do choque. No programa Stop The Bleed®, o torniquete é a Técnica 3, reservada para hemorragias que não respondem à pressão direta ou que ocorrem em amputações traumáticas. Como instrutor STB, você deve não apenas dominar a técnica pessoalmente, mas ser capaz de ensiná-la de forma clara, segura e progressiva, identificando erros dos alunos em tempo real e corrigindo-os com feedback efetivo. Esta aula aborda três torniquetes comerciais aprovados pelo CoTCCC (CAT, SOFTT-W e RATS), o torniquete improvisado, a progressão pedagógica para o ensino, e os critérios de competência para avaliação de alunos.",
+    "contexto_clinico": "A hemorragia exsanguinante de extremidade é a principal causa de morte evitável em trauma civil e militar. Uma artéria femoral seccionada pode causar morte por exsanguinação em 3 minutos. Nos Estados Unidos, análises de tiroteios em massa mostraram que 7 das 8 mortes potencialmente evitáveis tinham feridas em extremidades — todas torniqueteáveis. No Brasil, acidentes de trânsito com amputação de membros (motociclistas, pedestres, trabalhadores rurais) representam o cenário mais prevalente onde o torniquete pré-hospitalar por leigo pode salvar vidas antes do SAMU. O estudo CRASH-2 (2010) com 20.211 pacientes confirmou que o controle precoce de hemorragia reduz mortalidade significativamente. O instrutor STB deve transmitir essa urgência sem causar pânico — contextualizando com dados reais que motivam o aprendizado sem paralisar pela emoção.",
+    "mnemonica": {
+      "acronimo": "LAPAT",
+      "descricao": "L — Localização: 5-8 cm acima da ferida, nunca sobre articulação | A — Apertar: aperte ao máximo com força antes de girar o bastão | P — Parar: gire o bastão até o sangramento PARAR completamente (não apenas diminuir) | A — Anotar: registre o horário exato na janela do torniquete com caneta permanente | T — Travar: trave o bastão na presilha e a alça de segurança — nunca deixe sem travar"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Indicações para torniquete — quando o instrutor ensina a usar",
+        "descricao": "O torniquete está indicado quando uma ou mais das seguintes condições estão presentes: (1) AMPUTAÇÃO TRAUMÁTICA: qualquer amputação parcial ou total de membro — o torniquete é aplicado IMEDIATAMENTE, sem tentar pressão direta primeiro, pois o vaso está aberto e retraído na profundidade do tecido; (2) HEMORRAGIA ARTERIAL EM EXTREMIDADE NÃO CONTROLADA: sangramento pulsátil, vermelho-vivo, que não cessa após 15 minutos de pressão direta correta com toda a força do socorrista — indica falha da pressão e necessidade de torniquete; (3) MÚLTIPLAS VÍTIMAS OU SOCORRISTA SOZINHO: em cenário com várias vítimas, o torniquete libera o socorrista para atender outros — um torniquete aplicado corretamente pode ser mantido sem supervisão enquanto a vítima aguarda socorro; (4) FERIDA PROFUNDA COM HEMORRAGIA NA ZONA DE JUNÇÃO TORNIQUETEÁVEL: virilha alta (medial) e axila baixa podem ser bordeline — se o acesso permite posicionar 5-8 cm acima, o torniquete é válido. CONTRAINDICAÇÕES RELATIVAS: feridas no pescoço, tronco e cabeça — anatomicamente impossível torniquetear; hemorragias articulares sem lesão vascular — pressão direta é suficiente. PARA O INSTRUTOR ENSINAR: apresente os critérios com exemplos visuais (fotos ou ilustrações). Enfatize que o torniquete nunca deve ser visto como 'último recurso' em amputação — é primeira escolha. O medo histórico de 'perder o membro' pelo torniquete é um mito documentado: torniquetes mantidos por até 2 horas raramente causam lesão permanente quando a isquemia total do membro é previamente comprometida pela própria hemorragia.",
+        "dica_instrutor": "Use a frase-gatilho para ajudar alunos a memorizar: 'Membro que jorra: TQ já. Membro que sangra: pressão primeiro.' Mostre imagens reais de amputações de trânsito (não gráficas em excesso) para contextualizar sem traumatizar. Pergunte à turma: 'Em quais dessas situações vocês usariam torniquete?' antes de revelar a resposta — active learning.",
+        "erros_comuns": [
+          "Tentar pressão direta em amputação traumática antes de aplicar o torniquete — perde tempo crítico",
+          "Aplicar torniquete em hemorragia capilar ou venosa leve que responderia à pressão — uso desnecessário",
+          "Tentar torniquetear pescoço ou tronco — anatomicamente impossível e perigoso",
+          "Confundir zona de junção não torniqueteável (pescoço, axila alta, virilha medial profunda) com extremidade — é necessário packing nessas zonas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "CAT (Combat Application Tourniquet) — técnica completa",
+        "descricao": "O CAT Generation 7 é o torniquete mais utilizado e estudado do mundo, aprovado pelo CoTCCC e pelo Stop The Bleed®. ANATOMIA DO CAT: (a) Alça de velcro longa: envolve o membro e prende a si mesma; (b) Fivela rápida (FREE-CLAMP): permite fixação antes do aperto — crítica para autoaplicação unilateral; (c) Bastão de giro (windlass): haste rígida que, ao girar, torce a fita e aumenta a compressão; (d) Presilha de segurança do bastão (windlass clip): trava o bastão após o aperto — OBRIGATÓRIO; (e) Alça de segurança (security strap): cobre e fixa a presilha — segunda trava; (f) Janela de horário (time band): espaço para anotar o horário de aplicação com caneta permanente. TÉCNICA COM DUAS MÃOS (socorrista aplicando em outra pessoa): (1) Posicione o CAT com o velcro voltado para fora e a fivela aberta; (2) Passe pelo membro (braço ou perna) e posicione 5-8 cm ACIMA da borda superior da ferida — nunca sobre articulação (cotovelo, joelho) pois não comprime adequadamente; (3) Passe a extremidade da alça pela fivela e aperte o velcro ao máximo — faça o velcro morder o velcro com toda a força; (4) Gire o bastão repetidamente (em geral 5-10 giros) até o sangramento PARAR completamente — a vítima consciente sentirá dor intensa, isso é esperado e necessário; (5) Encaixe o bastão na presilha de segurança — se não travar, o bastão girará de volta e perderá a pressão; (6) Passe a alça de segurança por cima da presilha e prenda no velcro; (7) Escreva o horário na janela com caneta permanente — ex: '14:35'. TÉCNICA COM UMA MÃO — AUTOAPLICAÇÃO EM MEMBRO SUPERIOR: (1) Segure o CAT com a mão do braço não lesado, com a fivela pré-aberta; (2) Passe o CAT pelo antebraço lesado usando a boca e o cotovelo como ajuda — passe como se fosse uma pulseira larga; (3) Posicione 5-8 cm acima da ferida; (4) Aperte o velcro com uma mão e os dentes; (5) Gire o bastão com a mão sã; (6) Trave o bastão na presilha com a mão sã; (7) Anote o horário. AUTOAPLICAÇÃO EM MEMBRO INFERIOR: (1) Sente-se no chão; (2) Passe o CAT pela perna como um laço; (3) Posicione corretamente; (4) Aperte o velcro pisando na extremidade solta enquanto tira com a mão; (5) Gire e trave normalmente.",
+        "dica_instrutor": "Demonstre a aplicação completa primeiro devagar, nomeando cada componente. Depois demonstre em velocidade real. Então conduza a prática guiada: instrua passo a passo enquanto os alunos fazem. Por último, cronometre a prática independente. Meta: menos de 60 segundos da identificação até o bastão travado. Use frases curtas de comando: 'Velcro — MÁXIMO. Gira até PARAR. Trava na clip. Anota o horário.' Repita 3 vezes com cada aluno.",
+        "erros_comuns": [
+          "Não apertar o velcro ao máximo antes de girar o bastão — o CAT escorrega durante o giro",
+          "Parar de girar quando a dor da vítima aumenta — o sangramento ainda não cessou",
+          "Não travar o bastão na presilha — o bastão gira de volta e perde toda a compressão em minutos",
+          "Posicionar sobre a articulação (joelho ou cotovelo) — não comprime o vaso adequadamente",
+          "Posicionar menos de 5 cm acima da ferida — risco de interferir com a ferida e ineficácia",
+          "Não anotar o horário — omissão crítica que compromete o manejo hospitalar"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "SOFTT-W (Special Operations Forces Tactical Tourniquet Wide) — características e técnica",
+        "descricao": "O SOFTT-W é a alternativa aprovada pelo CoTCCC ao CAT, desenvolvida pela empresa TacMed Solutions para operações de forças especiais. DIFERENÇAS ESTRUTURAIS EM RELAÇÃO AO CAT: (a) Buckle system triangular: o SOFTT-W usa uma fivela triangular de metal que permite liberação e reaplicação sem cortar — relevante em ambiente clínico para remoção controlada pelo médico; (b) Largura maior da fita (38 mm vs 35 mm do CAT): distribui melhor a pressão em membros musculosos; (c) Design triângulo-redondo: permite colocação direta sobre roupas pesadas (uniformes táticos, jaquetas de inverno) com mais eficácia; (d) Sem FREE-CLAMP: a fixação inicial é por alça e loop, diferente da fivela do CAT — autoaplicação unilateral é mais difícil, mas possível com treino. TÉCNICA: (1) Passe a fita pelo membro e através da fivela triangular; (2) Posicione 5-8 cm acima da ferida; (3) Puxe a fita firmemente e trave na fivela; (4) Gire o bastão (windlass) até o sangramento cessar; (5) Trave o bastão na presilha lateral; (6) Use a alça de segurança lateral para prender o bastão; (7) Anote o horário. QUANDO USAR O SOFTT-W EM VEZ DO CAT: membros muito musculosos ou volumosos (coxa de atletas, obesos), sobre roupas táticas espessas, ambiente com possibilidade de necessidade de remoção controlada pelo médico sem cortar o equipamento. PARA O INSTRUTOR: ensine o SOFTT-W como demonstração complementar após o CAT. Não substitua o CAT pelo SOFTT-W no treinamento primário de leigos — o CAT é mais intuitivo. Mas exponha os alunos a ambos para que reconheçam diferentes equipamentos em campo.",
+        "dica_instrutor": "Coloque CAT e SOFTT-W lado a lado sobre a mesa e peça aos alunos que identifiquem as diferenças visualmente. Isso reforça reconhecimento de equipamento. Demonstre a fivela triangular do SOFTT-W: 'Essa fivela permite o médico reabrir sem tesoura — importante em UTI'. Mostre vídeos curtos (1-2 min) dos fabricantes para complementar a demonstração ao vivo.",
+        "erros_comuns": [
+          "Não travar adequadamente a fivela triangular antes de girar o bastão — o SOFTT-W escorrega",
+          "Confundir a presilha lateral do bastão com a do CAT — o mecanismo de travamento é diferente",
+          "Tentar autoaplicação unilateral do SOFTT-W sem treino prévio — requer maior habilidade que o CAT"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "RATS (Rapid Application Tourniquet System) — indicações e técnica",
+        "descricao": "O RATS é um torniquete de borracha elástica compressiva desenvolvido pela BlackHawk Industries, aprovado para uso tático civil e militar. CARACTERÍSTICAS ÚNICAS: (a) Material elástico (borracha) em vez de fita rígida — permite aplicação em superfícies irregulares e membros menores com mais facilidade; (b) Sem bastão giratório: o mecanismo de pressão é a própria elasticidade do material ao ser enrolado em múltiplas camadas sobrepostas; (c) Sistema de clipe de metal: trava a extremidade após o enrolamento; (d) Perfil ultrafino no armazenamento: cabe em qualquer bolso — favorece o EDC (Every Day Carry) por leigos. INDICAÇÕES ESPECÍFICAS DO RATS: crianças (membros menores — o CAT pode não fechar adequadamente em crianças abaixo de 8 anos), membros inferiores de estatura muito baixa, antebraços finos, situações onde o peso e volume do equipamento são críticos. TÉCNICA DO RATS: (1) Segure a extremidade livre do RATS com uma mão; (2) Envolva o membro repetidamente em camadas sobrepostas, 5-8 cm acima da ferida — cada camada deve ter sobreposição de 50% com a anterior; (3) Continue enrolando enquanto mantém tensão máxima (esticar a borracha ao limite antes de cada volta); (4) Quando atingir resistência total (aproximadamente 4-6 camadas), prenda o clipe de metal na borracha; (5) Verifique se o sangramento parou — se não, adicione mais uma ou duas camadas; (6) Anote o horário. LIMITAÇÕES DO RATS: não tem janela de horário oficial — anote no membro com caneta; a elasticidade pode reduzir ao longo do tempo em altas temperaturas (armazenamento em porta-luvas de carro); requer mais camadas que o CAT para eficácia equivalente — em hemorragia arterial femoral pode ser insuficiente em membros musculosos.",
+        "dica_instrutor": "Mostre o RATS guardado dobrado no bolso — impressiona alunos pela compacidade. Faça a demonstração em criança simulada (boneco ou manequim pediátrico) para mostrar a indicação principal. Enfatize: 'O RATS é ótimo para ter no bolso como EDC, mas se tiver que escolher apenas um para o kit de primeiros socorros em casa, escolha o CAT.' Isso ajuda alunos indecisos a priorizar compras.",
+        "erros_comuns": [
+          "Não manter tensão máxima durante o enrolamento — sem elasticidade total, a compressão é insuficiente",
+          "Poucas camadas (1-2 voltas) — o RATS requer mínimo 4 camadas sobrepostas para eficácia",
+          "Usar em adultos com membros musculosos como primeira opção — o CAT é mais eficaz nesse cenário",
+          "Não travar o clipe de metal adequadamente — o RATS desfaz-se e perde a compressão"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Torniquete improvisado — técnica bastão-nó",
+        "descricao": "O torniquete improvisado é a opção quando não há equipamento comercial disponível — situação frequente em acidentes de trânsito, desastres e áreas rurais. MATERIAIS ADEQUADOS: gravata larga, cinto de couro ou tecido (mínimo 3 cm de largura), atadura de crepe de 10 cm dobrada em quatro, tira de camiseta dobrada em 4-5 cm de largura, lenço dobrado. MATERIAIS PROIBIDOS: cordas, fios elétricos, arame, zíper, cadarço, qualquer material com menos de 3 cm de largura — cortam a pele sem comprimir o vaso, causando lesão adicional sem controlar o sangramento. LARGURA MÍNIMA EFICAZ: 4-5 cm (equivale a 3-4 dedos juntos). Quanto maior a largura, melhor a distribuição da pressão e menor o dano tecidual. TÉCNICA BASTÃO-NÓ PASSO A PASSO: (1) Dobre o material escolhido em tira larga com 4-5 cm de largura mínima; (2) Posicione 5-8 cm acima da borda superior da ferida — nunca sobre articulação; (3) Envolva o membro DUAS VEZES com o material; (4) Faça um meio nó (nó simples) sobre o membro; (5) Coloque um bastão rígido (caneta robusta, pedaço de galho, colher, parafuso grande) SOBRE o meio nó; (6) Complete com dois meios nós por cima do bastão — o bastão fica preso entre os nós; (7) Gire o bastão repetidamente até o sangramento PARAR completamente; (8) Fixe o bastão em posição amarrando as extremidades do material restante ao redor do membro ou prendendo na pele com esparadrapo — o bastão NÃO pode girar de volta; (9) Anote o horário no membro ou em papel preso ao membro. QUANDO O TORNIQUETE IMPROVISADO FALHA: material muito fino, bastão insuficientemente rígido, nó mal feito que não mantém o bastão, membro com muito tecido adiposo onde a compressão é insuficiente com material improvisado. Nesses casos, tente refazer com material mais largo ou adicionar uma segunda camada.",
+        "dica_instrutor": "Leve materiais reais para demonstrar: gravata, cinto, tira de camiseta. Faça os alunos montarem o torniquete improvisado em seus próprios antebraços (sem apertar totalmente — apenas montar para sentir). Demonstre claramente o que NÃO usar: mostre cadarço enrolado e explique que 'isso corta sem comprimir'. A comparação visual é muito mais eficaz que a descrição verbal.",
+        "erros_comuns": [
+          "Usar corda fina ou cadarço — corta a pele sem comprimir o vaso",
+          "Material com menos de 3 cm de largura — insuficiente para distribuir a pressão",
+          "Apenas uma volta ao redor do membro — insuficiente para sustentar a pressão do nó",
+          "Bastão insuficientemente rígido (palito fino, caneta de gel mole) — quebra ou torce sem eficácia",
+          "Não fixar o bastão após girar — gira de volta e perde toda a compressão em segundos"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Critérios de competência STB para torniquete e progressão didática",
+        "descricao": "Os 7 critérios oficiais de competência STB que o instrutor deve avaliar em cada aluno durante a estação de torniquete: CRITÉRIO 1 — Reconhecimento da indicação: o aluno identifica corretamente que a situação apresentada requer torniquete (amputação ou hemorragia arterial sem controle); CRITÉRIO 2 — Seleção do equipamento: escolhe torniquete comercial ou monta improvisado adequado (largura ≥4 cm); CRITÉRIO 3 — Posicionamento correto: posiciona 5-8 cm acima da ferida, não sobre articulação; CRITÉRIO 4 — Aperto máximo antes do bastão: aperta o velcro/alça ao máximo antes de iniciar os giros; CRITÉRIO 5 — Gira até cessar: continua girando até o sangramento cessar completamente (simulado pelo instrutor como 'sangramento parou' após giros suficientes); CRITÉRIO 6 — Trava o bastão: trava na presilha E aplica a alça de segurança (dois pontos de travamento); CRITÉRIO 7 — Registra o horário: anota o horário com caneta permanente na janela ou no membro. PROGRESSÃO DIDÁTICA RECOMENDADA: Fase 1 — DEMONSTRAÇÃO (5 min): instrutor demonstra a técnica completa devagar, nomeando cada componente, em silêncio (sem explicação excessiva — visual first). Repete em velocidade real (menos de 60 segundos). Fase 2 — PRÁTICA GUIADA (15 min): instrutor conduz passo a passo verbalmente enquanto todos os alunos executam juntos. Corrige em tempo real: 'Parem. Quem não travou o bastão, trave agora.' Fase 3 — PRÁTICA INDEPENDENTE CRONOMETRADA (40 min): cada aluno aplica o torniquete de forma autônoma enquanto o instrutor observa e registra no checklist. Meta: menos de 60 segundos. Repetir até atingir a meta ou esgotar o tempo da estação. FEEDBACK EFETIVO NA ESTAÇÃO: feedback deve ser imediato (durante ou logo após), específico ('você parou de girar com o sangramento ainda ativo — gire mais 3 voltas'), e acionável ('tente novamente agora'). Evite feedbacks vagos: 'foi quase certo' não orienta correção.",
+        "dica_instrutor": "Imprima o checklist de competência em folha A5 plastificada e use marcador de quadro branco apagável — reutilizável e prático. Cronometre CADA aluno e anuncie o tempo em voz alta: 'João: 48 segundos — dentro da meta!' Isso cria engajamento positivo e competição saudável. Para alunos que não atingem a meta nos primeiros 3 tentativas, foque no gargalo específico e não no tempo — competência primeiro, velocidade vem com a prática.",
+        "erros_comuns": [
+          "Avaliar apenas se 'parece correto' sem usar o checklist formal — avaliação subjetiva e inconsistente",
+          "Reprovar o aluno pela demora sem verificar se todos os 7 critérios foram atingidos — o tempo é meta, não critério obrigatório para aprovação básica",
+          "Dar feedback após vários erros acumulados em vez de corrigir cada erro imediatamente",
+          "Não repetir a prática após correção — o erro foi identificado mas não corrigido na prática"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Amputação traumática: aplique o torniquete IMEDIATAMENTE — não tente pressão direta antes",
+      "CAT: velcro ao máximo → gira até PARAR → trava na presilha → alça de segurança → anota horário",
+      "SOFTT-W: fivela triangular de metal permite remoção sem cortar — usado em membros musculosos",
+      "RATS: borracha elástica em camadas sobrepostas — indicado para crianças e membros menores",
+      "Torniquete improvisado: mínimo 4-5 cm de largura, dois nós + bastão rígido, girar até parar, FIXAR o bastão",
+      "NUNCA use corda fina, arame ou fio: corta a pele sem comprimir o vaso",
+      "Meta de competência STB: aplicar o CAT em menos de 60 segundos com todos os 7 critérios corretos",
+      "Progressão obrigatória: demonstração → prática guiada → prática independente cronometrada"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA posicione o torniquete sobre articulações (joelho, cotovelo, tornozelo, pulso) — sobre osso e cartilagem articular não é possível comprimir o vaso adequadamente. O resultado é dor intensa sem controle do sangramento."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA afrouxe ou remova o torniquete após aplicado — pode liberar coágulo intravascular e desencadear ressangramento catastrófico. Apenas profissionais de saúde em ambiente hospitalar controlado podem proceder à remoção do torniquete."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O torniquete CAUSA DOR INTENSA — a vítima consciente vai pedir para afrouxar. O instrutor deve preparar os alunos para essa situação: 'Você vai ouvir a vítima gritar de dor. Mantenha o torniquete. A dor é esperada e necessária. Perder o membro é preferível a perder a vida.'"
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Torniquetes mantidos por mais de 2 horas aumentam o risco de lesão por isquemia. Isso NÃO significa que devem ser afrouxados pelo socorrista leigo — significa que o horário de aplicação deve ser comunicado ao SAMU para que a equipe hospitalar gerencie a remoção no tempo adequado."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O CAT original (Generation 7, TacMed Solutions e North American Rescue) deve ser distinguido de falsificações vendidas em marketplaces. Instrutores devem orientar alunos a comprar apenas de revendedores autorizados — CATs falsificados falham no momento de maior necessidade."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Durante o treinamento, nunca aperte o torniquete totalmente em membros humanos reais — use apenas manequins ou simuladores de membros para a prática de aperto máximo. A prática em humanos deve limitar-se ao posicionamento e sequência sem aperto completo."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Identifica corretamente a indicação de torniquete no cenário apresentado (amputação ou hemorragia arterial sem controle)", "peso": "Obrigatório" },
+      { "criterio": "Seleciona equipamento adequado (torniquete comercial ou monta improvisado com largura ≥4 cm)", "peso": "Obrigatório" },
+      { "criterio": "Posiciona o torniquete 5-8 cm acima da ferida, não sobre articulação", "peso": "Obrigatório" },
+      { "criterio": "Aperta o velcro ou alça ao máximo antes de iniciar os giros do bastão", "peso": "Obrigatório" },
+      { "criterio": "Gira o bastão até o sangramento cessar completamente (não apenas diminuir)", "peso": "Obrigatório" },
+      { "criterio": "Trava o bastão na presilha E aplica a alça de segurança (ambos os pontos de travamento)", "peso": "Obrigatório" },
+      { "criterio": "Registra o horário de aplicação com caneta permanente na janela ou no membro", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma motociclista sofreu amputação traumática do pé em acidente de trânsito. Há hemorragia intensa. Qual a sequência correta do socorrista leigo treinado em STB?",
+        "alternativas": [
+          "Pressão direta por 15 minutos primeiro; se falhar, aplicar torniquete acima do tornozelo",
+          "Aplicar torniquete imediatamente 5-8 cm acima do local de amputação, girar até cessar o sangramento, anotar o horário",
+          "Realizar wound packing na extremidade amputada para estancar o sangramento interno",
+          "Aguardar o SAMU e não manusear a extremidade para não piorar a lesão"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Em amputação traumática, o torniquete é a PRIMEIRA intervenção — não se tenta pressão direta. O vaso está aberto e retraído na profundidade do coto e não será acessível à pressão superficial. O torniquete deve ser aplicado 5-8 cm acima do local de amputação, girado até o sangramento cessar completamente e o horário anotado. A pressão direta é reservada para feridas sem amputação."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a estação de treinamento, um aluno aplicou o CAT no antebraço, girou o bastão 3 vezes, mas o 'sangramento' (simulador) continua ativo. O aluno pára de girar dizendo que 'está muito apertado'. O instrutor deve:",
+        "alternativas": [
+          "Aceitar a aplicação — 3 giros é o padrão recomendado pelo fabricante do CAT",
+          "Orientar o aluno a afrouxar levemente para equilibrar eficácia e conforto",
+          "Corrigir imediatamente: 'Continue girando até o sangramento PARAR completamente — o sangramento ainda está ativo no simulador'",
+          "Reprovar o aluno na estação e pedir que aguarde a próxima turma para refazer"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O critério 5 do STB para torniquete é girar até o sangramento PARAR completamente. O número de giros não é padronizado — varia conforme o membro do paciente. O instrutor deve corrigir imediatamente com linguagem clara e acionável, apontando para o simulador como referência ('o sangramento ainda está ativo'). Não se reprova antes de oferecer remediação."
+      },
+      {
+        "id": 3,
+        "pergunta": "Qual torniquete comercial aprovado pelo CoTCCC é mais indicado para uso em crianças com membros menores e como equipamento EDC (Every Day Carry) pelo perfil compacto?",
+        "alternativas": [
+          "CAT Generation 7 — pela eficácia comprovada em adultos e crianças de todos os tamanhos",
+          "SOFTT-W — pela fivela triangular que permite ajuste fino em membros pediátricos",
+          "RATS — pela borracha elástica que se adapta a membros menores e pelo perfil ultrafino no armazenamento",
+          "Todos os três têm desempenho equivalente em crianças — a escolha é indiferente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O RATS (Rapid Application Tourniquet System) é especialmente indicado para crianças por duas razões: a borracha elástica se adapta melhor a membros com circunferência menor (o CAT pode não fechar adequadamente em crianças abaixo de 8 anos) e o perfil ultrafino no armazenamento facilita o EDC. O CAT continua sendo o padrão para adultos."
+      },
+      {
+        "id": 4,
+        "pergunta": "Um socorrista não treinado aplicou um torniquete improvisado com cadarço de tênis em uma vítima de acidente. Ao chegar na cena, você observa que o membro tem marcas profundas do cadarço e o sangramento continua. Qual o problema principal e a conduta?",
+        "alternativas": [
+          "O cadarço foi bem-intencionado e funcionou parcialmente — mantenha e apenas aperte mais",
+          "O cadarço (material fino) cortou a pele sem comprimir o vaso — remova-o e aplique torniquete correto (≥4 cm de largura) 5-8 cm acima da ferida",
+          "O cadarço falhou por falta de aperto — gire mais voltas e amarre outra vez sobre o mesmo",
+          "Aguarde o SAMU para decidir — você não deve modificar o torniquete aplicado por outra pessoa"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Material fino (cadarço, corda, arame) não distribui a pressão adequadamente para comprimir um vaso arterial. Ele corta os tecidos superficiais, causando lesão adicional, sem atingir profundidade suficiente para comprimir a artéria. A conduta correta é remover o material inadequado e aplicar torniquete correto com largura mínima de 4-5 cm, posicionado 5-8 cm acima da ferida."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "ACS — American College of Surgeons / Stop The Bleed",
+      "titulo": "Stop The Bleed — Bleeding Control Instructor Course: Instructor Manual 2022",
+      "ano": 2022
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — Tourniquet Use Recommendations",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT — National Association of Emergency Medical Technicians",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition — Hemorrhage Control Chapter",
+      "ano": 2023
+    },
+    {
+      "org": "Kragh JF Jr et al.",
+      "titulo": "Survival With Emergency Tourniquet Use to Stop Bleeding in Major Limb Trauma — Annals of Surgery",
+      "ano": 2009
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "ACS — American College of Surgeons / CoTCCC",
+    "diretriz": "Stop The Bleed® Instructor Course 2022 / TCCC Guidelines 2023",
+    "versao": "2022/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-STB-001-M02-A04",
+  "aula_anterior": "NT-ESC-STB-001-M02-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

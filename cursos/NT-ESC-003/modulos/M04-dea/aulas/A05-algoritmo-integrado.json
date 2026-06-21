@@ -1,0 +1,232 @@
+{
+  "id": "NT-ESC-003-M04-A05",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M04",
+  "sequencia": 14,
+  "titulo": "Algoritmo Integrado BLS + DEA — Simulação Completa",
+  "subtitulo": "Domínio completo do fluxograma AHA 2020: cenários, métricas de qualidade e critérios de competência",
+  "duracao_minutos": 120,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Executar o algoritmo BLS AHA 2020 completo de forma integrada com o DEA em cenários simulados",
+    "Tomar decisões corretas em cada etapa do fluxograma BLS: segurança, responsividade, chamada de socorro, RCP e DEA",
+    "Demonstrar qualidade de RCP dentro dos parâmetros AHA 2020: frequência 100-120/min, profundidade 5-6 cm, retração completa e pausa <10 s",
+    "Adaptar a resposta aos cenários variáveis: 1 socorrista com DEA, 2 socorristas, DEA indisponível, ambiente perigoso",
+    "Realizar debriefing estruturado pós-cenário identificando pontos de melhoria",
+    "Atender aos critérios de competência BLS Provider AHA para certificação"
+  ],
+  "materiais": [
+    "Manequim adulto de RCP com feedback de compressão em tempo real (taxa, profundidade, retração)",
+    "DEA de treinamento (modo simulação)",
+    "Eletrodos de treinamento",
+    "Cronômetro e ficha de avaliação BLS Provider AHA",
+    "Fluxograma BLS AHA 2020 impresso (tamanho A1 ou projetado)",
+    "4 fichas de cenário impressas",
+    "Telefone para simulação de chamada ao SAMU 192",
+    "Equipamentos de obstáculo/cenário (fita para delimitar área perigosa, almofada para simular vítima em queda de altura)",
+    "Desfibrilômetro ou sistema de feedback de qualidade de RCP (se disponível)"
+  ],
+  "conteudo": {
+    "introducao": "Esta é a aula de integração e simulação — onde tudo que foi aprendido nas aulas anteriores do módulo se une em cenários que reproduzem emergências reais. O BLS Provider da AHA não é uma sequência memorizada: é uma capacidade de tomada de decisão rápida, coordenação de equipe e execução técnica precisa sob pressão. Esta aula de 120 minutos é predominantemente prática (90 minutos de simulação + 30 minutos de teoria/fluxograma e debriefing). Para certificação BLS Provider AHA, o aluno deve demonstrar competência em todos os critérios avaliados nesta aula.",
+    "contexto_clinico": "Dados do Registro Nacional de RCP da AHA (Get With The Guidelines) mostram que a qualidade da RCP varia enormemente entre socorristas treinados e não treinados, e mesmo entre profissionais: frequência fora do alvo (<100 ou >120/min) em 40% dos casos; profundidade insuficiente (<5 cm) em 37%; retração incompleta em 15%; pausa peri-choque >10 segundos em 30%. Cada um desses desvios reduz independentemente a sobrevida. O treinamento baseado em simulação com feedback em tempo real e debriefing pós-cenário é a intervenção mais eficaz para melhorar a qualidade de RCP — e essa melhora está diretamente associada ao aumento da sobrevida em estudos de coorte.",
+    "mnemonica": {
+      "acronimo": "SAFE-CPR-D",
+      "descricao": "S — Safe: cena segura? | A — Alert: vítima responsiva? | F — Find help: acione ajuda (SAMU 192 + DEA) | E — Early CPR: RCP imediata (30:2, 100-120/min, 5-6 cm) | C — Compression quality: qualidade > quantidade | P — Pause minimization: pausas <10 s, peri-choque <5 s | R — Rhythm check: análise pelo DEA a cada 2 min | D — Defibrillate: choque → retome imediatamente | Continuar até SAMU, recuperação ou esgotamento"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Fluxograma BLS AHA 2020 — análise de cada decisão",
+        "descricao": "O fluxograma BLS AHA 2020 tem 8 decisões/ações sequenciais. Cada uma deve ser executada com precisão e velocidade: (1) CENA SEGURA: avalie 360° — riscos elétricos, trânsito, fogo, gases tóxicos, estrutura instável. Se inseguro: não entre, acione serviços especializados, aguarde. (2) AVALIAR RESPONSIVIDADE: estimule firmemente os ombros com os dois polegares: 'VOCÊ ESTÁ BEM? VOCÊ ESTÁ BEM?' — volume alto, estimulação física. Se não responde e não tem respiração normal (ausente ou apenas gasping): PCR até prova em contrário. (3) ACIONAR AJUDA: grite pedindo ajuda. Delegue: 'VOCÊ! — chame o SAMU 192!' 'VOCÊ! — traga o DEA!' Ou: ligue você mesmo ao SAMU (modo viva-voz) sem atrasar a RCP. (4) VERIFICAR PULSO (profissionais de saúde): palpe pulso carotídeo por MÁXIMO 10 SEGUNDOS. Se ausente ou incerto: inicie RCP. Leigos: não verificam pulso — PCR confirmada por ausência de resposta + respiração anormal. (5) INICIAR RCP: 30 compressões + 2 ventilações. Posição das mãos: base da palma da mão dominante sobre metade inferior do esterno (duas fileiras de dedos acima do processo xifoide). Entrelace os dedos da outra mão. Braços estendidos, corpo perpendicular. Comprima 5-6 cm com 100-120/min. Retração completa após cada compressão. (6) ABRIR VIAS AÉREAS + VENTILAR: hiperextensão + tração do mento; se trauma suspeito: tração da mandíbula. Ventilação boca-a-boca ou máscara de bolso. Tempo inspiratório ~1 segundo, volume suficiente para elevar o tórax. Não hiperventilar. (7) LIGAR E USAR O DEA: assim que disponível. Posicionar eletrodos, analisar ritmo, choque se indicado + retomada imediata. Repetir a cada 2 minutos. (8) MANTER ATÉ ENCERRAMENTO: SAMU assume, vítima recupera, esgotamento ou critério de encerramento estabelecido.",
+        "dica_instrutor": "Projete o fluxograma AHA 2020 e percorra cada caixa do algoritmo, perguntando 'o que você faz aqui?' para os alunos antes de revelar a resposta. Identifique os pontos de decisão críticos: avaliação de pulso por 10 s (não mais, não menos); retomada imediata pós-choque; manutenção durante handoff.",
+        "erros_comuns": [
+          "Verificar pulso por mais de 10 segundos — atrasa o início da RCP",
+          "Hiperventilar a vítima (mais de 2 ventilações por ciclo, ou volume excessivo) — aumenta pressão intratorácica e reduz retorno venoso",
+          "Não verificar segurança da cena — socorrista vitimado é um problema adicional"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Métricas de qualidade de RCP — parâmetros e monitoramento",
+        "descricao": "A AHA 2020 define RCP de alta qualidade pelos seguintes parâmetros mensuráveis: FREQUÊNCIA DE COMPRESSÕES: 100-120 compressões por minuto. Abaixo de 100: perfusão inadequada. Acima de 120: profundidade tende a diminuir (menos tempo para cada compressão). Meta prática: 110/min. PROFUNDIDADE: 5-6 cm em adultos. Menos de 5 cm: perfusão cerebral crítica. Mais de 6 cm: risco de lesão torácica (fratura de costelas, lesão hepática). Em crianças: 1/3 do diâmetro anteroposterior do tórax (~4-5 cm). Em lactentes: ~4 cm. RETRAÇÃO COMPLETA: o tórax deve retornar completamente à posição neutra entre as compressões (não apoiar o peso sobre o tórax durante a retração). Retração incompleta aumenta a pressão intratorácica, reduz o retorno venoso e compromete o débito cardíaco durante a RCP. PAUSA MÍNIMA: o tempo total de interrupção das compressões deve ser <10 segundos por pausa (análise do ritmo, ventilações, posicionamento). Fração de compressões torácicas (FCT) deve ser >60% — idealmente >80%. PAUSA PERI-CHOQUE: <5 segundos (desde a última compressão pré-choque até a primeira pós-choque). ROTAÇÃO: rotacionar o compressor a cada 2 minutos. MONITORAMENTO: sistemas de feedback em tempo real (manequins com sensores, aplicativos como PocketCPR, desfibrilômetros com análise de compressão) mostram que o desempenho de RCP melhora 30-40% com feedback imediato versus sem feedback.",
+        "dica_instrutor": "Se disponível, use o sistema de feedback do manequim para mostrar os dados ao vivo. Projete as métricas na tela durante o treino. Após cada simulação, apresente as estatísticas de desempenho: 'frequência média X, profundidade média Y, pausa total Z'. Os números concretos são mais impactantes que críticas subjetivas.",
+        "erros_comuns": [
+          "Compressões muito rápidas (>120/min): profundidade tende a diminuir — frequência e profundidade se equilibram",
+          "Deixar o peso do corpo apoiado entre as compressões — impede retração completa",
+          "Não rotacionar o compressor — queda dramática de qualidade após 1,5-2 minutos por fadiga"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Cenário 1 — 1 socorrista com DEA disponível a 1 minuto",
+        "descricao": "CONFIGURAÇÃO DO CENÁRIO: vítima adulta colapsa em corredor de empresa. Socorrista presencia o colapso. DEA está a 50 metros de distância (aproximadamente 1 minuto para buscar). SAMU ainda não foi acionado. OBJETIVOS: avaliar tomada de decisão quanto a: priorizar RCP vs buscar DEA; acionamento do SAMU; sequência correta com 1 socorrista. SEQUÊNCIA ESPERADA: (1) Verificar cena — segura. (2) Avaliar responsividade — não responde, sem respiração normal. (3) Gritar por ajuda — se alguém aparecer: 'chame o SAMU e traga o DEA!'. Se ninguém aparecer: ligar ao SAMU 192 em viva-voz enquanto posiciona para RCP. (4) Iniciar RCP imediatamente — 30:2. (5) Se ninguém trouxer o DEA em 1-2 min: ir buscar o DEA SOMENTE SE a distância for <1 minuto e não há ninguém disponível para trazer. Deixar a vítima sozinha por mais de 1 minuto para buscar o DEA NÃO é recomendado se RCP já está em curso. (6) Ao receber o DEA: ligar, posicionar eletrodos (pausa mínima de RCP), seguir instruções. (7) Continuar ciclos DEA/RCP até SAMU chegar. PONTOS DE AVALIAÇÃO: tempo desde colapso até primeiro ciclo de RCP (<10 s), qualidade das compressões, acionamento do SAMU, uso correto do DEA.",
+        "dica_instrutor": "Simule um passante aparecer 30 segundos após o início — delegue ao passante para buscar o DEA e ligar ao SAMU. Avalie se o aluno continua as compressões sem interromper para dar instruções longas. Use cronômetro visível para todos.",
+        "erros_comuns": [
+          "Abandonar a vítima por mais de 1 minuto para buscar o DEA sem tentar delegar",
+          "Parar a RCP completamente para ligar ao SAMU em vez de usar o viva-voz",
+          "Não delegar ao passante com instruções diretas e precisas — 'VOCÊ! Chame o SAMU e volte!'"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Cenário 2 — 2 socorristas + DEA + integração e rotação",
+        "descricao": "CONFIGURAÇÃO: vítima adulta colapsa em academia de ginástica. Dois profissionais de educação física respondem. DEA disponível na parede a 10 metros. OBJETIVOS: coordenação de 2 socorristas, colocação de eletrodos sem interromper RCP, rotação eficiente, comunicação clara. SEQUÊNCIA ESPERADA: Socorrista 1 (mais próximo da vítima): avalia responsividade, confirma PCR, inicia RCP imediatamente. Socorrista 2: aciona SAMU 192, pega o DEA e retorna. Socorrista 2 ao retornar: liga o DEA, COLOCA os eletrodos DURANTE as compressões do Socorrista 1. O Socorrista 1 mantém as compressões enquanto o DEA é conectado. DEA inicia análise: Socorrista 2 anuncia 'AFASTEM-SE — DEA ANALISANDO!', Socorrista 1 para as compressões. DEA indica choque: varredura visual, Socorrista 2 aplica o choque. Imediatamente: Socorrista 1 retoma as compressões (<5 s pós-choque). Após 2 minutos: rotar — Socorrista 2 assume as compressões, Socorrista 1 assume o DEA e ventilações. MÉTRICAS ALVO: pausa para colocação dos eletrodos = 0 segundos adicionais (feita durante compressões); pausa peri-choque <5 segundos; rotação eficiente (<5 s para troca de posição).",
+        "dica_instrutor": "Cronometrar separadamente: pausa total desde última compressão até análise, duração da análise, pausa pós-choque até retomada. Somar: esse é o tempo 'sem circulação' — meta total <10 s. Mostrar os números para os alunos após o cenário.",
+        "erros_comuns": [
+          "Ambos pararem para colocar os eletrodos — elimina o principal benefício de ter 2 socorristas",
+          "Troca lenta de posição na rotação — deve ser rápida e coordenada com mínima interrupção",
+          "Comunicação insuficiente entre socorristas — anúncios em voz alta são obrigatórios"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Cenário 3 — DEA indisponível; Cenário 4 — ambiente perigoso",
+        "descricao": "CENÁRIO 3 — DEA INDISPONÍVEL: vítima em PCR em área rural, DEA mais próximo a 15 minutos de distância. OBJETIVOS: manutenção da RCP de alta qualidade por período prolongado, organização da rotação, comunicação com SAMU por telefone para receber orientações ao vivo. SEQUÊNCIA: RCP contínua com máxima qualidade; rotação a cada 2 minutos entre socorristas disponíveis; operador de SAMU guia via telefone se socorristas inexperientes; manter até SAMU chegar ou critério de encerramento. DEBATE PÓS-CENÁRIO: 'Quanto tempo você continuaria RCP sem DEA?' — AHA 2020: sem limite predeterminado para leigos; continuar até SAMU chegar, exaustão física real, vítima com sinais evidentes de morte prolongada (rigor mortis, livor mortis, decapitação) ou condição de encerramento clínico por profissional. CENÁRIO 4 — AMBIENTE PERIGOSO: vítima colapsada dentro de veículo após acidente, risco de derramamento de combustível. OBJETIVOS: tomada de decisão sobre segurança de cena, extração de vítima, início da RCP. SEQUÊNCIA CORRETA: (1) Avaliar risco — combustível visível, ignição possível? Se sim: NOT approach. Acione SAMU e Bombeiros. (2) Se risco controlado: extraia a vítima para superfície segura e firme antes de iniciar RCP (RCP eficaz é impossível dentro de veículo). (3) Ao extrair: minimize manipulação da coluna se suspeita de trauma (log roll com controle cervical se disponível treinamento). (4) Superfície firme: inicie RCP e DEA normalmente. ERRO COMUM DO CENÁRIO: iniciar RCP dentro do veículo (impossível qualidade adequada) ou não extrair por medo de mover a coluna (em PCR, a desfibrilação supera qualquer risco de lesão medular secundária).",
+        "dica_instrutor": "No Cenário 3, cronometre a fadiga real dos alunos — após 4 minutos de compressões sem rotação, peça para continuarem por mais 2. Isso demonstra visceralmente a necessidade de rotação. No Cenário 4, crie a cena com cadeira simulando o veículo — o aluno deve fisicamente 'extrair' o manequim antes de iniciar a RCP.",
+        "erros_comuns": [
+          "Iniciar RCP em ambiente de risco sem verificar segurança — o socorrista incapacitado não ajuda ninguém",
+          "No cenário sem DEA: desistir precocemente — 'não tem DEA, não adianta' é um equívoco",
+          "Recusar-se a mover vítima de trauma em PCR por medo de lesão medular — em PCR, mova e ressuscite"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Debriefing estruturado e critérios de competência BLS Provider",
+        "descricao": "DEBRIEFING PÓS-CENÁRIO: O debriefing é a ferramenta pedagógica mais eficaz no treinamento baseado em simulação. Estrutura em 3 partes: (1) O QUE ACONTECEU (descrição factual sem julgamento): 'O que vocês fizeram primeiro? Em que ordem as ações aconteceram?'. (2) POR QUE ACONTECEU (análise): 'Por que vocês tomaram essa decisão? O que vocês estavam pensando quando X aconteceu?'. (3) O QUE MUDARÍAMOS (plano): 'O que fariam diferente? Qual a 'one thing' de maior impacto que mudariam?'. FEEDBACK COM DADOS: apresente os dados do manequim (frequência média, profundidade, retração, FCT, pausa peri-choque). Compare com as metas AHA 2020. CRITÉRIOS DE COMPETÊNCIA BLS PROVIDER AHA (todos obrigatórios para certificação): □ Reconhece PCR em menos de 10 segundos. □ Aciona o SAMU e solicita o DEA. □ Inicia RCP em menos de 30 segundos do reconhecimento da PCR. □ Compressões: 100-120/min, 5-6 cm de profundidade, retração completa, pausa <10 s. □ Relação 30:2 (2 ventilações efetivas por ciclo). □ Usa o DEA corretamente: liga, posiciona eletrodos, segue instruções, aplica choque com segurança, retoma imediatamente. □ Pausa peri-choque <5 segundos (meta; <10 s como mínimo). □ Trabalha efetivamente em equipe com comunicação clara. □ Continua a RCP até condição de encerramento. CERTIFICAÇÃO: emitida após demonstração prática de TODOS os critérios acima. Validade: 2 anos (AHA BLS Provider). Renovação: recertificação ou HeartCode BLS (eLearning + prático).",
+        "dica_instrutor": "Conduza o debriefing em círculo, sentados, em tom neutro e construtivo — nunca punitivo. Use a pergunta 'o que foi bem?' ANTES de 'o que poderia melhorar?' — psicologia da aprendizagem sob estresse. Encerre sempre com 'qual é a ONE THING mais importante que cada um leva dessa simulação?'.",
+        "erros_comuns": [
+          "Debriefing punitivo ou embaraçoso — inibe aprendizagem e cria aversão ao treinamento",
+          "Não usar os dados do manequim no debriefing — feedback específico é muito mais eficaz que impressões gerais",
+          "Certificar sem verificar todos os critérios — a certificação tem valor apenas se for rigorosa"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Fluxograma BLS: Cena segura → Responsividade → Acionar ajuda → RCP imediata → DEA → Ciclos de 2 min → Encerramento",
+      "Métricas AHA 2020: 100-120/min, 5-6 cm, retração completa, pausa <10 s, peri-choque <5 s, FCT >60%",
+      "Com 1 socorrista: RCP imediata — delegar busca do DEA; com 2: compressões contínuas enquanto eletrodos são posicionados",
+      "Sem DEA: RCP contínua de qualidade até SAMU chegar — sem limite de tempo predeterminado para leigos",
+      "Ambiente perigoso: extraia a vítima para local seguro e firme ANTES de iniciar RCP",
+      "Debriefing: descrever → analisar → planejar; use dados do manequim; nunca punitivo",
+      "Certificação BLS Provider AHA válida por 2 anos — todos os critérios devem ser demonstrados",
+      "A 'one thing': minimizar pausas nas compressões é o único fator mais associado à sobrevida em RCP"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "RCP EM AMBIENTE PERIGOSO: nunca inicie RCP sem primeiro avaliar a segurança da cena. Um socorrista incapacitado ou morto não beneficia a vítima. Extraia a vítima para local seguro antes de iniciar o protocolo."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "CERTIFICAÇÃO SEM RIGOR: certificar um aluno que não demonstrou todos os critérios de competência cria falsa confiança e pode resultar em performance inadequada em emergência real. Seja rigoroso — a vítima futura depende dessa seriedade."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "COMPRESSÕES ACIMA DE 120/MIN: além de não melhorar a perfusão, frequências excessivamente altas não permitem profundidade adequada de 5-6 cm. A meta é 110/min para equilibrar frequência e profundidade. Use o ritmo de músicas a ~110 BPM (ex: Stayin' Alive — Bee Gees: 103 BPM; Baby Shark: 115 BPM)."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "HIPERVENTILAÇÃO: ventilar muito rápido ou com volume excessivo aumenta a pressão intratorácica, reduz o retorno venoso e diminui o débito cardíaco durante a RCP. 2 ventilações de 1 segundo cada, suficientes para elevar o tórax, são suficientes. Não 'sopre com força máxima'."
+      },
+      {
+        "tipo": "nota",
+        "texto": "RENOVAÇÃO A CADA 2 ANOS: habilidades de RCP degradam significativamente após 6-12 meses sem prática. A AHA recomenda prática de manutenção (booster training) a cada 6 meses, além da recertificação formal a cada 2 anos. Incentive os alunos a praticar regularmente."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Reconhece PCR e inicia RCP em menos de 30 segundos do reconhecimento", "peso": "Obrigatório" },
+      { "criterio": "Mantém qualidade de RCP: 100-120/min, 5-6 cm, retração completa, pausa <10 s por pelo menos 2 minutos consecutivos", "peso": "Obrigatório" },
+      { "criterio": "Usa o DEA corretamente em sequência completa: liga, eletrodos, análise, choque seguro, retomada imediata (<5 s peri-choque)", "peso": "Obrigatório" },
+      { "criterio": "Coordena efetivamente com segundo socorrista: posicionamento de eletrodos durante compressões, rotação a cada 2 min", "peso": "Essencial" },
+      { "criterio": "Toma decisão correta em cenário de ambiente perigoso: avalia cena, extrai vítima, inicia RCP", "peso": "Essencial" },
+      { "criterio": "Realiza debriefing de um colega com estrutura correta (descrever, analisar, planejar) e tom construtivo", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual dos seguintes parâmetros está fora dos critérios de qualidade de RCP da AHA 2020 para adultos?",
+        "alternativas": [
+          "Frequência de 110 compressões por minuto",
+          "Profundidade de 5,5 cm por compressão",
+          "Pausa de análise de ritmo de 8 segundos",
+          "Frequência de 130 compressões por minuto com profundidade de 4 cm"
+        ],
+        "resposta_correta": 3,
+        "justificativa": "Frequência de 130/min está ACIMA do alvo de 100-120/min, e profundidade de 4 cm está ABAIXO do alvo de 5-6 cm — dois desvios simultâneos dos critérios de qualidade. Compressões muito rápidas não permitem profundidade adequada. Frequência de 110/min e profundidade de 5,5 cm estão dentro dos parâmetros. Pausa de 8 segundos está dentro do limite máximo de 10 segundos."
+      },
+      {
+        "id": 2,
+        "pergunta": "Em um cenário com 2 socorristas, qual é a estratégia MAIS correta quando o segundo socorrista chega com o DEA?",
+        "alternativas": [
+          "Ambos param a RCP simultaneamente para posicionar os eletrodos com mais agilidade",
+          "O primeiro socorrista para a RCP e monitora enquanto o segundo liga o DEA e posiciona os eletrodos",
+          "O primeiro socorrista continua as compressões enquanto o segundo liga o DEA e posiciona os eletrodos durante as compressões",
+          "O segundo socorrista espera o final do ciclo de 2 minutos para ligar o DEA para não interromper a análise"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Com 2 socorristas, a estratégia ideal é manter compressões contínuas: o primeiro socorrista não interrompe as compressões, enquanto o segundo liga o DEA e posiciona os eletrodos durante as compressões em andamento. Os eletrodos podem ser posicionados sem interromper a RCP, e a análise de ritmo é iniciada pelo DEA assim que os eletrodos são conectados. Isso minimiza o tempo sem circulação."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma vítima colapsou dentro de um veículo com risco de incêndio (odor de combustível). Qual a sequência CORRETA?",
+        "alternativas": [
+          "Iniciar RCP imediatamente dentro do veículo para não perder tempo — o risco de incêndio é secundário",
+          "Não fazer nada até os bombeiros chegarem — a cena é insegura para qualquer intervenção",
+          "Avaliar o risco real; se controlável, extrair a vítima para superfície segura e firme, então iniciar RCP e DEA",
+          "Ligar o DEA dentro do veículo — a faísca do choque é insuficiente para causar ignição"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A segurança da cena é sempre avaliada primeiro. Com odor de combustível, o risco deve ser avaliado: se houver possibilidade de controlar (vítima acessível, combustível não em chamas), extrai-se a vítima para superfície segura e firme ANTES de iniciar RCP — compressões eficazes são impossíveis dentro de um veículo. RCP dentro do veículo tem qualidade muito baixa. Uma faísca do DEA em ambiente com vapores de combustível pode provocar incêndio."
+      },
+      {
+        "id": 4,
+        "pergunta": "O debriefing pós-simulação deve começar com qual pergunta?",
+        "alternativas": [
+          "'Quais foram os principais erros cometidos nessa simulação?'",
+          "'O que aconteceu? Descreva a sequência de ações sem julgamento.'",
+          "'Por que vocês não usaram o DEA corretamente? O erro foi grave.'",
+          "'Qual é a pontuação de cada um? Quem foi reprovado?'"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "O debriefing efetivo começa com a fase descritiva: 'O que aconteceu?' — uma reconstrução factual, sem julgamento, da sequência de eventos. Isso cria um ambiente psicológico seguro para aprendizagem e permite que os próprios alunos identifiquem divergências entre o que aconteceu e o que deveria ter acontecido. Iniciar com erros ou punição inibe a aprendizagem, cria ansiedade e reduz a eficácia do treinamento."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — BLS Provider Manual",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 CoSTR — Education, Implementation, and Teams",
+      "ano": 2023
+    },
+    {
+      "org": "Meaney PA et al.",
+      "titulo": "Cardiopulmonary Resuscitation Quality: Improving Cardiac Resuscitation Outcomes — Circulation",
+      "ano": 2013,
+      "doi": "10.1161/CIR.0b013e31829d8654"
+    },
+    {
+      "org": "Edelson DP et al.",
+      "titulo": "Effects of compression depth and pre-shock pauses predict defibrillation failure during cardiac arrest — Resuscitation",
+      "ano": 2006,
+      "doi": "10.1016/j.resuscitation.2006.01.016"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M05-A01",
+  "aula_anterior": "NT-ESC-003-M04-A04",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

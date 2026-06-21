@@ -1,0 +1,134 @@
+{
+  "id": "NT-TAT-002-M05-A02",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M05",
+  "sequencia": 16,
+  "titulo": "Incidente com Múltiplas Vítimas (MCI) — Triagem START e Comando Médico",
+  "subtitulo": "Fazer mais pelo maior número — a ética difícil da triagem em desastre",
+  "duracao_minutos": 60,
+  "nivel": "avancado",
+  "objetivos": [
+    "Executar a triagem START completa em cenário de MCI com 6-10 vítimas",
+    "Estabelecer e comunicar os setores de triagem (vermelho, amarelo, verde, preto)",
+    "Assumir o papel de Oficial Médico em cenário de MCI (designar triadores, controlar recursos)",
+    "Documentar a triagem de forma sistemática (controle de tags, contagem de vítimas por categoria)",
+    "Compreender as diferenças entre START (adultos) e JumpSTART (crianças)"
+  ],
+  "materiais": [
+    "Tags de triagem coloridas (vermelho, amarelo, verde, preto) — ao menos 10 sets",
+    "6-10 manequins ou atores para cenário de alta fidelidade",
+    "Material de sinalização de setores (bandeiras ou fitas coloridas)",
+    "Folha de controle de MCI (tally sheet)",
+    "Rádio para comunicação de cenário"
+  ],
+  "conteudo": {
+    "introducao": "Incidente com Múltiplas Vítimas (MCI — Mass Casualty Incident) é qualquer situação onde o número de vítimas supera a capacidade de atendimento imediato dos recursos disponíveis. Pode ser desde 3 vítimas para um socorrista solo até centenas de vítimas para uma cidade inteira. O princípio ético fundamental da triagem em MCI é: 'O maior bem para o maior número' — que contrasta com o princípio habitual de 'o mais grave primeiro'. Um socorrista consumindo todos os recursos em um paciente irrecuperável pode resultar em 5 pacientes recuperáveis que morrem por falta de atenção.",
+    "contexto_clinico": "O sistema START (Simple Triage And Rapid Treatment) foi desenvolvido nos EUA na década de 1980 para permitir que um triador não médico classifique uma vítima em <30 segundos. Estudos de validação mostram que o START tem sensibilidade de 85-90% para identificar vítimas de alto risco. A versão JumpSTART adapta o protocolo para crianças (<8 anos ou <25 kg), com modificações nos critérios de frequência respiratória e estímulo ao choro. O SALT (Sort, Assess, Lifesaving Interventions, Treatment/Transport) é uma versão mais recente integrada por algumas agências norte-americanas.",
+    "mnemonica": {
+      "acronimo": "START",
+      "descricao": "S — Separe os caminhantes (verdes) | T — Taquipneia (FR >30 = vermelho) | A — Artérias (pulso radial ausente ou TEC >2s = vermelho) | R — Reatividade (não obedece comandos simples = vermelho) | T — Tag: aplique a cor correta e passe para a próxima"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Algoritmo START passo a passo",
+        "descricao": "STEP 0 — CAMINHANTES (WALKERS): anuncie em voz alta 'Quem consegue andar, levante-se e vá até [ponto designado].' Todos que obedecem = VERDE (T3 — mínimo). Não os avalie individualmente agora — eles andam. Designe um socorrista ou civil treinado para recebê-los no ponto verde. STEP 1 — RESPIRAÇÃO: avalie cada vítima não caminhante. (A) Não respira: ABRA A VIA AÉREA (head-tilt/chin-lift ou jaw thrust). Se respirar após a abertura = VERMELHO (tag vermelha). Se não respirar após a abertura = PRETO (tag preta — expectante). (B) Respira: avalie a frequência respiratória (FR). FR >30 ipm = VERMELHO. FR <30 ipm = passe ao STEP 2. STEP 2 — PULSO/PERFUSÃO: (A) Pulso radial ausente = VERMELHO. (B) Pulso radial presente → avalie TEC (tempo de enchimento capilar): >2 segundos = VERMELHO. (C) Pulso presente + TEC <2 segundos = passe ao STEP 3. STEP 3 — ESTADO MENTAL (REATIVIDADE): (A) 'Abra os olhos. Mostre-me dois dedos. Aperte minha mão.' Se NÃO obedece a um simples comando verbal = VERMELHO. (B) Obedece = AMARELO (T2 — diferido). RESUMO DAS CORES: VERMELHO = T1 (imediato — vida ameaçada, tratável). AMARELO = T2 (diferido — grave mas estável). VERDE = T3 (mínimo — leve, ambulatorial). PRETO = T4 (expectante — irrecuperável ou óbito). INTERVENÇÃO DURANTE START: apenas UMA intervenção é permitida durante a triagem START: controle de hemorragia catastrófica (torniquete ou pressão direta). Via aérea manual somente para decidir vermelho vs preto. NÃO faça RCP durante triagem START em MCI.",
+        "dica_instrutor": "Pratique o algoritmo START em 6-10 vítimas sequencialmente. Cronometre — meta de <30 segundos por vítima. Simule vítimas com apresentações ambíguas para forçar a tomada de decisão.",
+        "erros_comuns": [
+          "Gastar >1 minuto por vítima — a triagem START deve ser rápida",
+          "Iniciar RCP em vítima em PCR durante MCI — consome recursos para um paciente improvável",
+          "Não separar os caminhantes no início — sobrecarrega o processo de triagem primária"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Organização do setor médico em MCI — Oficial Médico",
+        "descricao": "ESTRUTURA DO SETOR MÉDICO EM MCI: (1) ÁREA DE TRIAGEM PRIMÁRIA: na periferia do incidente, protegida. Onde o triador inicial classifica as vítimas. (2) SETOR VERMELHO (T1 — Imediato): área de tratamento de vítimas críticas. Maior concentração de recursos e pessoal. (3) SETOR AMARELO (T2 — Diferido): área de tratamento de vítimas graves mas estáveis. (4) SETOR VERDE (T3 — Mínimo): área de concentração de feridos leves. Podem ser gerenciados por pessoal menos qualificado ou pelos próprios caminhantes treinados. (5) SETOR PRETO (T4 — Expectante/Óbito): área separada — tanto expectantes (incompatíveis com vida) quanto óbitos confirmados. Isolada da visão das outras vítimas. PAPEL DO OFICIAL MÉDICO: (6) Não trata vítimas individualmente — coordena o sistema. (7) Designa triadores (mínimo 1 para cada 5 vítimas). (8) Controla o fluxo de vítimas entre setores. (9) Comunica-se com o IC (Incident Commander) sobre recursos necessários. (10) Gerencia o transporte (qual hospital, qual vítima, qual viatura). (11) Monitora se alguma vítima mudou de categoria (reclassificação). CONTROLE DE RECURSOS: (12) Tally sheet: planilha de controle com número de vítimas por categoria e recursos utilizados. Atualizada continuamente. (13) Solicite recursos ANTES de precisar — preveja necessidades.",
+        "dica_instrutor": "Assuma o papel de Oficial Médico em cenário de MCI. Pratique a comunicação com IC simulado. Exercite a tomada de decisões sob informação incompleta e recursos limitados.",
+        "erros_comuns": [
+          "Oficial Médico que começa a tratar vítimas individualmente — perde a visão do sistema",
+          "Não reclassificar vítimas que pioraram — uma vítima amarela pode se tornar vermelha",
+          "Não comunicar o número de vítimas por categoria para o SAMU antes da chegada"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "JumpSTART, SALT e reclassificação dinâmica",
+        "descricao": "JUMPSTART (crianças <8 anos ou <25 kg): O START não se aplica a crianças diretamente — crianças têm parâmetros fisiológicos diferentes. DIFERENÇAS DO JUMPSTART: (1) Caminhantes: crianças pequenas podem não entender ou obedecer 'ande até lá' — avalie individualmente. (2) Respiração: FR >45 ou <15 ipm em crianças = VERMELHO (diferente do FR >30 do START adulto). (3) Pulso: use pulso braquial em crianças pequenas (radial difícil de palpar). (4) Estado mental: AVPU adaptado — apenas A (alerta) e P (responde à dor) são diferenciadores principais. (5) APNEIA EM CRIANÇA: tente CINCO ventilações de resgate (crianças têm maior componente respiratório em PCR). Se respirar após as 5 ventilações = VERMELHO. Se não = PRETO. SALT (Sort, Assess, Lifesaving Interventions, Treatment): versão mais recente usada por algumas agências. Inclui INTERVENÇÕES IMEDIATAS DE SOBREVIVÊNCIA antes da triagem formal (controle de hemorragia, abertura de via aérea, auto-injetor de antídoto em quimico). RECLASSIFICAÇÃO DINÂMICA: (6) Triagem START é um snapshot no tempo — as condições mudam. Vítimas amarelas podem deteriorar para vermelho; vermelhos que receberam tratamento podem melhorar para amarelo. (7) O triador deve reclassificar periodicamente (a cada 5-10 minutos em MCI ativo). (8) Quando o SAMU chega, reclassifique com parâmetros mais precisos (ECG, SpO2, PA). (9) Vítima expectante (preto) que melhora espontaneamente pode ser reclassificada — reavalie se o volume de recursos permitir.",
+        "dica_instrutor": "Inclua crianças no cenário de MCI (manequim pediátrico) e aplique JumpSTART. Simule deterioração de uma vítima amarela para vermelho durante o cenário. Discuta o dilema ético do expectante que melhora.",
+        "erros_comuns": [
+          "Aplicar START adulto em criança — parâmetros diferentes levam a classificação errada",
+          "Não reclassificar ao longo do tempo — vítimas evoluem",
+          "Reclassificar expectante para vermelho quando os recursos não permitem — critério deve ser baseado em recursos disponíveis"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "START: Separe caminhantes (V) → Respiração → Pulso/TEC → Reatividade",
+      "Preto: não respira após abertura de via aérea | Vermelho: respira >30, pulso ausente/TEC >2, não obedece",
+      "Amarelo: respira <30, pulso presente, TEC <2, obedece comandos | Verde: anda",
+      "Única intervenção durante START: controle de hemorragia e abertura de via aérea para triagem",
+      "NÃO faça RCP durante MCI ativo — T4 (preto) e passe para a próxima",
+      "JumpSTART para crianças: FR >45 ou <15, 5 ventilações de resgate antes de classificar preto",
+      "Oficial Médico: coordena, não trata — visão sistêmica do incidente"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "RCP em vítima em PCR durante MCI com múltiplas vítimas triage é uma decisão de alocar 2 socorristas por 30-60 minutos para uma vítima com <10% de chance de sobrevivência, enquanto outras 5-10 vítimas recuperáveis podem morrer por falta de atenção. Em MCI, vítima em PCR = T4 (Preto). Isso é ético e baseado em evidência — não é abandono."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "As tags de triagem coloridas devem ser visíveis e acessíveis — presas ao membro não lesado ou ao tórax, nunca escondidas. Em MCI, a tag é o mecanismo de comunicação entre triadores e equipes de tratamento. Uma tag perdida ou ilegível pode resultar em tratamento inadequado ou reclassificação desnecessária."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O conceito de 'expectante' (preto em vida) é eticamente complexo. Em MCI real, expectante não significa abandono permanente — significa que os recursos disponíveis naquele momento são mais eficazes em outras vítimas. Se os recursos aumentarem (mais equipes chegando) ou as vítimas prioritárias forem tratadas, o expectante pode ser reclassificado. Revise periodicamente."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa triagem START completa em 6+ vítimas com <30 segundos por vítima", "peso": "Obrigatório" },
+      { "criterio": "Classifica corretamente pelo menos 5 das 6 vítimas simuladas", "peso": "Essencial" },
+      { "criterio": "Organiza os setores de triagem (V/A/V/P) e designa funções da equipe", "peso": "Essencial" },
+      { "criterio": "Aplica JumpSTART corretamente em vítima pediátrica simulada", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Na triagem START, uma vítima adulta não respira após abertura de via aérea. Qual a classificação correta?",
+        "alternativas": [
+          "Vermelho (T1) — vítima crítica, inicie RCP imediatamente",
+          "Preto (T4) — apneia irresponsiva à abertura de via aérea em MCI = expectante",
+          "Amarelo (T2) — aplique máscara e ventile com BVM antes de classificar",
+          "Verde (T3) — pode estar em apneia temporária por choque"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "No algoritmo START, vítima que não respira APÓS abertura de via aérea (head-tilt/chin-lift) é classificada como T4 Preto (expectante). Em MCI com recursos limitados, a probabilidade de sobrevivência com RCP é muito baixa e o custo em recursos humanos e tempo é muito alto. RCP não é iniciada durante triagem START. Note que em crianças (JumpSTART), a conduta é diferente: tente 5 ventilações de resgate antes de classificar como preto."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima em MCI tem FR de 24 ipm, pulso radial presente, TEC de 1 segundo e obedece a comandos simples. Qual a classificação START?",
+        "alternativas": [
+          "Vermelho (T1) — frequência respiratória elevada é critério de vermelho",
+          "Preto (T4) — está inconsciente",
+          "Amarelo (T2) — obedece comandos, todos os parâmetros dentro dos limites normais do START",
+          "Verde (T3) — está estável e pode esperar indefinidamente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Esta vítima passa em todos os critérios do START: FR <30 (24 está OK), pulso radial presente, TEC <2s (1s está OK), obedece a comandos simples. A classificação é T2 Amarelo (Diferido) — grave mas estável, pode aguardar tratamento. Vermelho requer FR >30 OU pulso ausente OU TEC >2s OU não obedece comandos. Verde requer que a vítima caminhe. Amarelo é o único restante."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "FEMA / NAEMSP", "titulo": "START Adult Triage System — Field Reference Guide", "ano": 2020 },
+    { "org": "SALT", "titulo": "SALT Mass Casualty Triage — 2008 National Consensus Guidelines", "ano": 2008 },
+    { "org": "NAEMT/PHTLS", "titulo": "Prehospital Trauma Life Support, 10th Edition — MCI", "ano": 2023 }
+  ],
+  "padrao_atual": { "organizacao": "FEMA / NAEMSP / NAEMT", "diretriz": "START Triage System — PHTLS 10th Ed.", "versao": "2023", "ano": 2023 },
+  "proxima_aula": "NT-TAT-002-M05-A03",
+  "aula_anterior": "NT-TAT-002-M05-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

@@ -1,0 +1,225 @@
+{
+  "id": "NT-ESC-003-M04-A03",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M04",
+  "sequencia": 12,
+  "titulo": "Uso do DEA — Protocolo Integrado com RCP",
+  "subtitulo": "Sequência completa DEA + RCP com minimização de pausas peri-choque",
+  "duracao_minutos": 90,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Executar a sequência completa de uso do DEA integrada à RCP de alta qualidade com pausas mínimas",
+    "Posicionar corretamente os eletrodos do DEA na posição ápice-esterno em qualquer vítima adulta",
+    "Coordenar a equipe durante análise de ritmo, aplicação de choque e retomada imediata de RCP",
+    "Minimizar a pausa peri-choque para menos de 5 segundos (parar RCP → analisar → choque → retomar RCP)",
+    "Tomar decisões corretas após 'choque indicado' e 'sem indicação de choque' com continuidade do protocolo",
+    "Descrever os critérios de encerramento da RCP/DEA no ambiente pré-hospitalar leigo"
+  ],
+  "materiais": [
+    "DEA de treinamento (modo treino — não aplica choque real) — pelo menos 1 para cada 2 alunos",
+    "Manequim adulto de RCP com feedback de compressão",
+    "Eletrodos de treinamento (marcados 'TRAINING' — não conduzem energia real)",
+    "Cronômetro para medir pausas peri-choque",
+    "Ficha de avaliação de qualidade de RCP",
+    "Diagrama do fluxograma BLS AHA 2020 impresso (tamanho A3)",
+    "Tesoura para cortar roupa (simulação)",
+    "Toalha e gaze para simulação de tórax molhado"
+  ],
+  "conteudo": {
+    "introducao": "Conhecer o DEA é necessário — mas não suficiente. O que salva vidas é a integração perfeita do DEA com a RCP de alta qualidade, minimizando qualquer pausa na circulação. Cada segundo sem compressões durante uma PCR por FV é circulação cerebral perdida. A AHA 2020 estabelece que a pausa peri-choque (intervalo entre a última compressão antes do choque e a primeira compressão após o choque) deve ser de no máximo 5 segundos. Esta aula é predominantemente prática — teoria fundamentada em simulação de cenários reais.",
+    "contexto_clinico": "Estudos de análise de registros de DEA mostraram que cada 5 segundos adicionais de pausa peri-choque reduz a chance de conversão do ritmo em 18%. Em cenários com DEA chegando após 4-5 minutos de PCR, a qualidade das compressões nos 2 minutos anteriores ao choque é o maior preditor independente de sucesso. O modelo 'F-A-B' (Fraction of chest compression time during CPR — Ausência de pausa — Best compression quality) é a síntese da ressuscitação moderna. Esta aula treina cada elemento desse modelo.",
+    "mnemonica": {
+      "acronimo": "LIGA-COLOCA-ANALISA-CHOCA-RETOMA",
+      "descricao": "LIGA — Ligue o DEA assim que estiver disponível | COLOCA — Coloque os eletrodos na posição correta (ápice-esterno) | ANALISA — Analise o ritmo: afaste todos, não toque a vítima | CHOCA — Choque se indicado: afaste, verifique, pressione | RETOMA — Retome a RCP IMEDIATAMENTE após o choque — não espere o monitor"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Ligar o DEA e posicionar os eletrodos",
+        "descricao": "LIGUE O DEA IMEDIATAMENTE ao recebê-lo: pressione o botão liga/desliga ou abra a tampa (modelos que ligam ao abrir). Não interrompa a RCP para ligar o DEA — delegue a um segundo socorrista. Enquanto o primeiro socorrista continua as compressões, o segundo liga o DEA e coloca os eletrodos. POSICIONAMENTO DOS ELETRODOS — POSIÇÃO ÁPICE-ESTERNO (anterolateral): ELETRODO DIREITO (marcado com triângulo ou 'R'/'STERNUM'): posicionar abaixo da clavícula direita, à direita do esterno, sobre o hemitórax superior direito. ELETRODO ESQUERDO (marcado com círculo ou 'L'/'APEX'): posicionar na linha axilar média esquerda, alinhado ao nível do mamilo ou ligeiramente abaixo, na posição correspondente ao ápice cardíaco. TÉCNICA DE COLOCAÇÃO: (1) Exponha completamente o tórax — corte a roupa se necessário (a tesoura deve estar no kit). (2) Seque o tórax se estiver molhado (ver alerta). (3) Raspe pelos excessivos com o barbeador do kit se o tórax for muito cabeludo (aderência inadequada). (4) Retire o filme protetor do eletrodo e pressione firmemente contra a pele por 2-3 segundos garantindo total aderência (sem bolhas de ar ou eletrodo levantado nas bordas). (5) Conecte os cabos ao DEA se já não vierem pré-conectados. O DEA emitirá sinal sonoro confirmando os eletrodos conectados. IMPORTANTE: o DEA instrui por voz em tempo real — 'afixe os eletrodos conforme os diagramas'. Os eletrodos têm imagens do posicionamento correto impressas neles próprios.",
+        "dica_instrutor": "Treine a colocação dos eletrodos em no máximo 30 segundos — cronometre. Demonstre o erro mais comum: eletrodo direito posicionado muito alto (sobre a clavícula) ou muito ao centro (sobre o esterno). Use marcadores laváveis no manequim para indicar as posições corretas antes do treino.",
+        "erros_comuns": [
+          "Colocar o eletrodo direito SOBRE o esterno — osso isola o choque e reduz a eficácia",
+          "Colocar o eletrodo esquerdo muito alto (posição axilar superior em vez de linha axilar média) — prejudica o vetor elétrico",
+          "Não remover completamente o filme protetor — eletrodo não adere e análise do ritmo falha",
+          "Parar a RCP para colocar os eletrodos — deve ser feito em paralelo por segundo socorrista"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Análise do ritmo — afastar todos",
+        "descricao": "Quando o DEA anunciar 'ANALISANDO O RITMO — NÃO TOQUE A VÍTIMA': (1) O operador do DEA anuncia em voz alta: 'AFASTEM-SE — DEA ANALISANDO!' (2) Todos os socorristas se afastam da vítima IMEDIATAMENTE — nenhum contato com a vítima, maca ou qualquer superfície em contato com ela. (3) O operador do DEA verifica VISUALMENTE que todos estão afastados — varredura visual de 360°. (4) A análise dura tipicamente 5-15 segundos. (5) O DEA anuncia o resultado: 'CHOQUE INDICADO' ou 'SEM INDICAÇÃO DE CHOQUE'. PAUSA PERI-CHOQUE: a pausa desde a última compressão até a análise + choque deve ser MINIMIZADA. O ideal: parar as compressões, colocar o DEA em análise e aplicar o choque com pausa total ≤5 segundos. Na prática com 1 socorrista isso é difícil; com 2 socorristas bem coordenados é possível. QUALIDADE DO AFASTAMENTO: qualquer contato físico com a vítima durante a análise pode gerar artefato que interfere na análise — o algoritmo pode não reconhecer FV se houver movimento. Isso resulta em atraso desnecessário ou erro de análise. EXCEÇÃO: o ZOLL AED Plus possui análise de ritmo com filtro de artefato de movimento (pode analisar durante a RCP em alguns modos) — mas o afastamento ainda é obrigatório por segurança antes do choque.",
+        "dica_instrutor": "Treine o anúncio em voz alta: 'AFASTEM-SE — DEA ANALISANDO!' — deve ser dito com autoridade e volume para que todos ouçam. Faça os alunos praticarem a varredura visual de 360° após o anúncio. Cronometre a pausa desde a última compressão até a análise concluída.",
+        "erros_comuns": [
+          "Continuar fazendo RCP durante a análise — gera artefato e pode invalidar a análise",
+          "Não anunciar em voz alta — outros socorristas podem tocar a vítima inadvertidamente",
+          "Não fazer varredura visual — risco de choque em socorrista em contato com vítima",
+          "Demorar a retomar RCP após 'sem indicação de choque' — cada segundo conta"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Choque indicado — sequência segura e retomada imediata",
+        "descricao": "Quando o DEA anunciar 'CHOQUE INDICADO — PRESSIONE O BOTÃO' (semiautomático) ou 'CHOQUE SERÁ APLICADO — AFASTE-SE' (automático): (1) Anuncie em voz alta: 'VOU CHOCAR — TODOS AFASTADOS!' (2) Varredura visual confirmando que NINGUÉM está tocando a vítima, a maca ou qualquer superfície condutora em contato com ela. (3) Confirme visualmente que o tórax está seco e os eletrodos estão bem aderidos. (4) SEMIAUTOMÁTICO: Pressione o botão de choque (geralmente piscando ou iluminado em laranja/vermelho). AUTOMÁTICO: Aguarde a contagem regressiva — mantenha-se afastado. (5) O choque é aplicado — a vítima pode apresentar contração muscular visível. (6) IMEDIATAMENTE APÓS O CHOQUE (sem aguardar análise do ritmo, sem verificar pulso): reinicie as compressões torácicas. Retome em menos de 5 segundos após o choque. (7) Continue 30 compressões + 2 ventilações por 2 minutos completos. (8) Após 2 minutos, o DEA anuncia nova análise — repita o ciclo. POR QUE RETOMAR IMEDIATAMENTE: mesmo após conversão bem-sucedida da FV para ritmo sinusal, o coração leva 1-2 minutos para recuperar função mecânica eficaz. As compressões nos 2 minutos pós-choque são essenciais para manter perfusão cerebral durante essa recuperação. Verificar pulso pós-choque consome tempo precioso e raramente muda a conduta imediata.",
+        "dica_instrutor": "Cronometre a pausa peri-choque completa (última compressão → análise → choque → primeira compressão): meta é <5 segundos no total análise+choque+retomada. Nos primeiros treinos, pausas de 10-15 segundos são comuns — o treinamento reduz progressivamente. Use feedback visual do cronômetro.",
+        "erros_comuns": [
+          "Verificar pulso imediatamente após o choque — perde tempo precioso (no mínimo 10 segundos desnecessários)",
+          "Aguardar o DEA analisar o ritmo antes de retomar RCP após o choque — retome IMEDIATAMENTE",
+          "Aplicar o choque sem verificar visualmente que todos estão afastados — risco grave de choque acidental",
+          "Pressionar o botão de choque antes do DEA indicar — nunca aplique choque antes da indicação do DEA"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Sem indicação de choque — retomada e continuidade",
+        "descricao": "Quando o DEA anunciar 'SEM INDICAÇÃO DE CHOQUE — RETOME A RCP': (1) Retome imediatamente as compressões torácicas — não verifique pulso. (2) Continue 30 compressões + 2 ventilações por 2 minutos completos. (3) Após 2 minutos, o DEA solicitará nova análise. (4) Repita o ciclo completo. 'SEM INDICAÇÃO DE CHOQUE' significa: o DEA detectou assistolia ou AESP (ritmo não desfibrilável). O tratamento correto é RCP contínua de alta qualidade — não há mais nada que o DEA possa oferecer além de guia. O DEA continuará monitorando a cada 2 minutos e pode eventualmente detectar FV se o ritmo mudar. ROTAÇÃO DE SOCORRISTAS: a cada 2 minutos (ciclo do DEA), rotacione o socorrista realizando as compressões — a fadiga começa a comprometer a qualidade a partir de 1,5-2 minutos. No mínimo 2 socorristas são necessários para rotação eficiente. CONTINUIDADE: Continue o protocolo DEA/RCP até uma das seguintes condições: (A) SAMU chega e assume o atendimento; (B) a vítima apresenta sinais de circulação espontânea (movimento, respiração normal, tosse); (C) os socorristas estão fisicamente incapazes de continuar; (D) profissional de saúde com maior capacitação determina encerramento baseado em critérios clínicos (PCR prolongada, doença terminal documentada, etc.).",
+        "dica_instrutor": "Enfatize: 'sem indicação de choque' NÃO é uma má notícia — é uma instrução de continuar. A maioria dos alunos tende a pausar ou desanimar quando ouve 'sem choque'. Treine a resposta automática: ouviu 'sem choque' → retome compressões SEM HESITAR. Simule múltiplos ciclos com e sem choque.",
+        "erros_comuns": [
+          "Parar a RCP e ficar aguardando nova instrução do DEA após 'sem choque' — retome IMEDIATAMENTE",
+          "Desistir da RCP após múltiplos 'sem indicação de choque' — continue até condição de encerramento estabelecida",
+          "Não rotacionar socorristas a cada 2 minutos — compressões de baixa qualidade por fadiga",
+          "Verificar pulso a cada ciclo do DEA — apenas o DEA guia a análise; verificação de pulso somente após retorno de sinais evidentes de circulação"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Protocolo com 1 socorrista vs 2+ socorristas e continuidade até o SAMU",
+        "descricao": "COM 1 SOCORRISTA: Prioridade: acionar SAMU 192, iniciar RCP, recuperar DEA (se acessível em menos de 1 minuto) ou aguardar DEA sendo trazido por terceiro. Sequência: confirmar PCR → SAMU → RCP → DEA ao chegar. Com DEA disponível: ligue o DEA, coloque os eletrodos durante pausa mínima de RCP, siga as instruções. A fadiga é o maior problema — cada ciclo de 30:2 é fisicamente exigente. Minimize pausas ao máximo. COM 2 SOCORRISTAS: Socorrista 1 inicia RCP imediatamente. Socorrista 2 aciona SAMU e vai buscar o DEA. Ao retornar com o DEA, Socorrista 2 liga o DEA e coloca os eletrodos ENQUANTO Socorrista 1 continua as compressões — sem interromper. A colocação dos eletrodos deve ser realizada durante as compressões (eletrodo esquerdo pode ser colocado com socorrista 1 comprimindo — coordenação necessária). Rotacionar a cada 2 minutos. COM 3+ SOCORRISTAS: rotação contínua de compressores, um dedicado ao DEA e comunicação com SAMU. HANDOFF PARA O SAMU: quando o SAMU chegar, forneça: tempo de colapso observado, quantidade de ciclos de RCP realizados, número de choques aplicados e resultado, último ritmo indicado pelo DEA, condição atual da vítima. Não interrompa a RCP durante o handoff — continue até o SAMU assumir fisicamente.",
+        "dica_instrutor": "Simule os três cenários (1, 2 e 3+ socorristas) em estações diferentes. Cronometre o tempo até o primeiro choque em cada cenário. Use papel com horários simulados para treinar o handoff ao SAMU. Enfatize a comunicação em voz alta durante toda a simulação.",
+        "erros_comuns": [
+          "Interromper a RCP quando o SAMU chega antes de eles assumirem fisicamente",
+          "Não fornecer informações de handoff adequadas ao SAMU — tempo de colapso e choques aplicados são críticos",
+          "Com 2 socorristas, ambos pararem a RCP para colocar os eletrodos — um continua sempre",
+          "Com 1 socorrista, abandonar a vítima por mais de 1 minuto para buscar o DEA — avalie a distância antes"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Eletrodo direito: abaixo da clavícula direita à direita do esterno. Eletrodo esquerdo: linha axilar média esquerda, nível do mamilo ou abaixo",
+      "Pausa peri-choque máxima: 5 segundos (última compressão → choque → primeira compressão pós-choque)",
+      "Afastar TODOS durante análise e antes do choque — anuncie em voz alta e faça varredura visual de 360°",
+      "Após o choque: retome RCP IMEDIATAMENTE, sem verificar pulso — 2 minutos completos antes de nova análise",
+      "Sem indicação de choque: retome RCP IMEDIATAMENTE — não significa que a situação piorou, é uma instrução de continuar",
+      "Rotacione o compressor a cada 2 minutos para manter qualidade das compressões",
+      "Continue DEA/RCP até SAMU chegar, vítima recuperar sinais de circulação ou esgotamento físico dos socorristas",
+      "Com 2 socorristas: coloque os eletrodos DURANTE as compressões do parceiro — sem interrupção"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique o choque sem verificar VISUALMENTE que ninguém está tocando a vítima, a maca ou qualquer superfície condutora em contato com ela. Um choque acidental em um socorrista pode causar PCR secundária."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "TÓRAX MOLHADO: seque o tórax antes de posicionar os eletrodos. Água é condutora — eletrodos em tórax molhado podem não aderir, comprometer a análise e dispersar o choque pela superfície da pele em vez de atravessar o coração."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "A pausa peri-choque superior a 5 segundos reduz significativamente a chance de conversão do ritmo. Treine até que a sequência análise-choque-RCP seja automática e rápida. A meta de <5 segundos requer prática repetida."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Verificar pulso após o choque é um erro comum que atrasa a RCP. Estudos mostram que mesmo após conversão elétrica bem-sucedida, o coração leva 1-2 minutos para recuperar débito cardíaco eficaz. As compressões pós-choque são obrigatórias."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O DEA guia o socorrista em tempo real por voz — confie nas instruções do equipamento. Se houver conflito entre o que o DEA instrui e o que o socorrista acha que deve fazer, SIGA O DEA. O algoritmo interno foi validado em milhões de casos."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Posiciona os dois eletrodos corretamente (ápice-esterno) em menos de 30 segundos sem interromper a RCP do parceiro", "peso": "Obrigatório" },
+      { "criterio": "Anuncia afastamento em voz alta e realiza varredura visual de 360° antes de aplicar o choque", "peso": "Obrigatório" },
+      { "criterio": "Retoma RCP em menos de 5 segundos após o choque, sem verificar pulso", "peso": "Obrigatório" },
+      { "criterio": "Retoma RCP imediatamente após 'sem indicação de choque', sem hesitar", "peso": "Essencial" },
+      { "criterio": "Coordena corretamente com segundo socorrista: colocação de eletrodos durante compressões e rotação a cada 2 minutos", "peso": "Essencial" },
+      { "criterio": "Realiza handoff correto ao SAMU com informações de tempo, choques e condição da vítima", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Durante o uso do DEA, qual é a posição CORRETA do eletrodo esquerdo?",
+        "alternativas": [
+          "Sobre o esterno, na linha média do tórax",
+          "Abaixo da clavícula esquerda, à esquerda do esterno",
+          "Na linha axilar média esquerda, alinhado ao nível do mamilo ou ligeiramente abaixo",
+          "Na região epigástrica, abaixo do processo xifoide"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O eletrodo esquerdo (APEX) deve ser posicionado na linha axilar média esquerda, alinhado ao nível do mamilo ou ligeiramente abaixo, correspondendo à posição do ápice cardíaco. Essa posição, combinada com o eletrodo direito (abaixo da clavícula direita), cria o vetor elétrico que atravessa o coração de forma otimizada para a desfibrilação."
+      },
+      {
+        "id": 2,
+        "pergunta": "O DEA anuncia 'CHOQUE INDICADO'. Qual é a sequência CORRETA das próximas ações?",
+        "alternativas": [
+          "Verificar o pulso carotídeo → afastar todos → pressionar o botão de choque → aguardar o DEA analisar → retomar RCP",
+          "Anunciar afastamento em voz alta → varredura visual → pressionar botão de choque → retomar RCP IMEDIATAMENTE (< 5 s) → 2 minutos de RCP",
+          "Anunciar afastamento → pressionar botão de choque → verificar pulso por 10 s → retomar RCP se sem pulso",
+          "Afastar todos → aumentar o volume do DEA → pressionar o botão de choque → aguardar nova análise automática por 30 s"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A sequência correta é: anunciar afastamento em voz alta ('VOU CHOCAR — TODOS AFASTADOS!'), realizar varredura visual de 360° confirmando que ninguém toca a vítima, pressionar o botão de choque, e IMEDIATAMENTE retomar RCP (< 5 segundos pós-choque). Verificar pulso após o choque é desnecessário e atrasa a RCP crítica. O DEA anunciará nova análise após 2 minutos de RCP automaticamente."
+      },
+      {
+        "id": 3,
+        "pergunta": "Após 3 ciclos de DEA, o aparelho continua anunciando 'sem indicação de choque'. A conduta correta é:",
+        "alternativas": [
+          "Interromper a RCP — o DEA indicou que não há mais o que fazer por essa vítima",
+          "Remover os eletrodos e reposicioná-los, pois provavelmente estão mal colocados",
+          "Continuar a RCP normalmente; 'sem indicação de choque' é uma instrução de prosseguir com RCP, não de parar",
+          "Verificar o pulso carotídeo por 30 segundos — 'sem choque' pode indicar retorno da circulação espontânea"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "'Sem indicação de choque' significa que o DEA detectou um ritmo não desfibrilável (assistolia ou AESP) — a RCP continua sendo o tratamento. Continue as compressões + ventilações por 2 minutos e aguarde a próxima análise. O DEA pode detectar FV se o ritmo mudar. Parar a RCP pode ser fatal. O retorno da circulação espontânea é identificado por sinais clínicos evidentes (movimento, respiração normal), não pelo DEA."
+      },
+      {
+        "id": 4,
+        "pergunta": "Com 2 socorristas, qual é a melhor estratégia para minimizar a interrupção das compressões durante a colocação dos eletrodos do DEA?",
+        "alternativas": [
+          "Ambos os socorristas param a RCP simultaneamente para colocar os eletrodos com rapidez máxima",
+          "Socorrista 1 continua as compressões enquanto Socorrista 2 liga o DEA e posiciona os eletrodos durante as compressões",
+          "Apenas um eletrodo é posicionado antes da análise para reduzir o tempo de pausa",
+          "O DEA deve ser ligado somente após 5 ciclos completos de RCP para garantir melhor perfusão prévia"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Com 2 socorristas, a estratégia ideal é manter as compressões contínuas: Socorrista 1 comprime ininterruptamente enquanto Socorrista 2 liga o DEA e posiciona os eletrodos. Os eletrodos podem ser posicionados durante as compressões — o eletrodo esquerdo (axilar) é mais fácil; o direito (infraclavicular) pode requerer coordenação breve mas não justifica parar as compressões. A meta é zero segundos adicionais de pausa para posicionar os eletrodos."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — BLS Provider Manual",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 CoSTR — Adult Basic Life Support",
+      "ano": 2023
+    },
+    {
+      "org": "Cheskes S et al.",
+      "titulo": "Perishock pause: an independent predictor of survival from out-of-hospital shockable cardiac arrest — Circulation",
+      "ano": 2011,
+      "doi": "10.1161/CIRCULATIONAHA.110.010736"
+    },
+    {
+      "org": "Bobrow BJ et al.",
+      "titulo": "Minimally Interrupted Cardiac Resuscitation by Emergency Medical Services for Out-of-Hospital Cardiac Arrest — JAMA",
+      "ano": 2008,
+      "doi": "10.1001/jama.299.10.1158"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR",
+    "diretriz": "AHA 2020 BLS Provider / ILCOR CoSTR 2023",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M04-A04",
+  "aula_anterior": "NT-ESC-003-M04-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

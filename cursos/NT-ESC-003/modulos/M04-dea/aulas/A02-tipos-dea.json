@@ -1,0 +1,223 @@
+{
+  "id": "NT-ESC-003-M04-A02",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M04",
+  "sequencia": 11,
+  "titulo": "Tipos de DEA e Especificações Técnicas",
+  "subtitulo": "Conheça os equipamentos, a legislação e como garantir que o DEA estará pronto quando precisar",
+  "duracao_minutos": 30,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Diferenciar DEA (desfibrilador externo automático) de desfibrilador manual em termos de indicação, operador e funcionamento",
+    "Distinguir DEA totalmente automático de semiautomático e suas implicações operacionais",
+    "Identificar os principais modelos de DEA disponíveis no Brasil e suas características básicas",
+    "Descrever os itens de manutenção periódica do DEA (bateria, eletrodos, validade) e a inspeção mensal",
+    "Citar a legislação brasileira que obriga a presença de DEAs em locais públicos",
+    "Utilizar ferramentas de localização de DEAs (aplicativo PulsePoint e mapas comunitários)"
+  ],
+  "materiais": [
+    "DEA para demonstração física (pelo menos um modelo — preferencialmente semiautomático)",
+    "Kit de eletrodos adulto e pediátrico para visualização comparativa",
+    "Bateria de DEA para demonstração do prazo de validade",
+    "Lista de checagem mensal de DEA impressa",
+    "Smartphone com aplicativo PulsePoint instalado (demonstração)",
+    "Mapa impresso da localização de DEAs no ambiente de treinamento",
+    "Legislação brasileira sobre DEAs (resumo — Lei Federal 9.656/1998 e leis estaduais)"
+  ],
+  "conteudo": {
+    "introducao": "O Desfibrilador Externo Automático (DEA) é o equipamento que mais salva vidas em parada cardiorrespiratória fora do hospital. Desenvolvido para ser operado por qualquer pessoa treinada — leigos incluídos — o DEA analisa o ritmo cardíaco autonomamente, decide se o choque é indicado e guia o operador por áudio e visuais. Porém, não basta saber operar o DEA: é preciso saber onde ele está, se está funcionando e qual modelo encontrará na emergência. Esta aula apresenta os tipos de DEA, os principais modelos no Brasil, a manutenção necessária e a legislação que obriga sua presença em locais públicos.",
+    "contexto_clinico": "Programas de desfibrilação de acesso público (PAD — Public Access Defibrillation) têm demonstrado consistentemente que a desfibrilação em menos de 5 minutos por leigos treinados pode atingir taxas de sobrevivência de 50-74% em PCR por FV — comparáveis às melhores taxas intra-hospitalares. No Brasil, a Lei Federal 9.656/1998 e diversas leis estaduais (ex: SP — Lei 12.842/2008; RJ — Lei 4.890/2006; RS — Lei 12.915/2008) exigem DEAs em aeroportos, estações de metrô, ginásios esportivos, shoppings e outros locais de grande circulação. O não cumprimento gera multas e responsabilidade civil. Conhecer a legislação é parte do treinamento BLS Provider.",
+    "mnemonica": {
+      "acronimo": "DEIXA-DEA",
+      "descricao": "D — Disponível (saber onde o DEA está localizado) | E — Eletrodos (verificar validade e integridade) | I — Inspecionar mensalmente (checklist) | X — eXpiração da bateria (verificar carga e validade) | A — Automático ou semiautomático (conhecer o modelo) | D — Documentar a inspeção (registro escrito) | E — Emergência: levar o DEA imediatamente à vítima | A — Acionar o SAMU 192 em paralelo"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "DEA versus Desfibrilador Manual",
+        "descricao": "DESFIBRILADOR MANUAL: equipamento hospitalar ou de UTI móvel avançada, operado exclusivamente por médicos ou enfermeiros com treinamento específico em leitura de ECG. Permite ajuste manual da energia, cardioversão sincronizada, marcapasso transcutâneo e desfibrilação. Requer interpretação profissional do ritmo. Energia ajustável tipicamente de 1 a 360 joules (bifásico: 120-200 J para FV). DEA (DESFIBRILADOR EXTERNO AUTOMÁTICO): projetado para leigos com treinamento mínimo. Analisa o ritmo AUTOMATICAMENTE com algoritmo interno, decide se o choque é indicado (FV ou TV sp) e orienta o operador por voz e visuais. O operador NÃO precisa interpretar o ECG. Usa energia pré-programada e fixa pelo fabricante (tipicamente 150-200 J bifásico para adultos). NÃO permite ajuste manual de energia nem cardioversão sincronizada. DIFERENÇAS PRÁTICAS: desfibrilador manual exige treinamento avançado (ACLS) e interpretação de ECG; DEA é operado por qualquer leigo treinado. Em emergências pré-hospitalares sem médico, o DEA é o equipamento correto. O SAMU 192 usa desfibriladores manuais; DEAs comunitários são a resposta imediata do leigo. FORMAS DE ONDA: ambos usam formas de onda bifásicas modernas (bifásico truncado exponencial ou bifásico retilíneo), que são mais eficazes que as monofásicas antigas, com menor energia e menos lesão miocárdica.",
+        "dica_instrutor": "Mostre fisicamente os dois equipamentos, se possível. Enfatize a autonomia do DEA na análise do ritmo. Use a analogia: 'desfibrilador manual é como um carro de câmbio manual — você precisa saber o que está fazendo; o DEA é como um câmbio automático — ele faz a parte difícil por você'.",
+        "erros_comuns": [
+          "Achar que o DEA pode ser usado no lugar do desfibrilador manual em qualquer situação — DEA não sincroniza para cardioversão",
+          "Confundir DEA automático com desfibrilador manual por ter tela de ritmo — alguns DEAs mostram o ritmo, mas ainda são automáticos na análise",
+          "Não saber que DEA e desfibrilador manual usam a mesma energia e forma de onda bifásica — são tecnologicamente equivalentes na desfibrilação"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "DEA totalmente automático vs semiautomático",
+        "descricao": "SEMIAUTOMÁTICO (mais comum no Brasil): O DEA analisa o ritmo e, se indicado, AVISA que o choque deve ser aplicado. O operador pressiona o botão de choque quando o DEA solicitar. Antes do choque: o DEA avisa para afastar todos ('afaste-se — choque indicado — pressione o botão'). O operador verifica se todos estão afastados e pressiona o botão. VANTAGEM: o operador tem um momento de controle consciente — pode verificar que ninguém está em contato com a vítima antes de acionar o choque. TOTALMENTE AUTOMÁTICO: O DEA analisa o ritmo e, se choque for indicado, APLICA O CHOQUE AUTOMATICAMENTE após aviso sonoro de contagem regressiva, sem que o operador precise pressionar qualquer botão. ATENÇÃO MÁXIMA: todos devem estar afastados da vítima antes da contagem regressiva, pois o choque será aplicado automaticamente. VANTAGEM: pode ser mais rápido; DESVANTAGEM: maior risco se alguém estiver tocando a vítima inadvertidamente. AMBOS: Têm a mesma eficácia terapêutica. Ambos são aprovados pela ANVISA para uso no Brasil. A diferença é apenas operacional — o algoritmo interno de análise é equivalente. RECOMENDAÇÃO DE TREINAMENTO: qualquer um dos dois pode ser treinado; o socorrista deve conhecer o tipo disponível em seu ambiente de trabalho. A maioria dos DEAs no Brasil é semiautomática.",
+        "dica_instrutor": "Se tiver os dois tipos disponíveis, demonstre o fluxo de operação de cada um. Enfatize: no automático, o choque ocorre sem apertar botão — 'afastem-se ANTES da contagem, não durante'. Faça role-play de uma emergência com cada tipo para que os alunos vivenciem a diferença.",
+        "erros_comuns": [
+          "Pressionar o botão de choque sem verificar se todos estão afastados — risco de choque acidental em socorristas",
+          "No DEA automático, continuar tocando a vítima durante a contagem regressiva — risco de choque acidental",
+          "Achar que DEA automático é superior ao semiautomático em termos de eficácia clínica — ambos têm mesma eficácia"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Principais modelos de DEA no Brasil",
+        "descricao": "PHILIPS HEARTSTART FRX / HS1 (mais comum no Brasil): DEA semiautomático com guia de RCP integrado, eletrodos inteligentes (SMART Pads) que detectam má aplicação, instruções de voz simples e claras. Modelo HS1 é portátil e compacto. Energia: 150 J bifásico. Bateria: até 4 anos ou 200 choques. Eletrodos adulto e pediátrico disponíveis. ZOLL AED PLUS: DEA semiautomático com feedback em tempo real de compressão torácica (profundidade e frequência) — feature única no mercado. Mostra o ritmo no visor. Usa eletrodos CPR-D-padz que cobrem toda a área de compressão. Energia: 120-200 J bifásico. Bateria: 5 anos em standby. DEFIBTECH LIFELINE / LIFELINE AUTO (automático): DEA disponível em versão semiautomática e totalmente automática. Tela LCD com visualização do ritmo. Bateria de longa duração (5-7 anos). Eletrodos com validade de 2-5 anos. CARDIAC SCIENCE POWERHEART G5: DEA totalmente automático. Análise contínua do ritmo (pode analisar durante a RCP em modo ativo). Escalada automática de energia. MINDRAY BeneHeart D1: DEA semiautomático com guia de voz bilíngue (português e inglês). Compacto e resistente à água. Presença crescente no mercado brasileiro. PONTOS COMUNS A TODOS OS MODELOS APROVADOS PELA ANVISA: todos analisam FV e TV sp; todos têm guia de voz; todos têm eletrodos adulto e pediátrico; todos são bifásicos; todos têm indicadores visuais de status.",
+        "dica_instrutor": "Se possível, traga diferentes modelos para manuseio. Enfatize: 'o DEA fala com você — ouça as instruções e siga-as'. Mostre o botão de choque de cada modelo e como ligá-los. Destaque os LEDs de status (pronto/manutenção/bateria fraca).",
+        "erros_comuns": [
+          "Temer usar o DEA por não conhecer o modelo específico — todos funcionam da mesma forma básica: ligar, colocar eletrodos, seguir instruções",
+          "Não saber localizar o botão de choque rapidamente em diferentes modelos — treine com vários modelos se possível",
+          "Confundir eletrodo adulto com pediátrico — eletrodos pediátricos são menores e geralmente marcados com símbolo de criança"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Manutenção do DEA — bateria, eletrodos e inspeção mensal",
+        "descricao": "O DEA deve estar sempre pronto para uso imediato. Manutenção inadequada é a principal causa de falha de DEA em emergências. BATERIA: a maioria dos DEAs usa bateria de lítio não recarregável com vida útil de 4-7 anos em standby. A bateria pode ser testada pelo indicador de status do próprio DEA (LED verde = pronto, LED vermelho ou ausência de indicação = atenção). Registre a data de substituição e programe lembrete para troca antes do vencimento. Troque imediatamente após qualquer uso clínico (mesmo sem choque — a análise também consome bateria). ELETRODOS: os eletrodos possuem gel condutor que seca com o tempo. Validade típica: 2-5 anos (verificar embalagem). Eletrodos vencidos podem não aderir adequadamente à pele e comprometer a análise do ritmo e a entrega do choque. Mantenha ao menos um par adulto e um par pediátrico de backup disponíveis. Armazene em temperatura e umidade controladas (evite locais com temperatura extrema ou umidade alta — ex: ao lado de janelas, em veículos expostos ao sol). INSPEÇÃO MENSAL (checklist): (1) Ligar o DEA e verificar o indicador de status — deve indicar 'pronto'. (2) Verificar a bateria: carga adequada, dentro da validade. (3) Verificar os eletrodos: embalagem íntegra, dentro da validade, gel não ressecado (palpar externamente através da embalagem). (4) Verificar acessórios do kit: luvas, tesoura, barbeador, toalha/gaze. (5) Verificar se o DEA está no local correto e acessível. (6) Registrar a inspeção em livro de registro ou formulário digital. (7) Escalar para manutenção se qualquer item estiver não conforme. MANUTENÇÃO PREVENTIVA: seguir o cronograma do fabricante (geralmente anual). Registrar todas as manutenções.",
+        "dica_instrutor": "Conduza uma inspeção ao vivo do DEA disponível no curso. Peça que cada aluno simule a checagem mensal com o checklist impresso. Demonstre como verificar a validade dos eletrodos sem abrir a embalagem (palpar o gel). Mostre o indicador de status de diferentes modelos.",
+        "erros_comuns": [
+          "Não trocar a bateria após uso clínico — mesmo se não houve choque, a bateria pode ter carga reduzida",
+          "Deixar eletrodos vencidos no kit pensando que 'ainda funcionam' — gel seco compromete contato elétrico",
+          "Não documentar as inspeções — em caso de falha, a falta de registro implica responsabilidade legal",
+          "Armazenar o DEA em local de difícil acesso ou trancado — deve estar sempre acessível imediatamente"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Legislação e programa de DEA comunitário no Brasil",
+        "descricao": "LEGISLAÇÃO FEDERAL E ESTADUAL: A Lei Federal 9.656/1998 (Planos de Saúde) abriu o caminho para regulamentação de DEAs. Diversas leis estaduais e municipais exigem a presença de DEAs em locais públicos. Principais exemplos: SP (Lei Estadual 12.842/2008 — aeroportos, rodoviárias, estádios, ginásios, shoppings com mais de 1.500 m², academias, hotéis com mais de 200 leitos); RJ (Lei 4.890/2006); RS (Lei 12.915/2008); MG (Lei 18.372/2009); DF (Lei 4.068/2008). RESOLUÇÃO ANVISA RDC 156/2002: regulamenta o registro e comercialização de DEAs no Brasil — apenas modelos aprovados pela ANVISA podem ser comercializados. PROGRAMA DE DESFIBRILAÇÃO DE ACESSO PÚBLICO (PAD): conceito de disponibilizar DEAs em locais de alta circulação com treinamento regular dos responsáveis pelo local. Evidências mostram que PAD com DEA disponível em menos de 3-5 minutos pode triplicar a sobrevida em PCR. LOCAIS OBRIGATÓRIOS MAIS COMUNS: aeroportos internacionais e nacionais, estações de metrô e trem, estádios de futebol e ginásios esportivos, shoppings centers acima de 1.500 m², academias de ginástica, hotéis de grande porte, escolas (em algumas leis estaduais), terminais rodoviários. RESPONSABILIDADE: o estabelecimento obrigado a ter o DEA é responsável pela manutenção, treinamento dos funcionários e funcionamento adequado. Falha no cumprimento pode gerar responsabilidade civil e administrativa. REGISTRO DE DEAs — APLICATIVO PULSEPOINT: aplicativo gratuito que mapeia DEAs cadastrados e aciona voluntários treinados em RCP quando uma PCR é relatada nas proximidades. Disponível para iOS e Android. Integração com SAMU em algumas cidades. Incentive todos os alunos a instalar e cadastrar os DEAs de seu local de trabalho.",
+        "dica_instrutor": "Abra o aplicativo PulsePoint ao vivo e mostre os DEAs cadastrados na região do treinamento. Pergunte: 'alguém sabe onde fica o DEA mais próximo do local de trabalho de vocês?' Distribua o checklist de inspeção mensal para que levem ao local de trabalho.",
+        "erros_comuns": [
+          "Achar que basta ter o DEA no local sem treinamento — a lei exige treinamento regular dos responsáveis",
+          "Não registrar o DEA em aplicativos e mapas comunitários — impede que seja localizado em emergências",
+          "Travar ou dificultar o acesso ao DEA 'para evitar uso indevido' — o acesso deve ser IMEDIATO e sem barreiras"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "DEA analisa o ritmo automaticamente — o socorrista NÃO precisa interpretar ECG; apenas siga as instruções de voz",
+      "Semiautomático: operador pressiona o botão de choque após aviso do DEA. Automático: choque aplicado automaticamente — TODOS devem se afastar antes da contagem",
+      "Verifique eletrodos (validade, gel) e bateria mensalmente — DEA não funciona com eletrodo vencido ou bateria fraca",
+      "Troque a bateria após QUALQUER uso clínico, mesmo que o choque não tenha sido aplicado",
+      "Legislação brasileira exige DEA em locais públicos de grande circulação — conheça a lei do seu estado",
+      "Instale o PulsePoint: localize DEAs próximos e ajude a acionar socorristas treinados em PCR na comunidade",
+      "DEA deve estar em local VISÍVEL, ACESSÍVEL e SINALIZADO — nunca trancado",
+      "Realize inspeção mensal e documente — responsabilidade legal do responsável pelo local"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "DEA AUTOMÁTICO: o choque é aplicado SEM apertar botão após aviso sonoro. Todos devem se afastar COMPLETAMENTE da vítima antes da contagem regressiva. Verificar visualmente que ninguém está em contato antes da contagem terminar."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "ELETRODOS VENCIDOS OU COM GEL SECO podem não conduzir o choque adequadamente, resultando em falha de tratamento. Verifique a validade a cada inspeção mensal. Nunca use eletrodos fora da validade em uma emergência real."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Após qualquer uso clínico do DEA (mesmo sem choque aplicado), a bateria deve ser substituída imediatamente e os eletrodos trocados (foram abertos e posicionados). Documente o uso e reparta o kit para a próxima emergência."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Locais obrigados por lei a ter DEA que não o mantiverem em condições de uso ou não treinarem seus funcionários podem responder civil e criminalmente em caso de óbito por PCR sem assistência adequada."
+      },
+      {
+        "tipo": "nota",
+        "texto": "O DEA é um equipamento de SALVAR VIDAS — não existe uso indevido por socorrista leigo treinado. Qualquer pessoa treinada que o utilize de boa-fé está protegida pelo Código Civil brasileiro (ato de socorro) e não deve hesitar em utilizá-lo quando indicado."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Realiza inspeção mensal completa do DEA usando o checklist, identificando bateria, eletrodos e acessórios", "peso": "Obrigatório" },
+      { "criterio": "Distingue corretamente DEA totalmente automático de semiautomático e descreve o procedimento de segurança para cada um", "peso": "Essencial" },
+      { "criterio": "Localiza pelo menos 2 DEAs próximos ao local de treinamento usando o PulsePoint ou mapa disponível", "peso": "Importante" },
+      { "criterio": "Identifica eletrodo adulto e pediátrico e explica como verificar a validade sem abrir a embalagem", "peso": "Obrigatório" },
+      { "criterio": "Cita pelo menos 3 locais obrigados por lei a ter DEA no estado de realização do treinamento", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Qual é a principal diferença operacional entre um DEA totalmente automático e um semiautomático?",
+        "alternativas": [
+          "O automático usa mais energia no choque e por isso é mais eficaz na reversão da FV",
+          "O semiautomático requer que o operador interprete o ECG antes de pressionar o botão de choque",
+          "No automático, o choque é aplicado após contagem regressiva sem pressionar botão; no semiautomático, o operador pressiona o botão de choque quando indicado",
+          "O semiautomático só funciona com eletrodos pediátricos; o automático usa apenas eletrodos adultos"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "A diferença é operacional: o DEA totalmente automático aplica o choque automaticamente após aviso sonoro, sem que o operador precise pressionar nenhum botão. O semiautomático analisa o ritmo e avisa quando o choque está indicado, mas aguarda o operador pressionar o botão de choque. Ambos têm a mesma eficácia clínica. A eficácia não depende do tipo, e ambos usam os mesmos eletrodos adulto/pediátrico."
+      },
+      {
+        "id": 2,
+        "pergunta": "Durante a inspeção mensal do DEA, você encontra os eletrodos dentro da embalagem fechada, mas percebe ao palpar que o gel está seco. O que fazer?",
+        "alternativas": [
+          "Usar os eletrodos normalmente — gel seco não compromete o funcionamento do DEA",
+          "Adicionar gel condutor de ECG por cima dos eletrodos antes de usar",
+          "Substituir os eletrodos imediatamente por um par novo dentro do prazo de validade",
+          "Usar os eletrodos somente se não houver outro par disponível, pois ainda podem funcionar parcialmente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Eletrodos com gel seco não aderem adequadamente à pele e comprometem a condução do impulso elétrico — tanto na análise do ritmo quanto na entrega do choque. Eletrodos danificados ou com gel seco devem ser substituídos IMEDIATAMENTE por um par novo dentro da validade. Não existe alternativa segura: adicionar gel extra não restaura a função do eletrodo original."
+      },
+      {
+        "id": 3,
+        "pergunta": "Uma empresa instalou um DEA em seu prédio há 6 anos, mas nunca o usou em emergência real. Ao realizar a inspeção, o que é MAIS PROVÁVEL que precise ser verificado ou substituído?",
+        "alternativas": [
+          "O algoritmo interno de análise de ritmo, que pode estar desatualizado",
+          "A bateria (vida útil típica 4-7 anos) e os eletrodos (validade 2-5 anos), que podem estar vencidos",
+          "O cabo de saída de energia, que perde condutividade após 5 anos de uso",
+          "O alto-falante de instruções de voz, que deteriora com o tempo"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Após 6 anos, tanto a bateria (vida útil típica de 4-7 anos) quanto os eletrodos (validade típica de 2-5 anos) podem estar vencidos. A bateria perde carga mesmo em standby. Os eletrodos têm data de validade impressa na embalagem. Esses são os itens mais críticos e mais comumente negligenciados na manutenção de DEAs. O algoritmo de análise é atualizado apenas por recall do fabricante, não por uso ou tempo."
+      },
+      {
+        "id": 4,
+        "pergunta": "Um shopping center de sua cidade foi autuado por não ter DEA instalado. Qual base legal ampara a autuação?",
+        "alternativas": [
+          "Código de Defesa do Consumidor — o DEA é considerado equipamento de segurança obrigatório ao consumidor",
+          "Legislação estadual e/ou municipal específica, que obriga DEA em locais de grande circulação como shoppings acima de área definida em lei",
+          "Resolução do CFM que obriga presença de médico e desfibrilador em locais com mais de 500 pessoas",
+          "Norma ABNT que classifica shoppings como ambientes de risco cardíaco elevado"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "A obrigatoriedade de DEA em shoppings e outros locais públicos é estabelecida por legislação estadual e/ou municipal específica (ex: SP — Lei 12.842/2008; RJ — Lei 4.890/2006). Não existe uma única lei federal universal, mas sim um conjunto de leis estaduais e municipais. O CFM não regulamenta DEAs em locais públicos, e a ABNT não estabelece esta obrigatoriedade. Conhecer a legislação do próprio estado é fundamental."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "AHA — American Heart Association",
+      "titulo": "2020 American Heart Association Guidelines for CPR and ECC — Part 3: Adult Basic and Advanced Life Support",
+      "ano": 2020,
+      "doi": "10.1161/CIR.0000000000000916"
+    },
+    {
+      "org": "ILCOR — International Liaison Committee on Resuscitation",
+      "titulo": "2023 CoSTR — Automated External Defibrillation and Defibrillation Waveforms",
+      "ano": 2023
+    },
+    {
+      "org": "ANVISA",
+      "titulo": "RDC 156/2002 — Registro de Equipamentos Médicos Ativos de Diagnóstico por Imagem e outros",
+      "ano": 2002
+    },
+    {
+      "org": "Estado de São Paulo",
+      "titulo": "Lei Estadual 12.842/2008 — Obrigatoriedade de DEA em locais públicos",
+      "ano": 2008
+    },
+    {
+      "org": "Page RL et al.",
+      "titulo": "Use of automated external defibrillators by a U.S. airline — NEJM",
+      "ano": 2000,
+      "doi": "10.1056/NEJM200001133420203"
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "AHA / ILCOR / ANVISA",
+    "diretriz": "AHA 2020 BLS Provider / ILCOR CoSTR 2023 / ANVISA RDC 156/2002",
+    "versao": "2020/2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-ESC-003-M04-A03",
+  "aula_anterior": "NT-ESC-003-M04-A01",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

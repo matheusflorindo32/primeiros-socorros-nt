@@ -1,0 +1,133 @@
+{
+  "id": "NT-ESC-STB-001-M03-A04",
+  "curso_id": "NT-ESC-STB-001",
+  "modulo_id": "NT-ESC-STB-001-M03",
+  "sequencia": 11,
+  "titulo": "Avaliação e Certificação Stop The Bleed® — Critérios, Registros e Validade",
+  "subtitulo": "A certificação tem valor quando representa competência real",
+  "duracao_minutos": 45,
+  "nivel": "certificacao",
+  "objetivos": [
+    "Aplicar os critérios oficiais de avaliação da ACS para certificação Stop The Bleed®",
+    "Conduzir a avaliação somativa individual com imparcialidade e documentação correta",
+    "Emitir e registrar certificados de conclusão conforme as normas da ACS",
+    "Compreender a validade temporal da certificação e o processo de recertificação",
+    "Gerenciar situações de não aprovação com respeito e orientação para recertificação"
+  ],
+  "materiais": [
+    "Formulários de avaliação somativa por participante (checklist padronizado)",
+    "Sistema de emissão de certificados (impresso ou digital — plataforma ACS)",
+    "Registro de turma (lista de participantes, CPF/ID, resultado, data)",
+    "Manual do Instrutor ACS — seção de avaliação e certificação"
+  ],
+  "conteudo": {
+    "introducao": "A certificação Stop The Bleed® é a garantia pública de que o portador foi avaliado e demonstrou competência mínima nos três princípios fundamentais do controle de hemorragia. A credibilidade do programa depende da integridade da avaliação — instrutores que certificam participantes sem avaliação criteriosa comprometem não apenas o participante individual, mas a reputação do programa e a segurança das futuras vítimas.",
+    "contexto_clinico": "A ACS requer que instrutores certificados registrem suas turmas na plataforma oficial Stop The Bleed. O certificado digital tem validade de 2 anos e o participante recebe acesso ao portal para impressão e verificação. Programas de segurança pública, empresas e escolas reconhecem o certificado ACS para fins de conformidade e treinamento. A não certificação de um participante que não atingiu os critérios não é falha do instrutor — é cumprimento do padrão.",
+    "mnemonica": {
+      "acronimo": "CERTS",
+      "descricao": "C — Critérios claros por técnica (checklist impresso) | E — Evidência observada diretamente (não por relato) | R — Resultado registrado imediatamente (não de memória) | T — Todos os participantes avaliados individualmente | S — Suporte para não aprovados (orientação para recertificação, sem julgamento)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Avaliação somativa individual — critérios e procedimento",
+        "descricao": "A avaliação somativa (avaliação final para certificação) é diferente do feedback formativo durante a prática. É um momento estruturado, individual, com critérios registrados. PROCEDIMENTO DE AVALIAÇÃO: (1) Avalie um participante por vez em estação designada (as outras estações continuam com prática livre ou feedback). (2) Apresente o cenário: 'Imagine que você está num shopping e vê uma pessoa com ferimento no braço com sangramento abundante. SAMU foi acionado. O que você faz?' (3) Observe a sequência de decisões sem intervir ou orientar. (4) Marque o checklist durante a avaliação — não depois de memória. CRITÉRIOS DE COMPETÊNCIA POR TÉCNICA (devem ser todos atingidos): PRESSÃO DIRETA: (a) Aplica luvas (ou improvisa proteção), (b) pressiona com força sobre a ferida ou curativo, (c) mantém pressão por 3 minutos sem afrouxar, (d) não remove o curativo para verificar. WOUND PACKING: (a) Introduz o curativo com dedo indicador (entalar), (b) preenche a cavidade completamente, (c) aplica pressão mantida na saída por 3 minutos. TORNIQUETE: (a) Posicionado 5-7 cm proximal à ferida, (b) aplicado em <90 segundos (critério de campo — meta é <60s), (c) tensão suficiente para ausência de pulso distal, (d) trava fixada, (e) horário marcado. RESULTADO FINAL: APROVADO se atingir TODOS os critérios das três técnicas. RETRAINING se falhar em qualquer critério — não é reprovação, é indicação de prática adicional.",
+        "dica_instrutor": "Use um cronômetro visível para o participante durante a avaliação de TQ — a pressão de tempo é parte do cenário real. Garanta que o checklist está em mãos durante a avaliação, não preencha de memória depois.",
+        "erros_comuns": [
+          "Avaliar de memória após a aula — viés de memória favorece participantes com maior presença",
+          "Não apresentar cenário clínico — participante repete a técnica mas não demonstra julgamento clínico",
+          "Aprovar participante que atingiu 2 de 3 critérios — o paciente precisará das três técnicas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Emissão de certificados e registro na plataforma ACS",
+        "descricao": "PROCESSO DE CERTIFICAÇÃO ACS: (1) Acesse a plataforma de instrutores ACS (stopthebleed.org/instructor). (2) Registre a turma: data, local, número de participantes, número de aprovados. (3) Insira os dados de cada participante aprovado: nome completo, e-mail (para recebimento do certificado digital), documento de identificação. (4) Emita os certificados digitais — os participantes recebem por e-mail automaticamente. (5) Certificados físicos: imprima e assine se a turma foi registrada no sistema. Não emita certificado sem registro — não tem validade oficial. VALIDADE E RECERTIFICAÇÃO: Validade: 2 anos a partir da data da turma. Recertificação: nova participação em turma STB completa (90 min). Não existe avaliação de recertificação simplificada — todos os critérios são reavaliados. REGISTRO PRÓPRIO DO INSTRUTOR: (6) Mantenha arquivo local (planilha ou pasta) com: data da turma, local, lista de participantes (nome, ID, resultado), número da turma no sistema ACS. Esse registro é obrigatório para renovação do seu credenciamento de instrutor. CERTIFICAÇÃO ESPECIAL: para turmas corporativas ou governamentais que solicitam certificação customizada (logo da empresa no certificado), contate o programa ACS diretamente. O instrutor não pode modificar unilateralmente o formato do certificado oficial.",
+        "dica_instrutor": "Registre a turma na plataforma ACS imediatamente após a aula — antes de sair do local. Registros feitos dias depois têm maior taxa de erro nos dados dos participantes.",
+        "erros_comuns": [
+          "Emitir certificado impresso sem registrar na plataforma ACS — não tem validade oficial",
+          "Registrar participantes não aprovados na plataforma — fraude de certificação",
+          "Não manter arquivo local de turmas — problema na renovação do credenciamento de instrutor"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Gerenciamento de não aprovação e encaminhamento para recertificação",
+        "descricao": "NÃO APROVAÇÃO NÃO É REPROVAÇÃO: a linguagem importa. Use: 'Você precisará de mais prática antes de certificar' — não 'você foi reprovado'. A não aprovação é uma oportunidade de aprendizado, não uma punição. PROCEDIMENTO DE NÃO APROVAÇÃO: (1) Comunique em PRIVADO, nunca na frente da turma. (2) Seja específico: 'No torniquete, o posicionamento estava correto, mas você demorou 110 segundos — o critério é <90 segundos. Com mais prática você vai atingir.' (3) Ofereça orientação concreta: 'Pratique em casa com o TQ que trouxe. Use um cronômetro. Quando atingir <60 segundos consistentemente em 5 tentativas, estará pronto.' (4) Informe sobre a próxima turma ou sobre como agendar avaliação de recuperação. (5) Registre a não aprovação nos seus arquivos (sem inserir na plataforma ACS). SITUAÇÕES ESPECIAIS DE NÃO APROVAÇÃO: (A) Participante com limitação física (deficiência motora, amputação): adapte o critério para o que é fisicamente possível — um socorrista com apenas um braço pode aplicar TQ de forma diferente mas igualmente eficaz. Consulte o programa ACS para adaptações oficiais. (B) Participante de cultura diferente com barreiras linguísticas: ofereça instruções no idioma, use demonstração visual. (C) Participante que se recusa a ser avaliado: não pode certificar sem avaliação — explique a necessidade e ofereça reavaliação futura.",
+        "dica_instrutor": "Treine a comunicação de não aprovação com colega instrutor antes de precisar usá-la em campo. É uma conversa desconfortável que requer prática como qualquer outra habilidade.",
+        "erros_comuns": [
+          "Comunicar não aprovação na frente da turma — constrangimento que pode inibir outros participantes",
+          "Ser vago sobre o motivo da não aprovação — participante não sabe o que praticar",
+          "Certificar participante com limitação sem adaptação documentada — expõe o instrutor e o programa"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Avaliação somativa: cenário clínico → observe sem intervir → marque o checklist durante (não depois)",
+      "Critérios cumulativos: TODOS os critérios das 3 técnicas devem ser atingidos para certificar",
+      "Registre na plataforma ACS imediatamente — certificado sem registro ACS não tem validade oficial",
+      "Validade: 2 anos; recertificação: turma completa nova (90 min + avaliação)",
+      "Não aprovação em privado, com especificidade e orientação concreta para melhoria",
+      "Mantenha arquivo local de todas as turmas — obrigatório para renovação de credenciamento",
+      "A certificação representa competência real — integridade do processo é responsabilidade do instrutor"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "Emitir certificado Stop The Bleed® para participante que não atingiu os critérios de competência é fraude de certificação com implicações legais e éticas. Além do risco real à vida futura de uma vítima, o instrutor pode perder seu credenciamento, enfrentar processos civis por dano decorrente de treinamento inadequado e manchar a reputação do programa publicamente."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Registrar uma turma na plataforma ACS com número de participantes diferente do real (para inflar estatísticas ou agradar patrocinadores) é falsificação de registros. A ACS realiza auditorias de turmas e pode descredenciar instrutores e programas com histórico de inconsistências."
+      },
+      {
+        "tipo": "nota",
+        "texto": "A taxa de 'retraining' (participantes que precisam de prática adicional antes de certificar) esperada em turmas de leigos é de 15-25% na avaliação somativa, especialmente no critério de tempo do torniquete. Uma taxa de 0% pode indicar critérios mal aplicados. Uma taxa >40% pode indicar que a parte prática da aula foi insuficiente."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Conduz avaliação somativa com checklist durante a avaliação (não de memória depois)", "peso": "Obrigatório" },
+      { "criterio": "Identifica corretamente participante aprovado vs que necessita retraining em roleplay avaliativo", "peso": "Essencial" },
+      { "criterio": "Comunica não aprovação em privado com especificidade e orientação para melhoria", "peso": "Obrigatório" },
+      { "criterio": "Demonstra o processo de registro na plataforma ACS (simulação ou real)", "peso": "Essencial" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Um participante aplica o torniquete em 55 segundos, posicionado corretamente, com trava fixada, mas não marca o horário na etiqueta do TQ. Qual a decisão de avaliação correta?",
+        "alternativas": [
+          "Aprovado — três de quatro critérios atingidos é suficiente",
+          "Aprovado com ressalva — instrutor marca o horário pelo participante e certifica",
+          "Retraining — todos os critérios devem ser atingidos simultaneamente, incluindo marcar o horário",
+          "Aprovado — marcar o horário é critério opcional no STB básico"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Todos os critérios do TQ são obrigatórios para aprovação: posição correta, tempo <90s, trava fixada E horário marcado. Sem o horário, a equipe hospitalar não consegue calcular o tempo de isquemia — é um critério de segurança real, não burocrático. O instrutor não pode marcar o horário pelo participante na avaliação (isso invalida a avaliação da habilidade). O participante deve praticar a sequência completa mais uma vez para certificar."
+      },
+      {
+        "id": 2,
+        "pergunta": "Um participante de 68 anos com parkinson leve consegue posicionar corretamente o torniquete e fixar a trava, mas demora consistentemente 120-130 segundos. Qual a conduta mais adequada?",
+        "alternativas": [
+          "Não aprovação — o critério de tempo é universal e não admite adaptação",
+          "Aprovação condicional — ele recebe o certificado mas com anotação de limitação",
+          "Consulta ao programa ACS sobre adaptação para limitação motora e decisão baseada na orientação oficial",
+          "Aprovação imediata — pessoas mais velhas têm critérios diferentes automaticamente"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Participantes com limitações físicas reais (doenças neuromotoras, amputações, condições musculoesqueléticas) representam um caso que requer orientação do programa ACS para adaptação oficial dos critérios. Aplicar o critério universal pode ser inadequado, mas adaptar unilateralmente sem respaldo da ACS expõe o instrutor. A conduta correta é: documente o caso, contate o programa ACS antes de certificar ou não certificar, e siga a orientação oficial recebida."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "ACS Stop The Bleed", "titulo": "Stop The Bleed Instructor Manual — 2nd Edition, Section 4: Assessment & Certification", "ano": 2022 },
+    { "org": "ACS", "titulo": "Stop The Bleed Course Certification Standards and Procedures", "ano": 2022 },
+    { "org": "Hartford Consensus", "titulo": "Improving Survival from Active Shooter Events — The Hartford Consensus", "ano": 2019 }
+  ],
+  "padrao_atual": { "organizacao": "ACS / Hartford Consensus", "diretriz": "Stop The Bleed® 2022 Official Certification Standards", "versao": "2022", "ano": 2022 },
+  "proxima_aula": "NT-ESC-STB-001-M03-A05",
+  "aula_anterior": "NT-ESC-STB-001-M03-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

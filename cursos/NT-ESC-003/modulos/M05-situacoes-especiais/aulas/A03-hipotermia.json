@@ -1,0 +1,144 @@
+{
+  "id": "NT-ESC-003-M05-A03",
+  "curso_id": "NT-ESC-003",
+  "modulo_id": "NT-ESC-003-M05",
+  "sequencia": 17,
+  "titulo": "PCR por Hipotermia — Ninguém Está Morto até Estar Quente e Morto",
+  "subtitulo": "Hipotermia profunda: o coração para, mas o cérebro espera",
+  "duracao_minutos": 45,
+  "nivel": "intermediario",
+  "objetivos": [
+    "Definir hipotermia e suas categorias (leve, moderada, grave e profunda)",
+    "Reconhecer sinais e sintomas de hipotermia em cada grau de gravidade",
+    "Aplicar o protocolo de RCP modificado para hipotermia profunda",
+    "Executar medidas básicas de aquecimento ativo externo no pré-hospitalar",
+    "Compreender por que vítimas de hipotermia profunda não devem ser declaradas mortas em campo"
+  ],
+  "materiais": [
+    "Cobertor de emergência aluminizado (Blizzard Survival Blanket)",
+    "Termômetro de baixa temperatura (se disponível — para demonstração)",
+    "Manequim para prática de RCP",
+    "Fluido IV aquecido (demonstração — seringa com água morna)"
+  ],
+  "conteudo": {
+    "introducao": "Hipotermia é a redução da temperatura corporal central abaixo de 35°C. Na hipotermia profunda (<28°C), o coração pode parar — mas o metabolismo cerebral está tão reduzido que os neurônios podem sobreviver por tempo prolongado sem oxigênio. Esta é a base do princípio fundamental: 'ninguém está morto até estar quente e morto'. Casos de sobrevivência neurologicamente intacta após temperaturas centrais de 13-14°C e >90 minutos de PCR estão documentados na literatura médica.",
+    "contexto_clinico": "No Brasil, hipotermia grave é mais comum em situações de exposição (trabalhadores rurais, pessoas em situação de rua, mergulho em rios e cachoeiras frias, afogamento). Globalmente, é mais prevalente em países de clima frio. A hipotermia pode ser acidental (exposição) ou terapêutica (pós-PCR hospitalar). A indução de hipotermia terapêutica leve (32-36°C) melhora desfechos neurológicos após PCR recuperada — o oposto da hipotermia grave acidental.",
+    "mnemonica": {
+      "acronimo": "FRIO",
+      "descricao": "F — Fora do ambiente frio (remova da exposição) | R — Remova roupas molhadas | I — Isole do frio (cobertor aluminizado, proteção do vento e chão) | O — Opere com RCP modificada se PCR — não abandone sem aquecimento"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Classificação da hipotermia e reconhecimento clínico",
+        "descricao": "CLASSIFICAÇÃO POR TEMPERATURA CENTRAL: LEVE (35-32°C): tremores intensos, confusão, fala arrastada, coordenação reduzida, taquicardia, taquipneia. Vítima ainda pode ajudar em seu resgate. MODERADA (32-28°C): tremores cessam (mecanismo de proteção esgotado — mau sinal), confusão intensa, sonolência, bradicardia, hipotensão, respiração lenta e superficial, pupilas dilatadas. GRAVE (28-24°C): inconsciência, rigidez muscular, bradicardia grave ou fibrilação ventricular (FV frequente nesta faixa de temperatura — gatilho: manipulação brusca da vítima), apneia, pupilas fixas e midriáticas. PROFUNDA (<24°C): apneia, ausência de pulso, aparência de morte. Temperatura mínima com sobrevivência documentada: 13,7°C. IMPORTANTE: em campo sem termômetro de baixa temperatura, a classificação é clínica. Trate qualquer vítima hipotérmica inconsciente como potencialmente salvável até que esteja aquecida e em PCR refratária.",
+        "dica_instrutor": "Mostre as fases de forma progressiva. Destaque que o desaparecimento dos tremores é sinal de PIORA, não de melhora. Use casos reais de sobrevivência de hipotermia profunda documentados.",
+        "erros_comuns": [
+          "Interpretar parada dos tremores como sinal de estabilização — é sinal de piora",
+          "Declarar óbito sem tentar aquecimento em hipotermia grave",
+          "Movimentar bruscamente a vítima hipotérmica grave — pode desencadear FV"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Manejo pré-hospitalar e aquecimento ativo externo",
+        "descricao": "SEQUÊNCIA DE ATENDIMENTO: (1) SEGURANÇA: retire a vítima do ambiente frio com cuidado — movimentos bruscos podem desencadear FV em hipotermia grave. (2) REMOVA ROUPAS MOLHADAS: roupas molhadas conduzem calor 25x mais que o ar — remova cuidadosamente com scissores se necessário. (3) SEQUE A VÍTIMA: água na pele acelera a perda de calor por evaporação. (4) ISOLE DO FRIO: coloque a vítima sobre uma manta/isolador para proteção do chão frio (condução remove calor diretamente). Envolva em cobertor aluminizado de emergência (Blizzard) — reflete o calor corporal de volta. (5) AQUECIMENTO ATIVO EXTERNO: aplique fontes de calor moderado nas zonas de grande perda calórica: axilas, virilha, nuca. Nunca aplique calor direto em pele (queimaduras). Use compressas mornas (não quentes), cobertores elétricos em temperatura moderada. (6) HIDRATAÇÃO: se consciente e com reflexo de deglutição, ofereça líquidos quentes não alcoólicos. CONTRAINDICADO: álcool (vasodilatação periférica paradoxal), massagem dos membros (pode desviar sangue frio periférico para o núcleo precipitando 'after drop'), aquecimento externo intenso isolado nos membros.",
+        "dica_instrutor": "Simule o processo de aquecimento com cobertor e compressas. Demonstre a Blizzard Survival Blanket. Discuta o 'after drop' (queda adicional de temperatura central ao aquecer os membros).",
+        "erros_comuns": [
+          "Aplicar calor intenso diretamente na pele — queimaduras",
+          "Massgear os membros para aquecer — precipita 'after drop' perigoso",
+          "Oferecer álcool para 'aquecer' — causa vasodilatação e piora a perda calórica"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "RCP em hipotermia — protocolo modificado",
+        "descricao": "Se a vítima hipotérmica estiver em PCR (apneia + ausência de pulso): VERIFIQUE O PULSO POR MAIS TEMPO (60 segundos): a bradicardia extrema pode tornar o pulso muito lento e difícil de palpar — não confunda com ausência de pulso. SE PCR CONFIRMADA: inicie RCP padrão (30:2 ou com DEA). MODIFICAÇÕES ESPECÍFICAS: (1) Temperatura <30°C: a desfibrilação pode ser ineficaz e medicamentos podem não funcionar — tente desfibrilar 1-3 vezes. Se ineficaz, continue RCP e foque no aquecimento. (2) Temperatura <28°C: massagem cardíaca pode ser ineficaz — o coração gelado pode não responder às compressões. Continue RCP até aquecimento ou chegada do suporte avançado. (3) Medicamentos (adrenalina, amiodarona): doses repetidas podem acumular e causar toxicidade ao aquecer — use com cautela ou aguarde o aquecimento. (4) NUNCA ABANDONE: continue RCP durante transporte hospitalar. O aquecimento hospitalar (bypass cardiopulmonar) pode ressuscitar coração 'parado' por horas. CRITÉRIOS DE SUSPENSÃO EM CAMPO (apenas): corpo congelado (rigidez da parede torácica que impossibilita compressões), potássio sérico >12 mEq/L (indica morte celular real), lesão traumática incompatível com vida.",
+        "dica_instrutor": "Apresente caso real de sobrevivência com hipotermia profunda para motivar os alunos a não desistirem. Discuta os critérios de suspensão — são muito restritos em hipotermia.",
+        "erros_comuns": [
+          "Verificar o pulso por apenas 10 segundos em vítima hipotérmica — pulso pode ser muito lento",
+          "Suspender a RCP prematuramente por 'aparência de morte'",
+          "Não comunicar ao SAMU que a vítima é hipotérmica — informação crítica para o hospital"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "'Ninguém está morto até estar quente e morto' — sobrevivência documentada com <14°C",
+      "Parada dos tremores = piora, não melhora — sinal de hipotermia moderada a grave",
+      "Manipulação brusca em hipotermia grave pode desencadear FV — movimentos suaves",
+      "Sequência: remova do frio → retire roupas molhadas → seque → isole → aqueça ativamente",
+      "Nunca: álcool, massagem dos membros, calor direto na pele",
+      "RCP em hipotermia: verifique pulso por 60s; desfibrilação pode ser ineficaz <30°C",
+      "Continue RCP durante transporte — aquecimento hospitalar pode reverter PCR prolongada"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA declare óbito em vítima hipotérmica em campo sem aquecimento completo. Vítimas com aparência de morte (rigidez, pupilas dilatadas, ausência de pulso) podem ser ressuscitadas após aquecimento hospitalar com bypass cardiopulmonar."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Movimentação brusca de vítima com hipotermia grave (<28°C) pode precipitar fibrilação ventricular. Mova-a com cuidado e evite percussão, massagem ou mudanças de posição abruptas."
+      },
+      {
+        "tipo": "nota",
+        "texto": "After drop: ao aquecer os membros, o sangue frio da periferia retorna ao núcleo e pode causar queda adicional da temperatura central (after drop). Priorize aquecimento do tronco (axilas, virilha, nuca) antes dos membros."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Executa a sequência correta de aquecimento (remover do frio → roupas → secar → isolar → aquecer)", "peso": "Obrigatório" },
+      { "criterio": "Verifica o pulso por 60 segundos antes de iniciar RCP em hipotermia", "peso": "Essencial" },
+      { "criterio": "Não suspende a RCP prematuramente em vítima hipotérmica", "peso": "Obrigatório" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima hipotérmica está com tremores e frequência cardíaca de 45 bpm mas está consciente e fala. Qual a classificação e conduta imediata?",
+        "alternativas": [
+          "Hipotermia profunda — iniciar RCP imediatamente",
+          "Hipotermia leve (35-32°C) — remover do frio, retirar roupas molhadas, isolar e aquecer ativamente",
+          "Hipotermia moderada — injetar adrenalina IV imediatamente",
+          "Hipotermia grave — desfibrilar imediatamente com DEA"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Tremores intensos com consciência preservada caracteriza hipotermia leve (35-32°C). A conduta é retirar do ambiente frio, remover roupas molhadas, secar, isolar com cobertor aluminizado e aquecer ativamente. Adrenalina e desfibrilação não têm indicação. A desfibrilação é considerada apenas se houver FV documentada."
+      },
+      {
+        "id": 2,
+        "pergunta": "Por que a cessação dos tremores em uma vítima de hipotermia é um sinal de alerta, não de melhora?",
+        "alternativas": [
+          "Porque indica que o aquecimento foi bem-sucedido e o corpo não precisa mais gerar calor",
+          "Porque indica que o mecanismo termorregulatório esgotou-se — sinal de hipotermia moderada a grave",
+          "Porque tremores causam arritmias e sua cessação é protetora",
+          "Porque a maioria das vítimas para de tremer após 30 minutos naturalmente"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Os tremores são um mecanismo de defesa termorreguladora — contrações musculares rítmicas que geram calor. Quando a temperatura cai para a faixa de hipotermia moderada (32-28°C), o mecanismo de tremor se esgota e cessa. Isso indica que o corpo perdeu a capacidade de se aquecer e a situação está se agravando, não melhorando."
+      },
+      {
+        "id": 3,
+        "pergunta": "Em qual situação a RCP pode ser descontinuada em campo em uma vítima hipotérmica em PCR?",
+        "alternativas": [
+          "Após 30 minutos de RCP sem ROSC",
+          "Se a vítima tiver aparência de morte (rigidez, pupilas dilatadas, cianose)",
+          "Apenas se o corpo estiver completamente congelado a ponto de impossibilitar as compressões, ou com potássio sérico >12 mEq/L",
+          "Se a temperatura central for menor que 28°C"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "Os critérios para suspensão de RCP em hipotermia são muito restritos: corpo completamente congelado (rigidez da parede torácica impossibilitando compressões), potássio sérico >12 mEq/L (indica morte celular irreversível) ou lesão traumática incompatível com vida. Aparência de morte, temperatura baixa e duração da RCP não são critérios válidos. Casos de sobrevivência após >90 min de RCP em hipotermia são documentados."
+      }
+    ]
+  },
+  "referencias": [
+    { "org": "AHA", "titulo": "2020 American Heart Association Guidelines — Special Circumstances: Hypothermia", "ano": 2020 },
+    { "org": "ILCOR", "titulo": "2020 International Consensus on CPR Science — Hypothermia", "ano": 2020 },
+    { "org": "Wilderness Medical Society", "titulo": "Wilderness Medical Society Practice Guidelines for the Prevention and Treatment of Accidental Hypothermia", "ano": 2019 }
+  ],
+  "padrao_atual": { "organizacao": "AHA / ILCOR / WMS", "diretriz": "AHA 2020 — Special Circumstances: Accidental Hypothermia", "versao": "2020", "ano": 2020 },
+  "proxima_aula": "NT-ESC-003-M05-A04",
+  "aula_anterior": "NT-ESC-003-M05-A02",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}

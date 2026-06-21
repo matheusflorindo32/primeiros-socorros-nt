@@ -1,0 +1,231 @@
+{
+  "id": "NT-TAT-002-M03-A01",
+  "curso_id": "NT-TAT-002",
+  "modulo_id": "NT-TAT-002-M03",
+  "sequencia": 7,
+  "titulo": "M — Hemorragia Massiva na Warm Zone — Conversão e Packing Avançado",
+  "subtitulo": "Reassessment hemorrágico completo, conversão de torniquete e controle de hemorragia juncional",
+  "duracao_minutos": 90,
+  "nivel": "avancado",
+  "objetivos": [
+    "Diferenciar as abordagens de controle de hemorragia na Hot Zone versus Warm Zone com base no tempo disponível e recursos presentes",
+    "Executar o protocolo de conversão de torniquete (reassessment, packing hemostático avançado + bandagem de pressão) quando clinicamente indicado",
+    "Aplicar dispositivos de torniquete juncional (JETT e SAM Junctional Tourniquet) em hemorragias da virilha, axila e pescoço",
+    "Realizar wound packing avançado com gaze hemostática QuikClot/Combat Gauze utilizando pressão mínima de 3 minutos",
+    "Executar reassessment completo de hemorragia identificando todos os sangramentos ativos",
+    "Documentar corretamente o horário de conversão e intervenções realizadas na Warm Zone"
+  ],
+  "materiais": [
+    "Torniquete CAT (Combat Application Tourniquet) — mínimo 2 unidades",
+    "JETT (Junctional Emergency Treatment Tool) ou SAM Junctional Tourniquet",
+    "Gaze hemostática QuikClot Combat Gauze (ou equivalente com caulim)",
+    "Bandagem de pressão elástica (Israeli Bandage / Emergency Bandage)",
+    "Gaze Z-Fold 4 polegadas — mínimo 3 rolos",
+    "Luvas táticas ou de procedimento (2 pares)",
+    "Caneta permanente ou marcador para registro de horário",
+    "Simulador de ferida juncional (moulage de virilha/axila)",
+    "Cronômetro para treinamento de pressão de 3 minutos",
+    "Formulário de registro TCCC (TCCC Card / DD 1380)"
+  ],
+  "conteudo": {
+    "introducao": "Na Hot Zone, o objetivo primário é controlar a hemorragia massiva em segundos — com torniquete aplicado alto e com força, sem análise detalhada. Na Warm Zone, a equipe tem mais tempo e recursos para uma avaliação mais completa e intervenções adicionais. Esta aula aborda o reassessment hemorrágico sistematizado, a decisão de converter ou manter torniquetes, o manejo avançado de hemorragias juncionais (não torniqueteáveis) e as técnicas de wound packing com gaze hemostática. Seguindo as diretrizes C-TECC 2023 e Hartford Consensus 2023, o controle definitivo da hemorragia na Warm Zone pode ser a diferença entre a sobrevivência e a morte por exsanguinação.",
+    "contexto_clinico": "Estudos do conflito no Afeganistão e Iraque demonstraram que 87-91% das mortes evitáveis em campo foram causadas por hemorragia. A conversão de torniquete para packing hemostático, quando clinicamente segura (PA estável, sangramento controlável), reduz o risco de amputação por isquemia prolongada. Hemorragias juncionais — virilha, axila e pescoço — são responsáveis por 19-31% das mortes por hemorragia externa e não podem ser controladas com torniquetes convencionais. O Combat Gauze com caulim (QuikClot) demonstrou taxa de hemostasia de 92% em estudos militares, superando significativamente a gaze convencional.",
+    "mnemonica": {
+      "acronimo": "MARCH-W",
+      "descricao": "M — Massive hemorrhage (controle hemorragia massiva) | A — Airway (via aérea) | R — Respiration (respiração) | C — Circulation (circulação/choque) | H — Hypothermia/Head injury (hipotermia/TCE) | W — Warm Zone (avaliação mais completa com mais tempo e recursos disponíveis)"
+    },
+    "passos": [
+      {
+        "numero": 1,
+        "titulo": "Reassessment sistemático de hemorragias — da cabeça aos pés",
+        "descricao": "Na Warm Zone, realize um varredura completa de hemorragias antes de qualquer conversão. SEQUÊNCIA: (1) CABEÇA E PESCOÇO: palpe o couro cabeludo (feridas ocultas pelo cabelo), verifique face, pescoço e ouvidos (sangramento auricular = sinal de fratura de base do crânio). Feridas cervicais com hemorragia: aplique gaze hemostática + pressão direta + bandagem de pressão — NÃO aplique torniquete no pescoço. (2) TÓRAX E ABDÔMEN: exposição e palpação — tórax em barril, feridas penetrantes, distensão abdominal. Hemorragia interna suspeita: sem intervenção local possível no campo — acelere evacuação. (3) MEMBROS SUPERIORES: torniquetes previamente aplicados? Posicionados corretamente? Sangramento distal ao torniquete? Verifique pulso radial distal — ausência indica compressão adequada. (4) PELVE E VIRILHA: palpação de instabilidade pélvica (um movimento único — não repetir), verificar hemorragia juncional inguinal. Se houver hemorragia juncional ativa: JETT ou SAM JT imediatamente. (5) MEMBROS INFERIORES: revisar torniquetes, verificar sangramentos não identificados na Hot Zone. (6) REGIÃO DORSAL: log roll cuidadoso para verificar feridas posteriores — comum em vitimas de explosão ou tiro pelas costas. Registre cada ferimento encontrado no formulário DD 1380.",
+        "dica_instrutor": "Simule o reassessment em manequim com múltiplas feridas (algumas visíveis, outras ocultas por roupas). Treine os alunos a realizarem o varredura sistematicamente e não apenas focarem na ferida inicial. Use cronômetro: o reassessment completo deve ser feito em menos de 90 segundos.",
+        "erros_comuns": [
+          "Focar apenas na ferida principal e não realizar varredura completa — feridas secundárias são frequentemente mortais",
+          "Não verificar região dorsal — muitas feridas penetrantes por tiro ficam ocultas nas costas",
+          "Repetir a compressão pélvica múltiplas vezes — uma única avaliação é suficiente; repetição pode piorar sangramento",
+          "Não palpar o couro cabeludo em vítimas com cabelo — feridas de bala/estilhaço ficam ocultas"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Protocolo de conversão de torniquete para packing hemostático",
+        "descricao": "A conversão de torniquete é indicada quando: (1) o torniquete foi aplicado há menos de 2 horas, (2) a vítima está hemodinamicamente estável (pulso radial presente, PAS estimada >80 mmHg), (3) a ferida é acessível ao packing e à bandagem de pressão, (4) você está em Warm Zone com segurança e tempo adequados. TÉCNICA DE CONVERSÃO: (1) PREPARE tudo antes de afrouxar: gaze hemostática Combat Gauze pronta, bandagem de pressão preparada, segundo torniquete ao lado como backup. (2) POSICIONE um assistente para segurar o membro se necessário. (3) AFROUXE GRADUALMENTE o torniquete (nunca remova completamente de início) — observe o sangramento imediatamente. (4) SE SANGRAMENTO LEVE OU AUSENTE: realize wound packing avançado na ferida e aplique bandagem de pressão israelense. (5) SE SANGRAMENTO ARTERIAL RECORRE: reaaperte o torniquete imediatamente — conversão contraindicada nesta vítima. (6) APÓS CONVERSÃO BEM-SUCEDIDA: deixe o torniquete frouxo no membro como backup e registre o horário da conversão. REGRA FUNDAMENTAL: se houver qualquer dúvida sobre a eficácia do packing, MANTENHA O TORNIQUETE. A perda de um membro é reversível; a morte por hemorragia, não.",
+        "dica_instrutor": "Treine a decisão clínica de converter ou não — não apenas a técnica. Apresente cenários: vítima com PAS de 60 mmHg (não converta) vs PAS de 90 mmHg (pode converter). Use o 'regra dos 2 minutos': se em 2 minutos de packing o sangramento não estiver controlado, reaaperte o torniquete.",
+        "erros_comuns": [
+          "Converter torniquete em vítima hemodinamicamente instável — erro fatal",
+          "Remover completamente o torniquete antes de confirmar que o packing controlou o sangramento",
+          "Não ter segundo torniquete pronto antes de iniciar a conversão",
+          "Realizar conversão em torniquete aplicado há mais de 2 horas — risco de reperfusão grave",
+          "Não documentar o horário da conversão — perda de informação crítica para a equipe hospitalar"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Wound packing avançado com gaze hemostática QuikClot/Combat Gauze",
+        "descricao": "O wound packing com gaze hemostática é o padrão ouro C-TECC 2023 para feridas não torniqueteáveis ou após conversão de torniquete. PREPARAÇÃO: abra o pacote de Combat Gauze (ou QuikClot ACS+) mantendo a gaze estéril. Identifique a origem do sangramento dentro da ferida. TÉCNICA AVANÇADA: (1) IDENTIFIQUE O VASO: usando luvas, palpe gentilmente dentro da cavidade para localizar o ponto de maior sangramento — o packing deve ser dirigido para essa origem, não apenas preencher a cavidade. (2) PRIMEIRO CONTATO DIRETO: coloque a ponta da gaze hemostática DIRETAMENTE sobre o vaso sangrante — o caulim do Combat Gauze ou o agente hemostático do QuikClot ativam o mais eficientemente quando em contato direto com o sangue arterial. (3) PACKING FIRME: empurre a gaze com o dedo indicador firme e continuamente para o fundo da cavidade, sobrepondo camadas. O packing deve ser tão firme que exija força considerável — 'pack it like you own it'. (4) CONTINUE PREENCHENDO: use toda a gaze disponível — uma ferida de bala de calibre 5.56 mm tipicamente requer 1 rolo inteiro de gaze Z-Fold. (5) PRESSIONE POR 3 MINUTOS MÍNIMOS: aplique pressão direta com ambas as mãos sobre o packing por 3 minutos contínuos — o caulim estimula a coagulação intrinsecamente, mas precisa de pressão para funcionar. (6) BANDAGEM DE PRESSÃO: após os 3 minutos, aplique bandagem de pressão israelense (Emergency Bandage) sobre o packing para manter a compressão. (7) VERIFIQUE: levante a bandagem brevemente após 2 minutos — se o sangramento recomeçou, refaça o packing.",
+        "dica_instrutor": "A pressão de 3 minutos é frequentemente subestimada no treinamento. Use cronômetro e exija que os alunos mantenham a pressão pelo tempo completo. Simule com esponja vermelha em caixa de packing. Demonstre a diferença entre packing superficial (ineficaz) e packing profundo com direcionamento ao vaso.",
+        "erros_comuns": [
+          "Não direcionar o packing para o vaso sangrante — packing aleatório da cavidade é menos eficaz",
+          "Pressionar por menos de 3 minutos — o agente hemostático precisa de tempo para ativar",
+          "Usar gaze convencional quando a gaze hemostática está disponível — subutilização de recurso",
+          "Não preencher completamente a cavidade — cavidades vazias não geram pressão suficiente",
+          "Não fixar com bandagem de pressão após o packing — o packing solta durante o transporte"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Hemorragia juncional — JETT e SAM Junctional Tourniquet",
+        "descricao": "Hemorragias juncionais ocorrem na virilha (artéria femoral), axila (artéria axilar/subclávia) e pescoço (artérias carótidas/jugulares) — regiões onde torniquetes convencionais não podem ser aplicados. São responsáveis por 19-31% das mortes por hemorragia externa evitável. DISPOSITIVOS DISPONÍVEIS: (1) JETT (Junctional Emergency Treatment Tool): dispositivo de compressão pneumática com balão inflável. Posicione sobre a virilha ou abdômen inferior, inflado para 150-300 mmHg dependendo do paciente. Usado principalmente para hemorragia pélvica e juncional inguinal. (2) SAM Junctional Tourniquet (SJT): dispositivo de compressão mecânica com alças e parafuso de pressão. Pode ser usado em virilha (bilateral) e axila. Mais compacto e versátil que o JETT. TÉCNICA GERAL: (a) Posicione o dispositivo sobre a região juncional de acordo com as instruções específicas do fabricante. (b) Aplique pressão suficiente para cessar o sangramento distal (JETT: verifique pelo inflador; SJT: aperte o parafuso até cessar o sangramento). (c) Verifique cessação do sangramento visível. (d) HEMORRAGIA CERVICAL: não utilize torniquete no pescoço. Tratamento: pressão direta + packing com gaze hemostática + bandagem cervical não compressiva (protege o packing sem comprimir a via aérea). Considere urgência máxima de evacuação para hemorragia cervical.",
+        "dica_instrutor": "Se o JETT e SJT não estiverem disponíveis no kit da unidade, treine com simulação de pressão direta mantida e packing. Demonstre a anatomia da região inguinal — o packing deve ser direcionado ao triângulo femoral. Ressalte que o SJT pode ser aplicado por um único operador, enquanto o JETT facilita com dois operadores.",
+        "erros_comuns": [
+          "Tentar aplicar torniquete convencional em membro muito proximal pensando controlar hemorragia juncional — ineficaz e retarda tratamento correto",
+          "Não pressionar o JETT a pressão suficiente — pressão inadequada não controla hemorragia arterial",
+          "Usar compressão cervical circunferencial — pode comprimir via aérea e veias jugulares bilateralmente",
+          "Não verificar se o sangramento cessou após aplicação do dispositivo juncional"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Documentação e reassessment contínuo na Warm Zone",
+        "descricao": "A documentação na Warm Zone é crítica para a continuidade do cuidado. REGISTRO MÍNIMO OBRIGATÓRIO: (1) Horário de cada torniquete aplicado (Hot Zone). (2) Horário de conversão de torniquete (se realizada). (3) Tipo de gaze hemostática utilizada e local. (4) Dispositivos juncionais aplicados. (5) Sinais vitais estimados (pulso radial presente/ausente). (6) Nível de consciência (AVPU). (7) Intervenções de via aérea e respiração realizadas. USO DO DD 1380 (TCCC Card): preencha o cartão de campo e fixe na vítima (geralmente preso à roupa ou torniquete) — é o único documento que viaja com a vítima durante toda a cadeia de evacuação. REASSESSMENT CONTÍNUO NA WARM ZONE: a cada 5 minutos ou após qualquer intervenção, verifique: (a) sangramento ativo em todos os sítios de packing/torniquete, (b) patência da via aérea, (c) qualidade da respiração, (d) pulso radial (perfusão), (e) nível de consciência. Uma vítima que estava estável pode deteriorar rapidamente — o reassessment contínuo é o que diferencia o operador médico avançado do leigo treinado.",
+        "dica_instrutor": "Incorpore o preenchimento do DD 1380 no treinamento prático — os alunos devem praticar documentar enquanto realizam o cuidado. Simule deterioração da vítima durante o reassessment para testar a capacidade de identificar mudanças no estado.",
+        "erros_comuns": [
+          "Não documentar o horário de conversão do torniquete — perde a referência temporal para a equipe hospitalar",
+          "Considerar a vítima 'estabilizada' após controle inicial e não realizar reassessment contínuo",
+          "Não fixar o DD 1380 à vítima — cartão que fica na mão do socorrista não chega ao hospital",
+          "Registrar apenas a primeira intervenção e não as reavaliações subsequentes"
+        ]
+      }
+    ],
+    "pontos_chave": [
+      "Warm Zone oferece mais tempo para reassessment completo — realize varredura sistemática da cabeça aos pés antes de qualquer conversão",
+      "Conversão de torniquete para packing só é indicada se: vítima estável, torniquete <2h, ferida acessível ao packing",
+      "Combat Gauze/QuikClot: pressão mínima de 3 minutos contínuos para ativação eficaz do agente hemostático",
+      "Hemorragia juncional (virilha, axila, pescoço) requer JETT, SJT ou packing + pressão direta — torniquete convencional NÃO alcança",
+      "Packing hemostático: direcione a gaze para o vaso sangrante, não apenas preencha a cavidade aleatoriamente",
+      "Mantenha segundo torniquete pronto durante toda a conversão — se sangramento recorrer, reaaperte imediatamente",
+      "Documente TODOS os horários no DD 1380 e fixe o cartão à vítima",
+      "Hemorragia cervical: packing + pressão direta + bandagem não compressiva — NUNCA torniquete circunferencial no pescoço"
+    ],
+    "alertas": [
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA converta torniquete em vítima hemodinamicamente instável (pulso radial ausente, PA <80 mmHg estimada). A conversão pode liberar o trombo formado e desencadear hemorragia catastrófica imediata."
+      },
+      {
+        "tipo": "perigo",
+        "texto": "NUNCA aplique torniquete circunferencial no pescoço. Compressão bilateral das artérias carótidas causa parada cardíaca em segundos; compressão das veias jugulares eleva pressão intracraniana. Use packing hemostático + pressão direta para hemorragia cervical."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "Torniquete aplicado há mais de 2 horas apresenta risco aumentado de lesão por isquemia-reperfusão. Notifique urgentemente a equipe de evacuação — a conversão após 2 horas deve ser considerada apenas por médico em ambiente controlado."
+      },
+      {
+        "tipo": "atencao",
+        "texto": "O packing juncional na virilha deve ser profundo o suficiente para atingir o triângulo femoral. Packing superficial não controla sangramento da artéria femoral — a artéria está a 3-5 cm de profundidade na virilha."
+      },
+      {
+        "tipo": "nota",
+        "texto": "Gaze hemostática não ativada por sangue é ineficaz. Certifique-se de que a primeira camada de gaze está em contato direto com o sangramento antes de continuar o packing. O agente hemostático (caulim ou fibrina) ativa apenas quando saturado com sangue."
+      }
+    ]
+  },
+  "avaliacao": {
+    "pratica": [
+      { "criterio": "Realiza reassessment sistemático da cabeça aos pés identificando todas as feridas no manequim em menos de 90 segundos", "peso": "Obrigatório" },
+      { "criterio": "Executa decisão correta de converter ou manter torniquete baseado nos dados clínicos do cenário", "peso": "Essencial" },
+      { "criterio": "Realiza wound packing avançado com gaze hemostática mantendo pressão por 3 minutos contínuos", "peso": "Obrigatório" },
+      { "criterio": "Aplica JETT ou SJT corretamente em simulador de hemorragia juncional inguinal", "peso": "Essencial" },
+      { "criterio": "Documenta corretamente os horários e intervenções no DD 1380 durante o cenário", "peso": "Obrigatório" },
+      { "criterio": "Realiza reassessment contínuo a cada 5 minutos sem ser solicitado pelo instrutor", "peso": "Importante" }
+    ],
+    "quiz": [
+      {
+        "id": 1,
+        "pergunta": "Uma vítima com torniquete no membro inferior direito aplicado há 45 minutos chega à Warm Zone. Pulso radial está presente. Você decide avaliar a conversão do torniquete. Qual é o PRIMEIRO passo antes de afrouxar o torniquete?",
+        "alternativas": [
+          "Afrouxar o torniquete gradualmente e observar o sangramento",
+          "Preparar gaze hemostática, bandagem de pressão e ter um segundo torniquete ao lado como backup",
+          "Remover completamente o torniquete para avaliar a ferida",
+          "Administrar TXA intravenoso antes de qualquer manipulação do torniquete"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Antes de qualquer manipulação do torniquete, prepare todos os materiais de backup: gaze hemostática pronta, bandagem de pressão israelense preparada, e um segundo torniquete ao lado. Se o sangramento arterial recorrer ao afrouxar, você reaper o torniquete imediatamente. Tentar converter sem backup é arriscado e pode resultar em morte por hemorragia."
+      },
+      {
+        "id": 2,
+        "pergunta": "Uma vítima apresenta ferida penetrante profunda na virilha esquerda com sangramento arterial ativo. Você não consegue aplicar torniquete convencional suficientemente alto. Qual é a abordagem correta?",
+        "alternativas": [
+          "Aplicar torniquete convencional o mais alto possível na coxa, mesmo que sobre a articulação",
+          "Aplicar JETT ou SAM Junctional Tourniquet na região inguinal e/ou realizar packing profundo com gaze hemostática",
+          "Aplicar pressão direta com as duas mãos e aguardar evacuação sem intervenção adicional",
+          "Aplicar duas gazes hemostáticas superficialmente e cobrir com bandagem elástica"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Hemorragia juncional inguinal requer dispositivo específico (JETT ou SAM Junctional Tourniquet) e/ou wound packing profundo dirigido ao triângulo femoral onde a artéria femoral está localizada a 3-5 cm de profundidade. Torniquete convencional aplicado sobre a articulação é ineficaz e causa lesão adicional sem controlar o sangramento."
+      },
+      {
+        "id": 3,
+        "pergunta": "Durante o wound packing com Combat Gauze, após quanto tempo mínimo de pressão contínua você deve aplicar a bandagem de pressão israelense?",
+        "alternativas": [
+          "30 segundos — tempo suficiente para o agente hemostático ativar",
+          "1 minuto — padrão antigo do protocolo TCCC",
+          "3 minutos — necessário para ativação adequada do caulim e formação de coágulo",
+          "5 minutos — recomendação mais conservadora para feridas arteriais"
+        ],
+        "resposta_correta": 2,
+        "justificativa": "O C-TECC 2023 recomenda pressão mínima de 3 minutos após wound packing com gaze hemostática contendo caulim (QuikClot/Combat Gauze). O caulim ativa a coagulação intrinsecamente, mas requer tempo de contato com o sangramento sob pressão para formar o coágulo adequado. Pressão por menos de 3 minutos resulta em taxas de falha significativamente maiores."
+      },
+      {
+        "id": 4,
+        "pergunta": "Uma vítima apresenta ferida penetrante cervical com sangramento venoso moderado. Qual é o manejo correto na Warm Zone?",
+        "alternativas": [
+          "Aplicar torniquete cervical para controlar o sangramento bilateral",
+          "Realizar wound packing com gaze hemostática + pressão direta + bandagem cervical não compressiva; evacuação urgente",
+          "Aplicar pressão direta somente com as duas mãos e aguardar o SAMU chegar",
+          "Não intervir — feridas cervicais requerem cirurgia e qualquer intervenção de campo causa mais dano"
+        ],
+        "resposta_correta": 1,
+        "justificativa": "Hemorragia cervical é uma das mais complexas no campo. O tratamento inclui packing hemostático profundo + pressão direta + bandagem cervical NÃO compressiva (que protege o packing sem comprimir bilateralmente a via aérea e as veias jugulares). Torniquete cervical é absolutamente contraindicado — causa parada cardíaca por compressão bilateral das carótidas e eleva pressão intracraniana por compressão das jugulares."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "org": "C-TECC — Committee for Tactical Emergency Casualty Care",
+      "titulo": "Civilian TECC Guidelines — Warm Zone Hemorrhage Control",
+      "ano": 2023
+    },
+    {
+      "org": "Hartford Consensus",
+      "titulo": "Hartford Consensus IV: Implementation of Bleeding Control — THREAT Protocol",
+      "ano": 2023
+    },
+    {
+      "org": "NAEMT",
+      "titulo": "PHTLS — Prehospital Trauma Life Support, 10th Edition",
+      "ano": 2023
+    },
+    {
+      "org": "CoTCCC — Committee on Tactical Combat Casualty Care",
+      "titulo": "TCCC Guidelines for Medical Personnel — Hemorrhage Control",
+      "ano": 2023
+    },
+    {
+      "org": "Journal of Trauma and Acute Care Surgery",
+      "titulo": "QuikClot Combat Gauze: Evidence-Based Junctional Hemorrhage Control",
+      "ano": 2022
+    }
+  ],
+  "padrao_atual": {
+    "organizacao": "C-TECC",
+    "diretriz": "Civilian Tactical Emergency Casualty Care Guidelines — Warm Zone Hemorrhage Control",
+    "versao": "2023",
+    "ano": 2023
+  },
+  "proxima_aula": "NT-TAT-002-M03-A02",
+  "aula_anterior": "NT-TAT-002-M02-A03",
+  "ultima_revisao": "2026-05-24",
+  "status": "publicado"
+}
