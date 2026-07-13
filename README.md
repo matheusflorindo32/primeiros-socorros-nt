@@ -1,49 +1,39 @@
-# 🩹 Primeiros Socorros NT
+# Primeiros Socorros NT
 
-**APH. Stop The Bleed. SBV. Salvar vidas é a missão.**
+**Educação em primeiros socorros, suporte básico de vida e atendimento pré-hospitalar.**
 
----
+## Classificação do repositório
 
-## O que é?
+Este repositório é um **hub educacional e editorial** do ecossistema Núcleo Tático. Ele organiza conteúdos, materiais e projetos relacionados a primeiros socorros e APH. Não é um sistema de despacho, prontuário, regulação médica ou apoio autônomo à decisão clínica.
 
-O **Primeiros Socorros NT** é o braço de atendimento pré-hospitalar e primeiros socorros do ecossistema Núcleo Tático. Aqui desenvolvemos:
+## Áreas de conteúdo
 
-- 🩸 **Stop The Bleed** — Controle de hemorragia massiva (torniquetes, bandagens hemostáticas)
-- 🫀 **SBV e RCP** — Suporte Básico de Vida, reanimação cardíaca, DEA
-- 🚑 **APH Tático** — Atendimento em cenários de perigo (tiroteio, explosão, desastre)
-- 🐕 **K9-TECC** — Primeiros socorros para cães policiais feridos
+- controle inicial de hemorragias;
+- suporte básico de vida, RCP e DEA;
+- primeiros socorros em ambientes educacionais;
+- atendimento pré-hospitalar;
+- educação continuada para profissionais e comunidade;
+- tradução de diretrizes e evidências para materiais didáticos.
 
----
+## Produção relacionada
 
-## Diretrizes Monitoradas
+A frente está associada à experiência e à produção técnico-científica de **Matheus Florindo de Deus**, incluindo formação em urgência e emergência pré-hospitalar e participação na obra:
 
-| Organização | Diretriz | Frequência |
-|-------------|----------|------------|
-| 🇺🇸 CoTCCC | Tactical Combat Casualty Care | 2x/dia |
-| 🇺🇸 C-TECC | Tactical Emergency Casualty Care | 2x/dia |
-| ❤️ AHA | CPR & ECC Guidelines | 2x/dia |
-| 🐕 K9-TECC | K9 Emergency Care | Semanal |
+**Tratado de APH Tático para Segurança Pública: Protocolos Operacionais em Ambientes de Alto Risco**  
+Organizador-geral e autor • 2026 • ISBN `978-65-02-16157-9`
 
----
+## Limites e responsabilidade
 
-## Cursos e Produtos
+Os materiais possuem finalidade educacional. Não substituem capacitação prática, protocolos institucionais, regulação médica, avaliação profissional ou acionamento dos serviços de emergência.
 
-| Código | Nome | Nível |
-|--------|------|-------|
-| NT-ESC-001 | Primeiros Socorros Básico | Iniciante |
-| NT-ESC-003 | SBV e Uso do DEA | Intermediário |
-| NT-TAT-001 | TCCC — Tactical Combat Casualty Care | Avançado |
-| NT-TAT-002 | TECC — Tactical Emergency Casualty Care | Avançado |
-| NT-ESC-STB-001 | Stop The Bleed Instructor | Certificação |
+## Status
 
----
+**Hub educacional em evolução.**
 
-## Repositórios Relacionados
+Novos materiais, cursos, aplicativos ou protocolos publicados serão adicionados como entregas separadas, com indicação clara de autoria, finalidade e nível de validação.
 
-- [Núcleo Tático](https://github.com/matheusflorindo32/nucleo-tatico) — Concursos e cursos
-- [Tropa Científica](https://github.com/matheusflorindo32/tropa-cientifica) — IA e automação
-- [Apex Ops](https://github.com/matheusflorindo32/apex-ops) — Treino físico e TAF
+## Ecossistema
 
----
-
-**NÃO NEGOCIE COM SUA MENTE!** 🎖️
+- Núcleo Tático: https://www.nucleotatico.com
+- Tropa Científica: https://www.tropacientifica.com
+- GitHub: https://github.com/matheusflorindo32
